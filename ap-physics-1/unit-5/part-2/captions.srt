@@ -1,0 +1,1033 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,091
+This is AP Physics 1, Unit 5, Torque and
+Rotational Dynamics, Part 2. In this
+
+3
+00:00:08,091 --> 00:00:12,482
+video, we'll cover three topics, each with
+a worked example.
+
+4
+00:00:12,932 --> 00:00:15,748
+Rotational Equilibrium and Static
+Problems.
+
+5
+00:00:16,198 --> 00:00:18,139
+Newton's Second Law for Rotation.
+
+6
+00:00:18,589 --> 00:00:20,808
+Rolling Objects and Combined Systems.
+
+7
+00:00:21,258 --> 00:00:25,013
+And at the end, one bigger problem that
+puts the whole unit together.
+
+8
+00:00:25,463 --> 00:00:26,551
+Let's get started.
+
+9
+00:00:28,200 --> 00:00:33,315
+A seesaw can balance with a small child on
+one side and an adult on the other, if the
+
+10
+00:00:33,315 --> 00:00:35,240
+adult sits closer to the middle.
+
+11
+00:00:35,690 --> 00:00:38,271
+The forces are different, but the torques
+are equal.
+
+12
+00:00:39,421 --> 00:00:44,600
+An object in static equilibrium has no
+linear acceleration and no angular
+
+13
+00:00:44,600 --> 00:00:45,523
+acceleration.
+
+14
+00:00:45,973 --> 00:00:50,602
+So two conditions hold. The net force is
+zero, and the net torque is zero.
+
+15
+00:00:51,752 --> 00:00:56,507
+Here's the method. Draw an extended free
+body diagram, showing where each force
+
+16
+00:00:56,507 --> 00:00:56,808
+acts.
+
+17
+00:00:57,258 --> 00:01:00,671
+Pick a pivot. Any point works, because
+nothing is rotating.
+
+18
+00:01:01,121 --> 00:01:06,168
+A smart choice puts the pivot where an
+unknown force acts, so that force has zero
+
+19
+00:01:06,168 --> 00:01:06,604
+torque.
+
+20
+00:01:07,754 --> 00:01:13,060
+Example: a thirty kilogram child sits two
+meters from the pivot of a seesaw. Where
+
+21
+00:01:13,060 --> 00:01:15,583
+must a seventy five kilogram adult sit?
+
+22
+00:01:16,033 --> 00:01:21,367
+Balance the torques about the pivot.
+Thirty g times two equals seventy five g
+
+23
+00:01:21,367 --> 00:01:21,921
+times d.
+
+24
+00:01:22,371 --> 00:01:26,233
+So d is sixty over seventy five: zero
+point eight meters.
+
+25
+00:01:27,383 --> 00:01:32,329
+The weight of an extended object acts at
+its center of mass. For a uniform beam,
+
+26
+00:01:32,329 --> 00:01:33,441
+that's the middle.
+
+27
+00:01:33,891 --> 00:01:38,702
+So a beam's own weight produces a torque
+too, unless the pivot is right under its
+
+28
+00:01:38,702 --> 00:01:39,118
+center.
+
+29
+00:01:40,268 --> 00:01:45,320
+Then use the force condition for whatever
+is left. On the seesaw, the pivot pushes
+
+30
+00:01:45,320 --> 00:01:50,556
+up with the total weight: one hundred five
+times nine point eight, about one thousand
+
+31
+00:01:50,556 --> 00:01:51,788
+twenty nine newtons.
+
+32
+00:01:52,938 --> 00:01:54,303
+Now try one yourself.
+
+33
+00:01:54,753 --> 00:01:59,694
+A uniform two meter plank weighing one
+hundred newtons is supported at its two
+
+34
+00:01:59,694 --> 00:02:04,889
+ends. A two hundred newton box sits zero
+point five meters from the left end. What
+
+35
+00:02:04,889 --> 00:02:07,169
+is the force from the right support?
+
+36
+00:02:07,619 --> 00:02:08,814
+Pause the video now.
+
+37
+00:02:09,264 --> 00:02:14,665
+Take torques about the left end. The right
+support times two equals one hundred times
+
+38
+00:02:14,665 --> 00:02:19,748
+one, plus two hundred times zero point
+five. That's two hundred, so the force is
+
+39
+00:02:19,748 --> 00:02:21,019
+one hundred newtons.
+
+40
+00:02:21,318 --> 00:02:24,475
+Now let's work through a complete example,
+step by step.
+
+41
+00:02:25,625 --> 00:02:30,857
+A uniform horizontal beam, four meters
+long with a mass of twenty kilograms, is
+
+42
+00:02:30,857 --> 00:02:31,983
+hinged to a wall.
+
+43
+00:02:32,433 --> 00:02:37,346
+A cable runs from the far end of the beam
+up to the wall, making thirty degrees with
+
+44
+00:02:37,346 --> 00:02:37,873
+the beam.
+
+45
+00:02:38,323 --> 00:02:43,246
+A thirty kilogram sign hangs from the far
+end. Find the tension in the cable, and
+
+46
+00:02:43,246 --> 00:02:44,765
+the force from the hinge.
+
+47
+00:02:45,915 --> 00:02:49,841
+Take torques about the hinge, so the
+unknown hinge force drops out.
+
+48
+00:02:50,291 --> 00:02:53,960
+Only the vertical part of the tension has
+a torque about the hinge.
+
+49
+00:02:54,410 --> 00:02:57,098
+Then balance the forces to find the hinge
+force.
+
+50
+00:02:58,248 --> 00:03:03,102
+The beam weighs one hundred ninety six
+newtons, acting at two meters. The sign
+
+51
+00:03:03,102 --> 00:03:06,525
+weighs two hundred ninety four newtons, at
+four meters.
+
+52
+00:03:06,975 --> 00:03:11,909
+Clockwise torques: three hundred ninety
+two, plus one thousand one hundred seventy
+
+53
+00:03:11,909 --> 00:03:15,338
+six. One thousand five hundred sixty eight
+newton meters.
+
+54
+00:03:15,788 --> 00:03:20,799
+So T sine thirty, times four, is one
+thousand five hundred sixty eight. T is
+
+55
+00:03:20,799 --> 00:03:23,041
+seven hundred eighty four newtons.
+
+56
+00:03:23,491 --> 00:03:28,831
+Horizontally, the hinge pushes out with T
+cosine thirty: about six hundred seventy
+
+57
+00:03:28,831 --> 00:03:29,678
+nine newtons.
+
+58
+00:03:30,128 --> 00:03:34,809
+Vertically: four hundred ninety, minus
+three hundred ninety two. The hinge pushes
+
+59
+00:03:34,809 --> 00:03:36,485
+up with ninety eight newtons.
+
+60
+00:03:37,635 --> 00:03:42,346
+The tension is seven hundred eighty four
+newtons. The hinge pushes six hundred
+
+61
+00:03:42,346 --> 00:03:45,849
+seventy nine newtons outward, and ninety
+eight newtons up.
+
+62
+00:03:46,299 --> 00:03:51,051
+The tension is far larger than the total
+weight of four hundred ninety newtons,
+
+63
+00:03:51,051 --> 00:03:53,637
+because the cable pulls at a shallow
+angle.
+
+64
+00:03:54,087 --> 00:03:57,330
+Tip: put the pivot at the hinge, where the
+most unknowns act.
+
+65
+00:03:57,780 --> 00:04:00,617
+Tip: a uniform beam's weight acts at its
+midpoint.
+
+66
+00:04:01,767 --> 00:04:06,595
+Your turn. A six hundred newton painter
+stands one meter from the left end of a
+
+67
+00:04:06,595 --> 00:04:11,484
+four meter plank resting on supports at
+its two ends. Ignore the plank's weight.
+
+68
+00:04:11,484 --> 00:04:13,501
+Find the force from each support.
+
+69
+00:04:13,951 --> 00:04:15,145
+Pause the video now.
+
+70
+00:04:15,595 --> 00:04:20,601
+About the left end: the right force times
+four equals six hundred times one. One
+
+71
+00:04:20,601 --> 00:04:25,356
+hundred fifty newtons. The left support
+carries the rest: four hundred fifty
+
+72
+00:04:25,356 --> 00:04:25,857
+newtons.
+
+73
+00:04:26,157 --> 00:04:31,902
+A net force makes an object accelerate. In
+the same way, a net torque makes an object
+
+74
+00:04:31,902 --> 00:04:33,389
+spin faster or slower.
+
+75
+00:04:33,839 --> 00:04:38,383
+And just as mass resists a force,
+rotational inertia resists a torque.
+
+76
+00:04:39,533 --> 00:04:45,132
+Newton's second law for rotation: the
+angular acceleration equals the net torque
+
+77
+00:04:45,132 --> 00:04:47,512
+divided by the rotational inertia.
+
+78
+00:04:47,962 --> 00:04:52,164
+Net torque equals I alpha. Compare it with
+net force equals m a.
+
+79
+00:04:53,314 --> 00:04:58,827
+Example: a solid disk with a mass of two
+kilograms and a radius of zero point three
+
+80
+00:04:58,827 --> 00:05:03,277
+meters. A string wrapped around its rim is
+pulled with six newtons.
+
+81
+00:05:03,727 --> 00:05:08,335
+The torque is zero point three times six:
+one point eight newton meters.
+
+82
+00:05:08,785 --> 00:05:14,981
+I is one half, times two, times zero point
+zero nine: zero point zero nine. So alpha
+
+83
+00:05:14,981 --> 00:05:20,881
+is one point eight over zero point zero
+nine, twenty radians per second squared.
+
+84
+00:05:22,031 --> 00:05:27,383
+The same torque on a hoop of the same mass
+and radius gives only half the angular
+
+85
+00:05:27,383 --> 00:05:31,546
+acceleration, because its rotational
+inertia is twice as large.
+
+86
+00:05:32,696 --> 00:05:38,475
+The method is the same as for forces. Draw
+the extended free body diagram. Choose the
+
+87
+00:05:38,475 --> 00:05:41,058
+axis. Find each torque, with its sign.
+
+88
+00:05:41,508 --> 00:05:43,770
+Then set the net torque equal to I alpha.
+
+89
+00:05:44,920 --> 00:05:48,930
+Once you have alpha, the kinematics from
+the start of the unit takes over.
+
+90
+00:05:49,380 --> 00:05:53,796
+Our disk, starting from rest, reaches
+forty radians per second after two
+
+91
+00:05:53,796 --> 00:05:54,287
+seconds.
+
+92
+00:05:55,437 --> 00:05:56,802
+Now try one yourself.
+
+93
+00:05:57,252 --> 00:06:02,622
+A wheel with a rotational inertia of zero
+point five kilogram meters squared is
+
+94
+00:06:02,622 --> 00:06:08,059
+spinning. A friction torque of two newton
+meters acts on it. What is its angular
+
+95
+00:06:08,059 --> 00:06:08,943
+acceleration?
+
+96
+00:06:09,393 --> 00:06:10,588
+Pause the video now.
+
+97
+00:06:11,038 --> 00:06:16,264
+Two over zero point five: four radians per
+second squared, in the direction that
+
+98
+00:06:16,264 --> 00:06:17,310
+slows the wheel.
+
+99
+00:06:17,610 --> 00:06:20,767
+Now let's work through a complete example,
+step by step.
+
+100
+00:06:21,917 --> 00:06:27,213
+A playground merry go round is a solid
+disk with a mass of one hundred kilograms
+
+101
+00:06:27,213 --> 00:06:29,000
+and a radius of two meters.
+
+102
+00:06:29,450 --> 00:06:34,327
+A child pushes on the rim with fifty
+newtons, along the tangent. Friction at
+
+103
+00:06:34,327 --> 00:06:37,407
+the axle gives a torque of twenty newton
+meters.
+
+104
+00:06:37,857 --> 00:06:42,758
+Starting from rest, find the angular
+acceleration, and the rim speed after five
+
+105
+00:06:42,758 --> 00:06:43,255
+seconds.
+
+106
+00:06:44,405 --> 00:06:46,645
+Find the rotational inertia of the disk.
+
+107
+00:06:47,095 --> 00:06:50,551
+Find the net torque, and apply the second
+law for rotation.
+
+108
+00:06:51,001 --> 00:06:53,945
+Then use kinematics, and v equals r omega.
+
+109
+00:06:55,095 --> 00:07:00,300
+I is one half, times one hundred, times
+four. Two hundred kilogram meters squared.
+
+110
+00:07:00,750 --> 00:07:05,844
+The push gives two times fifty, one
+hundred newton meters. Friction takes away
+
+111
+00:07:05,844 --> 00:07:07,150
+twenty. Net: eighty.
+
+112
+00:07:07,600 --> 00:07:12,613
+Alpha is eighty over two hundred: zero
+point four radians per second squared.
+
+113
+00:07:13,063 --> 00:07:18,268
+After five seconds, omega is two radians
+per second, so the rim moves at four
+
+114
+00:07:18,268 --> 00:07:19,485
+meters per second.
+
+115
+00:07:20,635 --> 00:07:25,942
+The angular acceleration is zero point
+four radians per second squared, and the
+
+116
+00:07:25,942 --> 00:07:28,293
+rim reaches four meters per second.
+
+117
+00:07:28,743 --> 00:07:34,409
+If the child stops pushing, only friction
+acts, and the angular acceleration becomes
+
+118
+00:07:34,409 --> 00:07:35,826
+minus zero point one.
+
+119
+00:07:36,276 --> 00:07:38,815
+Tip: torques add with signs, just like
+forces.
+
+120
+00:07:39,265 --> 00:07:43,254
+Tip: riders on the platform would add
+their own m r squared to I.
+
+121
+00:07:44,404 --> 00:07:49,887
+Your turn. A flywheel has a rotational
+inertia of zero point one kilogram meters
+
+122
+00:07:49,887 --> 00:07:55,301
+squared. What net torque gives it an
+angular acceleration of thirty radians per
+
+123
+00:07:55,301 --> 00:07:56,329
+second squared?
+
+124
+00:07:56,779 --> 00:07:57,974
+Pause the video now.
+
+125
+00:07:58,424 --> 00:08:03,181
+Torque equals I alpha: zero point one
+times thirty. Three newton meters.
+
+126
+00:08:03,481 --> 00:08:08,110
+Hang a bucket from a rope wound around a
+heavy pulley, and let go. The bucket
+
+127
+00:08:08,110 --> 00:08:10,094
+falls, but slower than free fall.
+
+128
+00:08:10,544 --> 00:08:13,019
+Part of gravity's pull has to spin up the
+pulley.
+
+129
+00:08:14,169 --> 00:08:19,451
+These problems combine both versions of
+the second law. Use net force equals m a
+
+130
+00:08:19,451 --> 00:08:21,828
+for the object that moves in a line.
+
+131
+00:08:22,278 --> 00:08:27,567
+Use net torque equals I alpha for the
+object that rotates. And link them with a
+
+132
+00:08:27,567 --> 00:08:28,571
+equals r alpha.
+
+133
+00:08:29,721 --> 00:08:35,137
+Example: a two kilogram bucket hangs from
+a string wound around a solid pulley of
+
+134
+00:08:35,137 --> 00:08:38,681
+mass four kilograms and radius zero point
+two meters.
+
+135
+00:08:39,131 --> 00:08:45,542
+For the bucket: m g minus T equals m a.
+For the pulley: T times R equals one half
+
+136
+00:08:45,542 --> 00:08:49,499
+M R squared, times a over R. So T is one
+half M a.
+
+137
+00:08:49,949 --> 00:08:55,789
+Add them: m g equals m plus one half M,
+times a. So a is nineteen point six over
+
+138
+00:08:55,789 --> 00:08:59,293
+four: four point nine meters per second
+squared.
+
+139
+00:09:00,443 --> 00:09:05,441
+Notice that the tension is not equal to
+the weight of the bucket. Here it's one
+
+140
+00:09:05,441 --> 00:09:09,616
+half, times four, times four point nine:
+nine point eight newtons.
+
+141
+00:09:10,066 --> 00:09:14,522
+And with a massive pulley between two
+hanging masses, the tensions on its two
+
+142
+00:09:14,522 --> 00:09:18,109
+sides are different. That difference is
+what turns the pulley.
+
+143
+00:09:19,259 --> 00:09:24,731
+Rolling is another combined motion. For
+rolling without slipping, v equals r
+
+144
+00:09:24,731 --> 00:09:26,747
+omega, and a equals r alpha.
+
+145
+00:09:27,197 --> 00:09:31,378
+On a ramp, static friction supplies the
+torque that makes the object spin.
+
+146
+00:09:32,528 --> 00:09:37,972
+So a rolling object accelerates more
+slowly than a sliding one. For a solid
+
+147
+00:09:37,972 --> 00:09:43,707
+cylinder, a is two thirds g sine theta.
+For a hoop, it's one half g sine theta.
+
+148
+00:09:44,157 --> 00:09:49,162
+That's the last lesson of the unit.
+Rotation follows the same laws as linear
+
+149
+00:09:49,162 --> 00:09:53,245
+motion, with torque for force and
+rotational inertia for mass.
+
+150
+00:09:54,395 --> 00:09:55,760
+Now try one yourself.
+
+151
+00:09:56,210 --> 00:10:01,147
+A solid cylinder rolls without slipping
+down a thirty degree ramp. What is its
+
+152
+00:10:01,147 --> 00:10:01,970
+acceleration?
+
+153
+00:10:02,420 --> 00:10:03,615
+Pause the video now.
+
+154
+00:10:04,065 --> 00:10:09,296
+Two thirds, times nine point eight, times
+one half. About three point three meters
+
+155
+00:10:09,296 --> 00:10:10,508
+per second squared.
+
+156
+00:10:10,808 --> 00:10:13,965
+Now let's work through a complete example,
+step by step.
+
+157
+00:10:15,115 --> 00:10:20,043
+A three kilogram block and a one kilogram
+block hang from a string over a pulley.
+
+158
+00:10:20,493 --> 00:10:25,949
+The pulley is a solid disk with a mass of
+two kilograms and a radius of zero point
+
+159
+00:10:25,949 --> 00:10:28,344
+one meters. The string doesn't slip.
+
+160
+00:10:28,794 --> 00:10:31,717
+Find the acceleration, and the tension on
+each side.
+
+161
+00:10:32,867 --> 00:10:34,701
+Write the second law for each block.
+
+162
+00:10:35,151 --> 00:10:38,330
+For the pulley, the difference in tensions
+provides the torque.
+
+163
+00:10:38,780 --> 00:10:41,511
+Add all three equations, and the tensions
+cancel.
+
+164
+00:10:42,661 --> 00:10:47,482
+The driving force is two times nine point
+eight: nineteen point six newtons.
+
+165
+00:10:47,932 --> 00:10:52,476
+The effective mass is three, plus one,
+plus half of two: five kilograms.
+
+166
+00:10:52,926 --> 00:10:58,002
+So a is nineteen point six over five:
+three point nine two meters per second
+
+167
+00:10:58,002 --> 00:10:58,537
+squared.
+
+168
+00:10:58,987 --> 00:11:04,213
+T one is three, times nine point eight
+minus three point nine two: seventeen
+
+169
+00:11:04,213 --> 00:11:05,451
+point six newtons.
+
+170
+00:11:05,901 --> 00:11:11,569
+T two is one, times nine point eight plus
+three point nine two: thirteen point seven
+
+171
+00:11:11,569 --> 00:11:12,109
+newtons.
+
+172
+00:11:13,259 --> 00:11:18,420
+The blocks accelerate at about three point
+nine meters per second squared, with
+
+173
+00:11:18,420 --> 00:11:22,667
+tensions of seventeen point six and
+thirteen point seven newtons.
+
+174
+00:11:23,117 --> 00:11:28,256
+The tensions differ by three point nine
+two newtons. That's exactly one half M a,
+
+175
+00:11:28,256 --> 00:11:30,541
+the force needed to spin the pulley.
+
+176
+00:11:30,991 --> 00:11:35,129
+Tip: a pulley with mass acts like extra
+mass of I over R squared.
+
+177
+00:11:35,579 --> 00:11:39,547
+Tip: the radius cancelled. Only the
+pulley's mass and shape matter.
+
+178
+00:11:40,697 --> 00:11:45,348
+Your turn. Repeat the problem with a
+massless pulley. What is the acceleration?
+
+179
+00:11:45,798 --> 00:11:46,993
+Pause the video now.
+
+180
+00:11:47,443 --> 00:11:52,809
+Now the effective mass is just four
+kilograms. Nineteen point six over four is
+
+181
+00:11:52,809 --> 00:11:55,699
+four point nine meters per second squared.
+
+182
+00:11:55,998 --> 00:12:00,735
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+183
+00:12:00,735 --> 00:12:01,950
+idea from this unit.
+
+184
+00:12:03,100 --> 00:12:08,489
+A parking barrier arm is a uniform rod,
+three meters long, with a mass of twelve
+
+185
+00:12:08,489 --> 00:12:10,780
+kilograms. It's hinged at one end.
+
+186
+00:12:11,230 --> 00:12:15,326
+It's held horizontal by a vertical cable
+attached to its far end.
+
+187
+00:12:15,776 --> 00:12:17,035
+Then the cable snaps.
+
+188
+00:12:17,485 --> 00:12:22,603
+Find the tension before the snap, the
+arm's rotational inertia about the hinge,
+
+189
+00:12:22,603 --> 00:12:27,917
+its angular acceleration just after the
+snap, and the acceleration of its far end.
+
+190
+00:12:29,067 --> 00:12:33,333
+Before the snap, the arm is in
+equilibrium. Take torques about the hinge.
+
+191
+00:12:33,783 --> 00:12:36,642
+A rod about its end has one third M L
+squared.
+
+192
+00:12:37,092 --> 00:12:40,911
+After the snap, gravity's torque gives the
+angular acceleration.
+
+193
+00:12:41,361 --> 00:12:44,305
+And the far end's acceleration comes from
+the radius.
+
+194
+00:12:45,455 --> 00:12:46,180
+Part a.
+
+195
+00:12:46,630 --> 00:12:51,634
+The weight is one hundred seventeen point
+six newtons, acting at the middle. The
+
+196
+00:12:51,634 --> 00:12:54,886
+cable carries half: fifty eight point
+eight newtons.
+
+197
+00:12:55,336 --> 00:12:56,168
+Part b.
+
+198
+00:12:56,618 --> 00:13:01,226
+One third, times twelve, times nine.
+Thirty six kilogram meters squared.
+
+199
+00:13:01,676 --> 00:13:02,785
+Parts c and d.
+
+200
+00:13:03,235 --> 00:13:08,476
+The torque of gravity is one hundred
+seventeen point six times one point five:
+
+201
+00:13:08,476 --> 00:13:11,769
+one hundred seventy six point four newton
+meters.
+
+202
+00:13:12,219 --> 00:13:17,680
+Alpha is one seventy six point four over
+thirty six: four point nine radians per
+
+203
+00:13:17,680 --> 00:13:18,704
+second squared.
+
+204
+00:13:19,154 --> 00:13:24,390
+The far end: three times four point nine.
+Fourteen point seven meters per second
+
+205
+00:13:24,390 --> 00:13:24,914
+squared.
+
+206
+00:13:26,064 --> 00:13:31,340
+The tension was fifty eight point eight
+newtons. After the snap, the arm starts at
+
+207
+00:13:31,340 --> 00:13:36,037
+four point nine radians per second
+squared, and its tip at fourteen point
+
+208
+00:13:36,037 --> 00:13:38,096
+seven meters per second squared.
+
+209
+00:13:38,546 --> 00:13:44,170
+The tip accelerates faster than free fall:
+one and a half g. The rigid arm drags its
+
+210
+00:13:44,170 --> 00:13:45,309
+own end downward.
+
+211
+00:13:45,759 --> 00:13:51,692
+Tip: equilibrium uses net torque equals
+zero. Once the cable snaps, use net torque
+
+212
+00:13:51,692 --> 00:13:52,777
+equals I alpha.
+
+213
+00:13:53,227 --> 00:13:58,297
+Tip: this alpha is only the starting
+value. As the arm swings down, the torque
+
+214
+00:13:58,297 --> 00:13:58,817
+changes.
+
+215
+00:13:59,967 --> 00:14:04,742
+Your turn. Just after the snap, what is
+the acceleration of the arm's center of
+
+216
+00:14:04,742 --> 00:14:05,044
+mass?
+
+217
+00:14:05,494 --> 00:14:06,689
+Pause the video now.
+
+218
+00:14:07,139 --> 00:14:12,504
+One point five times four point nine.
+Seven point three five meters per second
+
+219
+00:14:12,504 --> 00:14:14,499
+squared: three quarters of g.
+
+220
+00:14:14,949 --> 00:14:20,730
+That completes Unit 5. Next, Unit 6:
+energy and momentum of rotating systems.
+
+221
+00:14:21,880 --> 00:14:26,580
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+222
+00:14:26,580 --> 00:14:27,939
+don't miss the next one.
+
