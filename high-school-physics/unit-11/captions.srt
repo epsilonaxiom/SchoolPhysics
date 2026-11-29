@@ -1,0 +1,1594 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,756
+This is High School Physics, Unit 11,
+Thermal and Modern Physics. In this video,
+
+3
+00:00:07,756 --> 00:00:11,202
+we'll cover five topics, each with a
+worked example.
+
+4
+00:00:11,652 --> 00:00:13,657
+Temperature, Heat and Specific Heat.
+
+5
+00:00:14,107 --> 00:00:15,921
+Phase Changes and Latent Heat.
+
+6
+00:00:16,371 --> 00:00:18,568
+Photons and the Photoelectric Effect.
+
+7
+00:00:19,018 --> 00:00:21,301
+Atoms, the Nucleus and Radioactivity.
+
+8
+00:00:21,751 --> 00:00:24,268
+Fission, Fusion and E = mc².
+
+9
+00:00:24,718 --> 00:00:28,473
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:28,923 --> 00:00:30,011
+Let's get started.
+
+11
+00:00:31,650 --> 00:00:36,109
+On a sunny day at the beach, the sand
+burns your feet, but the water stays cool.
+
+12
+00:00:36,559 --> 00:00:40,571
+Same sunshine, very different
+temperatures. The reason is something
+
+13
+00:00:40,571 --> 00:00:41,828
+called specific heat.
+
+14
+00:00:42,978 --> 00:00:47,565
+Temperature measures the average kinetic
+energy of the particles in a substance.
+
+15
+00:00:48,015 --> 00:00:53,632
+Scientists use the Kelvin scale. Kelvin
+equals Celsius plus two hundred seventy
+
+16
+00:00:53,632 --> 00:00:58,255
+three. Zero kelvin is absolute zero, the
+coldest anything can be.
+
+17
+00:00:59,405 --> 00:01:04,150
+Heat is different. Heat is energy that
+flows from a hotter object to a colder
+
+18
+00:01:04,150 --> 00:01:04,397
+one.
+
+19
+00:01:04,847 --> 00:01:09,645
+It keeps flowing until both reach the same
+temperature. That's called thermal
+
+20
+00:01:09,645 --> 00:01:10,393
+equilibrium.
+
+21
+00:01:11,543 --> 00:01:15,938
+Heat moves in three ways. Conduction is
+transfer through direct contact.
+
+22
+00:01:16,388 --> 00:01:20,612
+Convection is heat carried by a moving
+fluid, like rising hot air.
+
+23
+00:01:21,062 --> 00:01:25,563
+And radiation is heat carried by
+electromagnetic waves, like sunlight.
+
+24
+00:01:26,713 --> 00:01:31,449
+How much heat does it take to warm
+something up? Q equals m, c, delta T.
+
+25
+00:01:31,899 --> 00:01:37,036
+c is the specific heat: the energy needed
+to warm one kilogram by one degree.
+
+26
+00:01:37,036 --> 00:01:42,172
+Water's is very high, about four thousand
+two hundred joules per kilogram per
+
+27
+00:01:42,172 --> 00:01:45,041
+degree. Sand's is only about eight
+hundred.
+
+28
+00:01:46,191 --> 00:01:51,244
+Example: how much heat warms two kilograms
+of water from twenty degrees to seventy
+
+29
+00:01:51,244 --> 00:01:51,737
+degrees?
+
+30
+00:01:52,187 --> 00:01:57,854
+The temperature change is fifty degrees. Q
+equals two, times forty two hundred, times
+
+31
+00:01:57,854 --> 00:02:00,721
+fifty: four hundred twenty thousand
+joules.
+
+32
+00:02:01,871 --> 00:02:03,236
+Now try one yourself.
+
+33
+00:02:03,686 --> 00:02:08,538
+How much heat is needed to warm half a
+kilogram of sand by ten degrees? Use a
+
+34
+00:02:08,538 --> 00:02:10,491
+specific heat of eight hundred.
+
+35
+00:02:10,941 --> 00:02:12,136
+Pause the video now.
+
+36
+00:02:12,586 --> 00:02:17,941
+Q equals zero point five, times eight
+hundred, times ten: four thousand joules.
+
+37
+00:02:18,240 --> 00:02:21,397
+Now let's work through a complete example,
+step by step.
+
+38
+00:02:22,547 --> 00:02:27,764
+A blacksmith drops a hot iron horseshoe
+into a bucket of water. The horseshoe has
+
+39
+00:02:27,764 --> 00:02:32,915
+a mass of zero point five kilograms, and
+starts at four hundred degrees Celsius.
+
+40
+00:02:33,365 --> 00:02:38,760
+The bucket holds two kilograms of water at
+twenty degrees. Iron's specific heat is
+
+41
+00:02:38,760 --> 00:02:41,984
+four hundred fifty. Water's is forty two
+hundred.
+
+42
+00:02:42,434 --> 00:02:45,485
+Find the final temperature of the
+horseshoe and the water.
+
+43
+00:02:46,635 --> 00:02:51,285
+Heat flows from the iron to the water
+until they reach the same temperature, T.
+
+44
+00:02:51,735 --> 00:02:56,633
+Energy is conserved, so the heat lost by
+the iron equals the heat gained by the
+
+45
+00:02:56,633 --> 00:02:57,005
+water.
+
+46
+00:02:57,455 --> 00:03:00,292
+Write Q equals m c delta T for each one.
+
+47
+00:03:01,442 --> 00:03:07,394
+For the iron, m times c is zero point five
+times four fifty: two hundred twenty five.
+
+48
+00:03:07,844 --> 00:03:11,833
+For the water, two times forty two
+hundred: eight thousand four hundred.
+
+49
+00:03:12,283 --> 00:03:17,770
+So two twenty five times four hundred
+minus T, equals eighty four hundred times
+
+50
+00:03:17,770 --> 00:03:18,811
+T minus twenty.
+
+51
+00:03:19,261 --> 00:03:24,686
+Multiply out: ninety thousand minus two
+twenty five T, equals eighty four hundred
+
+52
+00:03:24,686 --> 00:03:27,432
+T minus one hundred sixty eight thousand.
+
+53
+00:03:27,882 --> 00:03:33,107
+Collect terms: two hundred fifty eight
+thousand equals eight thousand six hundred
+
+54
+00:03:33,107 --> 00:03:35,946
+twenty five T. So T is about thirty
+degrees.
+
+55
+00:03:37,096 --> 00:03:41,884
+The horseshoe cools by three hundred
+seventy degrees, but the water warms by
+
+56
+00:03:41,884 --> 00:03:42,451
+only ten.
+
+57
+00:03:42,901 --> 00:03:48,060
+That's water's high specific heat at work.
+It soaks up a lot of energy for a small
+
+58
+00:03:48,060 --> 00:03:49,130
+temperature rise.
+
+59
+00:03:49,580 --> 00:03:54,971
+Tip: write each temperature change as a
+positive number: hot minus final for the
+
+60
+00:03:54,971 --> 00:03:58,071
+hot object, final minus cold for the cold
+one.
+
+61
+00:03:58,521 --> 00:04:03,131
+Tip: the final temperature must land
+between the two starting temperatures. If
+
+62
+00:04:03,131 --> 00:04:04,963
+it doesn't, check your algebra.
+
+63
+00:04:06,113 --> 00:04:10,881
+Your turn. How much heat does it take to
+bring one point five kilograms of water
+
+64
+00:04:10,881 --> 00:04:13,623
+from twenty degrees up to one hundred
+degrees?
+
+65
+00:04:14,073 --> 00:04:15,267
+Pause the video now.
+
+66
+00:04:15,717 --> 00:04:21,258
+Q equals one point five, times forty two
+hundred, times eighty: five hundred four
+
+67
+00:04:21,258 --> 00:04:22,352
+thousand joules.
+
+68
+00:04:22,652 --> 00:04:27,494
+Put a pot of water on the stove. The
+temperature climbs steadily to one hundred
+
+69
+00:04:27,494 --> 00:04:29,393
+degrees Celsius. Then it stops.
+
+70
+00:04:29,843 --> 00:04:33,171
+The stove is still adding heat. So where
+is the energy going?
+
+71
+00:04:34,321 --> 00:04:39,273
+It goes into changing the phase. During
+melting or boiling, the energy breaks the
+
+72
+00:04:39,273 --> 00:04:42,513
+bonds between particles, instead of
+speeding them up.
+
+73
+00:04:42,963 --> 00:04:46,910
+So the temperature stays constant until
+the phase change is complete.
+
+74
+00:04:48,060 --> 00:04:51,921
+The heat needed is Q equals m L, where L
+is the latent heat.
+
+75
+00:04:52,371 --> 00:04:57,388
+For water, the latent heat of fusion, for
+melting, is three hundred thirty four
+
+76
+00:04:57,388 --> 00:05:02,659
+thousand joules per kilogram. The latent
+heat of vaporization, for boiling, is much
+
+77
+00:05:02,659 --> 00:05:06,089
+larger: two point two six million joules
+per kilogram.
+
+78
+00:05:07,239 --> 00:05:09,223
+A heating curve shows the whole story.
+
+79
+00:05:09,673 --> 00:05:14,443
+The temperature rises, stays flat while
+the ice melts, rises again, then stays
+
+80
+00:05:14,443 --> 00:05:16,094
+flat while the water boils.
+
+81
+00:05:17,244 --> 00:05:21,787
+Example: how much heat melts half a
+kilogram of ice that's already at zero
+
+82
+00:05:21,787 --> 00:05:22,279
+degrees?
+
+83
+00:05:22,729 --> 00:05:28,601
+Q equals m L: zero point five, times three
+hundred thirty four thousand. One hundred
+
+84
+00:05:28,601 --> 00:05:30,558
+sixty seven thousand joules.
+
+85
+00:05:31,708 --> 00:05:36,680
+It works in reverse, too. When steam
+condenses, or water freezes, it gives back
+
+86
+00:05:36,680 --> 00:05:38,001
+the same latent heat.
+
+87
+00:05:38,451 --> 00:05:43,155
+That's why a steam burn is worse than a
+hot water burn. And it's why sweating
+
+88
+00:05:43,155 --> 00:05:46,515
+cools you: evaporating sweat takes heat
+from your skin.
+
+89
+00:05:47,665 --> 00:05:49,031
+Now try one yourself.
+
+90
+00:05:49,481 --> 00:05:54,601
+How much heat boils away zero point one
+kilograms of water that's already at one
+
+91
+00:05:54,601 --> 00:05:55,625
+hundred degrees?
+
+92
+00:05:56,075 --> 00:05:57,269
+Pause the video now.
+
+93
+00:05:57,719 --> 00:06:03,605
+Q equals m L: zero point one, times two
+point two six million. Two hundred twenty
+
+94
+00:06:03,605 --> 00:06:05,058
+six thousand joules.
+
+95
+00:06:05,358 --> 00:06:08,515
+Now let's work through a complete example,
+step by step.
+
+96
+00:06:09,665 --> 00:06:14,626
+You take zero point two kilograms of ice
+from a freezer at minus ten degrees
+
+97
+00:06:14,626 --> 00:06:15,148
+Celsius.
+
+98
+00:06:15,598 --> 00:06:18,947
+It warms, melts, and ends up as water at
+twenty degrees.
+
+99
+00:06:19,397 --> 00:06:24,735
+How much heat does it absorb in total? Ice
+has a specific heat of twenty one hundred.
+
+100
+00:06:24,735 --> 00:06:29,697
+Water's is forty two hundred. The latent
+heat of fusion is three hundred thirty
+
+101
+00:06:29,697 --> 00:06:30,576
+four thousand.
+
+102
+00:06:31,726 --> 00:06:36,483
+Split the journey into three stages.
+First, warm the ice to zero degrees.
+
+103
+00:06:36,933 --> 00:06:38,768
+Second, melt it at zero degrees.
+
+104
+00:06:39,218 --> 00:06:43,122
+Third, warm the water from zero to twenty
+degrees. Then add them up.
+
+105
+00:06:44,272 --> 00:06:49,546
+Stage one: zero point two, times twenty
+one hundred, times ten. Four thousand two
+
+106
+00:06:49,546 --> 00:06:50,523
+hundred joules.
+
+107
+00:06:50,973 --> 00:06:56,057
+Stage two: zero point two, times three
+hundred thirty four thousand. Sixty six
+
+108
+00:06:56,057 --> 00:06:58,013
+thousand eight hundred joules.
+
+109
+00:06:58,463 --> 00:07:03,339
+Stage three: zero point two, times forty
+two hundred, times twenty. Sixteen
+
+110
+00:07:03,339 --> 00:07:05,289
+thousand eight hundred joules.
+
+111
+00:07:05,739 --> 00:07:08,449
+Total: eighty seven thousand eight hundred
+joules.
+
+112
+00:07:09,599 --> 00:07:13,950
+The ice absorbs about eighty eight
+thousand joules, and three quarters of
+
+113
+00:07:13,950 --> 00:07:15,679
+that goes into melting alone.
+
+114
+00:07:16,129 --> 00:07:20,734
+That's why ice is so good at cooling a
+drink. Melting takes far more heat than
+
+115
+00:07:20,734 --> 00:07:21,206
+warming.
+
+116
+00:07:21,656 --> 00:07:27,982
+Tip: never use Q equals m c delta T across
+a phase change. Handle the phase change
+
+117
+00:07:27,982 --> 00:07:30,296
+separately, with Q equals m L.
+
+118
+00:07:30,746 --> 00:07:35,781
+Tip: ice and water have different specific
+heats. Use the right one for each stage.
+
+119
+00:07:36,931 --> 00:07:42,206
+Your turn. How much heat is released when
+zero point zero five kilograms of steam
+
+120
+00:07:42,206 --> 00:07:44,355
+condenses at one hundred degrees?
+
+121
+00:07:44,805 --> 00:07:45,999
+Pause the video now.
+
+122
+00:07:46,449 --> 00:07:52,366
+Q equals m L: zero point zero five, times
+two point two six million. One hundred
+
+123
+00:07:52,366 --> 00:07:54,215
+thirteen thousand joules.
+
+124
+00:07:54,515 --> 00:07:58,120
+By nineteen hundred, physicists were sure
+that light was a wave.
+
+125
+00:07:58,570 --> 00:08:02,325
+Then one experiment refused to fit: the
+photoelectric effect.
+
+126
+00:08:03,475 --> 00:08:06,632
+Shine light on a metal, and it can knock
+electrons out.
+
+127
+00:08:07,082 --> 00:08:12,352
+But here's the puzzle. Dim violet light
+ejects electrons instantly. Bright red
+
+128
+00:08:12,352 --> 00:08:16,000
+light ejects none at all, no matter how
+intense it is.
+
+129
+00:08:17,150 --> 00:08:22,096
+In nineteen oh five, Einstein explained
+it. Light comes in packets of energy,
+
+130
+00:08:22,096 --> 00:08:23,059
+called photons.
+
+131
+00:08:23,509 --> 00:08:28,936
+Each photon's energy depends on its
+frequency: E equals h f. h is Planck's
+
+132
+00:08:28,936 --> 00:08:34,730
+constant, six point six three times ten to
+the minus thirty four joule seconds.
+
+133
+00:08:35,880 --> 00:08:41,769
+Each electron absorbs just one photon. If
+that photon has enough energy to free the
+
+134
+00:08:41,769 --> 00:08:45,032
+electron, it escapes. If not, nothing
+happens.
+
+135
+00:08:45,482 --> 00:08:50,687
+The minimum energy needed is called the
+work function. Whatever is left over
+
+136
+00:08:50,687 --> 00:08:56,234
+becomes the electron's kinetic energy: K
+max equals h f, minus the work function.
+
+137
+00:08:57,384 --> 00:09:02,576
+So light behaves as both a wave and a
+particle. This is called wave particle
+
+138
+00:09:02,576 --> 00:09:03,123
+duality.
+
+139
+00:09:03,573 --> 00:09:05,536
+It was the beginning of quantum physics.
+
+140
+00:09:06,686 --> 00:09:11,865
+Example: what is the energy of a photon of
+violet light, with a frequency of seven
+
+141
+00:09:11,865 --> 00:09:14,707
+point five times ten to the fourteenth
+hertz?
+
+142
+00:09:15,157 --> 00:09:20,984
+E equals h f: six point six three times
+ten to the minus thirty four, times seven
+
+143
+00:09:20,984 --> 00:09:26,235
+point five times ten to the fourteenth.
+About five times ten to the minus
+
+144
+00:09:26,235 --> 00:09:27,530
+nineteenth joules.
+
+145
+00:09:28,680 --> 00:09:30,046
+Now try one yourself.
+
+146
+00:09:30,496 --> 00:09:35,531
+A photon has an energy of three point
+three times ten to the minus nineteenth
+
+147
+00:09:35,531 --> 00:09:37,493
+joules. What is its frequency?
+
+148
+00:09:37,943 --> 00:09:39,138
+Pause the video now.
+
+149
+00:09:39,588 --> 00:09:44,994
+f equals E over h: three point three times
+ten to the minus nineteenth, over six
+
+150
+00:09:44,994 --> 00:09:50,332
+point six three times ten to the minus
+thirty four. About five times ten to the
+
+151
+00:09:50,332 --> 00:09:52,900
+fourteenth hertz. That's orange light.
+
+152
+00:09:53,200 --> 00:09:56,357
+Now let's work through a complete example,
+step by step.
+
+153
+00:09:57,507 --> 00:10:02,610
+Ultraviolet light with a frequency of one
+point five times ten to the fifteenth
+
+154
+00:10:02,610 --> 00:10:04,483
+hertz shines on a zinc plate.
+
+155
+00:10:04,933 --> 00:10:09,947
+Zinc's work function is six point nine
+times ten to the minus nineteenth joules.
+
+156
+00:10:10,397 --> 00:10:15,698
+Are electrons ejected? If so, find their
+maximum kinetic energy. And what is the
+
+157
+00:10:15,698 --> 00:10:17,885
+lowest frequency that would work?
+
+158
+00:10:19,035 --> 00:10:21,232
+First find the energy of one photon.
+
+159
+00:10:21,682 --> 00:10:26,380
+If that's bigger than the work function,
+electrons escape, and the extra is their
+
+160
+00:10:26,380 --> 00:10:27,250
+kinetic energy.
+
+161
+00:10:27,700 --> 00:10:32,137
+At the lowest frequency, the photon energy
+just equals the work function.
+
+162
+00:10:33,287 --> 00:10:38,926
+Photon energy: six point six three times
+ten to the minus thirty four, times one
+
+163
+00:10:38,926 --> 00:10:44,353
+point five times ten to the fifteenth.
+About nine point nine times ten to the
+
+164
+00:10:44,353 --> 00:10:46,045
+minus nineteenth joules.
+
+165
+00:10:46,495 --> 00:10:50,271
+That's more than six point nine, so yes,
+electrons are ejected.
+
+166
+00:10:50,721 --> 00:10:56,284
+Kinetic energy: nine point nine minus six
+point nine. Three times ten to the minus
+
+167
+00:10:56,284 --> 00:10:57,505
+nineteenth joules.
+
+168
+00:10:57,955 --> 00:11:03,398
+Lowest frequency: six point nine times ten
+to the minus nineteenth, over six point
+
+169
+00:11:03,398 --> 00:11:08,842
+six three times ten to the minus thirty
+four. About one times ten to the fifteenth
+
+170
+00:11:08,842 --> 00:11:09,240
+hertz.
+
+171
+00:11:10,390 --> 00:11:15,708
+Each photon carries enough energy to free
+an electron, with three times ten to the
+
+172
+00:11:15,708 --> 00:11:21,027
+minus nineteenth joules left over. Below
+about ten to the fifteenth hertz, nothing
+
+173
+00:11:21,027 --> 00:11:21,675
+comes out.
+
+174
+00:11:22,125 --> 00:11:26,712
+Visible light is below that threshold.
+That's why zinc needs ultraviolet.
+
+175
+00:11:27,162 --> 00:11:32,589
+Tip: brighter light means more photons, so
+more electrons. But it does not give each
+
+176
+00:11:32,589 --> 00:11:33,946
+electron more energy.
+
+177
+00:11:34,396 --> 00:11:37,425
+Tip: frequency decides the energy of each
+photon.
+
+178
+00:11:38,575 --> 00:11:43,356
+Your turn. Red light with a frequency of
+four point five times ten to the
+
+179
+00:11:43,356 --> 00:11:47,941
+fourteenth hertz shines on the same zinc
+plate. Are electrons ejected?
+
+180
+00:11:48,391 --> 00:11:49,585
+Pause the video now.
+
+181
+00:11:50,035 --> 00:11:55,247
+The photon energy is six point six three
+times ten to the minus thirty four, times
+
+182
+00:11:55,247 --> 00:11:59,887
+four point five times ten to the
+fourteenth: about three times ten to the
+
+183
+00:11:59,887 --> 00:12:04,972
+minus nineteenth joules. That's less than
+the work function, so no electrons are
+
+184
+00:12:04,972 --> 00:12:05,481
+ejected.
+
+185
+00:12:05,780 --> 00:12:10,881
+Everything around you is made of atoms.
+And an atom is almost entirely empty
+
+186
+00:12:10,881 --> 00:12:11,284
+space.
+
+187
+00:12:11,734 --> 00:12:15,254
+Nearly all of its mass sits in a tiny
+nucleus at the center.
+
+188
+00:12:16,404 --> 00:12:20,692
+The nucleus contains protons and neutrons.
+Electrons surround it.
+
+189
+00:12:21,142 --> 00:12:26,324
+The number of protons is the atomic
+number, Z. It decides which element the
+
+190
+00:12:26,324 --> 00:12:30,123
+atom is. Protons plus neutrons give the
+mass number, A.
+
+191
+00:12:31,273 --> 00:12:36,052
+Atoms of the same element with different
+numbers of neutrons are called isotopes.
+
+192
+00:12:36,502 --> 00:12:41,558
+Carbon twelve has six neutrons, and it's
+stable. Carbon fourteen has eight, and
+
+193
+00:12:41,558 --> 00:12:42,454
+it's unstable.
+
+194
+00:12:43,604 --> 00:12:48,233
+Unstable nuclei decay, giving off
+radiation. There are three main types.
+
+195
+00:12:48,683 --> 00:12:54,056
+Alpha radiation is a helium nucleus,
+stopped by a sheet of paper. Beta is a
+
+196
+00:12:54,056 --> 00:13:00,074
+fast electron, stopped by aluminum. Gamma
+is a high energy photon, which needs thick
+
+197
+00:13:00,074 --> 00:13:01,291
+lead or concrete.
+
+198
+00:13:02,441 --> 00:13:07,334
+Decay is random for a single nucleus, but
+predictable for a large number. The
+
+199
+00:13:07,334 --> 00:13:11,337
+half-life is the time it takes for half of
+the nuclei to decay.
+
+200
+00:13:11,787 --> 00:13:16,267
+After one half-life, half remain. After
+two, a quarter. After three, an eighth.
+
+201
+00:13:17,417 --> 00:13:22,570
+Example: iodine one thirty one has a
+half-life of eight days. A hospital has
+
+202
+00:13:22,570 --> 00:13:26,569
+eighty milligrams. How much is left after
+twenty four days?
+
+203
+00:13:27,019 --> 00:13:31,636
+Twenty four days is three half-lives.
+Eighty, to forty, to twenty, to ten
+
+204
+00:13:31,636 --> 00:13:32,331
+milligrams.
+
+205
+00:13:33,481 --> 00:13:34,847
+Now try one yourself.
+
+206
+00:13:35,297 --> 00:13:40,397
+Carbon fourteen has a half-life of about
+five thousand seven hundred years. What
+
+207
+00:13:40,397 --> 00:13:45,369
+fraction of the carbon fourteen in a
+sample remains after eleven thousand four
+
+208
+00:13:45,369 --> 00:13:46,262
+hundred years?
+
+209
+00:13:46,712 --> 00:13:47,907
+Pause the video now.
+
+210
+00:13:48,357 --> 00:13:52,581
+That's two half-lives. One half, then one
+quarter. So one quarter remains.
+
+211
+00:13:52,881 --> 00:13:56,038
+Now let's work through a complete example,
+step by step.
+
+212
+00:13:57,188 --> 00:14:00,580
+Archaeologists find charcoal from an
+ancient campfire.
+
+213
+00:14:01,030 --> 00:14:05,824
+It contains one eighth of the carbon
+fourteen found in living wood. Carbon
+
+214
+00:14:05,824 --> 00:14:09,841
+fourteen has a half-life of five thousand
+seven hundred years.
+
+215
+00:14:10,291 --> 00:14:14,981
+How old is the campfire? And how many
+protons and neutrons does a carbon
+
+216
+00:14:14,981 --> 00:14:16,414
+fourteen nucleus have?
+
+217
+00:14:17,564 --> 00:14:22,257
+Each half-life cuts the amount in half.
+Count how many halvings give one eighth.
+
+218
+00:14:22,707 --> 00:14:26,824
+The age is the number of half-lives, times
+the length of one half-life.
+
+219
+00:14:27,274 --> 00:14:32,650
+For the nucleus: carbon is element six, so
+Z is six. The mass number A is fourteen.
+
+220
+00:14:33,800 --> 00:14:34,526
+Part a.
+
+221
+00:14:34,976 --> 00:14:37,898
+One half, one quarter, one eighth. That's
+three halvings.
+
+222
+00:14:38,348 --> 00:14:43,106
+Three times five thousand seven hundred:
+seventeen thousand one hundred years.
+
+223
+00:14:43,556 --> 00:14:44,388
+Part b.
+
+224
+00:14:44,838 --> 00:14:46,843
+Six protons, because it's carbon.
+
+225
+00:14:47,293 --> 00:14:49,512
+Fourteen minus six: eight neutrons.
+
+226
+00:14:50,662 --> 00:14:55,809
+The campfire burned about seventeen
+thousand years ago. And a carbon fourteen
+
+227
+00:14:55,809 --> 00:14:58,683
+nucleus has six protons and eight
+neutrons.
+
+228
+00:14:59,133 --> 00:15:04,676
+When carbon fourteen decays, it emits a
+beta particle, and one neutron becomes a
+
+229
+00:15:04,676 --> 00:15:08,072
+proton. The nucleus turns into nitrogen
+fourteen.
+
+230
+00:15:08,522 --> 00:15:13,287
+Tip: after three half-lives, one eighth
+remains, not one sixth. You halve each
+
+231
+00:15:13,287 --> 00:15:14,815
+time, you don't subtract.
+
+232
+00:15:15,265 --> 00:15:20,041
+Tip: the atomic number identifies the
+element. Change the number of protons, and
+
+233
+00:15:20,041 --> 00:15:21,772
+you have a different element.
+
+234
+00:15:22,922 --> 00:15:27,918
+Your turn. A medical tracer has a
+half-life of six hours. A patient receives
+
+235
+00:15:27,918 --> 00:15:32,586
+one hundred sixty milligrams. How much
+remains after twenty four hours?
+
+236
+00:15:33,036 --> 00:15:34,230
+Pause the video now.
+
+237
+00:15:34,680 --> 00:15:40,227
+Twenty four hours is four half-lives. One
+sixty, to eighty, to forty, to twenty, to
+
+238
+00:15:40,227 --> 00:15:41,230
+ten milligrams.
+
+239
+00:15:41,530 --> 00:15:44,645
+The Sun has been shining for four and a
+half billion years.
+
+240
+00:15:45,095 --> 00:15:49,553
+No chemical fuel could last that long. Its
+energy comes from the nucleus.
+
+241
+00:15:50,703 --> 00:15:56,754
+Einstein's most famous equation says that
+mass is a form of energy: E equals m c
+
+242
+00:15:56,754 --> 00:15:57,359
+squared.
+
+243
+00:15:57,809 --> 00:16:03,249
+Because c squared is enormous, a tiny
+amount of mass is a huge amount of energy.
+
+244
+00:16:04,399 --> 00:16:09,185
+In a nuclear reaction, the products have
+slightly less mass than what you started
+
+245
+00:16:09,185 --> 00:16:12,079
+with. The missing mass is called the mass
+defect.
+
+246
+00:16:12,529 --> 00:16:14,449
+It has been converted into energy.
+
+247
+00:16:15,599 --> 00:16:20,319
+Fission is the splitting of a heavy
+nucleus, like uranium two thirty five,
+
+248
+00:16:20,319 --> 00:16:21,722
+into two smaller ones.
+
+249
+00:16:22,172 --> 00:16:27,266
+Each fission releases neutrons, which can
+split more nuclei: a chain reaction.
+
+250
+00:16:27,266 --> 00:16:31,772
+Nuclear power plants control that chain
+reaction to make electricity.
+
+251
+00:16:32,922 --> 00:16:38,026
+Fusion is the joining of light nuclei,
+like hydrogen, into heavier ones, like
+
+252
+00:16:38,026 --> 00:16:38,490
+helium.
+
+253
+00:16:38,940 --> 00:16:44,188
+Fusion powers the Sun and the stars. It
+needs temperatures of millions of degrees,
+
+254
+00:16:44,188 --> 00:16:47,388
+to push the positive nuclei close enough
+together.
+
+255
+00:16:48,538 --> 00:16:53,844
+Example: how much energy is released if
+one gram of mass is converted entirely
+
+256
+00:16:53,844 --> 00:16:54,661
+into energy?
+
+257
+00:16:55,111 --> 00:17:00,342
+One gram is ten to the minus three
+kilograms. Times c squared, nine times ten
+
+258
+00:17:00,342 --> 00:17:04,689
+to the sixteenth, gives nine times ten to
+the thirteenth joules.
+
+259
+00:17:05,139 --> 00:17:08,915
+That's about the energy from burning two
+thousand tons of gasoline.
+
+260
+00:17:10,065 --> 00:17:11,431
+Now try one yourself.
+
+261
+00:17:11,881 --> 00:17:16,660
+The Sun converts about four billion
+kilograms of mass into energy every
+
+262
+00:17:16,660 --> 00:17:18,814
+second. How much energy is that?
+
+263
+00:17:19,264 --> 00:17:20,459
+Pause the video now.
+
+264
+00:17:20,909 --> 00:17:26,498
+E equals m c squared: four times ten to
+the ninth, times nine times ten to the
+
+265
+00:17:26,498 --> 00:17:32,087
+sixteenth. Three point six times ten to
+the twenty sixth joules, every second.
+
+266
+00:17:32,387 --> 00:17:35,544
+Now let's work through a complete example,
+step by step.
+
+267
+00:17:36,694 --> 00:17:42,070
+In the Sun, four hydrogen nuclei fuse,
+step by step, into one helium nucleus.
+
+268
+00:17:42,520 --> 00:17:48,334
+The four hydrogen nuclei have a total mass
+of six point six nine zero times ten to
+
+269
+00:17:48,334 --> 00:17:54,005
+the minus twenty seven kilograms. The
+helium nucleus has six point six four five
+
+270
+00:17:54,005 --> 00:17:56,558
+times ten to the minus twenty seven.
+
+271
+00:17:57,008 --> 00:18:01,805
+Find the mass defect, the energy released,
+and the percentage of the mass that turns
+
+272
+00:18:01,805 --> 00:18:02,490
+into energy.
+
+273
+00:18:03,640 --> 00:18:07,032
+The mass defect is the mass before, minus
+the mass after.
+
+274
+00:18:07,482 --> 00:18:09,317
+That missing mass becomes energy.
+
+275
+00:18:09,767 --> 00:18:12,882
+The percentage is the mass defect over the
+starting mass.
+
+276
+00:18:14,032 --> 00:18:19,898
+Six point six nine zero, minus six point
+six four five: zero point zero four five
+
+277
+00:18:19,898 --> 00:18:25,401
+times ten to the minus twenty seven.
+That's four point five times ten to the
+
+278
+00:18:25,401 --> 00:18:27,429
+minus twenty nine kilograms.
+
+279
+00:18:27,879 --> 00:18:33,531
+Energy: four point five times ten to the
+minus twenty nine, times nine times ten to
+
+280
+00:18:33,531 --> 00:18:37,820
+the sixteenth. About four times ten to the
+minus twelve joules.
+
+281
+00:18:38,270 --> 00:18:44,588
+Percentage: zero point zero four five over
+six point six nine. About zero point seven
+
+282
+00:18:44,588 --> 00:18:45,182
+percent.
+
+283
+00:18:46,332 --> 00:18:50,838
+Each fusion releases about four
+trillionths of a joule, by converting less
+
+284
+00:18:50,838 --> 00:18:52,604
+than one percent of the mass.
+
+285
+00:18:53,054 --> 00:18:58,125
+That sounds tiny. But the Sun does this
+about ten to the thirty eighth times every
+
+286
+00:18:58,125 --> 00:18:58,558
+second.
+
+287
+00:18:59,008 --> 00:19:04,395
+Tip: keep extra digits when you subtract
+two nearly equal masses. The answer lives
+
+288
+00:19:04,395 --> 00:19:05,643
+in the last digits.
+
+289
+00:19:06,093 --> 00:19:10,872
+Tip: mass must be in kilograms for E
+equals m c squared to give joules.
+
+290
+00:19:12,022 --> 00:19:17,954
+Your turn. A nuclear power plant converts
+zero point zero zero two kilograms of mass
+
+291
+00:19:17,954 --> 00:19:21,344
+into energy in one day. How much energy is
+that?
+
+292
+00:19:21,794 --> 00:19:22,989
+Pause the video now.
+
+293
+00:19:23,439 --> 00:19:29,288
+E equals m c squared: two times ten to the
+minus three, times nine times ten to the
+
+294
+00:19:29,288 --> 00:19:33,658
+sixteenth. One point eight times ten to
+the fourteenth joules.
+
+295
+00:19:33,958 --> 00:19:38,695
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+296
+00:19:38,695 --> 00:19:39,910
+idea from this unit.
+
+297
+00:19:41,060 --> 00:19:46,620
+A nuclear reactor converts one times ten
+to the minus five kilograms of mass into
+
+298
+00:19:46,620 --> 00:19:47,993
+energy every second.
+
+299
+00:19:48,443 --> 00:19:53,060
+That energy heats water from twenty
+degrees to one hundred degrees, and then
+
+300
+00:19:53,060 --> 00:19:55,611
+boils it into steam to drive the turbines.
+
+301
+00:19:56,061 --> 00:20:01,498
+The used fuel contains cesium one thirty
+seven, with a half-life of thirty years.
+
+302
+00:20:01,498 --> 00:20:06,465
+It gives off gamma rays with a frequency
+of one point six times ten to the
+
+303
+00:20:06,465 --> 00:20:07,539
+twentieth hertz.
+
+304
+00:20:07,989 --> 00:20:13,279
+Find the energy released each second, the
+mass of water turned to steam each second,
+
+305
+00:20:13,279 --> 00:20:18,506
+the fraction of cesium left after ninety
+years, and the energy of one gamma photon.
+
+306
+00:20:19,656 --> 00:20:21,960
+Lesson five: mass converts to energy.
+
+307
+00:20:22,410 --> 00:20:27,231
+Lessons one and two: each kilogram of
+water must first be warmed, then boiled.
+
+308
+00:20:27,681 --> 00:20:29,601
+Lesson four: count the half-lives.
+
+309
+00:20:30,051 --> 00:20:32,206
+Lesson three: the energy of a photon.
+
+310
+00:20:33,356 --> 00:20:34,081
+Part a.
+
+311
+00:20:34,531 --> 00:20:39,693
+One times ten to the minus five, times
+nine times ten to the sixteenth. Nine
+
+312
+00:20:39,693 --> 00:20:41,934
+times ten to the eleventh joules.
+
+313
+00:20:42,384 --> 00:20:43,216
+Part b.
+
+314
+00:20:43,666 --> 00:20:48,579
+To warm one kilogram by eighty degrees:
+forty two hundred times eighty, three
+
+315
+00:20:48,579 --> 00:20:50,813
+hundred thirty six thousand joules.
+
+316
+00:20:51,263 --> 00:20:56,130
+Add the latent heat, two point two six
+million. About two point six million
+
+317
+00:20:56,130 --> 00:20:57,428
+joules per kilogram.
+
+318
+00:20:57,878 --> 00:21:03,420
+Divide: nine times ten to the eleventh,
+over two point six times ten to the sixth.
+
+319
+00:21:03,420 --> 00:21:07,947
+About three hundred fifty thousand
+kilograms of steam every second.
+
+320
+00:21:08,397 --> 00:21:09,507
+Parts c and d.
+
+321
+00:21:09,957 --> 00:21:14,074
+Ninety years is three half-lives, so one
+eighth of the cesium remains.
+
+322
+00:21:14,524 --> 00:21:20,181
+Photon energy: six point six three times
+ten to the minus thirty four, times one
+
+323
+00:21:20,181 --> 00:21:25,838
+point six times ten to the twentieth.
+About one point one times ten to the minus
+
+324
+00:21:25,838 --> 00:21:27,111
+thirteenth joules.
+
+325
+00:21:28,261 --> 00:21:33,107
+Ten milligrams of mass each second gives
+nine hundred billion joules, enough to
+
+326
+00:21:33,107 --> 00:21:38,137
+boil three hundred fifty tons of water.
+After ninety years an eighth of the cesium
+
+327
+00:21:38,137 --> 00:21:43,045
+is left, and each gamma photon carries
+about ten to the minus thirteenth joules.
+
+328
+00:21:43,495 --> 00:21:48,292
+Compare that gamma photon with visible
+light, at a few times ten to the minus
+
+329
+00:21:48,292 --> 00:21:53,400
+nineteenth joules. It carries hundreds of
+thousands of times more energy, which is
+
+330
+00:21:53,400 --> 00:21:55,207
+why it needs thick shielding.
+
+331
+00:21:55,657 --> 00:22:00,973
+Tip: a real plant turns only about a third
+of this heat into electricity. The rest
+
+332
+00:22:00,973 --> 00:22:02,334
+leaves as waste heat.
+
+333
+00:22:02,784 --> 00:22:06,901
+Tip: break a big problem into stages, and
+pick one idea for each.
+
+334
+00:22:08,051 --> 00:22:13,370
+Your turn. If the reactor converted twice
+as much mass each second, two times ten to
+
+335
+00:22:13,370 --> 00:22:17,865
+the minus five kilograms, how much energy
+would it release each second?
+
+336
+00:22:18,315 --> 00:22:19,509
+Pause the video now.
+
+337
+00:22:19,959 --> 00:22:25,815
+E equals m c squared: two times ten to the
+minus five, times nine times ten to the
+
+338
+00:22:25,815 --> 00:22:30,029
+sixteenth. One point eight times ten to
+the twelfth joules.
+
+339
+00:22:30,479 --> 00:22:36,377
+That completes Unit 11, and the whole High
+School Physics course. Next up: AP Physics
+
+340
+00:22:36,377 --> 00:22:36,516
+1.
+
+341
+00:22:37,666 --> 00:22:42,366
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+342
+00:22:42,366 --> 00:22:43,725
+don't miss the next one.
+
