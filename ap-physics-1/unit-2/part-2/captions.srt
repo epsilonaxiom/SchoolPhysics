@@ -1,0 +1,1121 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,183
+This is AP Physics 1, Unit 2, Force and
+Translational Dynamics, Part 2. In this
+
+3
+00:00:08,183 --> 00:00:12,461
+video, we'll cover four topics, each with
+a worked example.
+
+4
+00:00:12,911 --> 00:00:14,959
+Newton's Second Law and System Choice.
+
+5
+00:00:15,409 --> 00:00:18,267
+Gravitational Force and Gravitational
+Field.
+
+6
+00:00:18,717 --> 00:00:20,296
+Kinetic and Static Friction.
+
+7
+00:00:20,746 --> 00:00:22,410
+Spring Forces and Hooke's Law.
+
+8
+00:00:22,860 --> 00:00:23,948
+Let's get started.
+
+9
+00:00:25,583 --> 00:00:29,572
+An elevator starts moving upward, and for
+a moment you feel heavier.
+
+10
+00:00:30,022 --> 00:00:35,244
+Your weight hasn't changed. The net force
+on you has, and Newton's second law tells
+
+11
+00:00:35,244 --> 00:00:36,188
+us exactly how.
+
+12
+00:00:37,338 --> 00:00:43,196
+Newton's second law says: the acceleration
+of a system equals the net external force
+
+13
+00:00:43,196 --> 00:00:44,591
+divided by its mass.
+
+14
+00:00:45,041 --> 00:00:48,860
+a equals sigma F over m. Or, sigma F
+equals m a.
+
+15
+00:00:49,310 --> 00:00:52,936
+The acceleration always points the same
+way as the net force.
+
+16
+00:00:54,086 --> 00:01:00,892
+We use it one axis at a time. Sigma F x
+equals m a x, and sigma F y equals m a y.
+
+17
+00:01:01,342 --> 00:01:06,496
+Here's the recipe. Choose the system, draw
+the free body diagram, pick axes, then
+
+18
+00:01:06,496 --> 00:01:08,659
+write the second law on each axis.
+
+19
+00:01:09,809 --> 00:01:14,393
+Back to the elevator. A sixty kilogram
+person stands on a scale, while the
+
+20
+00:01:14,393 --> 00:01:18,172
+elevator accelerates upward at two meters
+per second squared.
+
+21
+00:01:18,622 --> 00:01:25,214
+Two forces act: the normal force up, and
+gravity down. So F N minus m g equals m a.
+
+22
+00:01:25,664 --> 00:01:32,058
+F N equals m times g plus a. Sixty times
+eleven point eight is seven hundred eight
+
+23
+00:01:32,058 --> 00:01:32,682
+newtons.
+
+24
+00:01:33,132 --> 00:01:37,611
+The scale reads the normal force. That's
+the apparent weight, and it's more than
+
+25
+00:01:37,611 --> 00:01:40,578
+the real weight of five hundred eighty
+eight newtons.
+
+26
+00:01:41,728 --> 00:01:45,696
+Now a block slides down a frictionless
+incline at thirty degrees.
+
+27
+00:01:46,146 --> 00:01:52,460
+Along the slope, the only force is m g
+sine theta. So m g sine theta equals m a.
+
+28
+00:01:52,910 --> 00:01:58,350
+The mass cancels. a equals g sine theta,
+four point nine meters per second squared.
+
+29
+00:01:59,500 --> 00:02:04,609
+System choice matters for connected
+objects. Two carts, four kilograms and two
+
+30
+00:02:04,609 --> 00:02:08,866
+kilograms, are tied together and pulled by
+a twelve newton force.
+
+31
+00:02:09,316 --> 00:02:14,202
+Choose both carts as the system. The
+tension between them is internal, so a
+
+32
+00:02:14,202 --> 00:02:17,721
+equals twelve over six, two meters per
+second squared.
+
+33
+00:02:18,171 --> 00:02:23,917
+To find that tension, choose only the rear
+four kilogram cart. Tension is its only
+
+34
+00:02:23,917 --> 00:02:27,280
+horizontal force: four times two, eight
+newtons.
+
+35
+00:02:28,430 --> 00:02:29,796
+Now try one yourself.
+
+36
+00:02:30,246 --> 00:02:35,320
+A fifty kilogram person stands on a scale
+in an elevator that accelerates downward
+
+37
+00:02:35,320 --> 00:02:38,971
+at two meters per second squared. What
+does the scale read?
+
+38
+00:02:39,421 --> 00:02:40,616
+Pause the video now.
+
+39
+00:02:41,066 --> 00:02:46,740
+Taking down as positive, m g minus F N
+equals m a. So F N equals fifty times
+
+40
+00:02:46,740 --> 00:02:51,668
+seven point eight, three hundred ninety
+newtons. You feel lighter.
+
+41
+00:02:51,968 --> 00:02:55,125
+Now let's work through a complete example,
+step by step.
+
+42
+00:02:56,275 --> 00:02:59,966
+A seventy kilogram person stands on a
+scale in an elevator.
+
+43
+00:03:00,416 --> 00:03:05,769
+The elevator speeds up, going upward, at
+one point five meters per second squared.
+
+44
+00:03:05,769 --> 00:03:10,731
+Then it moves at constant speed. Then it
+slows down at two meters per second
+
+45
+00:03:10,731 --> 00:03:11,253
+squared.
+
+46
+00:03:11,703 --> 00:03:13,709
+Find the scale reading in each stage.
+
+47
+00:03:14,859 --> 00:03:18,933
+The scale reads the normal force. Two
+forces act on the person.
+
+48
+00:03:19,383 --> 00:03:22,135
+Take up as positive, and apply the second
+law.
+
+49
+00:03:22,585 --> 00:03:27,080
+Slowing down while moving up means the
+acceleration points down, so a is
+
+50
+00:03:27,080 --> 00:03:27,641
+negative.
+
+51
+00:03:28,791 --> 00:03:33,079
+The real weight is seventy times nine
+point eight, six hundred eighty six
+
+52
+00:03:33,079 --> 00:03:33,549
+newtons.
+
+53
+00:03:33,999 --> 00:03:38,927
+Speeding up: seventy times eleven point
+three, seven hundred ninety one newtons.
+
+54
+00:03:39,377 --> 00:03:43,153
+Constant speed: a is zero, so the scale
+reads the real weight.
+
+55
+00:03:43,603 --> 00:03:48,403
+Slowing down: seventy times seven point
+eight, five hundred forty six newtons.
+
+56
+00:03:49,553 --> 00:03:54,318
+The scale reads seven hundred ninety one,
+then six hundred eighty six, then five
+
+57
+00:03:54,318 --> 00:03:55,867
+hundred forty six newtons.
+
+58
+00:03:56,317 --> 00:04:01,184
+What matters is the direction of the
+acceleration, not the direction of motion.
+
+59
+00:04:01,184 --> 00:04:03,464
+The elevator moves up the whole time.
+
+60
+00:04:03,914 --> 00:04:08,351
+Tip: constant velocity always gives the
+true weight, no matter how fast.
+
+61
+00:04:08,801 --> 00:04:11,916
+Tip: choose the positive direction first,
+and stick with it.
+
+62
+00:04:13,066 --> 00:04:17,568
+Your turn. The cable snaps, and the
+elevator is in free fall. What does the
+
+63
+00:04:17,568 --> 00:04:18,229
+scale read?
+
+64
+00:04:18,679 --> 00:04:19,873
+Pause the video now.
+
+65
+00:04:20,323 --> 00:04:26,489
+With a equal to minus g, F N equals m
+times g minus g. That's zero. The person
+
+66
+00:04:26,489 --> 00:04:27,833
+feels weightless.
+
+67
+00:04:28,133 --> 00:04:32,400
+The same force that drops an apple also
+holds the Moon in its orbit.
+
+68
+00:04:32,850 --> 00:04:36,306
+Newton's law of universal gravitation
+describes both.
+
+69
+00:04:37,456 --> 00:04:43,488
+Every pair of masses attracts. The force
+equals G, times m one, times m two, over r
+
+70
+00:04:43,488 --> 00:04:44,069
+squared.
+
+71
+00:04:44,519 --> 00:04:50,405
+G is six point six seven times ten to the
+minus eleven, in newton meters squared per
+
+72
+00:04:50,405 --> 00:04:54,610
+kilogram squared. And r is the distance
+between the centers.
+
+73
+00:04:55,060 --> 00:04:59,185
+It's an inverse square law. Double the
+distance, and the force drops to one
+
+74
+00:04:59,185 --> 00:04:59,625
+quarter.
+
+75
+00:05:00,775 --> 00:05:07,311
+A gravitational field tells us the force
+per kilogram at a point in space. g equals
+
+76
+00:05:07,311 --> 00:05:08,178
+F g over m.
+
+77
+00:05:08,628 --> 00:05:12,724
+Near a planet of mass M, g equals G M over
+r squared.
+
+78
+00:05:13,174 --> 00:05:18,021
+At Earth's surface, that gives nine point
+eight newtons per kilogram, the same
+
+79
+00:05:18,021 --> 00:05:20,320
+number as the free fall acceleration.
+
+80
+00:05:21,470 --> 00:05:26,443
+So weight is simply m g. For a seventy
+kilogram person on Earth, that's six
+
+81
+00:05:26,443 --> 00:05:28,233
+hundred eighty six newtons.
+
+82
+00:05:28,683 --> 00:05:33,671
+On the Moon, g is only one point six
+newtons per kilogram, so the same person
+
+83
+00:05:33,671 --> 00:05:37,494
+weighs one hundred twelve newtons. The
+mass hasn't changed.
+
+84
+00:05:38,644 --> 00:05:43,871
+The field gets weaker with altitude. The
+space station orbits about four hundred
+
+85
+00:05:43,871 --> 00:05:47,988
+kilometers up, where r is six point seven
+seven million meters.
+
+86
+00:05:48,438 --> 00:05:53,878
+g there is nine point eight, times the
+ratio six point three seven over six point
+
+87
+00:05:53,878 --> 00:05:58,848
+seven seven, squared. That's about eight
+point seven newtons per kilogram.
+
+88
+00:05:59,298 --> 00:06:04,507
+So astronauts don't float because gravity
+is missing. They float because they are in
+
+89
+00:06:04,507 --> 00:06:06,616
+free fall, along with the station.
+
+90
+00:06:07,766 --> 00:06:13,524
+Mass plays two roles. Inertial mass
+resists acceleration, in F equals m a.
+
+91
+00:06:13,524 --> 00:06:18,582
+Gravitational mass sets the strength of
+gravity, in F equals m g.
+
+92
+00:06:19,032 --> 00:06:24,040
+Experiments show that the two are equal.
+That's why all objects fall with the same
+
+93
+00:06:24,040 --> 00:06:24,834
+acceleration.
+
+94
+00:06:25,984 --> 00:06:27,350
+Now try one yourself.
+
+95
+00:06:27,800 --> 00:06:32,542
+A planet has the same mass as Earth, but
+twice the radius. What is g at its
+
+96
+00:06:32,542 --> 00:06:33,048
+surface?
+
+97
+00:06:33,498 --> 00:06:34,692
+Pause the video now.
+
+98
+00:06:35,142 --> 00:06:41,005
+g depends on one over r squared. Twice the
+radius means one quarter of nine point
+
+99
+00:06:41,005 --> 00:06:44,913
+eight, about two point four five newtons
+per kilogram.
+
+100
+00:06:45,213 --> 00:06:48,370
+Now let's work through a complete example,
+step by step.
+
+101
+00:06:49,520 --> 00:06:54,795
+Mars has a mass of six point four two
+times ten to the twenty third kilograms,
+
+102
+00:06:54,795 --> 00:06:59,462
+and a radius of three point three nine
+times ten to the sixth meters.
+
+103
+00:06:59,912 --> 00:07:04,359
+Find the gravitational field at the
+surface of Mars, and the weight of a
+
+104
+00:07:04,359 --> 00:07:06,397
+seventy kilogram astronaut there.
+
+105
+00:07:07,547 --> 00:07:11,494
+The field at the surface of a planet comes
+from the law of gravitation.
+
+106
+00:07:11,944 --> 00:07:14,098
+Then the weight is the mass times the
+field.
+
+107
+00:07:15,248 --> 00:07:21,127
+G times M: six point six seven times ten
+to the minus eleven, times six point four
+
+108
+00:07:21,127 --> 00:07:26,790
+two times ten to the twenty third. That's
+four point two eight times ten to the
+
+109
+00:07:26,790 --> 00:07:27,579
+thirteenth.
+
+110
+00:07:28,029 --> 00:07:31,805
+R squared is one point one five times ten
+to the thirteenth.
+
+111
+00:07:32,255 --> 00:07:35,946
+Divide: g is about three point seven
+newtons per kilogram.
+
+112
+00:07:36,396 --> 00:07:40,598
+Weight: seventy times three point seven,
+about two hundred sixty newtons.
+
+113
+00:07:41,748 --> 00:07:46,753
+g on Mars is about three point seven
+newtons per kilogram, and the astronaut
+
+114
+00:07:46,753 --> 00:07:49,322
+weighs about two hundred sixty newtons.
+
+115
+00:07:49,772 --> 00:07:54,354
+On Earth the same astronaut weighs six
+hundred eighty six newtons. So Mars
+
+116
+00:07:54,354 --> 00:07:57,388
+gravity is about thirty eight percent of
+Earth's.
+
+117
+00:07:57,838 --> 00:08:01,827
+Tip: R is measured from the center of the
+planet, not from the surface.
+
+118
+00:08:02,277 --> 00:08:05,221
+Tip: handle the powers of ten separately
+from the numbers.
+
+119
+00:08:06,371 --> 00:08:10,894
+Your turn. What is g at a height of one
+Earth radius above the Earth's surface?
+
+120
+00:08:11,344 --> 00:08:12,538
+Pause the video now.
+
+121
+00:08:12,988 --> 00:08:18,779
+The distance from the center is two Earth
+radii. Doubling r cuts g to one quarter:
+
+122
+00:08:18,779 --> 00:08:22,098
+about two point four five newtons per
+kilogram.
+
+123
+00:08:22,398 --> 00:08:27,479
+Push gently on a heavy box, and it doesn't
+budge. Push harder, and suddenly it breaks
+
+124
+00:08:27,479 --> 00:08:28,435
+free and slides.
+
+125
+00:08:28,885 --> 00:08:32,683
+In that instant, friction changed
+character, from static to kinetic.
+
+126
+00:08:33,833 --> 00:08:39,392
+Kinetic friction acts between surfaces
+that slide over each other. Its size is mu
+
+127
+00:08:39,392 --> 00:08:41,107
+k times the normal force.
+
+128
+00:08:41,557 --> 00:08:46,027
+It points opposite to the sliding, and it
+doesn't depend on the speed or on the
+
+129
+00:08:46,027 --> 00:08:46,763
+contact area.
+
+130
+00:08:47,913 --> 00:08:52,985
+Static friction acts when the surfaces
+don't slide. It adjusts to match whatever
+
+131
+00:08:52,985 --> 00:08:54,697
+is needed, up to a maximum.
+
+132
+00:08:55,147 --> 00:08:59,541
+We write: f s is less than or equal to mu
+s times the normal force.
+
+133
+00:08:59,991 --> 00:09:04,951
+Usually mu s is bigger than mu k. It's
+harder to start something sliding than to
+
+134
+00:09:04,951 --> 00:09:05,943
+keep it sliding.
+
+135
+00:09:07,093 --> 00:09:12,897
+Here's an example. A ten kilogram box sits
+on a floor, with mu s of zero point five,
+
+136
+00:09:12,897 --> 00:09:17,803
+and mu k of zero point three. The normal
+force is ninety eight newtons.
+
+137
+00:09:18,253 --> 00:09:23,335
+The maximum static friction is zero point
+five times ninety eight, forty nine
+
+138
+00:09:23,335 --> 00:09:23,863
+newtons.
+
+139
+00:09:24,313 --> 00:09:29,561
+Push with thirty newtons. The box stays
+put, and static friction is exactly thirty
+
+140
+00:09:29,561 --> 00:09:31,097
+newtons, not forty nine.
+
+141
+00:09:32,247 --> 00:09:36,599
+Now push with sixty newtons. That beats
+forty nine, so the box slides.
+
+142
+00:09:37,049 --> 00:09:41,875
+Kinetic friction takes over: zero point
+three times ninety eight, twenty nine
+
+143
+00:09:41,875 --> 00:09:43,065
+point four newtons.
+
+144
+00:09:43,515 --> 00:09:48,943
+The net force is sixty minus twenty nine
+point four, thirty point six newtons. So
+
+145
+00:09:48,943 --> 00:09:53,499
+the acceleration is about three point one
+meters per second squared.
+
+146
+00:09:54,649 --> 00:10:00,974
+On an incline, a block stays at rest as
+long as m g sine theta is no more than mu
+
+147
+00:10:00,974 --> 00:10:02,927
+s times m g cosine theta.
+
+148
+00:10:03,377 --> 00:10:06,598
+So it starts to slip when tangent theta
+equals mu s.
+
+149
+00:10:07,048 --> 00:10:11,976
+For mu s of zero point five, that's an
+angle of about twenty seven degrees.
+
+150
+00:10:13,126 --> 00:10:14,491
+Now try one yourself.
+
+151
+00:10:14,941 --> 00:10:20,777
+A twenty kilogram sled slides across level
+snow, with mu k of zero point one. Find
+
+152
+00:10:20,777 --> 00:10:23,624
+the friction force and the deceleration.
+
+153
+00:10:24,074 --> 00:10:25,269
+Pause the video now.
+
+154
+00:10:25,719 --> 00:10:31,350
+The normal force is one hundred ninety six
+newtons, so friction is nineteen point six
+
+155
+00:10:31,350 --> 00:10:36,119
+newtons. Dividing by the mass, the
+deceleration is zero point nine eight
+
+156
+00:10:36,119 --> 00:10:39,564
+meters per second squared. That's just mu
+k times g.
+
+157
+00:10:39,864 --> 00:10:43,021
+Now let's work through a complete example,
+step by step.
+
+158
+00:10:44,171 --> 00:10:49,823
+A twenty kilogram crate rests on a ramp.
+The coefficients are mu s zero point
+
+159
+00:10:49,823 --> 00:10:52,171
+seven, and mu k zero point five.
+
+160
+00:10:52,621 --> 00:10:57,706
+Does the crate slide when the ramp is at
+thirty degrees? What about forty degrees?
+
+161
+00:10:57,706 --> 00:10:59,939
+If it slides, find the acceleration.
+
+162
+00:11:01,089 --> 00:11:05,270
+Compare the pull of gravity along the ramp
+with the maximum static friction.
+
+163
+00:11:05,720 --> 00:11:09,731
+If gravity wins, the crate slides, and
+kinetic friction takes over.
+
+164
+00:11:10,881 --> 00:11:15,869
+At thirty degrees, gravity along the ramp
+is one hundred ninety six times one half,
+
+165
+00:11:15,869 --> 00:11:17,131
+ninety eight newtons.
+
+166
+00:11:17,581 --> 00:11:22,201
+The normal force is about one hundred
+seventy newtons, so maximum static
+
+167
+00:11:22,201 --> 00:11:26,307
+friction is about one hundred nineteen
+newtons. The crate stays.
+
+168
+00:11:26,757 --> 00:11:31,906
+At forty degrees, the pull is one hundred
+twenty six newtons. The normal force is
+
+169
+00:11:31,906 --> 00:11:36,229
+one hundred fifty, so the limit is only
+one hundred five. It slides.
+
+170
+00:11:36,679 --> 00:11:42,292
+Kinetic friction is zero point five times
+one hundred fifty, seventy five newtons.
+
+171
+00:11:42,292 --> 00:11:47,769
+The net force is fifty one newtons, so a
+is about two point five five meters per
+
+172
+00:11:47,769 --> 00:11:48,796
+second squared.
+
+173
+00:11:49,946 --> 00:11:55,591
+At thirty degrees the crate stays put. At
+forty degrees it slides at about two point
+
+174
+00:11:55,591 --> 00:11:58,010
+five five meters per second squared.
+
+175
+00:11:58,460 --> 00:12:03,288
+At thirty degrees, the friction force is
+ninety eight newtons, not one hundred
+
+176
+00:12:03,288 --> 00:12:06,631
+nineteen. Static friction only supplies
+what's needed.
+
+177
+00:12:07,081 --> 00:12:10,771
+Tip: always test static friction first,
+before using mu k.
+
+178
+00:12:11,221 --> 00:12:16,672
+Tip: on a ramp, the normal force is m g
+cosine theta, and it shrinks as the ramp
+
+179
+00:12:16,672 --> 00:12:17,557
+gets steeper.
+
+180
+00:12:18,707 --> 00:12:22,206
+Your turn. At what angle does this crate
+just begin to slide?
+
+181
+00:12:22,656 --> 00:12:23,851
+Pause the video now.
+
+182
+00:12:24,301 --> 00:12:29,940
+Sliding starts when tangent theta equals
+mu s. The inverse tangent of zero point
+
+183
+00:12:29,940 --> 00:12:32,407
+seven is about thirty five degrees.
+
+184
+00:12:32,707 --> 00:12:36,312
+Stretch a spring, and it pulls back.
+Squeeze it, and it pushes back.
+
+185
+00:12:36,762 --> 00:12:41,099
+The more you deform it, the harder it
+fights. That simple pattern is Hooke's
+
+186
+00:12:41,099 --> 00:12:41,328
+law.
+
+187
+00:12:42,478 --> 00:12:47,001
+For an ideal spring, the force is
+proportional to the stretch or compression
+
+188
+00:12:47,001 --> 00:12:48,430
+from its relaxed length.
+
+189
+00:12:48,880 --> 00:12:54,106
+F s equals minus k x. k is the spring
+constant, in newtons per meter.
+
+190
+00:12:54,556 --> 00:13:00,032
+The minus sign says the force points back
+toward equilibrium. We call it a restoring
+
+191
+00:13:00,032 --> 00:13:00,423
+force.
+
+192
+00:13:01,573 --> 00:13:05,434
+A stiff spring has a large k. A soft
+spring has a small k.
+
+193
+00:13:05,884 --> 00:13:10,386
+On a graph of force against stretch, the
+slope of the line is the spring constant.
+
+194
+00:13:11,536 --> 00:13:16,632
+Here's an example. A two hundred newton
+per meter spring is stretched by zero
+
+195
+00:13:16,632 --> 00:13:21,993
+point one five meters. The force is two
+hundred times zero point one five, thirty
+
+196
+00:13:21,993 --> 00:13:22,522
+newtons.
+
+197
+00:13:22,972 --> 00:13:28,647
+Now hang a mass from the spring and let it
+settle. At equilibrium, k x equals m g.
+
+198
+00:13:29,097 --> 00:13:34,343
+A half kilogram mass stretches this spring
+by four point nine over two hundred, about
+
+199
+00:13:34,343 --> 00:13:36,009
+two and a half centimeters.
+
+200
+00:13:37,159 --> 00:13:41,576
+This gives a way to measure k. Hang known
+weights, record each stretch, and plot
+
+201
+00:13:41,576 --> 00:13:42,791
+force against stretch.
+
+202
+00:13:43,241 --> 00:13:46,889
+The points fall on a line through the
+origin, and its slope is k.
+
+203
+00:13:48,039 --> 00:13:52,585
+A spring scale works the same way. It
+reads the force that the spring exerts,
+
+204
+00:13:52,585 --> 00:13:54,887
+which equals the tension pulling on it.
+
+205
+00:13:55,337 --> 00:14:00,692
+And an ideal spring, like an ideal rope,
+has negligible mass, so it pulls with the
+
+206
+00:14:00,692 --> 00:14:02,782
+same size of force at both ends.
+
+207
+00:14:03,932 --> 00:14:05,298
+Now try one yourself.
+
+208
+00:14:05,748 --> 00:14:10,728
+A spring stretches four centimeters when a
+ten newton weight hangs from it. What is
+
+209
+00:14:10,728 --> 00:14:14,089
+k, and how far will it stretch with twenty
+five newtons?
+
+210
+00:14:14,539 --> 00:14:15,734
+Pause the video now.
+
+211
+00:14:16,184 --> 00:14:21,646
+k is ten over zero point zero four, two
+hundred fifty newtons per meter. Then
+
+212
+00:14:21,646 --> 00:14:27,533
+twenty five over two hundred fifty gives
+zero point one meters, or ten centimeters.
+
+213
+00:14:27,833 --> 00:14:30,990
+Now let's work through a complete example,
+step by step.
+
+214
+00:14:32,140 --> 00:14:37,143
+A spring hangs from a hook, and is twelve
+centimeters long when relaxed. With a two
+
+215
+00:14:37,143 --> 00:14:40,759
+newton weight attached, it stretches to
+sixteen centimeters.
+
+216
+00:14:41,209 --> 00:14:46,664
+A mystery object stretches the same spring
+to twenty one centimeters. Find the spring
+
+217
+00:14:46,664 --> 00:14:48,974
+constant and the mass of the object.
+
+218
+00:14:50,124 --> 00:14:52,279
+Hooke's law uses the stretch, not the
+length.
+
+219
+00:14:52,729 --> 00:14:55,012
+At rest, the spring force balances the
+weight.
+
+220
+00:14:56,162 --> 00:15:01,813
+The first stretch is sixteen minus twelve,
+four centimeters, or zero point zero four
+
+221
+00:15:01,813 --> 00:15:02,284
+meters.
+
+222
+00:15:02,734 --> 00:15:08,196
+k is two newtons over zero point zero four
+meters, fifty newtons per meter.
+
+223
+00:15:08,646 --> 00:15:14,196
+The mystery stretch is nine centimeters.
+So its weight is fifty times zero point
+
+224
+00:15:14,196 --> 00:15:16,624
+zero nine, four point five newtons.
+
+225
+00:15:17,074 --> 00:15:21,426
+Divide by g: the mass is about zero point
+four six kilograms.
+
+226
+00:15:22,576 --> 00:15:27,965
+The spring constant is fifty newtons per
+meter, and the object has a mass of about
+
+227
+00:15:27,965 --> 00:15:29,936
+zero point four six kilograms.
+
+228
+00:15:30,386 --> 00:15:35,010
+This is exactly how a spring scale is
+calibrated: one known weight sets the
+
+229
+00:15:35,010 --> 00:15:36,552
+scale for all the others.
+
+230
+00:15:37,002 --> 00:15:41,908
+Tip: subtract the relaxed length first.
+Using the full length is the most common
+
+231
+00:15:41,908 --> 00:15:42,399
+mistake.
+
+232
+00:15:42,849 --> 00:15:46,156
+Tip: convert centimeters to meters before
+finding k.
+
+233
+00:15:47,306 --> 00:15:51,146
+Your turn. How long is this spring when a
+three newton weight hangs from it?
+
+234
+00:15:51,596 --> 00:15:52,790
+Pause the video now.
+
+235
+00:15:53,240 --> 00:15:58,621
+The stretch is three over fifty, zero
+point zero six meters, or six centimeters.
+
+236
+00:15:58,621 --> 00:16:01,176
+So the length is eighteen centimeters.
+
+237
+00:16:01,626 --> 00:16:03,397
+Next, circular motion dynamics.
+
+238
+00:16:04,547 --> 00:16:09,247
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+239
+00:16:09,247 --> 00:16:10,606
+don't miss the next one.
+
