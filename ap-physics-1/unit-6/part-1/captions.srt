@@ -1,0 +1,790 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,385
+This is AP Physics 1, Unit 6, Energy and
+Momentum of Rotating Systems, Part 1. In
+
+3
+00:00:08,385 --> 00:00:13,143
+this video, we'll cover three topics, each
+with a worked example.
+
+4
+00:00:13,593 --> 00:00:15,300
+Rotational Kinetic Energy.
+
+5
+00:00:15,750 --> 00:00:16,710
+Torque and Work.
+
+6
+00:00:17,160 --> 00:00:19,443
+Angular Momentum and Angular Impulse.
+
+7
+00:00:19,893 --> 00:00:20,981
+Let's get started.
+
+8
+00:00:22,616 --> 00:00:27,602
+A spinning flywheel isn't going anywhere,
+yet it can store enough energy to power a
+
+9
+00:00:27,602 --> 00:00:27,843
+bus.
+
+10
+00:00:28,293 --> 00:00:31,023
+That energy is rotational kinetic energy.
+
+11
+00:00:32,173 --> 00:00:37,569
+Every piece of a spinning object is
+moving, so every piece has kinetic energy:
+
+12
+00:00:37,569 --> 00:00:39,021
+one half m v squared.
+
+13
+00:00:39,471 --> 00:00:45,394
+Each piece moves at v equals r omega. Add
+them all up, and the total is one half I
+
+14
+00:00:45,394 --> 00:00:46,405
+omega squared.
+
+15
+00:00:47,555 --> 00:00:53,369
+So rotational kinetic energy is K equals
+one half I omega squared, measured in
+
+16
+00:00:53,369 --> 00:00:53,891
+joules.
+
+17
+00:00:54,341 --> 00:01:00,393
+It has the same form as one half m v
+squared. Rotational inertia replaces mass,
+
+18
+00:01:00,393 --> 00:01:03,151
+and angular velocity replaces speed.
+
+19
+00:01:04,301 --> 00:01:10,165
+Example: a solid disk has a mass of four
+kilograms and a radius of zero point five
+
+20
+00:01:10,165 --> 00:01:13,240
+meters. It spins at ten radians per
+second.
+
+21
+00:01:13,690 --> 00:01:19,560
+Its rotational inertia is one half M R
+squared: zero point five kilogram meters
+
+22
+00:01:19,560 --> 00:01:20,154
+squared.
+
+23
+00:01:20,604 --> 00:01:26,233
+So its kinetic energy is one half, times
+zero point five, times one hundred: twenty
+
+24
+00:01:26,233 --> 00:01:27,047
+five joules.
+
+25
+00:01:28,197 --> 00:01:32,698
+Because omega is squared, doubling the
+spin rate gives four times the energy.
+
+26
+00:01:33,148 --> 00:01:38,047
+And for the same mass and spin, a hoop
+stores twice the energy of a disk, because
+
+27
+00:01:38,047 --> 00:01:40,103
+its mass is farther from the axis.
+
+28
+00:01:41,253 --> 00:01:45,071
+An object can move and spin at the same
+time, like a rolling ball.
+
+29
+00:01:45,521 --> 00:01:50,972
+Then its total kinetic energy is the sum:
+one half m v squared for the center of
+
+30
+00:01:50,972 --> 00:01:54,311
+mass, plus one half I omega squared for
+the spin.
+
+31
+00:01:55,461 --> 00:01:56,826
+Now try one yourself.
+
+32
+00:01:57,276 --> 00:02:03,095
+A wheel has a rotational inertia of two
+kilogram meters squared, and spins at six
+
+33
+00:02:03,095 --> 00:02:07,047
+radians per second. Find its rotational
+kinetic energy.
+
+34
+00:02:07,497 --> 00:02:08,691
+Pause the video now.
+
+35
+00:02:09,141 --> 00:02:12,661
+One half, times two, times thirty six.
+Thirty six joules.
+
+36
+00:02:12,962 --> 00:02:16,119
+Now let's work through a complete example,
+step by step.
+
+37
+00:02:17,269 --> 00:02:23,102
+A flywheel is a solid disk with a mass of
+two hundred kilograms and a radius of zero
+
+38
+00:02:23,102 --> 00:02:24,352
+point five meters.
+
+39
+00:02:24,802 --> 00:02:29,505
+It spins at three hundred radians per
+second. Then it delivers energy to a
+
+40
+00:02:29,505 --> 00:02:33,890
+machine, until it has slowed to one
+hundred fifty radians per second.
+
+41
+00:02:34,340 --> 00:02:37,583
+Find the energy stored at first, and the
+energy delivered.
+
+42
+00:02:38,733 --> 00:02:40,973
+Find the rotational inertia of the disk.
+
+43
+00:02:41,423 --> 00:02:44,239
+Then the rotational kinetic energy at each
+speed.
+
+44
+00:02:44,689 --> 00:02:46,651
+The energy delivered is the difference.
+
+45
+00:02:47,801 --> 00:02:53,597
+I is one half, times two hundred, times
+zero point two five. Twenty five kilogram
+
+46
+00:02:53,597 --> 00:02:54,671
+meters squared.
+
+47
+00:02:55,121 --> 00:03:00,077
+At three hundred radians per second: one
+half, times twenty five, times ninety
+
+48
+00:03:00,077 --> 00:03:04,081
+thousand. One million, one hundred twenty
+five thousand joules.
+
+49
+00:03:04,531 --> 00:03:09,287
+At one hundred fifty: one half, times
+twenty five, times twenty two thousand
+
+50
+00:03:09,287 --> 00:03:12,979
+five hundred. About two hundred eighty one
+thousand joules.
+
+51
+00:03:13,429 --> 00:03:16,863
+The difference is about eight hundred
+forty four thousand joules.
+
+52
+00:03:18,013 --> 00:03:23,264
+The flywheel stores about one point one
+megajoules, and delivers about zero point
+
+53
+00:03:23,264 --> 00:03:24,691
+eight four megajoules.
+
+54
+00:03:25,141 --> 00:03:29,975
+Halving the spin rate released three
+quarters of the energy, because K depends
+
+55
+00:03:29,975 --> 00:03:31,029
+on omega squared.
+
+56
+00:03:31,479 --> 00:03:35,233
+Tip: always find I first, using the
+formula for the right shape.
+
+57
+00:03:35,683 --> 00:03:38,179
+Tip: omega must be in radians per second.
+
+58
+00:03:39,329 --> 00:03:44,156
+Your turn. A two kilogram hoop rolls
+without slipping at three meters per
+
+59
+00:03:44,156 --> 00:03:46,668
+second. Find its total kinetic energy.
+
+60
+00:03:47,118 --> 00:03:48,313
+Pause the video now.
+
+61
+00:03:48,763 --> 00:03:54,523
+For a hoop, the rotational part equals the
+translational part. So the total is m v
+
+62
+00:03:54,523 --> 00:03:57,403
+squared: two times nine. Eighteen joules.
+
+63
+00:03:57,702 --> 00:04:00,155
+To spin up a wheel, you have to give it
+energy.
+
+64
+00:04:00,605 --> 00:04:04,744
+A force does work through a distance. A
+torque does work through an angle.
+
+65
+00:04:05,894 --> 00:04:11,426
+Push on the rim with a tangential force F.
+As the wheel turns through angle theta,
+
+66
+00:04:11,426 --> 00:04:13,787
+your hand moves a distance r theta.
+
+67
+00:04:14,237 --> 00:04:19,874
+So the work is F r theta. And F r is the
+torque. Work equals torque times the
+
+68
+00:04:19,874 --> 00:04:21,192
+angle, in radians.
+
+69
+00:04:22,342 --> 00:04:25,137
+The work energy theorem holds for rotation
+too.
+
+70
+00:04:25,587 --> 00:04:30,600
+The net work done by torques equals the
+change in rotational kinetic energy.
+
+71
+00:04:31,750 --> 00:04:37,287
+Example: a wheel with a rotational inertia
+of zero point six starts from rest. A
+
+72
+00:04:37,287 --> 00:04:41,371
+torque of three newton meters turns it
+through ten radians.
+
+73
+00:04:41,821 --> 00:04:44,211
+The work is three times ten: thirty
+joules.
+
+74
+00:04:44,661 --> 00:04:49,728
+So one half I omega squared is thirty
+joules, and omega is ten radians per
+
+75
+00:04:49,728 --> 00:04:50,207
+second.
+
+76
+00:04:51,357 --> 00:04:54,515
+A torque that opposes the rotation does
+negative work.
+
+77
+00:04:54,965 --> 00:04:59,103
+That's how friction at an axle slowly
+drains a spinning wheel's energy.
+
+78
+00:05:00,253 --> 00:05:05,235
+If the torque changes as the object turns,
+the work is the area under the torque
+
+79
+00:05:05,235 --> 00:05:06,419
+versus angle graph.
+
+80
+00:05:06,869 --> 00:05:11,071
+It's the same idea as the area under a
+force versus position graph.
+
+81
+00:05:12,221 --> 00:05:13,587
+Now try one yourself.
+
+82
+00:05:14,037 --> 00:05:19,509
+A torque of four newton meters turns a
+wheel through eight radians, starting from
+
+83
+00:05:19,509 --> 00:05:25,048
+rest. The wheel's rotational inertia is
+one kilogram meter squared. Find its final
+
+84
+00:05:25,048 --> 00:05:26,197
+angular velocity.
+
+85
+00:05:26,647 --> 00:05:27,841
+Pause the video now.
+
+86
+00:05:28,291 --> 00:05:33,967
+The work is thirty two joules. One half,
+times one, times omega squared is thirty
+
+87
+00:05:33,967 --> 00:05:36,910
+two. So omega is eight radians per second.
+
+88
+00:05:37,210 --> 00:05:40,367
+Now let's work through a complete example,
+step by step.
+
+89
+00:05:41,517 --> 00:05:47,122
+A pottery wheel has a rotational inertia
+of one point five kilogram meters squared.
+
+90
+00:05:47,122 --> 00:05:48,472
+It starts from rest.
+
+91
+00:05:48,922 --> 00:05:54,025
+The motor applies a torque of six newton
+meters, while friction applies an opposing
+
+92
+00:05:54,025 --> 00:05:55,685
+torque of one newton meter.
+
+93
+00:05:56,135 --> 00:06:01,273
+Find the angular velocity after fifteen
+radians. Then the motor switches off. How
+
+94
+00:06:01,273 --> 00:06:03,367
+much farther does the wheel turn?
+
+95
+00:06:04,517 --> 00:06:06,671
+Work is torque times angle, with a sign.
+
+96
+00:06:07,121 --> 00:06:11,047
+The net work equals the change in
+rotational kinetic energy.
+
+97
+00:06:12,197 --> 00:06:13,519
+First, with the motor on.
+
+98
+00:06:13,969 --> 00:06:16,785
+The motor does six times fifteen: ninety
+joules.
+
+99
+00:06:17,235 --> 00:06:20,969
+Friction does minus one times fifteen:
+minus fifteen joules.
+
+100
+00:06:21,419 --> 00:06:26,983
+The net work is seventy five joules. So
+omega squared is one hundred, and omega is
+
+101
+00:06:26,983 --> 00:06:28,544
+ten radians per second.
+
+102
+00:06:28,994 --> 00:06:30,210
+Now, with the motor off.
+
+103
+00:06:30,660 --> 00:06:35,823
+Friction must remove all seventy five
+joules. At one newton meter, that takes
+
+104
+00:06:35,823 --> 00:06:37,231
+seventy five radians.
+
+105
+00:06:38,381 --> 00:06:43,185
+The wheel reaches ten radians per second,
+then coasts through seventy five more
+
+106
+00:06:43,185 --> 00:06:43,671
+radians.
+
+107
+00:06:44,121 --> 00:06:47,151
+Seventy five radians is about twelve
+revolutions.
+
+108
+00:06:47,601 --> 00:06:51,206
+Tip: a torque that opposes the rotation
+does negative work.
+
+109
+00:06:51,656 --> 00:06:56,115
+Tip: the angle must be in radians for
+torque times angle to give joules.
+
+110
+00:06:57,265 --> 00:07:02,290
+Your turn. A spinning wheel has forty
+joules of kinetic energy. A brake applies
+
+111
+00:07:02,290 --> 00:07:07,379
+a torque of five newton meters. Through
+what angle does the wheel turn before it
+
+112
+00:07:07,379 --> 00:07:07,761
+stops?
+
+113
+00:07:08,211 --> 00:07:09,405
+Pause the video now.
+
+114
+00:07:09,855 --> 00:07:14,954
+The brake must do minus forty joules of
+work. Forty over five is eight radians.
+
+115
+00:07:15,254 --> 00:07:19,179
+A spinning bicycle wheel is hard to stop,
+and even hard to tilt.
+
+116
+00:07:19,629 --> 00:07:23,533
+It has angular momentum: the rotational
+version of momentum.
+
+117
+00:07:24,683 --> 00:07:30,486
+For a rigid object spinning about an axis,
+angular momentum is L equals I omega.
+
+118
+00:07:30,936 --> 00:07:36,132
+Its units are kilogram meters squared per
+second. Like omega, it's positive for
+
+119
+00:07:36,132 --> 00:07:37,251
+counterclockwise.
+
+120
+00:07:38,401 --> 00:07:43,243
+A single moving particle also has angular
+momentum about a chosen point.
+
+121
+00:07:43,693 --> 00:07:49,158
+It equals m v times r perpendicular: the
+distance from the point to the particle's
+
+122
+00:07:49,158 --> 00:07:50,157
+line of motion.
+
+123
+00:07:50,607 --> 00:07:54,938
+So an object moving in a straight line can
+still have angular momentum.
+
+124
+00:07:56,088 --> 00:08:00,205
+To change angular momentum, you need a
+torque acting for some time.
+
+125
+00:08:00,655 --> 00:08:05,246
+Torque times time is called angular
+impulse, and it equals the change in
+
+126
+00:08:05,246 --> 00:08:06,330
+angular momentum.
+
+127
+00:08:07,480 --> 00:08:13,528
+Example: a disk with a rotational inertia
+of zero point five spins at ten radians
+
+128
+00:08:13,528 --> 00:08:16,589
+per second. Its angular momentum is five.
+
+129
+00:08:17,039 --> 00:08:21,798
+A torque of two newton meters acts for
+three seconds, in the direction of the
+
+130
+00:08:21,798 --> 00:08:23,034
+spin. That adds six.
+
+131
+00:08:23,484 --> 00:08:28,776
+The new angular momentum is eleven, so the
+disk now spins at twenty two radians per
+
+132
+00:08:28,776 --> 00:08:29,223
+second.
+
+133
+00:08:30,373 --> 00:08:34,362
+On a graph of torque versus time, the area
+is the angular impulse.
+
+134
+00:08:34,812 --> 00:08:39,356
+And on a graph of angular momentum versus
+time, the slope is the net torque.
+
+135
+00:08:40,506 --> 00:08:41,871
+Now try one yourself.
+
+136
+00:08:42,321 --> 00:08:47,660
+A wheel with a rotational inertia of two
+kilogram meters squared spins at three
+
+137
+00:08:47,660 --> 00:08:52,998
+radians per second. A torque of four
+newton meters acts along the spin for five
+
+138
+00:08:52,998 --> 00:08:55,633
+seconds. Find the new angular velocity.
+
+139
+00:08:56,083 --> 00:08:57,278
+Pause the video now.
+
+140
+00:08:57,728 --> 00:09:03,230
+It starts with six. The angular impulse
+adds twenty, giving twenty six. Divide by
+
+141
+00:09:03,230 --> 00:09:05,472
+two: thirteen radians per second.
+
+142
+00:09:05,772 --> 00:09:08,929
+Now let's work through a complete example,
+step by step.
+
+143
+00:09:10,079 --> 00:09:15,835
+A bike wheel is held off the ground, at
+rest. Its rotational inertia is zero point
+
+144
+00:09:15,835 --> 00:09:21,450
+one two kilogram meters squared, and its
+radius is zero point three five meters.
+
+145
+00:09:21,900 --> 00:09:25,825
+You push along the edge of the tire with
+twelve newtons, for half a second.
+
+146
+00:09:26,275 --> 00:09:31,664
+Find the final angular velocity. Then a
+brake applies a torque of zero point seven
+
+147
+00:09:31,664 --> 00:09:35,278
+newton meters. How long does it take to
+stop the wheel?
+
+148
+00:09:36,428 --> 00:09:37,879
+Find the torque from the push.
+
+149
+00:09:38,329 --> 00:09:42,105
+The angular impulse equals the change in
+angular momentum.
+
+150
+00:09:42,555 --> 00:09:44,560
+And angular momentum is I omega.
+
+151
+00:09:45,710 --> 00:09:50,830
+The torque is zero point three five times
+twelve: four point two newton meters.
+
+152
+00:09:51,280 --> 00:09:55,589
+The angular impulse is four point two
+times one half: two point one.
+
+153
+00:09:56,039 --> 00:10:01,579
+So L is two point one, and omega is two
+point one over zero point one two:
+
+154
+00:10:01,579 --> 00:10:04,573
+seventeen point five radians per second.
+
+155
+00:10:05,023 --> 00:10:10,416
+The brake must remove two point one. At
+zero point seven newton meters, that takes
+
+156
+00:10:10,416 --> 00:10:11,337
+three seconds.
+
+157
+00:10:12,487 --> 00:10:17,460
+The wheel reaches seventeen point five
+radians per second, and the brake stops it
+
+158
+00:10:17,460 --> 00:10:18,503
+in three seconds.
+
+159
+00:10:18,953 --> 00:10:23,885
+The brake's torque is one sixth as large
+as the push, so it needs six times as
+
+160
+00:10:23,885 --> 00:10:24,201
+long.
+
+161
+00:10:24,651 --> 00:10:29,857
+Tip: angular impulse problems work exactly
+like impulse problems in Unit 4.
+
+162
+00:10:30,307 --> 00:10:35,469
+Tip: you never needed the angle turned.
+Impulse uses time, and work uses angle.
+
+163
+00:10:36,619 --> 00:10:42,359
+Your turn. A zero point five kilogram ball
+moves at four meters per second, along a
+
+164
+00:10:42,359 --> 00:10:47,753
+straight line that passes zero point six
+meters from point O. Find its angular
+
+165
+00:10:47,753 --> 00:10:48,929
+momentum about O.
+
+166
+00:10:49,379 --> 00:10:50,573
+Pause the video now.
+
+167
+00:10:51,023 --> 00:10:57,347
+L equals m v r perpendicular: zero point
+five, times four, times zero point six.
+
+168
+00:10:57,347 --> 00:11:01,221
+One point two kilogram meters squared per
+second.
+
+169
+00:11:01,671 --> 00:11:04,081
+Next, conservation of angular momentum.
+
+170
+00:11:05,231 --> 00:11:09,931
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+171
+00:11:09,931 --> 00:11:11,290
+don't miss the next one.
+
