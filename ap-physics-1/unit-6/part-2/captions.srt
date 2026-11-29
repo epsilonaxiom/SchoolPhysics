@@ -1,0 +1,979 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,432
+This is AP Physics 1, Unit 6, Energy and
+Momentum of Rotating Systems, Part 2. In
+
+3
+00:00:08,432 --> 00:00:13,229
+this video, we'll cover three topics, each
+with a worked example.
+
+4
+00:00:13,679 --> 00:00:15,748
+Conservation of Angular Momentum.
+
+5
+00:00:16,198 --> 00:00:18,225
+Rolling: Energy With and Without Slipping.
+
+6
+00:00:18,675 --> 00:00:20,360
+Motion of Orbiting Satellites.
+
+7
+00:00:20,810 --> 00:00:24,565
+And at the end, one bigger problem that
+puts the whole unit together.
+
+8
+00:00:25,015 --> 00:00:26,103
+Let's get started.
+
+9
+00:00:27,750 --> 00:00:32,931
+A figure skater pulls in her arms, and
+suddenly spins much faster. Nobody pushed
+
+10
+00:00:32,931 --> 00:00:33,190
+her.
+
+11
+00:00:33,640 --> 00:00:36,200
+This is conservation of angular momentum.
+
+12
+00:00:37,350 --> 00:00:42,873
+If the net external torque on a system is
+zero, its total angular momentum stays
+
+13
+00:00:42,873 --> 00:00:43,494
+constant.
+
+14
+00:00:43,944 --> 00:00:46,760
+I omega before, equals I omega after.
+
+15
+00:00:47,910 --> 00:00:52,609
+Example: with arms out, a skater's
+rotational inertia is three kilogram
+
+16
+00:00:52,609 --> 00:00:56,315
+meters squared, and she spins at two
+radians per second.
+
+17
+00:00:56,765 --> 00:01:00,712
+She pulls her arms in, and her rotational
+inertia drops to one.
+
+18
+00:01:01,162 --> 00:01:06,794
+Three times two equals one times omega.
+She now spins at six radians per second.
+
+19
+00:01:07,944 --> 00:01:12,979
+Her kinetic energy is not conserved. It
+goes from six joules to eighteen joules.
+
+20
+00:01:13,429 --> 00:01:18,101
+The extra energy comes from the work her
+muscles do pulling her arms inward.
+
+21
+00:01:19,251 --> 00:01:25,239
+Rotating objects can collide too. A disk
+spinning at fifteen radians per second has
+
+22
+00:01:25,239 --> 00:01:28,125
+a rotational inertia of zero point four.
+
+23
+00:01:28,575 --> 00:01:33,387
+A second disk, with rotational inertia
+zero point two and not spinning, is
+
+24
+00:01:33,387 --> 00:01:36,703
+dropped onto it. Friction makes them turn
+together.
+
+25
+00:01:37,153 --> 00:01:43,328
+Zero point four times fifteen, equals zero
+point six times omega. Together they spin
+
+26
+00:01:43,328 --> 00:01:45,239
+at ten radians per second.
+
+27
+00:01:46,389 --> 00:01:51,840
+A moving particle counts as well. When a
+child runs and jumps onto the edge of a
+
+28
+00:01:51,840 --> 00:01:55,861
+merry go round, use m v r for the child's
+angular momentum.
+
+29
+00:01:56,311 --> 00:02:01,119
+Just as with linear momentum, choose the
+system so the torques between its parts
+
+30
+00:02:01,119 --> 00:02:01,900
+are internal.
+
+31
+00:02:03,050 --> 00:02:04,415
+Now try one yourself.
+
+32
+00:02:04,865 --> 00:02:10,075
+A spinning platform with a person on it
+has a rotational inertia of six kilogram
+
+33
+00:02:10,075 --> 00:02:15,350
+meters squared, and turns at two radians
+per second. The person moves inward, and
+
+34
+00:02:15,350 --> 00:02:19,713
+the rotational inertia becomes four. Find
+the new angular velocity.
+
+35
+00:02:20,163 --> 00:02:21,358
+Pause the video now.
+
+36
+00:02:21,808 --> 00:02:26,992
+Six times two is twelve. Twelve divided by
+four is three radians per second.
+
+37
+00:02:27,292 --> 00:02:30,449
+Now let's work through a complete example,
+step by step.
+
+38
+00:02:31,599 --> 00:02:36,922
+A merry go round is a solid disk with a
+mass of one hundred eighty kilograms and a
+
+39
+00:02:36,922 --> 00:02:39,194
+radius of two meters. It's at rest.
+
+40
+00:02:39,644 --> 00:02:44,849
+A thirty kilogram child runs at four
+meters per second, along a line tangent to
+
+41
+00:02:44,849 --> 00:02:47,089
+the rim, and jumps on at the edge.
+
+42
+00:02:47,539 --> 00:02:51,529
+Find the angular velocity afterward, and
+the kinetic energy lost.
+
+43
+00:02:52,679 --> 00:02:57,457
+There's no external torque about the axle,
+so angular momentum is conserved.
+
+44
+00:02:57,907 --> 00:03:01,747
+Before, only the child has angular
+momentum: m v R.
+
+45
+00:03:02,197 --> 00:03:04,501
+After, the child and the disk turn
+together.
+
+46
+00:03:05,651 --> 00:03:11,027
+The child's angular momentum is thirty,
+times four, times two: two hundred forty.
+
+47
+00:03:11,477 --> 00:03:16,240
+The disk has I equal to three hundred
+sixty. The child on the rim adds one
+
+48
+00:03:16,240 --> 00:03:19,200
+hundred twenty. Together: four hundred
+eighty.
+
+49
+00:03:19,650 --> 00:03:25,324
+So omega is two hundred forty over four
+hundred eighty: zero point five radians
+
+50
+00:03:25,324 --> 00:03:26,114
+per second.
+
+51
+00:03:26,564 --> 00:03:31,428
+The kinetic energy was two hundred forty
+joules. Afterward, it's sixty joules.
+
+52
+00:03:32,578 --> 00:03:37,729
+They turn at zero point five radians per
+second, and one hundred eighty joules of
+
+53
+00:03:37,729 --> 00:03:39,255
+kinetic energy are lost.
+
+54
+00:03:39,705 --> 00:03:45,311
+This is a perfectly inelastic collision,
+in rotational form. Angular momentum is
+
+55
+00:03:45,311 --> 00:03:47,833
+conserved, but kinetic energy isn't.
+
+56
+00:03:48,283 --> 00:03:54,125
+Tip: a running child has angular momentum
+m v r about the axle, even while moving in
+
+57
+00:03:54,125 --> 00:03:55,238
+a straight line.
+
+58
+00:03:55,688 --> 00:04:00,872
+Tip: don't forget to add the child's m R
+squared to the final rotational inertia.
+
+59
+00:04:02,022 --> 00:04:06,975
+Your turn. The child now walks to the
+center of the merry go round. Treat the
+
+60
+00:04:06,975 --> 00:04:10,385
+child as a point mass. Find the new
+angular velocity.
+
+61
+00:04:10,835 --> 00:04:12,029
+Pause the video now.
+
+62
+00:04:12,479 --> 00:04:17,635
+At the center, the child adds no
+rotational inertia. Two hundred forty over
+
+63
+00:04:17,635 --> 00:04:22,378
+three hundred sixty is about zero point
+six seven radians per second.
+
+64
+00:04:22,678 --> 00:04:26,838
+Release a hoop and a solid ball at the top
+of a ramp, at the same moment.
+
+65
+00:04:27,288 --> 00:04:30,381
+The ball wins every time. Energy explains
+why.
+
+66
+00:04:31,531 --> 00:04:36,950
+A rolling object has two kinds of kinetic
+energy: translational, and rotational.
+
+67
+00:04:37,400 --> 00:04:41,411
+When it rolls without slipping, v equals r
+omega links the two.
+
+68
+00:04:42,561 --> 00:04:48,958
+Rolling down from height h, the potential
+energy m g h becomes one half m v squared,
+
+69
+00:04:48,958 --> 00:04:51,243
+plus one half I omega squared.
+
+70
+00:04:51,693 --> 00:04:57,010
+The more rotational inertia an object has,
+the more of its energy goes into spinning,
+
+71
+00:04:57,010 --> 00:04:59,075
+and the less into moving forward.
+
+72
+00:05:00,225 --> 00:05:05,025
+For a hoop, half of the energy is
+rotational, and v is the square root of g
+
+73
+00:05:05,025 --> 00:05:05,153
+h.
+
+74
+00:05:05,603 --> 00:05:11,505
+For a solid cylinder, v is the square root
+of four thirds g h. For a solid sphere,
+
+75
+00:05:11,505 --> 00:05:14,456
+it's the square root of ten sevenths g h.
+
+76
+00:05:14,906 --> 00:05:17,871
+Mass and radius cancel. Only the shape
+matters.
+
+77
+00:05:19,021 --> 00:05:24,355
+Example: a solid cylinder rolls from rest
+down a ramp zero point six meters high.
+
+78
+00:05:24,805 --> 00:05:30,245
+Four thirds, times nine point eight, times
+zero point six, is seven point eight four.
+
+79
+00:05:30,695 --> 00:05:35,516
+So its speed at the bottom is two point
+eight meters per second. A frictionless
+
+80
+00:05:35,516 --> 00:05:38,140
+sliding block would reach three point
+four.
+
+81
+00:05:39,290 --> 00:05:44,689
+Static friction makes the object roll, but
+it does no work, because the contact point
+
+82
+00:05:44,689 --> 00:05:47,802
+isn't sliding. So mechanical energy is
+conserved.
+
+83
+00:05:48,252 --> 00:05:54,195
+If the object slips, kinetic friction does
+turn some energy into thermal energy, and
+
+84
+00:05:54,195 --> 00:05:56,529
+v equals r omega no longer holds.
+
+85
+00:05:57,679 --> 00:05:59,045
+Now try one yourself.
+
+86
+00:05:59,495 --> 00:06:04,630
+A hoop rolls without slipping from rest
+down a hill zero point four meters high.
+
+87
+00:06:04,630 --> 00:06:06,492
+Find its speed at the bottom.
+
+88
+00:06:06,942 --> 00:06:08,137
+Pause the video now.
+
+89
+00:06:08,587 --> 00:06:14,056
+For a hoop, v is the square root of g h:
+the square root of three point nine two.
+
+90
+00:06:14,056 --> 00:06:15,947
+About two meters per second.
+
+91
+00:06:16,246 --> 00:06:19,403
+Now let's work through a complete example,
+step by step.
+
+92
+00:06:20,553 --> 00:06:25,757
+A bowling ball is a solid sphere with a
+mass of six kilograms. It rolls without
+
+93
+00:06:25,757 --> 00:06:28,063
+slipping at five meters per second.
+
+94
+00:06:28,513 --> 00:06:31,307
+It reaches a ramp and rolls up, still
+without slipping.
+
+95
+00:06:31,757 --> 00:06:35,235
+Find its total kinetic energy, and how
+high it rises.
+
+96
+00:06:36,385 --> 00:06:39,094
+The total is translational plus
+rotational.
+
+97
+00:06:39,544 --> 00:06:44,643
+For a solid sphere, I is two fifths m r
+squared, and omega is v over r.
+
+98
+00:06:45,093 --> 00:06:47,269
+Then all of it becomes potential energy.
+
+99
+00:06:48,419 --> 00:06:53,475
+Translational: one half, times six, times
+twenty five. Seventy five joules.
+
+100
+00:06:53,925 --> 00:06:58,234
+Rotational: one fifth, times six, times
+twenty five. Thirty joules.
+
+101
+00:06:58,684 --> 00:07:00,839
+The total is one hundred five joules.
+
+102
+00:07:01,289 --> 00:07:06,939
+Divide by m g, fifty eight point eight
+newtons. The ball rises about one point
+
+103
+00:07:06,939 --> 00:07:08,243
+seven nine meters.
+
+104
+00:07:09,393 --> 00:07:14,492
+The ball has one hundred five joules, and
+rises about one point seven nine meters.
+
+105
+00:07:14,942 --> 00:07:20,465
+A sliding block at the same speed would
+rise only one point two eight meters. The
+
+106
+00:07:20,465 --> 00:07:22,238
+spin carries extra energy.
+
+107
+00:07:22,688 --> 00:07:27,701
+Tip: for a solid sphere, the rotational
+part is always two sevenths of the total.
+
+108
+00:07:28,151 --> 00:07:30,605
+Tip: the radius cancels, so you don't need
+it.
+
+109
+00:07:31,755 --> 00:07:36,670
+Your turn. A hoop rolls without slipping
+at four meters per second toward a hill.
+
+110
+00:07:36,670 --> 00:07:38,005
+How high does it rise?
+
+111
+00:07:38,455 --> 00:07:39,650
+Pause the video now.
+
+112
+00:07:40,100 --> 00:07:45,865
+For a hoop, the total kinetic energy is m
+v squared. So h is v squared over g:
+
+113
+00:07:45,865 --> 00:07:50,596
+sixteen over nine point eight. About one
+point six three meters.
+
+114
+00:07:50,896 --> 00:07:55,414
+A comet crawls along when it's far from
+the Sun, then whips around at tremendous
+
+115
+00:07:55,414 --> 00:07:56,656
+speed when it's close.
+
+116
+00:07:57,106 --> 00:07:59,858
+Energy and angular momentum explain all of
+it.
+
+117
+00:08:01,008 --> 00:08:05,339
+Start with a circular orbit. Gravity
+supplies the centripetal force.
+
+118
+00:08:05,789 --> 00:08:11,030
+Setting them equal gives the orbital
+speed: v equals the square root of G M
+
+119
+00:08:11,030 --> 00:08:13,895
+over r. The satellite's own mass cancels.
+
+120
+00:08:15,045 --> 00:08:20,635
+Now the energy. Gravitational potential
+energy is minus G M m over r.
+
+121
+00:08:21,085 --> 00:08:25,586
+In a circular orbit, the kinetic energy is
+G M m over two r.
+
+122
+00:08:26,036 --> 00:08:31,734
+So the total energy is minus G M m over
+two r. It's negative, which means the
+
+123
+00:08:31,734 --> 00:08:33,140
+satellite is bound.
+
+124
+00:08:34,290 --> 00:08:38,598
+In an elliptical orbit, the distance
+changes. But gravity always points
+
+125
+00:08:38,598 --> 00:08:42,482
+straight at the planet, so it exerts no
+torque about the planet.
+
+126
+00:08:42,932 --> 00:08:48,490
+Angular momentum is conserved. At the
+closest and farthest points, m v r is the
+
+127
+00:08:48,490 --> 00:08:48,841
+same.
+
+128
+00:08:49,291 --> 00:08:51,873
+So the satellite moves fastest when it's
+closest.
+
+129
+00:08:53,023 --> 00:08:57,838
+Example: at its closest point, seven
+thousand kilometers from Earth's center, a
+
+130
+00:08:57,838 --> 00:09:00,703
+satellite moves at eight kilometers per
+second.
+
+131
+00:09:01,153 --> 00:09:04,374
+Its farthest point is fourteen thousand
+kilometers out.
+
+132
+00:09:04,824 --> 00:09:08,749
+Twice the distance means half the speed:
+four kilometers per second.
+
+133
+00:09:09,899 --> 00:09:15,694
+Total mechanical energy is conserved too.
+As the satellite falls inward, potential
+
+134
+00:09:15,694 --> 00:09:17,814
+energy becomes kinetic energy.
+
+135
+00:09:18,264 --> 00:09:23,952
+And if the total energy reaches zero, the
+object escapes. That takes the escape
+
+136
+00:09:23,952 --> 00:09:26,904
+speed: the square root of two G M over r.
+
+137
+00:09:28,054 --> 00:09:29,419
+Now try one yourself.
+
+138
+00:09:29,869 --> 00:09:35,173
+A comet's farthest distance from the Sun
+is three times its closest distance. At
+
+139
+00:09:35,173 --> 00:09:40,608
+its closest, it moves at sixty kilometers
+per second. How fast is it moving at its
+
+140
+00:09:40,608 --> 00:09:41,603
+farthest point?
+
+141
+00:09:42,053 --> 00:09:43,247
+Pause the video now.
+
+142
+00:09:43,697 --> 00:09:48,937
+The product of v and r stays the same.
+Three times the distance means one third
+
+143
+00:09:48,937 --> 00:09:51,591
+the speed: twenty kilometers per second.
+
+144
+00:09:51,891 --> 00:09:55,048
+Now let's work through a complete example,
+step by step.
+
+145
+00:09:56,198 --> 00:10:01,338
+A five hundred kilogram satellite is in a
+circular orbit, seven thousand kilometers
+
+146
+00:10:01,338 --> 00:10:02,577
+from Earth's center.
+
+147
+00:10:03,027 --> 00:10:08,702
+For Earth, G times M is four point zero
+times ten to the fourteenth, in S I units.
+
+148
+00:10:09,152 --> 00:10:14,860
+Find its speed and total energy. Then find
+the energy needed to move it to a circular
+
+149
+00:10:14,860 --> 00:10:16,405
+orbit twice as far out.
+
+150
+00:10:17,555 --> 00:10:21,438
+The orbital speed comes from gravity as
+the centripetal force.
+
+151
+00:10:21,888 --> 00:10:26,752
+The total energy of a circular orbit is
+minus G M m over two r.
+
+152
+00:10:27,202 --> 00:10:30,338
+The energy needed is the change in total
+energy.
+
+153
+00:10:31,488 --> 00:10:37,183
+G M over r is five point seven one times
+ten to the seventh. The square root is
+
+154
+00:10:37,183 --> 00:10:41,365
+about seven thousand five hundred sixty
+meters per second.
+
+155
+00:10:41,815 --> 00:10:46,743
+The total energy is minus one point four
+three times ten to the tenth joules.
+
+156
+00:10:47,193 --> 00:10:52,733
+At twice the radius, the energy is half as
+negative: minus seven point one four times
+
+157
+00:10:52,733 --> 00:10:54,297
+ten to the ninth joules.
+
+158
+00:10:54,747 --> 00:10:58,950
+The difference is plus seven point one
+four times ten to the ninth joules.
+
+159
+00:11:00,100 --> 00:11:05,454
+The satellite moves at about seven point
+six kilometers per second, and raising it
+
+160
+00:11:05,454 --> 00:11:07,609
+takes about seven billion joules.
+
+161
+00:11:08,059 --> 00:11:13,433
+In the higher orbit it moves slower, about
+five point three kilometers per second.
+
+162
+00:11:13,433 --> 00:11:15,334
+Yet it has more total energy.
+
+163
+00:11:15,784 --> 00:11:19,432
+Tip: r is measured from the planet's
+center, not from its surface.
+
+164
+00:11:19,882 --> 00:11:22,932
+Tip: a less negative energy is a larger
+energy.
+
+165
+00:11:24,082 --> 00:11:29,104
+Your turn. A satellite in an elliptical
+orbit moves at nine kilometers per second
+
+166
+00:11:29,104 --> 00:11:33,877
+at its closest point, eight thousand
+kilometers from Earth's center. Find its
+
+167
+00:11:33,877 --> 00:11:37,906
+speed at its farthest point, twenty four
+thousand kilometers out.
+
+168
+00:11:38,356 --> 00:11:39,551
+Pause the video now.
+
+169
+00:11:40,001 --> 00:11:45,893
+Angular momentum is conserved, so v times
+r stays the same. Three times the distance
+
+170
+00:11:45,893 --> 00:11:49,750
+means one third the speed: three
+kilometers per second.
+
+171
+00:11:50,050 --> 00:11:54,787
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+172
+00:11:54,787 --> 00:11:56,002
+idea from this unit.
+
+173
+00:11:57,152 --> 00:12:02,637
+A merry go round is a solid disk with a
+mass of one hundred sixty kilograms and a
+
+174
+00:12:02,637 --> 00:12:06,091
+radius of one point five meters. It starts
+at rest.
+
+175
+00:12:06,541 --> 00:12:11,239
+A parent pushes on the rim with sixty
+newtons, along the tangent, through an
+
+176
+00:12:11,239 --> 00:12:12,599
+angle of four radians.
+
+177
+00:12:13,049 --> 00:12:17,273
+Then a twenty kilogram child, standing
+still beside it, steps onto the rim.
+
+178
+00:12:17,723 --> 00:12:22,753
+Find the angular velocity after the push,
+how long the push lasted, the angular
+
+179
+00:12:22,753 --> 00:12:25,809
+velocity with the child on, and the energy
+lost.
+
+180
+00:12:26,959 --> 00:12:30,820
+The work done by the torque becomes
+rotational kinetic energy.
+
+181
+00:12:31,270 --> 00:12:34,726
+The angular impulse equals the angular
+momentum gained.
+
+182
+00:12:35,176 --> 00:12:38,589
+When the child steps on, angular momentum
+is conserved.
+
+183
+00:12:39,739 --> 00:12:40,742
+First, the push.
+
+184
+00:12:41,192 --> 00:12:47,030
+I is one half, times one sixty, times two
+point two five: one hundred eighty. The
+
+185
+00:12:47,030 --> 00:12:51,283
+torque is one point five times sixty:
+ninety newton meters.
+
+186
+00:12:51,733 --> 00:12:56,791
+The work is ninety times four: three
+hundred sixty joules. So omega is two
+
+187
+00:12:56,791 --> 00:12:58,090
+radians per second.
+
+188
+00:12:58,540 --> 00:13:03,492
+The angular momentum is three hundred
+sixty. Divide by the torque: the push
+
+189
+00:13:03,492 --> 00:13:04,812
+lasted four seconds.
+
+190
+00:13:05,262 --> 00:13:06,755
+Now the child steps on.
+
+191
+00:13:07,205 --> 00:13:13,058
+The new rotational inertia is one eighty
+plus forty five: two hundred twenty five.
+
+192
+00:13:13,058 --> 00:13:16,699
+So omega drops to one point six radians
+per second.
+
+193
+00:13:17,149 --> 00:13:21,869
+The kinetic energy is now two hundred
+eighty eight joules. Seventy two joules
+
+194
+00:13:21,869 --> 00:13:22,482
+were lost.
+
+195
+00:13:23,632 --> 00:13:28,865
+Two radians per second after a four second
+push. Then one point six radians per
+
+196
+00:13:28,865 --> 00:13:32,443
+second with the child on, and seventy two
+joules lost.
+
+197
+00:13:32,893 --> 00:13:37,970
+The lost energy went into friction between
+the child's shoes and the platform, as the
+
+198
+00:13:37,970 --> 00:13:39,762
+child was brought up to speed.
+
+199
+00:13:40,212 --> 00:13:45,012
+Tip: use work with angles, impulse with
+times, and conservation for collisions.
+
+200
+00:13:45,462 --> 00:13:51,004
+Tip: energy is conserved only when no
+kinetic friction or inelastic collision is
+
+201
+00:13:51,004 --> 00:13:51,627
+involved.
+
+202
+00:13:52,777 --> 00:13:57,769
+Your turn. The child now walks to the
+center. Treat the child as a point mass.
+
+203
+00:13:57,769 --> 00:13:59,881
+What is the new angular velocity?
+
+204
+00:14:00,331 --> 00:14:01,526
+Pause the video now.
+
+205
+00:14:01,976 --> 00:14:06,721
+Three hundred sixty over one hundred
+eighty. Two radians per second, the same
+
+206
+00:14:06,721 --> 00:14:08,632
+as before the child stepped on.
+
+207
+00:14:09,082 --> 00:14:12,794
+That completes Unit 6. Next, Unit 7:
+oscillations.
+
+208
+00:14:13,944 --> 00:14:18,644
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+209
+00:14:18,644 --> 00:14:20,003
+don't miss the next one.
+
