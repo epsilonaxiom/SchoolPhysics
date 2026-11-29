@@ -1,0 +1,1056 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,190
+This is AP Physics 1, Unit 2, Force and
+Translational Dynamics, Part 3. In this
+
+3
+00:00:08,190 --> 00:00:12,546
+video, we'll cover three topics, each with
+a worked example.
+
+4
+00:00:12,996 --> 00:00:14,511
+Circular Motion Dynamics.
+
+5
+00:00:14,961 --> 00:00:16,859
+Banked Curves and Vertical Circles.
+
+6
+00:00:17,309 --> 00:00:19,912
+Multi Object Systems: Atwood Machines.
+
+7
+00:00:20,362 --> 00:00:24,117
+And at the end, one bigger problem that
+puts the whole unit together.
+
+8
+00:00:24,567 --> 00:00:25,655
+Let's get started.
+
+9
+00:00:27,300 --> 00:00:31,821
+Whirl a ball on a string, then let go. The
+ball doesn't fly outward. It goes
+
+10
+00:00:31,821 --> 00:00:33,487
+straight, along the tangent.
+
+11
+00:00:33,937 --> 00:00:37,713
+So while it circles, something must be
+pulling it inward the whole time.
+
+12
+00:00:38,863 --> 00:00:44,062
+An object moving in a circle at constant
+speed is still accelerating, because its
+
+13
+00:00:44,062 --> 00:00:46,244
+velocity keeps changing direction.
+
+14
+00:00:46,694 --> 00:00:51,611
+This centripetal acceleration points
+toward the center, with size v squared
+
+15
+00:00:51,611 --> 00:00:52,070
+over r.
+
+16
+00:00:53,220 --> 00:00:58,850
+By the second law, there must be a net
+force toward the center. Sigma F equals m
+
+17
+00:00:58,850 --> 00:01:00,047
+v squared over r.
+
+18
+00:01:00,497 --> 00:01:05,596
+Centripetal force is not a new kind of
+force. It's a job, done by tension,
+
+19
+00:01:05,596 --> 00:01:08,283
+friction, gravity, or the normal force.
+
+20
+00:01:08,733 --> 00:01:12,893
+So never draw a separate centripetal force
+on a free body diagram.
+
+21
+00:01:14,043 --> 00:01:19,035
+Here's an example. A zero point two
+kilogram ball on a zero point five meter
+
+22
+00:01:19,035 --> 00:01:23,238
+string moves at three meters per second on
+a frictionless table.
+
+23
+00:01:23,688 --> 00:01:29,064
+Tension is the only horizontal force. So T
+equals m v squared over r.
+
+24
+00:01:29,514 --> 00:01:34,890
+Zero point two times nine, over zero point
+five. That's three point six newtons.
+
+25
+00:01:36,040 --> 00:01:41,620
+A car rounds a flat curve of radius fifty
+meters. Here, static friction is the force
+
+26
+00:01:41,620 --> 00:01:43,613
+that points toward the center.
+
+27
+00:01:44,063 --> 00:01:49,247
+At the limit, mu s m g equals m v squared
+over r. The mass cancels.
+
+28
+00:01:49,697 --> 00:01:55,468
+v max is the square root of mu s g r. With
+mu s of zero point eight, that's about
+
+29
+00:01:55,468 --> 00:01:57,249
+twenty meters per second.
+
+30
+00:01:58,399 --> 00:02:03,836
+Two more things. The period, T, is the
+time for one lap, so v equals two pi r
+
+31
+00:02:03,836 --> 00:02:04,330
+over T.
+
+32
+00:02:04,780 --> 00:02:09,328
+And there is no outward force on the
+object. That outward feeling is your own
+
+33
+00:02:09,328 --> 00:02:11,159
+inertia, trying to go straight.
+
+34
+00:02:12,309 --> 00:02:13,674
+Now try one yourself.
+
+35
+00:02:14,124 --> 00:02:19,760
+A one thousand kilogram car goes around a
+curve of radius forty meters at ten meters
+
+36
+00:02:19,760 --> 00:02:22,444
+per second. What net force does it need?
+
+37
+00:02:22,894 --> 00:02:24,089
+Pause the video now.
+
+38
+00:02:24,539 --> 00:02:29,949
+m v squared over r is one thousand times
+one hundred, over forty. That's twenty
+
+39
+00:02:29,949 --> 00:02:32,688
+five hundred newtons, toward the center.
+
+40
+00:02:32,988 --> 00:02:36,145
+Now let's work through a complete example,
+step by step.
+
+41
+00:02:37,295 --> 00:02:42,441
+A coin sits on a turntable, twelve
+centimeters from the center. The turntable
+
+42
+00:02:42,441 --> 00:02:45,381
+makes one turn every one point five
+seconds.
+
+43
+00:02:45,831 --> 00:02:50,487
+Find the coin's speed and acceleration,
+and the smallest coefficient of static
+
+44
+00:02:50,487 --> 00:02:52,636
+friction that keeps it from sliding.
+
+45
+00:02:53,786 --> 00:02:56,474
+The speed comes from the circumference and
+the period.
+
+46
+00:02:56,924 --> 00:02:59,015
+The acceleration points to the center.
+
+47
+00:02:59,465 --> 00:03:04,115
+Static friction is the only horizontal
+force, so it must supply m a.
+
+48
+00:03:05,265 --> 00:03:11,396
+The speed is two pi times zero point one
+two, over one point five. About zero point
+
+49
+00:03:11,396 --> 00:03:13,095
+five meters per second.
+
+50
+00:03:13,545 --> 00:03:19,033
+The acceleration is zero point five
+squared over zero point one two, about two
+
+51
+00:03:19,033 --> 00:03:21,566
+point one meters per second squared.
+
+52
+00:03:22,016 --> 00:03:27,482
+The mass cancels. mu s must be at least a
+over g: two point one over nine point
+
+53
+00:03:27,482 --> 00:03:29,696
+eight, about zero point two two.
+
+54
+00:03:30,846 --> 00:03:36,155
+The coin moves at half a meter per second,
+accelerates at two point one meters per
+
+55
+00:03:36,155 --> 00:03:40,169
+second squared, and needs mu s of at least
+zero point two two.
+
+56
+00:03:40,619 --> 00:03:44,997
+The friction points toward the center,
+even though the coin is moving along the
+
+57
+00:03:44,997 --> 00:03:45,440
+tangent.
+
+58
+00:03:45,890 --> 00:03:50,626
+Tip: the mass cancelled, so a heavy coin
+and a light coin slip at the same point.
+
+59
+00:03:51,076 --> 00:03:54,916
+Tip: don't add an outward force. From the
+ground frame there isn't one.
+
+60
+00:03:56,066 --> 00:04:01,022
+Your turn. The coin is moved to twenty
+four centimeters from the center, with the
+
+61
+00:04:01,022 --> 00:04:03,469
+same period. What mu s does it need now?
+
+62
+00:04:03,919 --> 00:04:05,113
+Pause the video now.
+
+63
+00:04:05,563 --> 00:04:10,755
+At the same period, both the speed and the
+radius double, so the acceleration
+
+64
+00:04:10,755 --> 00:04:14,801
+doubles. The coin needs mu s of about zero
+point four three.
+
+65
+00:04:15,100 --> 00:04:20,181
+Race tracks tilt their curves, and roller
+coasters loop upside down without anyone
+
+66
+00:04:20,181 --> 00:04:20,924
+falling out.
+
+67
+00:04:21,374 --> 00:04:25,598
+Both are circular motion where the normal
+force does the interesting work.
+
+68
+00:04:26,748 --> 00:04:31,931
+On a banked curve with no friction, two
+forces act: gravity, and the normal force,
+
+69
+00:04:31,931 --> 00:04:33,511
+tilted toward the center.
+
+70
+00:04:33,961 --> 00:04:40,268
+Vertically, N cosine theta equals m g.
+Horizontally, N sine theta equals m v
+
+71
+00:04:40,268 --> 00:04:41,513
+squared over r.
+
+72
+00:04:41,963 --> 00:04:45,867
+Divide them, and tangent theta equals v
+squared over r g.
+
+73
+00:04:47,017 --> 00:04:52,078
+Here's an example. A curve of radius one
+hundred meters is designed for twenty
+
+74
+00:04:52,078 --> 00:04:53,246
+meters per second.
+
+75
+00:04:53,696 --> 00:04:59,282
+Tangent theta is four hundred over nine
+hundred eighty, about zero point four one.
+
+76
+00:04:59,282 --> 00:05:01,803
+So theta is about twenty two degrees.
+
+77
+00:05:02,253 --> 00:05:04,877
+At that speed, the car needs no friction
+at all.
+
+78
+00:05:06,027 --> 00:05:12,087
+Now vertical circles. At the bottom of a
+loop, the center is above you. So N minus
+
+79
+00:05:12,087 --> 00:05:14,304
+m g equals m v squared over r.
+
+80
+00:05:14,754 --> 00:05:17,890
+The normal force is bigger than your
+weight. You feel heavy.
+
+81
+00:05:19,040 --> 00:05:25,092
+At the top, both gravity and the normal
+force point down, toward the center. N
+
+82
+00:05:25,092 --> 00:05:27,808
+plus m g equals m v squared over r.
+
+83
+00:05:28,258 --> 00:05:34,281
+The slowest safe speed is when N just
+reaches zero. Then m g equals m v squared
+
+84
+00:05:34,281 --> 00:05:37,559
+over r, so v min is the square root of g
+r.
+
+85
+00:05:38,009 --> 00:05:42,916
+For a loop of radius ten meters, that's
+about nine point nine meters per second.
+
+86
+00:05:44,066 --> 00:05:48,905
+Here's an example. A sixty kilogram rider
+is at the bottom of that loop, moving at
+
+87
+00:05:48,905 --> 00:05:50,381
+twenty meters per second.
+
+88
+00:05:50,831 --> 00:05:56,301
+N equals m g, plus m v squared over r.
+That's five hundred eighty eight, plus
+
+89
+00:05:56,301 --> 00:05:57,721
+twenty four hundred.
+
+90
+00:05:58,171 --> 00:06:01,777
+About three thousand newtons, five times
+the rider's weight.
+
+91
+00:06:02,927 --> 00:06:04,292
+Now try one yourself.
+
+92
+00:06:04,742 --> 00:06:09,553
+A car drives over the top of a hill with a
+radius of forty meters. What is the
+
+93
+00:06:09,553 --> 00:06:12,699
+fastest speed it can have without leaving
+the road?
+
+94
+00:06:13,149 --> 00:06:14,344
+Pause the video now.
+
+95
+00:06:14,794 --> 00:06:21,142
+At the top of a hill, m g minus N equals m
+v squared over r. Set N to zero, and v is
+
+96
+00:06:21,142 --> 00:06:26,357
+the square root of g r: about nineteen
+point eight meters per second.
+
+97
+00:06:26,657 --> 00:06:29,814
+Now let's work through a complete example,
+step by step.
+
+98
+00:06:30,964 --> 00:06:36,436
+You swing a two kilogram bucket of water
+in a vertical circle of radius zero point
+
+99
+00:06:36,436 --> 00:06:37,236
+nine meters.
+
+100
+00:06:37,686 --> 00:06:42,522
+Find the slowest speed at the top that
+keeps the water in. Then find the tension
+
+101
+00:06:42,522 --> 00:06:47,478
+at the top at four meters per second, and
+at the bottom at five meters per second.
+
+102
+00:06:48,628 --> 00:06:52,554
+At the top, tension and gravity both point
+down, toward the center.
+
+103
+00:06:53,004 --> 00:06:55,884
+The slowest speed is when the tension
+drops to zero.
+
+104
+00:06:56,334 --> 00:07:00,622
+At the bottom, tension points up toward
+the center, and gravity points away.
+
+105
+00:07:01,772 --> 00:07:06,890
+The minimum speed is the square root of
+nine point eight times zero point nine,
+
+106
+00:07:06,890 --> 00:07:08,833
+about three meters per second.
+
+107
+00:07:09,283 --> 00:07:15,095
+At the top, m v squared over r is two
+times sixteen over zero point nine, thirty
+
+108
+00:07:15,095 --> 00:07:20,835
+five point six newtons. Subtract the
+weight, nineteen point six. The tension is
+
+109
+00:07:20,835 --> 00:07:21,998
+sixteen newtons.
+
+110
+00:07:22,448 --> 00:07:28,048
+At the bottom, m v squared over r is two
+times twenty five over zero point nine,
+
+111
+00:07:28,048 --> 00:07:33,578
+fifty five point six newtons. Add the
+weight. The tension is about seventy five
+
+112
+00:07:33,578 --> 00:07:34,138
+newtons.
+
+113
+00:07:35,288 --> 00:07:40,332
+The bucket needs at least three meters per
+second at the top. The tension is sixteen
+
+114
+00:07:40,332 --> 00:07:43,395
+newtons at the top, and seventy five at
+the bottom.
+
+115
+00:07:43,845 --> 00:07:48,609
+The water stays in at the top because it's
+falling too. The bucket simply curves
+
+116
+00:07:48,609 --> 00:07:50,693
+downward as fast as the water does.
+
+117
+00:07:51,143 --> 00:07:54,770
+Tip: always take toward the center as the
+positive direction.
+
+118
+00:07:55,220 --> 00:07:59,892
+Tip: the string is most likely to break at
+the bottom, where the tension is greatest.
+
+119
+00:08:01,042 --> 00:08:06,258
+Your turn. A frictionless banked curve has
+a radius of fifty meters, and is built for
+
+120
+00:08:06,258 --> 00:08:09,511
+fifteen meters per second. What is the
+banking angle?
+
+121
+00:08:09,961 --> 00:08:11,156
+Pause the video now.
+
+122
+00:08:11,606 --> 00:08:17,200
+Tangent theta is v squared over r g: two
+hundred twenty five over four hundred
+
+123
+00:08:17,200 --> 00:08:22,507
+ninety, about zero point four six. The
+angle is about twenty five degrees.
+
+124
+00:08:22,807 --> 00:08:27,244
+Hang two masses over a pulley, and the
+heavier one sinks while the lighter one
+
+125
+00:08:27,244 --> 00:08:27,586
+rises.
+
+126
+00:08:28,036 --> 00:08:33,028
+This simple device, the Atwood machine, is
+a classic test of everything in this unit.
+
+127
+00:08:34,178 --> 00:08:39,800
+With an ideal string and an ideal pulley,
+the tension is the same on both sides, and
+
+128
+00:08:39,800 --> 00:08:42,946
+both masses have the same size of
+acceleration.
+
+129
+00:08:43,396 --> 00:08:49,263
+For the heavier mass, m two g minus T
+equals m two a. For the lighter one, T
+
+130
+00:08:49,263 --> 00:08:51,502
+minus m one g equals m one a.
+
+131
+00:08:52,652 --> 00:08:55,212
+Add the two equations, and the tension
+cancels.
+
+132
+00:08:55,662 --> 00:09:00,569
+a equals m two minus m one, times g, over
+m one plus m two.
+
+133
+00:09:01,019 --> 00:09:03,643
+It's the net pull, divided by the total
+mass.
+
+134
+00:09:04,793 --> 00:09:08,292
+Here's an example, with three kilograms
+and five kilograms.
+
+135
+00:09:08,742 --> 00:09:13,920
+a equals two times nine point eight, over
+eight. That's two point four five meters
+
+136
+00:09:13,920 --> 00:09:15,120
+per second squared.
+
+137
+00:09:15,570 --> 00:09:21,330
+For the tension, use the lighter mass. T
+equals m one times g plus a: three times
+
+138
+00:09:21,330 --> 00:09:25,597
+twelve point two five, about thirty six
+point eight newtons.
+
+139
+00:09:26,047 --> 00:09:30,590
+As a check, that sits between the two
+weights, twenty nine point four and forty
+
+140
+00:09:30,590 --> 00:09:31,338
+nine newtons.
+
+141
+00:09:32,488 --> 00:09:37,870
+Here's a modified Atwood machine. A four
+kilogram cart on a frictionless table is
+
+142
+00:09:37,870 --> 00:09:41,192
+tied over a pulley to a one kilogram
+hanging mass.
+
+143
+00:09:41,642 --> 00:09:46,463
+As one system, the only force along the
+direction of motion is the hanging weight.
+
+144
+00:09:46,913 --> 00:09:52,805
+So a equals m two g over the total mass.
+Nine point eight over five is one point
+
+145
+00:09:52,805 --> 00:09:55,382
+nine six meters per second squared.
+
+146
+00:09:55,832 --> 00:10:00,440
+And the tension is the cart's mass times
+a, about seven point eight newtons.
+
+147
+00:10:01,590 --> 00:10:07,530
+With friction on the table, subtract it
+from the pull. a equals m two g, minus mu
+
+148
+00:10:07,530 --> 00:10:09,804
+k m one g, over the total mass.
+
+149
+00:10:10,254 --> 00:10:15,803
+With mu k of zero point one, that's nine
+point eight minus three point nine two,
+
+150
+00:10:15,803 --> 00:10:20,174
+over five. About one point one eight
+meters per second squared.
+
+151
+00:10:21,324 --> 00:10:22,689
+Now try one yourself.
+
+152
+00:10:23,139 --> 00:10:28,155
+An Atwood machine has masses of two
+kilograms and six kilograms. Find the
+
+153
+00:10:28,155 --> 00:10:29,048
+acceleration.
+
+154
+00:10:29,498 --> 00:10:30,693
+Pause the video now.
+
+155
+00:10:31,143 --> 00:10:36,561
+a equals four times nine point eight, over
+eight. That's four point nine meters per
+
+156
+00:10:36,561 --> 00:10:38,780
+second squared, exactly half of g.
+
+157
+00:10:39,080 --> 00:10:42,237
+Now let's work through a complete example,
+step by step.
+
+158
+00:10:43,387 --> 00:10:47,802
+A three kilogram block sits on a
+frictionless ramp at thirty degrees. A
+
+159
+00:10:47,802 --> 00:10:52,838
+string runs from it, up over a pulley at
+the top, to a two kilogram hanging mass.
+
+160
+00:10:53,288 --> 00:10:57,384
+Which way does the system move? Find the
+acceleration and the tension.
+
+161
+00:10:58,534 --> 00:11:02,940
+Compare the two pulls along the string:
+the hanging weight, and the block's weight
+
+162
+00:11:02,940 --> 00:11:04,230
+component down the ramp.
+
+163
+00:11:04,680 --> 00:11:06,920
+The net pull accelerates the total mass.
+
+164
+00:11:07,370 --> 00:11:09,973
+Then isolate one object to find the
+tension.
+
+165
+00:11:11,123 --> 00:11:16,274
+The hanging weight is nineteen point six
+newtons. The block's component down the
+
+166
+00:11:16,274 --> 00:11:21,555
+ramp is three times nine point eight times
+one half, fourteen point seven newtons.
+
+167
+00:11:22,005 --> 00:11:26,015
+The hanging mass wins, so it moves down,
+and the block moves up the ramp.
+
+168
+00:11:26,465 --> 00:11:31,647
+The acceleration is four point nine over
+five, zero point nine eight meters per
+
+169
+00:11:31,647 --> 00:11:32,631
+second squared.
+
+170
+00:11:33,081 --> 00:11:38,375
+Tension: two times nine point eight minus
+zero point nine eight. About seventeen
+
+171
+00:11:38,375 --> 00:11:39,566
+point six newtons.
+
+172
+00:11:40,716 --> 00:11:45,616
+The block accelerates up the ramp at zero
+point nine eight meters per second
+
+173
+00:11:45,616 --> 00:11:49,548
+squared, with a tension of about seventeen
+point six newtons.
+
+174
+00:11:49,998 --> 00:11:55,222
+Check with the block: seventeen point six
+minus fourteen point seven is two point
+
+175
+00:11:55,222 --> 00:11:58,382
+nine, which is three times zero point nine
+eight.
+
+176
+00:11:58,832 --> 00:12:03,294
+Tip: the tension is less than the hanging
+weight whenever that mass accelerates
+
+177
+00:12:03,294 --> 00:12:03,803
+downward.
+
+178
+00:12:04,253 --> 00:12:08,391
+Tip: treat the string's direction as one
+bent axis for the whole system.
+
+179
+00:12:09,541 --> 00:12:12,571
+Your turn. What hanging mass would hold
+this block at rest?
+
+180
+00:12:13,021 --> 00:12:14,215
+Pause the video now.
+
+181
+00:12:14,665 --> 00:12:21,053
+At rest, the pulls balance: m two g equals
+m one g sine thirty. So m two is three
+
+182
+00:12:21,053 --> 00:12:24,287
+times one half, one point five kilograms.
+
+183
+00:12:24,587 --> 00:12:29,324
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+184
+00:12:29,324 --> 00:12:30,539
+idea from this unit.
+
+185
+00:12:31,689 --> 00:12:36,436
+A sled and rider, fifty kilograms
+together, slide down a snowy hill at
+
+186
+00:12:36,436 --> 00:12:41,182
+twenty degrees. The coefficient of kinetic
+friction is zero point one.
+
+187
+00:12:41,632 --> 00:12:46,543
+At the bottom, the sled passes through a
+dip of radius fifteen meters, at ten
+
+188
+00:12:46,543 --> 00:12:47,691
+meters per second.
+
+189
+00:12:48,141 --> 00:12:53,617
+Then it slides onto level snow, and later
+a friend tows it back at constant velocity
+
+190
+00:12:53,617 --> 00:12:55,117
+with a horizontal rope.
+
+191
+00:12:55,567 --> 00:13:00,589
+Find the acceleration on the slope, the
+normal force in the dip, the deceleration
+
+192
+00:13:00,589 --> 00:13:03,503
+on level snow, and the tension in the tow
+rope.
+
+193
+00:13:04,653 --> 00:13:08,792
+On the slope: tilt the axes, and use the
+second law along the incline.
+
+194
+00:13:09,242 --> 00:13:12,506
+In the dip: circular motion, with the
+center above the sled.
+
+195
+00:13:12,956 --> 00:13:16,518
+On level snow: friction is the only
+horizontal force.
+
+196
+00:13:16,968 --> 00:13:20,254
+During the tow: constant velocity means
+equilibrium.
+
+197
+00:13:21,404 --> 00:13:22,129
+Part a.
+
+198
+00:13:22,579 --> 00:13:27,649
+The weight is four hundred ninety newtons.
+Along the slope: four ninety times sine
+
+199
+00:13:27,649 --> 00:13:30,494
+twenty, about one hundred sixty eight
+newtons.
+
+200
+00:13:30,944 --> 00:13:36,203
+The normal force is four ninety times
+cosine twenty, about four hundred sixty
+
+201
+00:13:36,203 --> 00:13:39,072
+newtons. So friction is forty six newtons.
+
+202
+00:13:39,522 --> 00:13:44,858
+The net force is one hundred twenty two
+newtons. Dividing by fifty, a is about two
+
+203
+00:13:44,858 --> 00:13:47,266
+point four meters per second squared.
+
+204
+00:13:47,716 --> 00:13:48,548
+Part b.
+
+205
+00:13:48,998 --> 00:13:54,073
+m v squared over r is fifty times one
+hundred over fifteen, three hundred thirty
+
+206
+00:13:54,073 --> 00:13:58,640
+three newtons. Add the weight: about eight
+hundred twenty three newtons.
+
+207
+00:13:59,090 --> 00:14:00,200
+Parts c and d.
+
+208
+00:14:00,650 --> 00:14:06,030
+On the level, the normal force is the full
+weight. Friction is forty nine newtons, so
+
+209
+00:14:06,030 --> 00:14:10,335
+the deceleration is zero point nine eight
+meters per second squared.
+
+210
+00:14:10,785 --> 00:14:15,487
+And at constant velocity, the rope must
+just balance that friction: forty nine
+
+211
+00:14:15,487 --> 00:14:15,969
+newtons.
+
+212
+00:14:17,119 --> 00:14:21,707
+The sled speeds up at two point four
+meters per second squared, feels eight
+
+213
+00:14:21,707 --> 00:14:26,723
+hundred twenty three newtons in the dip,
+slows at zero point nine eight, and needs
+
+214
+00:14:26,723 --> 00:14:28,191
+a forty nine newton tow.
+
+215
+00:14:28,641 --> 00:14:33,384
+Notice that the normal force took three
+different values: four sixty on the slope,
+
+216
+00:14:33,384 --> 00:14:36,854
+eight twenty three in the dip, and four
+ninety on the level.
+
+217
+00:14:37,304 --> 00:14:42,616
+Tip: a new situation means a new free body
+diagram. Don't carry forces over.
+
+218
+00:14:43,066 --> 00:14:47,482
+Tip: friction depends on the normal force,
+so find the normal force first.
+
+219
+00:14:48,632 --> 00:14:53,561
+Your turn. Starting at ten meters per
+second on the level snow, how far does the
+
+220
+00:14:53,561 --> 00:14:55,224
+sled slide before it stops?
+
+221
+00:14:55,674 --> 00:14:56,869
+Pause the video now.
+
+222
+00:14:57,319 --> 00:15:03,089
+Use v squared equals two a d. One hundred
+over one point nine six is about fifty one
+
+223
+00:15:03,089 --> 00:15:03,570
+meters.
+
+224
+00:15:04,020 --> 00:15:08,201
+That completes Unit 2. Next, Unit 3: work,
+energy and power.
+
+225
+00:15:09,351 --> 00:15:14,051
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+226
+00:15:14,051 --> 00:15:15,410
+don't miss the next one.
+
