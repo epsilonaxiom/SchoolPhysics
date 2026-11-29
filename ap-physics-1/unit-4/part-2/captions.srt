@@ -1,0 +1,1006 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,977
+This is AP Physics 1, Unit 4, Linear
+Momentum, Part 2. In this video, we'll
+
+3
+00:00:07,977 --> 00:00:11,437
+cover three topics, each with a worked
+example.
+
+4
+00:00:11,887 --> 00:00:13,828
+Conservation of Linear Momentum.
+
+5
+00:00:14,278 --> 00:00:16,155
+Elastic and Inelastic Collisions.
+
+6
+00:00:16,605 --> 00:00:18,269
+Collisions in Two Dimensions.
+
+7
+00:00:18,719 --> 00:00:22,474
+And at the end, one bigger problem that
+puts the whole unit together.
+
+8
+00:00:22,924 --> 00:00:24,012
+Let's get started.
+
+9
+00:00:25,650 --> 00:00:30,558
+Two skaters stand still on ice, and push
+off each other. One glides left, and the
+
+10
+00:00:30,558 --> 00:00:31,709
+other glides right.
+
+11
+00:00:32,159 --> 00:00:36,959
+Before the push, the total momentum was
+zero. After the push, it's still zero.
+
+12
+00:00:38,109 --> 00:00:42,858
+Here's why. By Newton's third law, the
+skaters push on each other with equal and
+
+13
+00:00:42,858 --> 00:00:44,935
+opposite forces, for the same time.
+
+14
+00:00:45,385 --> 00:00:50,100
+So their impulses are equal and opposite,
+and their momentum changes cancel.
+
+15
+00:00:51,250 --> 00:00:56,381
+That's the law of conservation of
+momentum. If the net external force on a
+
+16
+00:00:56,381 --> 00:00:59,847
+system is zero, its total momentum stays
+constant.
+
+17
+00:01:00,297 --> 00:01:04,095
+The total momentum before equals the total
+momentum after.
+
+18
+00:01:05,245 --> 00:01:10,335
+Example: a sixty kilogram skater and a
+forty kilogram skater push apart from
+
+19
+00:01:10,335 --> 00:01:13,885
+rest. The heavier one moves at two meters
+per second.
+
+20
+00:01:14,335 --> 00:01:19,957
+Zero equals sixty times two, plus forty
+times v. So v is minus three meters per
+
+21
+00:01:19,957 --> 00:01:23,871
+second. The lighter skater moves faster,
+the other way.
+
+22
+00:01:25,021 --> 00:01:30,063
+The choice of system matters. For one
+skater alone, momentum is not conserved,
+
+23
+00:01:30,063 --> 00:01:33,490
+because the other skater's push is an
+external force.
+
+24
+00:01:33,940 --> 00:01:38,505
+Put both skaters in the system, and the
+pushes become internal. They cancel.
+
+25
+00:01:39,655 --> 00:01:44,462
+If there is a net external force, it
+changes the system's momentum by its
+
+26
+00:01:44,462 --> 00:01:44,989
+impulse.
+
+27
+00:01:45,439 --> 00:01:50,563
+And with no external force, the center of
+mass keeps moving at constant velocity,
+
+28
+00:01:50,563 --> 00:01:52,777
+whatever happens inside the system.
+
+29
+00:01:53,927 --> 00:01:55,293
+Now try one yourself.
+
+30
+00:01:55,743 --> 00:02:00,824
+A three kilogram cart moving at four
+meters per second hits and sticks to a one
+
+31
+00:02:00,824 --> 00:02:04,233
+kilogram cart at rest. What is their speed
+afterward?
+
+32
+00:02:04,683 --> 00:02:05,878
+Pause the video now.
+
+33
+00:02:06,328 --> 00:02:11,565
+The momentum before is twelve. Afterward,
+four kilograms move together, so v is
+
+34
+00:02:11,565 --> 00:02:14,349
+twelve over four: three meters per second.
+
+35
+00:02:14,649 --> 00:02:17,806
+Now let's work through a complete example,
+step by step.
+
+36
+00:02:18,956 --> 00:02:23,690
+An astronaut, eighty kilograms with the
+suit, floats at rest, fifteen meters from
+
+37
+00:02:23,690 --> 00:02:24,567
+the spacecraft.
+
+38
+00:02:25,017 --> 00:02:29,951
+To get back, the astronaut throws a two
+kilogram wrench directly away from the
+
+39
+00:02:29,951 --> 00:02:32,228
+spacecraft at six meters per second.
+
+40
+00:02:32,678 --> 00:02:36,262
+Find the astronaut's recoil speed, and the
+time to drift back.
+
+41
+00:02:37,412 --> 00:02:42,794
+No external force acts on the astronaut
+and wrench system, so its total momentum
+
+42
+00:02:42,794 --> 00:02:43,534
+stays zero.
+
+43
+00:02:43,984 --> 00:02:47,440
+After the throw, the astronaut drifts at
+constant velocity.
+
+44
+00:02:48,590 --> 00:02:53,983
+Take away from the craft as positive. The
+wrench carries two times six, plus twelve
+
+45
+00:02:53,983 --> 00:02:55,737
+kilogram meters per second.
+
+46
+00:02:56,187 --> 00:02:58,491
+So the astronaut must carry minus twelve.
+
+47
+00:02:58,941 --> 00:03:04,190
+Divide by eighty kilograms: minus zero
+point one five meters per second. That's
+
+48
+00:03:04,190 --> 00:03:05,320
+toward the craft.
+
+49
+00:03:05,770 --> 00:03:10,538
+Fifteen meters at zero point one five
+meters per second takes one hundred
+
+50
+00:03:10,538 --> 00:03:11,060
+seconds.
+
+51
+00:03:12,210 --> 00:03:17,311
+The astronaut recoils at zero point one
+five meters per second, and reaches the
+
+52
+00:03:17,311 --> 00:03:19,506
+spacecraft in one hundred seconds.
+
+53
+00:03:19,956 --> 00:03:24,671
+The astronaut is forty times heavier than
+the wrench, so moves forty times slower.
+
+54
+00:03:25,121 --> 00:03:27,958
+Tip: throw the object away from where you
+want to go.
+
+55
+00:03:28,408 --> 00:03:32,248
+Tip: the total stays zero, but each
+momentum is not zero.
+
+56
+00:03:33,398 --> 00:03:38,658
+Your turn. A fifty kilogram girl jumps off
+a stationary one hundred fifty kilogram
+
+57
+00:03:38,658 --> 00:03:42,636
+boat, at three meters per second. How fast
+does the boat move?
+
+58
+00:03:43,086 --> 00:03:44,280
+Pause the video now.
+
+59
+00:03:44,730 --> 00:03:49,167
+The girl carries one hundred fifty
+kilogram meters per second, so the boat
+
+60
+00:03:49,167 --> 00:03:52,944
+carries the same the other way. One meter
+per second, backward.
+
+61
+00:03:53,244 --> 00:03:57,809
+Drop a rubber ball, and it bounces back.
+Drop a lump of clay, and it just sticks.
+
+62
+00:03:58,259 --> 00:04:03,273
+Momentum is conserved in both collisions.
+What differs is the kinetic energy.
+
+63
+00:04:04,423 --> 00:04:09,180
+In an elastic collision, kinetic energy is
+conserved as well as momentum.
+
+64
+00:04:09,630 --> 00:04:15,187
+In an inelastic collision, some kinetic
+energy becomes thermal energy, sound and
+
+65
+00:04:15,187 --> 00:04:18,035
+deformation. Momentum is still conserved.
+
+66
+00:04:19,185 --> 00:04:24,261
+If the objects stick together, the
+collision is perfectly inelastic. It loses
+
+67
+00:04:24,261 --> 00:04:27,228
+the most kinetic energy that momentum
+allows.
+
+68
+00:04:27,678 --> 00:04:33,978
+There's one final velocity: m one v one,
+plus m two v two, equals the total mass
+
+69
+00:04:33,978 --> 00:04:35,081
+times v final.
+
+70
+00:04:36,231 --> 00:04:41,303
+Example: a two kilogram cart at six meters
+per second hits and sticks to a four
+
+71
+00:04:41,303 --> 00:04:42,716
+kilogram cart at rest.
+
+72
+00:04:43,166 --> 00:04:47,753
+Momentum: twelve equals six times v, so v
+is two meters per second.
+
+73
+00:04:48,203 --> 00:04:53,820
+Kinetic energy before: thirty six joules.
+After: twelve joules. Twenty four joules
+
+74
+00:04:53,820 --> 00:04:56,629
+went into thermal energy and deformation.
+
+75
+00:04:57,779 --> 00:05:02,747
+In a one dimensional elastic collision,
+there's a handy shortcut. The relative
+
+76
+00:05:02,747 --> 00:05:06,441
+speed of approach equals the relative
+speed of separation.
+
+77
+00:05:06,891 --> 00:05:11,717
+If the masses are equal and one is at
+rest, they simply swap velocities. The
+
+78
+00:05:11,717 --> 00:05:15,147
+moving one stops, and the other leaves
+with its speed.
+
+79
+00:05:16,297 --> 00:05:21,823
+An explosion is a collision in reverse.
+Momentum is conserved, but kinetic energy
+
+80
+00:05:21,823 --> 00:05:23,870
+increases, from stored energy.
+
+81
+00:05:24,320 --> 00:05:29,259
+So always start with momentum. Then check
+the kinetic energy to classify the
+
+82
+00:05:29,259 --> 00:05:29,909
+collision.
+
+83
+00:05:31,059 --> 00:05:32,425
+Now try one yourself.
+
+84
+00:05:32,875 --> 00:05:37,904
+A one kilogram cart at four meters per
+second hits a three kilogram cart at rest.
+
+85
+00:05:37,904 --> 00:05:42,934
+Afterward, the one kilogram cart moves
+backward at two meters per second, and the
+
+86
+00:05:42,934 --> 00:05:47,653
+three kilogram cart moves forward at two
+meters per second. Is the collision
+
+87
+00:05:47,653 --> 00:05:48,149
+elastic?
+
+88
+00:05:48,599 --> 00:05:49,794
+Pause the video now.
+
+89
+00:05:50,244 --> 00:05:55,495
+Before: one half, times one, times
+sixteen, eight joules. After: two joules
+
+90
+00:05:55,495 --> 00:06:01,167
+plus six joules, eight joules. Kinetic
+energy is conserved, so yes, it's elastic.
+
+91
+00:06:01,466 --> 00:06:04,623
+Now let's work through a complete example,
+step by step.
+
+92
+00:06:05,773 --> 00:06:11,247
+A one kilogram cart moving at three meters
+per second collides elastically with a two
+
+93
+00:06:11,247 --> 00:06:12,664
+kilogram cart at rest.
+
+94
+00:06:13,114 --> 00:06:15,823
+The track is level, and friction is
+negligible.
+
+95
+00:06:16,273 --> 00:06:19,089
+Find the velocity of each cart after the
+collision.
+
+96
+00:06:20,239 --> 00:06:21,605
+Momentum is conserved.
+
+97
+00:06:22,055 --> 00:06:26,370
+And for an elastic collision in one
+dimension, the speed of approach equals
+
+98
+00:06:26,370 --> 00:06:27,751
+the speed of separation.
+
+99
+00:06:28,901 --> 00:06:31,994
+Momentum: three equals v one, plus two v
+two.
+
+100
+00:06:32,444 --> 00:06:35,665
+Relative speed: three equals v two minus v
+one.
+
+101
+00:06:36,115 --> 00:06:41,683
+Add the two equations. Six equals three v
+two, so v two is two meters per second.
+
+102
+00:06:42,133 --> 00:06:46,144
+Then v one is two minus three: minus one
+meter per second.
+
+103
+00:06:46,594 --> 00:06:52,149
+Check the kinetic energy. Before: four
+point five joules. After: zero point five
+
+104
+00:06:52,149 --> 00:06:53,677
+plus four. It matches.
+
+105
+00:06:54,827 --> 00:06:59,415
+The light cart bounces back at one meter
+per second, and the heavy cart moves
+
+106
+00:06:59,415 --> 00:07:00,309
+forward at two.
+
+107
+00:07:00,759 --> 00:07:05,154
+A light object that hits a heavier one
+elastically always bounces back.
+
+108
+00:07:05,604 --> 00:07:09,700
+Tip: the relative speed shortcut only
+works for elastic collisions.
+
+109
+00:07:10,150 --> 00:07:12,966
+Tip: always check your answer with kinetic
+energy.
+
+110
+00:07:14,116 --> 00:07:19,114
+Your turn. A twelve hundred kilogram car
+at fifteen meters per second rear ends an
+
+111
+00:07:19,114 --> 00:07:23,929
+eighteen hundred kilogram truck moving at
+five meters per second, and they lock
+
+112
+00:07:23,929 --> 00:07:27,343
+together. Find their speed, and the
+kinetic energy lost.
+
+113
+00:07:27,793 --> 00:07:28,987
+Pause the video now.
+
+114
+00:07:29,437 --> 00:07:33,994
+The total momentum is twenty seven
+thousand, over three thousand kilograms:
+
+115
+00:07:33,994 --> 00:07:38,429
+nine meters per second. Kinetic energy
+drops from one hundred fifty seven
+
+116
+00:07:38,429 --> 00:07:43,229
+thousand, five hundred joules to one
+hundred twenty one thousand, five hundred.
+
+117
+00:07:43,229 --> 00:07:45,416
+Thirty six thousand joules are lost.
+
+118
+00:07:45,716 --> 00:07:50,845
+On a pool table, the balls rarely collide
+head on. After a glancing hit, they fly
+
+119
+00:07:50,845 --> 00:07:51,732
+off at angles.
+
+120
+00:07:52,182 --> 00:07:56,427
+Momentum is still conserved. We just have
+to remember that it's a vector.
+
+121
+00:07:57,577 --> 00:08:01,865
+In two dimensions, momentum is conserved
+separately along each axis.
+
+122
+00:08:02,315 --> 00:08:08,100
+The total x momentum before equals the
+total x momentum after. And the same for
+
+123
+00:08:08,100 --> 00:08:08,246
+y.
+
+124
+00:08:09,396 --> 00:08:14,799
+So the method is: choose axes, split every
+momentum into components, and write one
+
+125
+00:08:14,799 --> 00:08:17,567
+conservation equation for x and one for y.
+
+126
+00:08:18,717 --> 00:08:23,546
+Example: a one thousand kilogram car
+heading east at twenty meters per second
+
+127
+00:08:23,546 --> 00:08:28,438
+collides with a fifteen hundred kilogram
+truck heading north at ten meters per
+
+128
+00:08:28,438 --> 00:08:30,194
+second. They stick together.
+
+129
+00:08:30,644 --> 00:08:36,617
+East: twenty thousand equals twenty five
+hundred times v x, so v x is eight meters
+
+130
+00:08:36,617 --> 00:08:42,662
+per second. North: fifteen thousand equals
+twenty five hundred times v y, so v y is
+
+131
+00:08:42,662 --> 00:08:42,953
+six.
+
+132
+00:08:43,403 --> 00:08:48,062
+The wreck moves at ten meters per second,
+at about thirty seven degrees north of
+
+133
+00:08:48,062 --> 00:08:48,353
+east.
+
+134
+00:08:49,503 --> 00:08:54,409
+For a glancing collision with a target at
+rest, the y momentum starts at zero.
+
+135
+00:08:54,859 --> 00:09:00,206
+So afterward, the two y components must be
+equal and opposite. One object goes up,
+
+136
+00:09:00,206 --> 00:09:01,771
+and the other goes down.
+
+137
+00:09:02,921 --> 00:09:08,190
+The center of mass makes this simple. With
+no external force, its velocity is the
+
+138
+00:09:08,190 --> 00:09:10,921
+same before and after, in both directions.
+
+139
+00:09:11,371 --> 00:09:16,299
+That's the last lesson of the unit.
+Momentum is a vector, and every component
+
+140
+00:09:16,299 --> 00:09:17,835
+is conserved on its own.
+
+141
+00:09:18,985 --> 00:09:20,351
+Now try one yourself.
+
+142
+00:09:20,801 --> 00:09:26,165
+A two kilogram puck moving east at three
+meters per second, and a one kilogram puck
+
+143
+00:09:26,165 --> 00:09:31,141
+moving north at six meters per second,
+collide and stick. What is their speed
+
+144
+00:09:31,141 --> 00:09:31,787
+afterward?
+
+145
+00:09:32,237 --> 00:09:33,432
+Pause the video now.
+
+146
+00:09:33,882 --> 00:09:39,466
+Each momentum is six kilogram meters per
+second, so each velocity component is two.
+
+147
+00:09:39,466 --> 00:09:44,782
+The speed is two times the square root of
+two, about two point eight meters per
+
+148
+00:09:44,782 --> 00:09:45,253
+second.
+
+149
+00:09:45,553 --> 00:09:48,710
+Now let's work through a complete example,
+step by step.
+
+150
+00:09:49,860 --> 00:09:55,263
+A hockey puck slides along the x axis at
+ten meters per second, and strikes an
+
+151
+00:09:55,263 --> 00:09:59,972
+identical puck at rest. Each has a mass of
+zero point two kilograms.
+
+152
+00:10:00,422 --> 00:10:05,557
+Afterward, the first puck moves at eight
+meters per second, at thirty seven degrees
+
+153
+00:10:05,557 --> 00:10:06,609
+above the x axis.
+
+154
+00:10:07,059 --> 00:10:09,598
+Find the speed and direction of the second
+puck.
+
+155
+00:10:10,748 --> 00:10:13,116
+Conserve the x components of momentum.
+
+156
+00:10:13,566 --> 00:10:16,318
+Conserve the y components. They start at
+zero.
+
+157
+00:10:16,768 --> 00:10:18,730
+The masses are equal, so they cancel.
+
+158
+00:10:19,880 --> 00:10:24,872
+Puck A after: eight cosine thirty seven is
+six point four, and eight sine thirty
+
+159
+00:10:24,872 --> 00:10:26,494
+seven is four point eight.
+
+160
+00:10:26,944 --> 00:10:32,640
+x: ten equals six point four plus v B x.
+So v B x is three point six.
+
+161
+00:10:33,090 --> 00:10:39,511
+y: zero equals four point eight plus v B
+y. So v B y is minus four point eight.
+
+162
+00:10:39,961 --> 00:10:44,919
+The speed is the square root of three
+point six squared plus four point eight
+
+163
+00:10:44,919 --> 00:10:46,916
+squared. Six meters per second.
+
+164
+00:10:47,366 --> 00:10:52,674
+The angle is the inverse tangent of four
+point eight over three point six. Fifty
+
+165
+00:10:52,674 --> 00:10:54,598
+three degrees below the axis.
+
+166
+00:10:55,748 --> 00:11:00,740
+Puck B moves at six meters per second,
+fifty three degrees below the x axis.
+
+167
+00:11:01,190 --> 00:11:06,477
+One hundred equals sixty four plus thirty
+six, so kinetic energy is conserved. And
+
+168
+00:11:06,477 --> 00:11:09,830
+the two pucks leave at ninety degrees to
+each other.
+
+169
+00:11:10,280 --> 00:11:13,053
+Tip: one puck goes up, so the other must
+go down.
+
+170
+00:11:13,503 --> 00:11:17,023
+Tip: never add speeds at different angles.
+Add components.
+
+171
+00:11:18,173 --> 00:11:23,281
+Your turn. A three kilogram puck moving
+east at four meters per second, and a two
+
+172
+00:11:23,281 --> 00:11:28,453
+kilogram puck moving north at six meters
+per second, collide and stick. Find their
+
+173
+00:11:28,453 --> 00:11:29,714
+speed and direction.
+
+174
+00:11:30,164 --> 00:11:31,359
+Pause the video now.
+
+175
+00:11:31,809 --> 00:11:37,234
+Each momentum is twelve, so each velocity
+component is twelve over five: two point
+
+176
+00:11:37,234 --> 00:11:42,659
+four. The speed is about three point four
+meters per second, at forty five degrees
+
+177
+00:11:42,659 --> 00:11:43,585
+north of east.
+
+178
+00:11:43,885 --> 00:11:48,622
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+179
+00:11:48,622 --> 00:11:49,837
+idea from this unit.
+
+180
+00:11:50,987 --> 00:11:56,032
+In a crash test, a one thousand kilogram
+car moving at twenty meters per second
+
+181
+00:11:56,032 --> 00:12:00,630
+hits a stationary fifteen hundred kilogram
+cart, and they lock together.
+
+182
+00:12:01,080 --> 00:12:03,960
+The collision lasts zero point one five
+seconds.
+
+183
+00:12:04,410 --> 00:12:09,376
+Afterward, the wreck skids to rest, with a
+coefficient of kinetic friction of zero
+
+184
+00:12:09,376 --> 00:12:10,042
+point four.
+
+185
+00:12:10,492 --> 00:12:15,486
+Find the speed just after the collision,
+the kinetic energy lost, the average force
+
+186
+00:12:15,486 --> 00:12:17,532
+on the car, and the skid distance.
+
+187
+00:12:18,682 --> 00:12:22,031
+The collision is perfectly inelastic, so
+use momentum.
+
+188
+00:12:22,481 --> 00:12:24,870
+Compare the kinetic energy before and
+after.
+
+189
+00:12:25,320 --> 00:12:28,819
+The force on the car comes from its own
+change in momentum.
+
+190
+00:12:29,269 --> 00:12:31,594
+And the skid is a work and energy problem.
+
+191
+00:12:32,744 --> 00:12:33,790
+Parts a and b.
+
+192
+00:12:34,240 --> 00:12:39,701
+Twenty thousand equals twenty five hundred
+times v. So v is eight meters per second.
+
+193
+00:12:40,151 --> 00:12:44,948
+Before: two hundred thousand joules.
+After: eighty thousand. One hundred twenty
+
+194
+00:12:44,948 --> 00:12:46,466
+thousand joules are lost.
+
+195
+00:12:46,916 --> 00:12:47,726
+Part c.
+
+196
+00:12:48,176 --> 00:12:53,240
+The car's momentum changes by one
+thousand, times eight minus twenty. Minus
+
+197
+00:12:53,240 --> 00:12:54,320
+twelve thousand.
+
+198
+00:12:54,770 --> 00:12:59,464
+Divide by zero point one five seconds:
+eighty thousand newtons, backward.
+
+199
+00:12:59,914 --> 00:13:00,746
+Part d.
+
+200
+00:13:01,196 --> 00:13:06,812
+The mass cancels. d is v squared over two
+mu g: sixty four over seven point eight
+
+201
+00:13:06,812 --> 00:13:09,238
+four. About eight point two meters.
+
+202
+00:13:10,388 --> 00:13:14,925
+The wreck leaves at eight meters per
+second, one hundred twenty kilojoules are
+
+203
+00:13:14,925 --> 00:13:19,112
+lost, the car feels eighty thousand
+newtons, and the skid is about eight
+
+204
+00:13:19,112 --> 00:13:19,519
+meters.
+
+205
+00:13:19,969 --> 00:13:24,742
+Sixty percent of the kinetic energy
+vanished in the collision, but none of the
+
+206
+00:13:24,742 --> 00:13:25,537
+momentum did.
+
+207
+00:13:25,987 --> 00:13:29,400
+Tip: use momentum during the collision,
+and energy after it.
+
+208
+00:13:29,850 --> 00:13:34,043
+Tip: by the third law, the cart feels
+eighty thousand newtons too, in the
+
+209
+00:13:34,043 --> 00:13:35,077
+forward direction.
+
+210
+00:13:36,227 --> 00:13:40,875
+Your turn. If a crumple zone stretched the
+same collision to zero point three
+
+211
+00:13:40,875 --> 00:13:44,014
+seconds, what would the average force on
+the car be?
+
+212
+00:13:44,464 --> 00:13:45,658
+Pause the video now.
+
+213
+00:13:46,108 --> 00:13:50,887
+Twelve thousand over zero point three.
+Forty thousand newtons, half as much.
+
+214
+00:13:51,337 --> 00:13:56,201
+That completes Unit 4. Next, Unit 5:
+torque and rotational dynamics.
+
+215
+00:13:57,351 --> 00:14:02,051
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+216
+00:14:02,051 --> 00:14:03,410
+don't miss the next one.
+
