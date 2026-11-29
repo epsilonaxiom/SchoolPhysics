@@ -1,0 +1,823 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,793
+This is High School Physics, Unit 9,
+Electricity, Part 1. In this video, we'll
+
+3
+00:00:07,793 --> 00:00:11,010
+cover three topics, each with a worked
+example.
+
+4
+00:00:11,460 --> 00:00:13,529
+Electric Charge and Coulomb's Law.
+
+5
+00:00:13,979 --> 00:00:15,089
+Electric Fields.
+
+6
+00:00:15,539 --> 00:00:17,395
+Electric Potential and Voltage.
+
+7
+00:00:17,845 --> 00:00:18,933
+Let's get started.
+
+8
+00:00:20,566 --> 00:00:25,056
+Rub a balloon on your hair, and it sticks
+to the wall. Pull off a sweater in the
+
+9
+00:00:25,056 --> 00:00:26,795
+dark, and you might see sparks.
+
+10
+00:00:27,245 --> 00:00:29,933
+Both come from the same thing: electric
+charge.
+
+11
+00:00:31,083 --> 00:00:36,218
+There are two kinds of charge, positive
+and negative. Protons carry positive
+
+12
+00:00:36,218 --> 00:00:39,190
+charge, and electrons carry negative
+charge.
+
+13
+00:00:39,640 --> 00:00:43,203
+Like charges repel each other. Opposite
+charges attract.
+
+14
+00:00:44,353 --> 00:00:50,319
+Charge is measured in coulombs. A single
+electron carries a tiny charge: one point
+
+15
+00:00:50,319 --> 00:00:53,739
+six times ten to the minus nineteenth
+coulombs.
+
+16
+00:00:54,189 --> 00:00:59,193
+Charge is conserved. Rubbing doesn't
+create charge. It only moves electrons
+
+17
+00:00:59,193 --> 00:01:00,995
+from one object to another.
+
+18
+00:01:02,145 --> 00:01:07,549
+In conductors, like metals, electrons move
+freely. In insulators, like rubber and
+
+19
+00:01:07,549 --> 00:01:08,950
+glass, they stay put.
+
+20
+00:01:09,400 --> 00:01:12,728
+That's why wires are made of metal, with a
+plastic coating.
+
+21
+00:01:13,878 --> 00:01:20,327
+Coulomb's law gives the force between two
+charges: F equals k, times q one times q
+
+22
+00:01:20,327 --> 00:01:21,899
+two, over r squared.
+
+23
+00:01:22,349 --> 00:01:27,696
+k is a constant, nine times ten to the
+ninth. And r is the distance between the
+
+24
+00:01:27,696 --> 00:01:28,237
+charges.
+
+25
+00:01:28,687 --> 00:01:33,394
+Like gravity, it's an inverse square law.
+Double the distance, and the force drops
+
+26
+00:01:33,394 --> 00:01:34,255
+to one quarter.
+
+27
+00:01:35,405 --> 00:01:41,417
+Example: two charges of two microcoulombs
+each sit zero point three meters apart. A
+
+28
+00:01:41,417 --> 00:01:44,749
+microcoulomb is ten to the minus six
+coulombs.
+
+29
+00:01:45,199 --> 00:01:50,364
+F equals nine times ten to the ninth,
+times two times ten to the minus six,
+
+30
+00:01:50,364 --> 00:01:53,050
+squared, over zero point three squared.
+
+31
+00:01:53,500 --> 00:01:59,051
+That's zero point zero three six, over
+zero point zero nine: zero point four
+
+32
+00:01:59,051 --> 00:02:01,607
+newtons, pushing the charges apart.
+
+33
+00:02:02,757 --> 00:02:04,122
+Now try one yourself.
+
+34
+00:02:04,572 --> 00:02:09,331
+Two charges attract each other with a
+force of eight newtons. What is the force
+
+35
+00:02:09,331 --> 00:02:11,740
+if the distance between them is doubled?
+
+36
+00:02:12,190 --> 00:02:13,385
+Pause the video now.
+
+37
+00:02:13,835 --> 00:02:19,142
+The force goes as one over r squared.
+Doubling r divides the force by four: two
+
+38
+00:02:19,142 --> 00:02:19,680
+newtons.
+
+39
+00:02:19,980 --> 00:02:23,137
+Now let's work through a complete example,
+step by step.
+
+40
+00:02:24,287 --> 00:02:29,559
+Two socks come out of the dryer charged.
+One has plus three microcoulombs. The
+
+41
+00:02:29,559 --> 00:02:31,925
+other has minus four microcoulombs.
+
+42
+00:02:32,375 --> 00:02:34,444
+They are zero point two meters apart.
+
+43
+00:02:34,894 --> 00:02:40,020
+Find the force between them. Then find how
+many extra electrons the negative sock
+
+44
+00:02:40,020 --> 00:02:40,526
+carries.
+
+45
+00:02:41,676 --> 00:02:46,476
+Convert microcoulombs to coulombs:
+multiply by ten to the minus six.
+
+46
+00:02:46,926 --> 00:02:52,224
+Use Coulomb's law with the sizes of the
+charges. The signs tell us the direction:
+
+47
+00:02:52,224 --> 00:02:53,859
+opposite charges attract.
+
+48
+00:02:54,309 --> 00:03:00,011
+Each electron carries one point six times
+ten to the minus nineteenth coulombs. So
+
+49
+00:03:00,011 --> 00:03:01,819
+divide the charge by that.
+
+50
+00:03:02,969 --> 00:03:03,694
+Part a.
+
+51
+00:03:04,144 --> 00:03:09,890
+The product of the charges: three times
+ten to the minus six, times four times ten
+
+52
+00:03:09,890 --> 00:03:14,235
+to the minus six. One point two times ten
+to the minus eleven.
+
+53
+00:03:14,685 --> 00:03:19,207
+Times k: nine times ten to the ninth gives
+zero point one zero eight.
+
+54
+00:03:19,657 --> 00:03:24,479
+r squared is zero point zero four. Divide:
+two point seven newtons.
+
+55
+00:03:24,929 --> 00:03:25,761
+Part b.
+
+56
+00:03:26,211 --> 00:03:31,310
+Four times ten to the minus six, over one
+point six times ten to the minus
+
+57
+00:03:31,310 --> 00:03:35,789
+nineteenth: two point five times ten to
+the thirteenth electrons.
+
+58
+00:03:36,939 --> 00:03:41,882
+The socks pull on each other with two
+point seven newtons. And the negative sock
+
+59
+00:03:41,882 --> 00:03:44,662
+carries twenty five trillion extra
+electrons.
+
+60
+00:03:45,112 --> 00:03:49,848
+That's a lot of electrons, but it's a tiny
+fraction of all the electrons in a sock.
+
+61
+00:03:50,298 --> 00:03:55,853
+Tip: put the sizes of the charges into the
+formula, then decide attract or repel from
+
+62
+00:03:55,853 --> 00:03:56,506
+the signs.
+
+63
+00:03:56,956 --> 00:03:59,004
+Tip: don't forget to square the distance.
+
+64
+00:04:00,154 --> 00:04:04,952
+Your turn. The same socks are pushed
+closer, to zero point one meters apart.
+
+65
+00:04:04,952 --> 00:04:06,341
+What is the force now?
+
+66
+00:04:06,791 --> 00:04:07,985
+Pause the video now.
+
+67
+00:04:08,435 --> 00:04:13,576
+Half the distance means four times the
+force. Four times two point seven is ten
+
+68
+00:04:13,576 --> 00:04:14,878
+point eight newtons.
+
+69
+00:04:15,178 --> 00:04:18,165
+How does one charge push on another
+without touching it?
+
+70
+00:04:18,615 --> 00:04:23,410
+Physicists picture it this way: every
+charge fills the space around it with an
+
+71
+00:04:23,410 --> 00:04:24,332
+electric field.
+
+72
+00:04:25,482 --> 00:04:31,133
+The electric field, E, is the force per
+unit of charge: E equals F over q. Its
+
+73
+00:04:31,133 --> 00:04:33,162
+unit is newtons per coulomb.
+
+74
+00:04:33,612 --> 00:04:37,772
+Its direction is the direction of the
+force on a positive test charge.
+
+75
+00:04:38,922 --> 00:04:43,735
+We draw the field with field lines. They
+point away from positive charges, and
+
+76
+00:04:43,735 --> 00:04:45,215
+toward negative charges.
+
+77
+00:04:45,665 --> 00:04:48,652
+Where the lines are closer together, the
+field is stronger.
+
+78
+00:04:49,802 --> 00:04:53,727
+For a single point charge, the field is k
+q over r squared.
+
+79
+00:04:54,177 --> 00:04:57,057
+It weakens quickly as you move away from
+the charge.
+
+80
+00:04:58,207 --> 00:05:03,331
+Between two parallel plates with opposite
+charges, the field is uniform: the same
+
+81
+00:05:03,331 --> 00:05:05,482
+strength and direction everywhere.
+
+82
+00:05:05,932 --> 00:05:10,433
+Once you know the field, the force on any
+charge is simply F equals q E.
+
+83
+00:05:11,583 --> 00:05:16,666
+Example: a charge of three microcoulombs
+sits in a field of two thousand newtons
+
+84
+00:05:16,666 --> 00:05:17,429
+per coulomb.
+
+85
+00:05:17,879 --> 00:05:23,178
+The force is three times ten to the minus
+six, times two thousand: six times ten to
+
+86
+00:05:23,178 --> 00:05:26,689
+the minus three newtons, in the direction
+of the field.
+
+87
+00:05:27,839 --> 00:05:29,205
+Now try one yourself.
+
+88
+00:05:29,655 --> 00:05:34,763
+What is the electric field zero point
+three meters away from a charge of four
+
+89
+00:05:34,763 --> 00:05:35,692
+microcoulombs?
+
+90
+00:05:36,142 --> 00:05:37,337
+Pause the video now.
+
+91
+00:05:37,787 --> 00:05:43,732
+E equals k q over r squared: nine times
+ten to the ninth, times four times ten to
+
+92
+00:05:43,732 --> 00:05:49,898
+the minus six, over zero point zero nine.
+That's four times ten to the fifth newtons
+
+93
+00:05:49,898 --> 00:05:50,779
+per coulomb.
+
+94
+00:05:51,079 --> 00:05:54,236
+Now let's work through a complete example,
+step by step.
+
+95
+00:05:55,386 --> 00:06:00,333
+An inkjet printer steers tiny charged
+droplets with an electric field between
+
+96
+00:06:00,333 --> 00:06:01,040
+two plates.
+
+97
+00:06:01,490 --> 00:06:06,740
+The field is five times ten to the fourth
+newtons per coulomb. A droplet has a
+
+98
+00:06:06,740 --> 00:06:11,990
+charge of four times ten to the minus
+twelve coulombs, and a mass of one times
+
+99
+00:06:11,990 --> 00:06:14,076
+ten to the minus ten kilograms.
+
+100
+00:06:14,526 --> 00:06:17,428
+Find the force on the droplet, and its
+acceleration.
+
+101
+00:06:18,578 --> 00:06:21,564
+The force on a charge in a field is q
+times E.
+
+102
+00:06:22,014 --> 00:06:24,660
+Then Newton's second law gives the
+acceleration.
+
+103
+00:06:25,810 --> 00:06:31,501
+Force: four times ten to the minus twelve,
+times five times ten to the fourth. Twenty
+
+104
+00:06:31,501 --> 00:06:36,455
+times ten to the minus eight, or two times
+ten to the minus seven newtons.
+
+105
+00:06:36,905 --> 00:06:42,167
+Acceleration: two times ten to the minus
+seven, over one times ten to the minus
+
+106
+00:06:42,167 --> 00:06:45,097
+ten. Two thousand meters per second
+squared.
+
+107
+00:06:45,547 --> 00:06:50,620
+Compare that with gravity: two thousand
+over nine point eight is about two hundred
+
+108
+00:06:50,620 --> 00:06:51,115
+times g.
+
+109
+00:06:52,265 --> 00:06:57,639
+The force is tiny, two ten-millionths of a
+newton. But the droplet is so light that
+
+110
+00:06:57,639 --> 00:06:59,710
+it accelerates at two hundred g.
+
+111
+00:07:00,160 --> 00:07:04,875
+That's how a printer can aim each droplet
+precisely, in a fraction of a millisecond.
+
+112
+00:07:05,325 --> 00:07:09,400
+Tip: with powers of ten, multiply the
+numbers, then add the exponents.
+
+113
+00:07:09,850 --> 00:07:15,145
+Tip: a positive charge is pushed along the
+field. A negative charge is pushed against
+
+114
+00:07:15,145 --> 00:07:15,332
+it.
+
+115
+00:07:16,482 --> 00:07:21,734
+Your turn. A dust grain with a charge of
+two times ten to the minus six coulombs
+
+116
+00:07:21,734 --> 00:07:27,117
+and a mass of one times ten to the minus
+six kilograms floats at rest in an upward
+
+117
+00:07:27,117 --> 00:07:31,778
+electric field. How strong is the field?
+Use g equals nine point eight.
+
+118
+00:07:32,228 --> 00:07:33,423
+Pause the video now.
+
+119
+00:07:33,873 --> 00:07:39,911
+Floating means the electric force balances
+the weight: q E equals m g. So E is nine
+
+120
+00:07:39,911 --> 00:07:45,804
+point eight times ten to the minus six,
+over two times ten to the minus six: four
+
+121
+00:07:45,804 --> 00:07:48,060
+point nine newtons per coulomb.
+
+122
+00:07:48,360 --> 00:07:53,542
+A small battery says nine volts. A wall
+outlet says one hundred twenty volts. A
+
+123
+00:07:53,542 --> 00:07:56,232
+power line carries hundreds of thousands.
+
+124
+00:07:56,682 --> 00:07:58,239
+So what exactly is a volt?
+
+125
+00:07:59,389 --> 00:08:02,867
+Lift a ball against gravity, and it gains
+potential energy.
+
+126
+00:08:03,317 --> 00:08:08,325
+In the same way, push a positive charge
+against an electric field, and it gains
+
+127
+00:08:08,325 --> 00:08:09,973
+electric potential energy.
+
+128
+00:08:11,123 --> 00:08:16,039
+Electric potential is potential energy per
+unit of charge. The difference in
+
+129
+00:08:16,039 --> 00:08:19,080
+potential between two points is called
+voltage.
+
+130
+00:08:19,530 --> 00:08:24,735
+V equals the change in energy, over q. One
+volt is one joule per coulomb.
+
+131
+00:08:25,885 --> 00:08:30,976
+So a nine volt battery gives nine joules
+of energy to every coulomb of charge that
+
+132
+00:08:30,976 --> 00:08:32,093
+passes through it.
+
+133
+00:08:32,543 --> 00:08:36,106
+The energy for any amount of charge is U
+equals q V.
+
+134
+00:08:37,256 --> 00:08:42,788
+Between parallel plates, voltage and field
+are linked. The field equals the voltage
+
+135
+00:08:42,788 --> 00:08:46,920
+divided by the distance between the
+plates: E equals V over d.
+
+136
+00:08:47,370 --> 00:08:51,402
+That's why an electric field can also be
+measured in volts per meter.
+
+137
+00:08:52,552 --> 00:08:57,711
+Example: how much energy does a twelve
+volt car battery give to five coulombs of
+
+138
+00:08:57,711 --> 00:08:58,163
+charge?
+
+139
+00:08:58,613 --> 00:09:01,962
+U equals q V: five times twelve, sixty
+joules.
+
+140
+00:09:03,112 --> 00:09:04,477
+Now try one yourself.
+
+141
+00:09:04,927 --> 00:09:10,273
+Two parallel plates are zero point zero
+two meters apart, with one hundred volts
+
+142
+00:09:10,273 --> 00:09:13,013
+between them. What is the electric field?
+
+143
+00:09:13,463 --> 00:09:14,657
+Pause the video now.
+
+144
+00:09:15,107 --> 00:09:21,160
+E equals V over d: one hundred over zero
+point zero two, five thousand volts per
+
+145
+00:09:21,160 --> 00:09:21,614
+meter.
+
+146
+00:09:21,914 --> 00:09:25,071
+Now let's work through a complete example,
+step by step.
+
+147
+00:09:26,221 --> 00:09:30,932
+In an X-ray tube, an electron starts at
+rest and is accelerated through two
+
+148
+00:09:30,932 --> 00:09:31,875
+thousand volts.
+
+149
+00:09:32,325 --> 00:09:38,103
+The plates are zero point zero five meters
+apart. An electron's charge is one point
+
+150
+00:09:38,103 --> 00:09:43,533
+six times ten to the minus nineteenth
+coulombs, and its mass is nine point one
+
+151
+00:09:43,533 --> 00:09:46,597
+times ten to the minus thirty one
+kilograms.
+
+152
+00:09:47,047 --> 00:09:51,547
+Find the field between the plates, the
+energy the electron gains, and its final
+
+153
+00:09:51,547 --> 00:09:51,889
+speed.
+
+154
+00:09:53,039 --> 00:09:57,135
+The field between parallel plates is the
+voltage over the separation.
+
+155
+00:09:57,585 --> 00:10:00,572
+The energy gained is the charge times the
+voltage.
+
+156
+00:10:01,022 --> 00:10:05,907
+That energy becomes kinetic energy. Solve
+one half m v squared for v.
+
+157
+00:10:07,057 --> 00:10:12,327
+Field: two thousand over zero point zero
+five, forty thousand volts per meter.
+
+158
+00:10:12,777 --> 00:10:17,935
+Energy: one point six times ten to the
+minus nineteenth, times two thousand.
+
+159
+00:10:17,935 --> 00:10:21,737
+Three point two times ten to the minus
+sixteenth joules.
+
+160
+00:10:22,187 --> 00:10:28,081
+Two U over m: six point four times ten to
+the minus sixteenth, over nine point one
+
+161
+00:10:28,081 --> 00:10:33,472
+times ten to the minus thirty one. About
+seven times ten to the fourteenth.
+
+162
+00:10:33,922 --> 00:10:38,513
+The square root is about two point seven
+times ten to the seventh meters per
+
+163
+00:10:38,513 --> 00:10:38,935
+second.
+
+164
+00:10:40,085 --> 00:10:45,327
+The electron gains only a tiny amount of
+energy, but it ends up moving at twenty
+
+165
+00:10:45,327 --> 00:10:47,424
+seven million meters per second.
+
+166
+00:10:47,874 --> 00:10:51,991
+That's about nine percent of the speed of
+light, from just two thousand volts.
+
+167
+00:10:52,441 --> 00:10:57,519
+Tip: voltage is energy per charge. To get
+energy, multiply by the charge.
+
+168
+00:10:57,969 --> 00:11:03,401
+Tip: this is conservation of energy again.
+Electric potential energy turns into
+
+169
+00:11:03,401 --> 00:11:04,433
+kinetic energy.
+
+170
+00:11:05,583 --> 00:11:10,789
+Your turn. A one point five volt battery
+moves twenty coulombs of charge through a
+
+171
+00:11:10,789 --> 00:11:13,583
+flashlight. How much energy does it
+deliver?
+
+172
+00:11:14,033 --> 00:11:15,227
+Pause the video now.
+
+173
+00:11:15,677 --> 00:11:19,709
+U equals q V: twenty times one point five,
+thirty joules.
+
+174
+00:11:20,159 --> 00:11:25,498
+That completes Part 1. In Part 2, we let
+the charges flow: current, circuits and
+
+175
+00:11:25,498 --> 00:11:25,898
+power.
+
+176
+00:11:27,048 --> 00:11:31,748
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+177
+00:11:31,748 --> 00:11:33,107
+don't miss the next one.
+
