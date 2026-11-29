@@ -1,0 +1,1493 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,495
+This is High School Physics, Unit 5,
+Energy, Work and Power. In this video,
+
+3
+00:00:07,495 --> 00:00:10,989
+we'll cover five topics, each with a
+worked example.
+
+4
+00:00:11,439 --> 00:00:12,015
+Work.
+
+5
+00:00:12,465 --> 00:00:15,046
+Kinetic Energy and the Work Energy
+Theorem.
+
+6
+00:00:15,496 --> 00:00:18,184
+Gravitational and Elastic Potential
+Energy.
+
+7
+00:00:18,634 --> 00:00:20,810
+Conservation of Mechanical Energy.
+
+8
+00:00:21,260 --> 00:00:22,519
+Power and Efficiency.
+
+9
+00:00:22,969 --> 00:00:26,723
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:27,173 --> 00:00:28,261
+Let's get started.
+
+11
+00:00:29,900 --> 00:00:34,273
+In everyday life, holding a heavy bag for
+an hour feels like hard work.
+
+12
+00:00:34,723 --> 00:00:37,923
+In physics, you did no work on the bag at
+all. Here's why.
+
+13
+00:00:39,073 --> 00:00:42,764
+Work is done when a force moves an object
+through a displacement.
+
+14
+00:00:43,214 --> 00:00:48,974
+For a force along the motion, work equals
+force times displacement: W equals F d.
+
+15
+00:00:49,424 --> 00:00:53,584
+The unit is the joule. One joule is one
+newton times one meter.
+
+16
+00:00:54,734 --> 00:00:57,187
+What if the force is at an angle to the
+motion?
+
+17
+00:00:57,637 --> 00:01:02,859
+Only the part of the force along the
+displacement does work. So W equals F d
+
+18
+00:01:02,859 --> 00:01:08,219
+cosine theta, where theta is the angle
+between the force and the displacement.
+
+19
+00:01:09,369 --> 00:01:11,758
+Work can be positive, zero, or negative.
+
+20
+00:01:12,208 --> 00:01:16,069
+A force along the motion does positive
+work. It adds energy.
+
+21
+00:01:16,519 --> 00:01:21,890
+A force at ninety degrees does zero work.
+Cosine ninety is zero. That's the bag you
+
+22
+00:01:21,890 --> 00:01:26,354
+hold while walking: your upward force is
+perpendicular to the motion.
+
+23
+00:01:26,804 --> 00:01:32,052
+A force against the motion, like friction,
+does negative work. It takes energy away.
+
+24
+00:01:33,202 --> 00:01:38,065
+Example: you push a box twelve meters
+across the floor, with a horizontal force
+
+25
+00:01:38,065 --> 00:01:39,111
+of fifty newtons.
+
+26
+00:01:39,561 --> 00:01:43,359
+W equals fifty times twelve, which is six
+hundred joules.
+
+27
+00:01:44,509 --> 00:01:45,874
+Now try one yourself.
+
+28
+00:01:46,324 --> 00:01:51,329
+A rope pulls a sled ten meters with a
+force of forty newtons, at sixty degrees
+
+29
+00:01:51,329 --> 00:01:54,473
+above the ground. How much work does the
+rope do?
+
+30
+00:01:54,923 --> 00:01:56,118
+Pause the video now.
+
+31
+00:01:56,568 --> 00:02:03,207
+W equals forty times ten times cosine
+sixty. Cosine sixty is one half, so W is
+
+32
+00:02:03,207 --> 00:02:04,824
+two hundred joules.
+
+33
+00:02:05,124 --> 00:02:08,281
+Now let's work through a complete example,
+step by step.
+
+34
+00:02:09,431 --> 00:02:13,634
+A twenty kilogram box is pulled eight
+meters across a floor by a rope.
+
+35
+00:02:14,084 --> 00:02:19,336
+The rope pulls with one hundred newtons at
+thirty seven degrees above the floor.
+
+36
+00:02:19,336 --> 00:02:24,260
+Friction is forty newtons. Use cosine
+thirty seven equals zero point eight.
+
+37
+00:02:24,710 --> 00:02:27,398
+Find the work done by each force, and the
+net work.
+
+38
+00:02:28,548 --> 00:02:34,310
+Use W equals F d cosine theta for every
+force, where theta is the angle between
+
+39
+00:02:34,310 --> 00:02:36,207
+that force and the motion.
+
+40
+00:02:36,657 --> 00:02:40,945
+Then add them up. Work is a scalar, so
+just add the numbers with their signs.
+
+41
+00:02:42,095 --> 00:02:46,831
+Rope: one hundred times eight times zero
+point eight, six hundred forty joules.
+
+42
+00:02:47,281 --> 00:02:52,496
+Friction points backward, at one eighty
+degrees. Cosine one eighty is minus one,
+
+43
+00:02:52,496 --> 00:02:55,430
+so it does minus three hundred twenty
+joules.
+
+44
+00:02:55,880 --> 00:03:01,154
+Gravity and the normal force are vertical,
+at ninety degrees to the motion. They do
+
+45
+00:03:01,154 --> 00:03:01,789
+zero work.
+
+46
+00:03:02,239 --> 00:03:06,143
+Net work: six forty minus three twenty,
+three hundred twenty joules.
+
+47
+00:03:07,293 --> 00:03:11,962
+The rope does six hundred forty joules,
+friction does minus three hundred twenty,
+
+48
+00:03:11,962 --> 00:03:15,016
+and the net work is plus three hundred
+twenty joules.
+
+49
+00:03:15,466 --> 00:03:21,032
+Tip: work is not a vector. A negative sign
+doesn't mean a direction. It means energy
+
+50
+00:03:21,032 --> 00:03:22,357
+is being taken away.
+
+51
+00:03:22,807 --> 00:03:27,383
+Tip: use the angle between the force and
+the displacement, not the angle to some
+
+52
+00:03:27,383 --> 00:03:28,012
+other line.
+
+53
+00:03:29,162 --> 00:03:34,204
+Your turn. You lift a five kilogram bag
+two meters, at a constant speed. Use g
+
+54
+00:03:34,204 --> 00:03:39,505
+equals ten. How much work do you do, how
+much does gravity do, and what is the net
+
+55
+00:03:39,505 --> 00:03:39,829
+work?
+
+56
+00:03:40,279 --> 00:03:41,473
+Pause the video now.
+
+57
+00:03:41,923 --> 00:03:46,509
+Your force equals the weight, fifty
+newtons, so you do one hundred joules.
+
+58
+00:03:46,509 --> 00:03:51,404
+Gravity points down, so it does minus one
+hundred joules. The net work is zero,
+
+59
+00:03:51,404 --> 00:03:53,635
+which fits: the speed didn't change.
+
+60
+00:03:53,935 --> 00:03:58,669
+A bowling ball rolling down the lane can
+knock over pins. A ball sitting still
+
+61
+00:03:58,669 --> 00:03:59,034
+can't.
+
+62
+00:03:59,484 --> 00:04:04,668
+A moving object has energy, just because
+it's moving. We call it kinetic energy.
+
+63
+00:04:05,818 --> 00:04:08,698
+Kinetic energy equals one half m v
+squared.
+
+64
+00:04:09,148 --> 00:04:11,729
+It's measured in joules, the same unit as
+work.
+
+65
+00:04:12,179 --> 00:04:16,915
+The speed is squared. Double the speed,
+and the kinetic energy goes up four times.
+
+66
+00:04:18,065 --> 00:04:20,454
+Here's how work and kinetic energy
+connect.
+
+67
+00:04:20,904 --> 00:04:26,205
+The work-energy theorem says that the net
+work done on an object equals its change
+
+68
+00:04:26,205 --> 00:04:27,368
+in kinetic energy.
+
+69
+00:04:27,818 --> 00:04:32,704
+Positive net work speeds an object up.
+Negative net work slows it down.
+
+70
+00:04:33,854 --> 00:04:39,428
+Example: a two kilogram cart starts at
+rest. A net force of ten newtons pushes it
+
+71
+00:04:39,428 --> 00:04:40,254
+five meters.
+
+72
+00:04:40,704 --> 00:04:46,234
+The net work is ten times five, fifty
+joules. So the kinetic energy rises from
+
+73
+00:04:46,234 --> 00:04:47,722
+zero to fifty joules.
+
+74
+00:04:48,172 --> 00:04:54,085
+Then one half times two times v squared
+equals fifty. v squared is fifty, so v is
+
+75
+00:04:54,085 --> 00:04:57,004
+about seven point one meters per second.
+
+76
+00:04:58,154 --> 00:05:00,032
+This explains stopping distances.
+
+77
+00:05:00,482 --> 00:05:05,654
+To stop a car, friction must do negative
+work equal to all its kinetic energy.
+
+78
+00:05:05,654 --> 00:05:10,893
+Since kinetic energy grows with v squared,
+twice the speed needs four times the
+
+79
+00:05:10,893 --> 00:05:11,490
+distance.
+
+80
+00:05:12,640 --> 00:05:14,005
+Now try one yourself.
+
+81
+00:05:14,455 --> 00:05:20,140
+A zero point one five kilogram baseball
+moves at forty meters per second. What is
+
+82
+00:05:20,140 --> 00:05:21,474
+its kinetic energy?
+
+83
+00:05:21,924 --> 00:05:23,118
+Pause the video now.
+
+84
+00:05:23,568 --> 00:05:29,285
+One half times zero point one five times
+forty squared. Forty squared is sixteen
+
+85
+00:05:29,285 --> 00:05:32,358
+hundred, so K is one hundred twenty
+joules.
+
+86
+00:05:32,658 --> 00:05:35,815
+Now let's work through a complete example,
+step by step.
+
+87
+00:05:36,965 --> 00:05:41,582
+A one thousand kilogram car moves at
+twenty meters per second. The driver
+
+88
+00:05:41,582 --> 00:05:45,947
+brakes, and friction slows it with a force
+of eight thousand newtons.
+
+89
+00:05:46,397 --> 00:05:51,039
+Find the stopping distance. Then find the
+car's speed after it has braked for
+
+90
+00:05:51,039 --> 00:05:51,943
+sixteen meters.
+
+91
+00:05:53,093 --> 00:05:56,059
+The net work equals the change in kinetic
+energy.
+
+92
+00:05:56,509 --> 00:06:00,477
+Friction is the only force doing work, and
+it points against the motion.
+
+93
+00:06:01,627 --> 00:06:06,553
+Starting kinetic energy: one half times
+one thousand times twenty squared, two
+
+94
+00:06:06,553 --> 00:06:08,069
+hundred thousand joules.
+
+95
+00:06:08,519 --> 00:06:13,823
+To stop, friction must remove all of it. d
+equals two hundred thousand divided by
+
+96
+00:06:13,823 --> 00:06:16,114
+eight thousand, twenty five meters.
+
+97
+00:06:16,564 --> 00:06:21,564
+After sixteen meters, friction has done
+minus eight thousand times sixteen, minus
+
+98
+00:06:21,564 --> 00:06:24,095
+one hundred twenty eight thousand joules.
+
+99
+00:06:24,545 --> 00:06:30,145
+So seventy two thousand joules remain. One
+half times one thousand times v squared
+
+100
+00:06:30,145 --> 00:06:34,379
+equals seventy two thousand, so v is
+twelve meters per second.
+
+101
+00:06:35,529 --> 00:06:40,521
+The car stops in twenty five meters, and
+after sixteen meters it's down to twelve
+
+102
+00:06:40,521 --> 00:06:41,631
+meters per second.
+
+103
+00:06:42,081 --> 00:06:47,066
+Notice: after sixty four percent of the
+distance, the car still has sixty percent
+
+104
+00:06:47,066 --> 00:06:51,190
+of its speed. Speed drops slowly at first,
+then quickly at the end.
+
+105
+00:06:51,640 --> 00:06:56,339
+Tip: work on kinetic energy first, then
+take the square root at the end for the
+
+106
+00:06:56,339 --> 00:06:56,696
+speed.
+
+107
+00:06:57,146 --> 00:07:01,912
+Tip: the work by friction is negative.
+Forgetting the sign makes the car speed
+
+108
+00:07:01,912 --> 00:07:02,095
+up.
+
+109
+00:07:03,245 --> 00:07:08,779
+Your turn. A zero point five kilogram ball
+moves at four meters per second. A net
+
+110
+00:07:08,779 --> 00:07:14,040
+force of six newtons pushes it forward for
+two meters. What is its new speed?
+
+111
+00:07:14,490 --> 00:07:15,685
+Pause the video now.
+
+112
+00:07:16,135 --> 00:07:21,379
+The starting K is four joules. The net
+work is twelve joules, so the new K is
+
+113
+00:07:21,379 --> 00:07:27,032
+sixteen joules. One half times zero point
+five times v squared equals sixteen, so v
+
+114
+00:07:27,032 --> 00:07:28,871
+is eight meters per second.
+
+115
+00:07:29,170 --> 00:07:33,926
+Lift a book onto a high shelf, and it's
+ready to fall. Stretch a rubber band, and
+
+116
+00:07:33,926 --> 00:07:35,335
+it's ready to snap back.
+
+117
+00:07:35,785 --> 00:07:40,116
+Both store energy, because of their
+position or shape. That's potential
+
+118
+00:07:40,116 --> 00:07:40,543
+energy.
+
+119
+00:07:41,693 --> 00:07:44,658
+Gravitational potential energy depends on
+height.
+
+120
+00:07:45,108 --> 00:07:50,399
+U g equals m g h, where h is the height
+above a level you choose as zero.
+
+121
+00:07:50,849 --> 00:07:55,586
+Lifting a book does work against gravity,
+and that work is stored as potential
+
+122
+00:07:55,586 --> 00:07:56,011
+energy.
+
+123
+00:07:57,161 --> 00:07:58,868
+Only changes in height matter.
+
+124
+00:07:59,318 --> 00:08:04,532
+You can measure h from the floor, or from
+the table top. The values of U change, but
+
+125
+00:08:04,532 --> 00:08:07,574
+the difference between two points stays
+the same.
+
+126
+00:08:08,724 --> 00:08:10,239
+Springs store energy too.
+
+127
+00:08:10,689 --> 00:08:15,508
+Hooke's law says the spring force is k
+times x, where x is the stretch or
+
+128
+00:08:15,508 --> 00:08:19,734
+compression, and k is the spring constant,
+in newtons per meter.
+
+129
+00:08:20,184 --> 00:08:25,895
+The stored elastic energy is one half k x
+squared. Stretch it twice as far, and you
+
+130
+00:08:25,895 --> 00:08:27,821
+store four times the energy.
+
+131
+00:08:28,971 --> 00:08:34,782
+Example: a two kilogram book is lifted
+onto a shelf one point five meters high.
+
+132
+00:08:34,782 --> 00:08:36,033
+Use g equals ten.
+
+133
+00:08:36,483 --> 00:08:40,792
+U g equals two times ten times one point
+five, thirty joules.
+
+134
+00:08:41,242 --> 00:08:46,508
+And a spring with k equal to two hundred
+newtons per meter, compressed by zero
+
+135
+00:08:46,508 --> 00:08:51,977
+point one meters, stores one half times
+two hundred times zero point one squared.
+
+136
+00:08:51,977 --> 00:08:53,125
+That's one joule.
+
+137
+00:08:54,275 --> 00:08:55,640
+Now try one yourself.
+
+138
+00:08:56,090 --> 00:09:01,242
+A spring with k equal to five hundred
+newtons per meter is stretched by zero
+
+139
+00:09:01,242 --> 00:09:04,495
+point two meters. How much energy does it
+store?
+
+140
+00:09:04,945 --> 00:09:06,140
+Pause the video now.
+
+141
+00:09:06,590 --> 00:09:12,256
+One half times five hundred times zero
+point two squared. That's two fifty times
+
+142
+00:09:12,256 --> 00:09:15,230
+zero point zero four, which is ten joules.
+
+143
+00:09:15,530 --> 00:09:18,687
+Now let's work through a complete example,
+step by step.
+
+144
+00:09:19,837 --> 00:09:25,809
+Option one: lift a three kilogram backpack
+one point two meters onto a shelf. Use g
+
+145
+00:09:25,809 --> 00:09:26,600
+equals ten.
+
+146
+00:09:27,050 --> 00:09:32,418
+Option two: compress a spring with k equal
+to six thousand newtons per meter by ten
+
+147
+00:09:32,418 --> 00:09:33,194
+centimeters.
+
+148
+00:09:33,644 --> 00:09:35,799
+Which one stores more potential energy?
+
+149
+00:09:36,949 --> 00:09:39,978
+For the backpack, use gravitational
+potential energy.
+
+150
+00:09:40,428 --> 00:09:44,247
+For the spring, use elastic potential
+energy, with x in meters.
+
+151
+00:09:45,397 --> 00:09:49,386
+Backpack: three times ten times one point
+two, thirty six joules.
+
+152
+00:09:49,836 --> 00:09:52,865
+Convert ten centimeters to zero point one
+meters.
+
+153
+00:09:53,315 --> 00:09:58,521
+Spring: one half times six thousand times
+zero point one squared, thirty joules.
+
+154
+00:09:58,971 --> 00:10:01,253
+Compare: thirty six is more than thirty.
+
+155
+00:10:02,403 --> 00:10:06,329
+Lifting the backpack stores more, thirty
+six joules versus thirty.
+
+156
+00:10:06,779 --> 00:10:12,726
+Tip: in one half k x squared, x must be in
+meters. Using ten instead of zero point
+
+157
+00:10:12,726 --> 00:10:16,208
+one makes the answer ten thousand times
+too big.
+
+158
+00:10:16,658 --> 00:10:20,370
+Tip: square only x, not k. Then multiply
+by one half.
+
+159
+00:10:20,820 --> 00:10:25,543
+Tip: for gravity, h is measured from the
+zero level you choose, here the floor
+
+160
+00:10:25,543 --> 00:10:27,177
+where the backpack started.
+
+161
+00:10:28,327 --> 00:10:33,280
+Your turn. A spring has k equal to four
+hundred newtons per meter. How far must
+
+162
+00:10:33,280 --> 00:10:35,474
+you stretch it to store two joules?
+
+163
+00:10:35,924 --> 00:10:37,119
+Pause the video now.
+
+164
+00:10:37,569 --> 00:10:43,197
+Two equals one half times four hundred
+times x squared. So x squared is zero
+
+165
+00:10:43,197 --> 00:10:47,937
+point zero one, and x is zero point one
+meters, ten centimeters.
+
+166
+00:10:48,237 --> 00:10:53,532
+A roller coaster has no engine after the
+first hill. Yet it races through loops and
+
+167
+00:10:53,532 --> 00:10:54,744
+over smaller hills.
+
+168
+00:10:55,194 --> 00:10:59,389
+It's spending the energy it got at the
+top, trading height for speed and back
+
+169
+00:10:59,389 --> 00:10:59,716
+again.
+
+170
+00:11:00,866 --> 00:11:04,642
+Mechanical energy is kinetic energy plus
+potential energy.
+
+171
+00:11:05,092 --> 00:11:10,075
+If only gravity and springs do work, with
+no friction or air resistance, the
+
+172
+00:11:10,075 --> 00:11:12,239
+mechanical energy stays constant.
+
+173
+00:11:12,689 --> 00:11:18,654
+So the energy at the start equals the
+energy at the end: K one plus U one equals
+
+174
+00:11:18,654 --> 00:11:19,921
+K two plus U two.
+
+175
+00:11:21,071 --> 00:11:22,650
+Watch a ball dropped from rest.
+
+176
+00:11:23,100 --> 00:11:28,086
+At the top, all of its energy is
+potential. As it falls, potential energy
+
+177
+00:11:28,086 --> 00:11:29,862
+turns into kinetic energy.
+
+178
+00:11:30,312 --> 00:11:34,451
+Just before it lands, all of it is
+kinetic. The total never changes.
+
+179
+00:11:35,601 --> 00:11:37,244
+This gives a powerful shortcut.
+
+180
+00:11:37,694 --> 00:11:43,334
+For something starting from rest and
+dropping a height h, m g h equals one half
+
+181
+00:11:43,334 --> 00:11:48,403
+m v squared. The mass cancels, and v
+equals the square root of two g h.
+
+182
+00:11:48,853 --> 00:11:53,652
+And the shape of the path doesn't matter.
+A straight drop and a curved slide of the
+
+183
+00:11:53,652 --> 00:11:57,237
+same height give the same final speed, if
+there's no friction.
+
+184
+00:11:58,387 --> 00:12:03,489
+When friction does act, mechanical energy
+isn't conserved. Some of it turns into
+
+185
+00:12:03,489 --> 00:12:04,446
+thermal energy.
+
+186
+00:12:04,896 --> 00:12:10,037
+Then the starting energy equals the final
+energy, plus the energy lost to friction.
+
+187
+00:12:11,187 --> 00:12:12,552
+Now try one yourself.
+
+188
+00:12:13,002 --> 00:12:18,392
+A coaster starts from rest at the top of a
+twenty meter hill. Ignore friction, and
+
+189
+00:12:18,392 --> 00:12:21,941
+use g equals ten. How fast is it moving at
+the bottom?
+
+190
+00:12:22,391 --> 00:12:23,586
+Pause the video now.
+
+191
+00:12:24,036 --> 00:12:29,391
+v equals the square root of two times ten
+times twenty, which is the square root of
+
+192
+00:12:29,391 --> 00:12:31,908
+four hundred, twenty meters per second.
+
+193
+00:12:32,208 --> 00:12:35,365
+Now let's work through a complete example,
+step by step.
+
+194
+00:12:36,515 --> 00:12:41,465
+A skateboarder rolls over the top of a
+five meter ramp at four meters per second.
+
+195
+00:12:41,915 --> 00:12:47,107
+She rolls down to the ground, then up a
+three meter hill. Ignore friction, and use
+
+196
+00:12:47,107 --> 00:12:47,931
+g equals ten.
+
+197
+00:12:48,381 --> 00:12:51,730
+Find her speed at the bottom, and at the
+top of the second hill.
+
+198
+00:12:52,880 --> 00:12:55,888
+With no friction, mechanical energy is
+conserved.
+
+199
+00:12:56,338 --> 00:12:59,901
+Every term has m, so divide it out. Her
+mass doesn't matter.
+
+200
+00:13:01,051 --> 00:13:05,983
+At the start: one half of four squared is
+eight, plus ten times five is fifty.
+
+201
+00:13:05,983 --> 00:13:08,069
+Total: fifty eight, per kilogram.
+
+202
+00:13:08,519 --> 00:13:13,783
+At the bottom, h is zero. One half v
+squared equals fifty eight, so v squared
+
+203
+00:13:13,783 --> 00:13:18,226
+is one sixteen, and v is about ten point
+eight meters per second.
+
+204
+00:13:18,676 --> 00:13:23,565
+On the three meter hill: one half v
+squared plus thirty equals fifty eight. So
+
+205
+00:13:23,565 --> 00:13:25,759
+one half v squared is twenty eight.
+
+206
+00:13:26,209 --> 00:13:30,966
+v squared is fifty six, and v is about
+seven point five meters per second.
+
+207
+00:13:32,116 --> 00:13:37,101
+She reaches about ten point eight meters
+per second at the bottom, and seven point
+
+208
+00:13:37,101 --> 00:13:38,985
+five on top of the second hill.
+
+209
+00:13:39,435 --> 00:13:44,150
+Tip: don't forget the starting kinetic
+energy. She was already moving at the top.
+
+210
+00:13:44,600 --> 00:13:49,651
+Tip: energy is a scalar. The direction of
+motion on the ramp doesn't matter, only
+
+211
+00:13:49,651 --> 00:13:51,085
+the heights and speeds.
+
+212
+00:13:51,535 --> 00:13:56,278
+Tip: if the answer for v squared comes out
+negative, the object can't reach that
+
+213
+00:13:56,278 --> 00:13:56,634
+point.
+
+214
+00:13:57,784 --> 00:14:03,440
+Your turn. A pendulum bob is released from
+rest, zero point eight meters above its
+
+215
+00:14:03,440 --> 00:14:08,131
+lowest point. Use g equals ten. How fast
+is it moving at the bottom?
+
+216
+00:14:08,581 --> 00:14:09,775
+Pause the video now.
+
+217
+00:14:10,225 --> 00:14:15,624
+v equals the square root of two times ten
+times zero point eight. That's the square
+
+218
+00:14:15,624 --> 00:14:18,225
+root of sixteen, four meters per second.
+
+219
+00:14:18,525 --> 00:14:22,728
+Two students climb the same flight of
+stairs. One walks, and one runs.
+
+220
+00:14:23,178 --> 00:14:27,892
+They do the same work against gravity. But
+the runner does it faster. That's power.
+
+221
+00:14:29,042 --> 00:14:32,370
+Power is the rate of doing work, or of
+transferring energy.
+
+222
+00:14:32,820 --> 00:14:38,282
+P equals W divided by t. The unit is the
+watt, one joule per second.
+
+223
+00:14:38,732 --> 00:14:43,806
+For something moving at a steady speed
+against a force, power also equals force
+
+224
+00:14:43,806 --> 00:14:44,769
+times velocity.
+
+225
+00:14:45,919 --> 00:14:51,626
+Example: a fifty kilogram student climbs
+stairs three meters high in four seconds.
+
+226
+00:14:51,626 --> 00:14:52,810
+Use g equals ten.
+
+227
+00:14:53,260 --> 00:14:58,166
+The work is m g h: fifty times ten times
+three, fifteen hundred joules.
+
+228
+00:14:58,616 --> 00:15:03,630
+The power is fifteen hundred divided by
+four, three hundred seventy five watts.
+
+229
+00:15:04,780 --> 00:15:10,356
+No machine turns all its input energy into
+useful output. Some is always lost,
+
+230
+00:15:10,356 --> 00:15:11,500
+usually as heat.
+
+231
+00:15:11,950 --> 00:15:17,174
+Efficiency is the useful output energy,
+divided by the input energy. It's often
+
+232
+00:15:17,174 --> 00:15:18,563
+written as a percent.
+
+233
+00:15:19,013 --> 00:15:23,793
+A motor that uses one thousand joules to
+lift a load, giving it eight hundred
+
+234
+00:15:23,793 --> 00:15:27,269
+joules of potential energy, is eighty
+percent efficient.
+
+235
+00:15:28,419 --> 00:15:32,046
+Electric bills use another energy unit,
+the kilowatt hour.
+
+236
+00:15:32,496 --> 00:15:37,342
+One kilowatt hour is one thousand watts
+for one hour. That's three point six
+
+237
+00:15:37,342 --> 00:15:38,298
+million joules.
+
+238
+00:15:39,448 --> 00:15:40,814
+Now try one yourself.
+
+239
+00:15:41,264 --> 00:15:46,666
+A motor lifts a two hundred newton load up
+ten meters in five seconds. What is its
+
+240
+00:15:46,666 --> 00:15:47,984
+useful power output?
+
+241
+00:15:48,434 --> 00:15:49,628
+Pause the video now.
+
+242
+00:15:50,078 --> 00:15:55,290
+The work is two hundred times ten, two
+thousand joules. Divided by five seconds,
+
+243
+00:15:55,290 --> 00:15:57,374
+the power is four hundred watts.
+
+244
+00:15:57,674 --> 00:16:00,831
+Now let's work through a complete example,
+step by step.
+
+245
+00:16:01,981 --> 00:16:06,968
+An electric motor lifts an eight hundred
+kilogram elevator twenty meters at a
+
+246
+00:16:06,968 --> 00:16:09,235
+constant speed, in sixteen seconds.
+
+247
+00:16:09,685 --> 00:16:13,183
+The motor is eighty percent efficient. Use
+g equals ten.
+
+248
+00:16:13,633 --> 00:16:18,546
+Find the useful power, the electrical
+power the motor uses, and the energy it
+
+249
+00:16:18,546 --> 00:16:20,652
+uses per trip, in kilowatt hours.
+
+250
+00:16:21,802 --> 00:16:27,349
+Useful work is the gain in potential
+energy, m g h. Power is work over time.
+
+251
+00:16:27,799 --> 00:16:32,758
+Efficiency is output over input, so the
+input is the output divided by the
+
+252
+00:16:32,758 --> 00:16:33,495
+efficiency.
+
+253
+00:16:33,945 --> 00:16:38,681
+Energy used is input power times time.
+Then convert to kilowatt hours.
+
+254
+00:16:39,831 --> 00:16:44,951
+Useful work: eight hundred times ten times
+twenty, one hundred sixty thousand joules.
+
+255
+00:16:45,401 --> 00:16:50,223
+Useful power: one sixty thousand over
+sixteen, ten thousand watts, or ten
+
+256
+00:16:50,223 --> 00:16:50,883
+kilowatts.
+
+257
+00:16:51,333 --> 00:16:56,496
+Input power: ten thousand over zero point
+eight, twelve thousand five hundred watts.
+
+258
+00:16:56,946 --> 00:17:01,257
+Energy per trip: twelve thousand five
+hundred times sixteen, two hundred
+
+259
+00:17:01,257 --> 00:17:02,215
+thousand joules.
+
+260
+00:17:02,665 --> 00:17:07,990
+In kilowatt hours: two hundred thousand
+over three point six million, about zero
+
+261
+00:17:07,990 --> 00:17:09,321
+point zero five six.
+
+262
+00:17:10,471 --> 00:17:15,586
+The motor delivers ten kilowatts, draws
+twelve and a half kilowatts, and uses
+
+263
+00:17:15,586 --> 00:17:19,239
+about zero point zero five six kilowatt
+hours per trip.
+
+264
+00:17:19,689 --> 00:17:24,435
+Tip: the input is always bigger than the
+output. If you get the opposite, you
+
+265
+00:17:24,435 --> 00:17:27,455
+multiplied by the efficiency instead of
+dividing.
+
+266
+00:17:27,905 --> 00:17:33,494
+Tip: at constant speed, the motor's force
+equals the weight, so P equals F v gives
+
+267
+00:17:33,494 --> 00:17:38,606
+the same answer: eight thousand newtons
+times one point two five meters per
+
+268
+00:17:38,606 --> 00:17:39,083
+second.
+
+269
+00:17:40,233 --> 00:17:45,312
+Your turn. A sixty watt bulb is on for
+five hours. How many kilowatt hours does
+
+270
+00:17:45,312 --> 00:17:49,620
+it use, and what does that cost at fifteen
+cents per kilowatt hour?
+
+271
+00:17:50,070 --> 00:17:51,265
+Pause the video now.
+
+272
+00:17:51,715 --> 00:17:57,076
+Sixty watts is zero point zero six
+kilowatts. Times five hours is zero point
+
+273
+00:17:57,076 --> 00:18:02,296
+three kilowatt hours. At fifteen cents
+each, that's four and a half cents.
+
+274
+00:18:02,596 --> 00:18:07,333
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+275
+00:18:07,333 --> 00:18:08,548
+idea from this unit.
+
+276
+00:18:09,698 --> 00:18:14,894
+A spring launcher, with k equal to eight
+hundred newtons per meter, is compressed
+
+277
+00:18:14,894 --> 00:18:18,935
+by twenty centimeters against a zero point
+five kilogram block.
+
+278
+00:18:19,385 --> 00:18:24,302
+The block shoots along a smooth floor,
+crosses a rough patch two meters long,
+
+279
+00:18:24,302 --> 00:18:28,452
+with mu k equal to zero point four, then
+slides up a smooth ramp.
+
+280
+00:18:28,902 --> 00:18:33,971
+Use g equals ten. Find the launch speed,
+the speed after the rough patch, and how
+
+281
+00:18:33,971 --> 00:18:35,473
+high it climbs the ramp.
+
+282
+00:18:35,923 --> 00:18:41,126
+Then, if the spring releases in zero point
+one seconds, find its average power, and
+
+283
+00:18:41,126 --> 00:18:44,072
+the launcher's efficiency at lifting the
+block.
+
+284
+00:18:45,222 --> 00:18:48,422
+Lesson three: the spring stores one half k
+x squared.
+
+285
+00:18:48,872 --> 00:18:53,373
+Lessons two and four: on the smooth floor,
+all of it becomes kinetic energy.
+
+286
+00:18:53,823 --> 00:18:58,325
+Lesson one: friction does negative work on
+the rough patch, removing energy.
+
+287
+00:18:58,775 --> 00:19:03,669
+Lessons four and five: the remaining
+kinetic energy becomes height, and power
+
+288
+00:19:03,669 --> 00:19:04,940
+is energy over time.
+
+289
+00:19:06,090 --> 00:19:06,815
+Part a.
+
+290
+00:19:07,265 --> 00:19:12,008
+Stored energy: one half times eight
+hundred times zero point two squared,
+
+291
+00:19:12,008 --> 00:19:12,983
+sixteen joules.
+
+292
+00:19:13,433 --> 00:19:18,975
+Launch speed: sixteen equals one half
+times zero point five times v squared. v
+
+293
+00:19:18,975 --> 00:19:22,883
+squared is sixty four, so v is eight
+meters per second.
+
+294
+00:19:23,333 --> 00:19:24,528
+Parts b and c.
+
+295
+00:19:24,978 --> 00:19:30,578
+Friction on the patch: zero point four
+times zero point five times ten times two.
+
+296
+00:19:30,578 --> 00:19:32,445
+That's four joules removed.
+
+297
+00:19:32,895 --> 00:19:38,143
+Remaining kinetic energy: twelve joules.
+So v squared is forty eight, and v is
+
+298
+00:19:38,143 --> 00:19:40,767
+about six point nine meters per second.
+
+299
+00:19:41,217 --> 00:19:47,037
+On the smooth ramp, twelve joules becomes
+m g h. h equals twelve over five, two
+
+300
+00:19:47,037 --> 00:19:48,363
+point four meters.
+
+301
+00:19:48,813 --> 00:19:49,944
+Parts d and e.
+
+302
+00:19:50,394 --> 00:19:55,214
+Average power of the spring: sixteen
+joules in zero point one seconds, one
+
+303
+00:19:55,214 --> 00:19:56,517
+hundred sixty watts.
+
+304
+00:19:56,967 --> 00:20:02,092
+Efficiency at lifting the block: twelve
+joules of useful potential energy, out of
+
+305
+00:20:02,092 --> 00:20:04,433
+sixteen. That's seventy five percent.
+
+306
+00:20:05,583 --> 00:20:10,172
+The block launches at eight meters per
+second, leaves the rough patch at about
+
+307
+00:20:10,172 --> 00:20:14,938
+six point nine, and climbs two point four
+meters. The spring delivers one hundred
+
+308
+00:20:14,938 --> 00:20:18,703
+sixty watts, and the launcher is seventy
+five percent efficient.
+
+309
+00:20:19,153 --> 00:20:24,334
+Notice: the energy lost to friction became
+thermal energy in the block and the floor.
+
+310
+00:20:24,334 --> 00:20:25,553
+It didn't disappear.
+
+311
+00:20:26,003 --> 00:20:31,033
+Tip: track energy in joules through each
+stage, and convert to speed or height only
+
+312
+00:20:31,033 --> 00:20:31,699
+when asked.
+
+313
+00:20:32,149 --> 00:20:35,776
+Tip: friction's work depends on the
+distance slid, not on the height.
+
+314
+00:20:36,926 --> 00:20:41,107
+Your turn. If the floor had no rough
+patch, how high would the block climb?
+
+315
+00:20:41,557 --> 00:20:42,752
+Pause the video now.
+
+316
+00:20:43,202 --> 00:20:48,532
+All sixteen joules become potential
+energy. h equals sixteen over five, three
+
+317
+00:20:48,532 --> 00:20:49,709
+point two meters.
+
+318
+00:20:50,159 --> 00:20:53,572
+That completes Unit 5. Next, Unit 6:
+momentum.
+
+319
+00:20:54,722 --> 00:20:59,422
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+320
+00:20:59,422 --> 00:21:00,781
+don't miss the next one.
+
