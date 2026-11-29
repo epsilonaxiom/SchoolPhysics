@@ -1,575 +1,1326 @@
 1
-00:00:00,000 --> 00:00:02,240
+00:00:00,000 --> 00:00:02,005
 Welcome to School Physics, Explained.
 
 2
-00:00:02,690 --> 00:00:07,916
+00:00:02,455 --> 00:00:07,245
 This is High School Physics, Unit 4,
 Circular Motion and Gravity. In this
 
 3
-00:00:07,916 --> 00:00:10,135
-video, we'll cover four topics.
+00:00:07,245 --> 00:00:11,117
+video, we'll cover four topics, each with
+a worked example.
 
 4
-00:00:10,585 --> 00:00:14,404
+00:00:11,567 --> 00:00:15,129
 Uniform Circular Motion and Centripetal
 Acceleration.
 
 5
-00:00:14,854 --> 00:00:17,563
+00:00:15,579 --> 00:00:18,118
 Centripetal Force in Real Situations.
 
 6
-00:00:18,013 --> 00:00:20,659
+00:00:18,568 --> 00:00:20,957
 Newton's Law of Universal Gravitation.
 
 7
-00:00:21,109 --> 00:00:22,495
+00:00:21,407 --> 00:00:22,709
 Orbits and Satellites.
 
 8
-00:00:22,945 --> 00:00:24,161
-Let's get started.
+00:00:23,159 --> 00:00:26,913
+And at the end, one bigger problem that
+puts the whole unit together.
 
 9
-00:00:25,800 --> 00:00:30,536
+00:00:27,363 --> 00:00:28,451
+Let's get started.
+
+10
+00:00:30,100 --> 00:00:34,516
 A car drives around a roundabout at a
 steady thirty kilometers per hour.
 
-10
-00:00:30,986 --> 00:00:35,594
+11
+00:00:34,966 --> 00:00:39,254
 Its speed never changes. But is it
 accelerating? Surprisingly, yes.
 
-11
-00:00:36,744 --> 00:00:41,373
+12
+00:00:40,404 --> 00:00:44,777
 Uniform circular motion means moving in a
 circle at constant speed.
 
-12
-00:00:41,823 --> 00:00:45,834
+13
+00:00:45,227 --> 00:00:48,918
 The velocity always points along the
 circle, tangent to the path.
 
-13
-00:00:46,284 --> 00:00:52,121
+14
+00:00:49,368 --> 00:00:54,755
 Its size stays the same, but its direction
 keeps changing. And a changing velocity
 
-14
-00:00:52,121 --> 00:00:53,473
+15
+00:00:54,755 --> 00:00:56,003
 means acceleration.
 
-15
-00:00:54,623 --> 00:00:56,821
+16
+00:00:57,153 --> 00:00:59,094
 Which way does that acceleration point?
 
-16
-00:00:57,271 --> 00:01:02,180
+17
+00:00:59,544 --> 00:01:04,186
 Compare the velocity at two nearby
 moments. The change in velocity points
 
-17
-00:01:02,180 --> 00:01:04,332
+18
+00:01:04,186 --> 00:01:06,221
 toward the center of the circle.
 
-18
-00:01:04,782 --> 00:01:10,011
+19
+00:01:06,671 --> 00:01:11,457
 So the acceleration always points toward
 the center. We call it centripetal
 
-19
-00:01:10,011 --> 00:01:12,590
+20
+00:01:11,457 --> 00:01:13,818
 acceleration, meaning center seeking.
 
-20
-00:01:13,740 --> 00:01:14,807
+21
+00:01:14,968 --> 00:01:15,907
 How big is it?
 
-21
-00:01:15,257 --> 00:01:20,633
+22
+00:01:16,357 --> 00:01:21,263
 a c equals v squared over r, where v is
 the speed and r is the radius.
 
-22
-00:01:21,083 --> 00:01:27,062
+23
+00:01:21,713 --> 00:01:27,325
 Go twice as fast, and the acceleration is
 four times as big. A tighter circle, with
 
-23
-00:01:27,062 --> 00:01:30,448
+24
+00:01:27,325 --> 00:01:30,503
 a smaller radius, also means more
 acceleration.
 
-24
-00:01:31,598 --> 00:01:35,011
+25
+00:01:31,653 --> 00:01:34,831
 Often we know the period, T, the time for
 one full lap.
 
-25
-00:01:35,461 --> 00:01:41,499
+26
+00:01:35,281 --> 00:01:41,084
 One lap is the circumference, two pi r. So
 the speed is two pi r divided by T.
 
-26
-00:01:42,649 --> 00:01:47,948
+27
+00:01:42,234 --> 00:01:47,318
 Example: a car goes around a circle of
 radius twenty meters at ten meters per
 
-27
-00:01:47,948 --> 00:01:48,430
+28
+00:01:47,318 --> 00:01:47,781
 second.
 
-28
-00:01:48,880 --> 00:01:54,550
+29
+00:01:48,231 --> 00:01:53,524
 a c equals ten squared over twenty, which
 is five meters per second squared, toward
 
-29
-00:01:54,550 --> 00:01:55,301
+30
+00:01:53,524 --> 00:01:54,225
 the center.
 
-30
-00:01:56,451 --> 00:01:57,923
+31
+00:01:55,375 --> 00:01:56,741
 Now try one yourself.
 
-31
-00:01:58,373 --> 00:02:04,110
+32
+00:01:57,191 --> 00:02:02,543
 A ball on a string moves in a circle of
 radius zero point five meters, at four
 
-32
-00:02:04,110 --> 00:02:08,229
+33
+00:02:02,543 --> 00:02:06,385
 meters per second. What is its centripetal
 acceleration?
 
-33
-00:02:08,679 --> 00:02:09,959
+34
+00:02:06,835 --> 00:02:08,030
 Pause the video now.
 
-34
-00:02:10,409 --> 00:02:15,701
+35
+00:02:08,480 --> 00:02:13,462
 a c equals four squared over zero point
 five, which is thirty two meters per
 
-35
-00:02:15,701 --> 00:02:18,068
+36
+00:02:13,462 --> 00:02:15,691
 second squared, toward the center.
 
-36
-00:02:18,368 --> 00:02:23,104
+37
+00:02:15,990 --> 00:02:19,147
+Now let's work through a complete example,
+step by step.
+
+38
+00:02:20,297 --> 00:02:23,369
+A horse on a carousel is four meters from
+the center.
+
+39
+00:02:23,819 --> 00:02:26,806
+The carousel makes one full turn every
+eight seconds.
+
+40
+00:02:27,256 --> 00:02:30,541
+Find the horse's speed, and its
+centripetal acceleration.
+
+41
+00:02:31,691 --> 00:02:34,721
+We're given the radius and the period, but
+not the speed.
+
+42
+00:02:35,171 --> 00:02:39,117
+So first, use v equals two pi r over T to
+get the speed.
+
+43
+00:02:39,567 --> 00:02:42,021
+Then use a c equals v squared over r.
+
+44
+00:02:43,171 --> 00:02:48,355
+Let's fill in a work table. The givens: r
+is four meters, and T is eight seconds.
+
+45
+00:02:48,805 --> 00:02:50,490
+The unknowns are v and a c.
+
+46
+00:02:50,940 --> 00:02:55,972
+Speed: two pi times four, divided by
+eight. That's about three point one four
+
+47
+00:02:55,972 --> 00:02:57,148
+meters per second.
+
+48
+00:02:57,598 --> 00:03:03,315
+Acceleration: three point one four squared
+is about nine point eight six. Divide by
+
+49
+00:03:03,315 --> 00:03:08,137
+four, and a c is about two point four
+seven meters per second squared.
+
+50
+00:03:08,587 --> 00:03:10,955
+Direction: toward the center of the
+carousel.
+
+51
+00:03:12,105 --> 00:03:16,585
+So the horse moves at about three point
+one meters per second, with an
+
+52
+00:03:16,585 --> 00:03:21,321
+acceleration of about two point five
+meters per second squared, toward the
+
+53
+00:03:21,321 --> 00:03:21,769
+center.
+
+54
+00:03:22,219 --> 00:03:27,034
+Tip one: when you're given the period,
+find the speed first. Don't put T straight
+
+55
+00:03:27,034 --> 00:03:28,341
+into v squared over r.
+
+56
+00:03:28,791 --> 00:03:33,847
+Tip two: always state the direction.
+Centripetal acceleration points toward the
+
+57
+00:03:33,847 --> 00:03:35,703
+center, not along the motion.
+
+58
+00:03:36,153 --> 00:03:40,869
+Tip three: the speed is constant, but the
+velocity isn't. That's why there's an
+
+59
+00:03:40,869 --> 00:03:42,063
+acceleration at all.
+
+60
+00:03:43,213 --> 00:03:48,175
+Your turn. A child sits two meters from
+the center of the same carousel, which
+
+61
+00:03:48,175 --> 00:03:53,010
+still turns once every eight seconds. Find
+the child's speed and centripetal
+
+62
+00:03:53,010 --> 00:03:53,837
+acceleration.
+
+63
+00:03:54,287 --> 00:03:55,481
+Pause the video now.
+
+64
+00:03:55,931 --> 00:04:01,446
+v is two pi times two over eight, about
+one point five seven meters per second. a
+
+65
+00:04:01,446 --> 00:04:06,961
+c is one point five seven squared over
+two, about one point two meters per second
+
+66
+00:04:06,961 --> 00:04:11,931
+squared. Half the radius means half the
+acceleration, at the same period.
+
+67
+00:04:12,232 --> 00:04:16,627
 Swing a ball on a string in a circle, then
 let go. Which way does it fly?
 
-37
-00:02:23,554 --> 00:02:28,816
+68
+00:04:17,077 --> 00:04:21,912
 Not outward. It flies off in a straight
 line, along the tangent. Something was
 
-38
-00:02:28,816 --> 00:02:31,447
+69
+00:04:21,912 --> 00:04:24,330
 pulling it toward the center all along.
 
-39
-00:02:32,597 --> 00:02:36,523
+70
+00:04:25,480 --> 00:04:29,171
 Newton's second law says any acceleration
 needs a net force.
 
-40
-00:02:36,973 --> 00:02:43,185
+71
+00:04:29,621 --> 00:04:35,382
 So circular motion needs a net force
 toward the center. Its size is m v squared
 
-41
-00:02:43,185 --> 00:02:43,735
+72
+00:04:35,382 --> 00:04:35,893
 over r.
 
-42
-00:02:44,185 --> 00:02:49,638
+73
+00:04:36,343 --> 00:04:41,333
 We call it the centripetal force. But it
 is not a new kind of force. It's a job
 
-43
-00:02:49,638 --> 00:02:51,225
+74
+00:04:41,333 --> 00:04:42,785
 that a real force does.
 
-44
-00:02:52,375 --> 00:02:55,127
+75
+00:04:43,935 --> 00:04:46,495
 For a ball on a string, tension does the
 job.
 
-45
-00:02:55,577 --> 00:03:00,798
+76
+00:04:46,945 --> 00:04:51,800
 For a car rounding a flat curve, static
 friction between the tires and the road
 
-46
-00:03:00,798 --> 00:03:01,657
+77
+00:04:51,800 --> 00:04:52,599
 does the job.
 
-47
-00:03:02,107 --> 00:03:05,030
+78
+00:04:53,049 --> 00:04:55,779
 For the Moon orbiting Earth, gravity does
 the job.
 
-48
-00:03:06,180 --> 00:03:09,700
+79
+00:04:56,929 --> 00:05:00,108
 What about the feeling of being thrown
 outward in a turning car?
 
-49
-00:03:10,150 --> 00:03:14,739
+80
+00:05:00,558 --> 00:05:04,846
 That's your body trying to keep going
 straight, which is inertia. There is no
 
-50
-00:03:14,739 --> 00:03:17,958
+81
+00:05:04,846 --> 00:05:07,854
 outward force pushing you. The door pushes
 you inward.
 
-51
-00:03:19,108 --> 00:03:24,825
+82
+00:05:09,004 --> 00:05:14,333
 Example: a one thousand kilogram car takes
 a flat curve of radius fifty meters at
 
-52
-00:03:24,825 --> 00:03:26,660
+83
+00:05:14,333 --> 00:05:16,044
 fifteen meters per second.
 
-53
-00:03:27,110 --> 00:03:32,692
+84
+00:05:16,494 --> 00:05:21,669
 The friction needed is m v squared over r.
 That's one thousand times two hundred
 
-54
-00:03:32,692 --> 00:03:37,926
+85
+00:05:21,669 --> 00:05:26,521
 twenty five, divided by fifty, which is
 four thousand five hundred newtons.
 
-55
-00:03:38,376 --> 00:03:43,663
+86
+00:05:26,971 --> 00:05:31,998
 If the road is icy and friction can't
 supply that much, the car slides off along
 
-56
-00:03:43,663 --> 00:03:44,456
+87
+00:05:31,998 --> 00:05:32,752
 the tangent.
 
-57
-00:03:45,606 --> 00:03:49,019
+88
+00:05:33,902 --> 00:05:37,081
 One more: a bucket of water swung in a
 vertical circle.
 
-58
-00:03:49,469 --> 00:03:54,627
+89
+00:05:37,531 --> 00:05:42,294
 At the top, both gravity and the normal
 force from the bucket point down, toward
 
-59
-00:03:54,627 --> 00:03:55,336
+90
+00:05:42,294 --> 00:05:42,949
 the center.
 
-60
-00:03:55,786 --> 00:04:01,564
+91
+00:05:43,399 --> 00:05:48,826
 If the bucket moves fast enough, the water
 stays in. The minimum speed at the top is
 
-61
-00:04:01,564 --> 00:04:03,146
+92
+00:05:48,826 --> 00:05:50,311
 the square root of g r.
 
-62
-00:04:04,296 --> 00:04:05,768
+93
+00:05:51,461 --> 00:05:52,827
 Now try one yourself.
 
-63
-00:04:06,218 --> 00:04:12,202
+94
+00:05:53,277 --> 00:05:58,906
 A zero point two kilogram ball moves in a
 horizontal circle of radius zero point
 
-64
-00:04:12,202 --> 00:04:17,738
+95
+00:05:58,906 --> 00:06:04,114
 five meters at three meters per second.
 What is the tension in the string?
 
-65
-00:04:18,188 --> 00:04:19,468
+96
+00:06:04,564 --> 00:06:05,759
 Pause the video now.
 
-66
-00:04:19,918 --> 00:04:26,344
+97
+00:06:06,209 --> 00:06:12,175
 T equals m v squared over r. That's zero
 point two times nine, divided by zero
 
-67
-00:04:26,344 --> 00:04:30,051
+98
+00:06:12,175 --> 00:06:15,617
 point five, which is three point six
 newtons.
 
-68
-00:04:30,351 --> 00:04:33,615
+99
+00:06:15,916 --> 00:06:19,073
+Now let's work through a complete example,
+step by step.
+
+100
+00:06:20,223 --> 00:06:25,130
+A twelve hundred kilogram car rounds a
+flat curve with a radius of forty meters.
+
+101
+00:06:25,580 --> 00:06:30,751
+The coefficient of static friction between
+the tires and the road is zero point
+
+102
+00:06:30,751 --> 00:06:32,321
+eight. Use g equals ten.
+
+103
+00:06:32,771 --> 00:06:36,142
+What is the fastest the car can take the
+curve without sliding?
+
+104
+00:06:37,292 --> 00:06:40,983
+On a flat curve, only static friction
+points toward the center.
+
+105
+00:06:41,433 --> 00:06:47,303
+At top speed, friction is at its maximum,
+mu s times the normal force. And on flat
+
+106
+00:06:47,303 --> 00:06:49,881
+ground, the normal force equals m g.
+
+107
+00:06:50,331 --> 00:06:54,021
+Set that equal to m v squared over r, and
+solve for v.
+
+108
+00:06:55,171 --> 00:07:00,748
+The givens: m is twelve hundred kilograms,
+r is forty meters, mu s is zero point
+
+109
+00:07:00,748 --> 00:07:01,166
+eight.
+
+110
+00:07:01,616 --> 00:07:06,847
+Maximum friction: zero point eight times
+twelve hundred times ten, which is ninety
+
+111
+00:07:06,847 --> 00:07:08,123
+six hundred newtons.
+
+112
+00:07:08,573 --> 00:07:13,908
+Set it equal to m v squared over r. v
+squared equals ninety six hundred times
+
+113
+00:07:13,908 --> 00:07:18,343
+forty, divided by twelve hundred, which is
+three hundred twenty.
+
+114
+00:07:18,793 --> 00:07:23,081
+Take the square root. v is about seventeen
+point nine meters per second.
+
+115
+00:07:24,231 --> 00:07:29,339
+The car can go about eighteen meters per
+second, roughly sixty four kilometers per
+
+116
+00:07:29,339 --> 00:07:29,650
+hour.
+
+117
+00:07:30,100 --> 00:07:35,817
+Notice the mass cancels. v max equals the
+square root of mu s g r, for any car.
+
+118
+00:07:36,267 --> 00:07:40,513
+Tip: friction here points toward the
+center, not backward against the motion.
+
+119
+00:07:40,963 --> 00:07:45,814
+Tip: there is no separate centripetal
+force on the diagram. Friction is the
+
+120
+00:07:45,814 --> 00:07:46,979
+centripetal force.
+
+121
+00:07:48,129 --> 00:07:53,465
+Your turn. Rain lowers mu s to zero point
+four on the same curve. What is the new
+
+122
+00:07:53,465 --> 00:07:54,123
+top speed?
+
+123
+00:07:54,573 --> 00:07:55,768
+Pause the video now.
+
+124
+00:07:56,218 --> 00:08:01,421
+v max is the square root of zero point
+four times ten times forty, which is the
+
+125
+00:08:01,421 --> 00:08:06,690
+square root of one hundred sixty, about
+twelve point six meters per second. Half
+
+126
+00:08:06,690 --> 00:08:10,575
+the friction means the speed drops by a
+factor of root two.
+
+127
+00:08:10,876 --> 00:08:13,927
 An apple falls from a tree. The Moon
 circles the Earth.
 
-69
-00:04:34,065 --> 00:04:38,161
+128
+00:08:14,377 --> 00:08:18,217
 Newton's big idea was that these are the
 same force: gravity.
 
-70
-00:04:39,311 --> 00:04:41,466
+129
+00:08:19,367 --> 00:08:21,415
 Every mass attracts every other mass.
 
-71
-00:04:41,916 --> 00:04:48,881
+130
+00:08:21,865 --> 00:08:28,347
 The force is F equals G times m one times
 m two, divided by r squared. Here r is the
 
-72
-00:04:48,881 --> 00:04:51,452
+131
+00:08:28,347 --> 00:08:30,739
 distance between their centers.
 
-73
-00:04:51,902 --> 00:04:57,739
+132
+00:08:31,189 --> 00:08:36,732
 G is the gravitational constant, six point
 six seven times ten to the minus eleven,
 
-74
-00:04:57,739 --> 00:05:03,366
+133
+00:08:36,732 --> 00:08:42,074
 in newton meters squared per kilogram
 squared. It's tiny, which is why you don't
 
-75
-00:05:03,366 --> 00:05:05,406
+134
+00:08:42,074 --> 00:08:44,011
 feel pulled toward your desk.
 
-76
-00:05:06,556 --> 00:05:11,987
+135
+00:08:45,161 --> 00:08:50,149
 The force on each object is the same size,
 pointing toward the other one. It's a
 
-77
-00:05:11,987 --> 00:05:13,617
+136
+00:08:50,149 --> 00:08:51,646
 Newton's third law pair.
 
-78
-00:05:14,067 --> 00:05:19,094
+137
+00:08:52,096 --> 00:08:56,859
 The Earth pulls the apple, and the apple
 pulls the Earth just as hard. The Earth
 
-79
-00:05:19,094 --> 00:05:22,174
+138
+00:08:56,859 --> 00:08:59,776
 just has far more mass, so it barely
 accelerates.
 
-80
-00:05:23,324 --> 00:05:25,094
+139
+00:09:00,926 --> 00:09:02,633
 This is an inverse square law.
 
-81
-00:05:25,544 --> 00:05:30,469
+140
+00:09:03,083 --> 00:09:07,748
 Double the distance, and the force drops
 to one quarter. Triple it, and the force
 
-82
-00:05:30,469 --> 00:05:31,624
+141
+00:09:07,748 --> 00:09:08,843
 drops to one ninth.
 
-83
-00:05:32,774 --> 00:05:34,716
+142
+00:09:09,993 --> 00:09:11,763
 Gravity also explains g.
 
-84
-00:05:35,166 --> 00:05:40,641
+143
+00:09:12,213 --> 00:09:17,379
 At Earth's surface, g equals G times the
 Earth's mass, divided by the Earth's
 
-85
-00:05:40,641 --> 00:05:45,903
+144
+00:09:17,379 --> 00:09:22,343
 radius squared. That works out to about
 nine point eight meters per second
 
-86
-00:05:45,903 --> 00:05:46,472
+145
+00:09:22,343 --> 00:09:22,880
 squared.
 
-87
-00:05:46,922 --> 00:05:52,386
+146
+00:09:23,330 --> 00:09:28,439
 Go up to two Earth radii from the center,
 and g drops to one quarter, about two
 
-88
-00:05:52,386 --> 00:05:53,493
+147
+00:09:28,439 --> 00:09:29,474
 point four five.
 
-89
-00:05:54,643 --> 00:05:56,115
+148
+00:09:30,624 --> 00:09:31,989
 Now try one yourself.
 
-90
-00:05:56,565 --> 00:06:01,382
+149
+00:09:32,439 --> 00:09:36,870
 Two objects attract each other with a
 force of thirty six newtons. If the
 
-91
-00:06:01,382 --> 00:06:05,077
+150
+00:09:36,870 --> 00:09:40,269
 distance between them is tripled, what is
 the new force?
 
-92
-00:06:05,527 --> 00:06:06,807
+151
+00:09:40,719 --> 00:09:41,913
 Pause the video now.
 
-93
-00:06:07,257 --> 00:06:13,123
+152
+00:09:42,363 --> 00:09:47,814
 Tripling the distance divides the force by
 three squared, which is nine. Thirty six
 
-94
-00:06:13,123 --> 00:06:15,385
+153
+00:09:47,814 --> 00:09:49,915
 divided by nine is four newtons.
 
-95
-00:06:15,685 --> 00:06:20,144
+154
+00:09:50,215 --> 00:09:53,372
+Now let's work through a complete example,
+step by step.
+
+155
+00:09:54,522 --> 00:09:58,448
+An astronaut with a mass of seventy
+kilograms lands on a planet.
+
+156
+00:09:58,898 --> 00:10:02,588
+The planet has twice the Earth's mass, and
+twice the Earth's radius.
+
+157
+00:10:03,038 --> 00:10:07,462
+Find the surface gravity, and the
+astronaut's weight there. On Earth, g is
+
+158
+00:10:07,462 --> 00:10:08,478
+nine point eight.
+
+159
+00:10:09,628 --> 00:10:13,319
+Surface gravity is g equals G M over R
+squared.
+
+160
+00:10:13,769 --> 00:10:17,694
+Instead of plugging in big numbers,
+compare with Earth using ratios.
+
+161
+00:10:18,144 --> 00:10:20,256
+Then the weight is m times the new g.
+
+162
+00:10:21,406 --> 00:10:24,670
+The mass ratio is two, and the radius
+ratio is two.
+
+163
+00:10:25,120 --> 00:10:30,091
+So g over g E equals two divided by two
+squared, which is one half.
+
+164
+00:10:30,541 --> 00:10:35,376
+The new g is half of nine point eight,
+which is four point nine meters per second
+
+165
+00:10:35,376 --> 00:10:35,853
+squared.
+
+166
+00:10:36,303 --> 00:10:40,817
+The weight is seventy times four point
+nine, which is three hundred forty three
+
+167
+00:10:40,817 --> 00:10:41,274
+newtons.
+
+168
+00:10:42,424 --> 00:10:47,027
+On this planet, the astronaut weighs about
+three hundred forty newtons, half their
+
+169
+00:10:47,027 --> 00:10:47,757
+Earth weight.
+
+170
+00:10:48,207 --> 00:10:53,275
+Tip: the radius is squared. Doubling the
+mass doubles g, but doubling the radius
+
+171
+00:10:53,275 --> 00:10:54,479
+divides it by four.
+
+172
+00:10:54,929 --> 00:10:59,892
+Tip: mass doesn't change from planet to
+planet. The astronaut is still seventy
+
+173
+00:10:59,892 --> 00:11:02,118
+kilograms. Only the weight changes.
+
+174
+00:11:02,568 --> 00:11:07,432
+Tip: ratios save you from entering G and
+huge masses into your calculator.
+
+175
+00:11:08,582 --> 00:11:13,376
+Your turn. A planet has the same mass as
+Earth, but half the radius. What does a
+
+176
+00:11:13,376 --> 00:11:15,473
+fifty kilogram student weigh there?
+
+177
+00:11:15,923 --> 00:11:17,118
+Pause the video now.
+
+178
+00:11:17,568 --> 00:11:22,652
+g over g E is one divided by one half
+squared, which is four. So g is thirty
+
+179
+00:11:22,652 --> 00:11:27,803
+nine point two, and the weight is fifty
+times thirty nine point two, which is
+
+180
+00:11:27,803 --> 00:11:29,877
+nineteen hundred sixty newtons.
+
+181
+00:11:30,177 --> 00:11:34,294
 Imagine a cannon on a very tall mountain,
 firing a ball sideways.
 
-96
-00:06:20,594 --> 00:06:26,543
+182
+00:11:34,744 --> 00:11:40,338
 Fire it faster, and it lands farther away.
 Fire it fast enough, and the ground curves
 
-97
-00:06:26,543 --> 00:06:31,303
+183
+00:11:40,338 --> 00:11:44,814
 away as fast as the ball falls. The ball
 never lands. It's in orbit.
 
-98
-00:06:32,453 --> 00:06:37,402
+184
+00:11:45,964 --> 00:11:50,529
 So an orbiting satellite is falling all
 the time. It just keeps missing the Earth.
 
-99
-00:06:37,852 --> 00:06:41,842
+185
+00:11:50,979 --> 00:11:54,776
 For a circular orbit, gravity provides the
 centripetal force.
 
-100
-00:06:42,292 --> 00:06:48,990
+186
+00:11:55,226 --> 00:12:01,434
 G M m over r squared equals m v squared
 over r. The satellite's mass cancels.
 
-101
-00:06:50,140 --> 00:06:51,356
+187
+00:12:02,584 --> 00:12:03,651
 Solve for the speed.
 
-102
-00:06:51,806 --> 00:06:57,856
+188
+00:12:04,101 --> 00:12:09,801
 v equals the square root of G M over r.
 Here M is the mass of the planet, and r is
 
-103
-00:06:57,856 --> 00:07:00,660
+189
+00:12:09,801 --> 00:12:12,442
 the distance from the planet's center.
 
-104
-00:07:01,110 --> 00:07:05,696
+190
+00:12:12,892 --> 00:12:17,223
 Satellites closer to the planet move
 faster. Farther ones move slower.
 
-105
-00:07:06,846 --> 00:07:10,729
+191
+00:12:18,373 --> 00:12:22,042
 The period is one lap, two pi r, divided
 by the speed.
 
-106
-00:07:11,179 --> 00:07:16,213
+192
+00:12:22,492 --> 00:12:27,231
 The International Space Station orbits
 about four hundred kilometers up, at
 
-107
-00:07:16,213 --> 00:07:21,516
+193
+00:12:27,231 --> 00:12:32,223
 nearly eight kilometers per second. It
 goes around once every ninety minutes or
 
-108
-00:07:21,516 --> 00:07:21,718
+194
+00:12:32,223 --> 00:12:32,412
 so.
 
-109
-00:07:22,168 --> 00:07:28,245
+195
+00:12:32,862 --> 00:12:38,655
 A geostationary satellite is much farther
 out. Its period is exactly one day, so it
 
-110
-00:07:28,245 --> 00:07:30,808
+196
+00:12:38,655 --> 00:12:41,097
 stays above the same spot on Earth.
 
-111
-00:07:31,958 --> 00:07:33,494
+197
+00:12:42,247 --> 00:12:43,719
 Why do astronauts float?
 
-112
-00:07:33,944 --> 00:07:38,973
+198
+00:12:44,169 --> 00:12:48,853
 Not because there's no gravity. At the
 space station's height, gravity is still
 
-113
-00:07:38,973 --> 00:07:42,029
+199
+00:12:48,853 --> 00:12:51,700
 about ninety percent as strong as on the
 ground.
 
-114
-00:07:42,479 --> 00:07:47,004
+200
+00:12:52,150 --> 00:12:56,408
 They float because they and the station
 are falling together. Their apparent
 
-115
-00:07:47,004 --> 00:07:47,898
+201
+00:12:56,408 --> 00:12:57,248
 weight is zero.
 
-116
-00:07:49,048 --> 00:07:50,520
+202
+00:12:58,398 --> 00:12:59,764
 Now try one yourself.
 
-117
-00:07:50,970 --> 00:07:57,712
+203
+00:13:00,214 --> 00:13:06,486
 Satellite A orbits at radius r. Satellite
 B orbits the same planet at radius four r.
 
-118
-00:07:57,712 --> 00:08:00,442
+204
+00:13:06,486 --> 00:13:09,024
 How does B's speed compare to A's?
 
-119
-00:08:00,892 --> 00:08:02,172
+205
+00:13:09,474 --> 00:13:10,669
 Pause the video now.
 
-120
-00:08:02,622 --> 00:08:08,674
+206
+00:13:11,119 --> 00:13:16,756
 v is proportional to one over the square
 root of r. Four times the radius means one
 
-121
-00:08:08,674 --> 00:08:09,768
+207
+00:13:16,756 --> 00:13:17,775
 half the speed.
 
-122
-00:08:10,218 --> 00:08:16,290
+208
+00:13:18,075 --> 00:13:21,232
+Now let's work through a complete example,
+step by step.
+
+209
+00:13:22,382 --> 00:13:27,916
+A satellite orbits Earth in a circle with
+a radius of seven point zero times ten to
+
+210
+00:13:27,916 --> 00:13:30,916
+the six meters, measured from Earth's
+center.
+
+211
+00:13:31,366 --> 00:13:35,782
+Earth's mass is six point zero times ten
+to the twenty four kilograms.
+
+212
+00:13:36,232 --> 00:13:39,048
+Find the satellite's orbital speed and its
+period.
+
+213
+00:13:40,198 --> 00:13:45,785
+Gravity provides the centripetal force,
+which gives v equals the square root of G
+
+214
+00:13:45,785 --> 00:13:46,406
+M over r.
+
+215
+00:13:46,856 --> 00:13:49,672
+Then the period is one lap divided by the
+speed.
+
+216
+00:13:50,822 --> 00:13:56,477
+First, G times M: six point six seven
+times ten to the minus eleven, times six
+
+217
+00:13:56,477 --> 00:14:02,640
+times ten to the twenty four. That's about
+four point zero times ten to the fourteen.
+
+218
+00:14:03,090 --> 00:14:08,329
+Divide by r: four times ten to the
+fourteen over seven times ten to the six
+
+219
+00:14:08,329 --> 00:14:11,752
+is about five point seven times ten to the
+seven.
+
+220
+00:14:12,202 --> 00:14:16,746
+The square root gives about seven thousand
+five hundred sixty meters per second.
+
+221
+00:14:17,196 --> 00:14:22,750
+The period: two pi times seven times ten
+to the six, divided by seventy five sixty.
+
+222
+00:14:22,750 --> 00:14:25,494
+That's about fifty eight hundred seconds.
+
+223
+00:14:25,944 --> 00:14:28,696
+Divide by sixty: about ninety seven
+minutes.
+
+224
+00:14:29,846 --> 00:14:34,888
+The satellite moves at about seven point
+six kilometers per second, and circles
+
+225
+00:14:34,888 --> 00:14:37,377
+Earth about every ninety seven minutes.
+
+226
+00:14:37,827 --> 00:14:42,233
+Tip: r is measured from Earth's center,
+not from the ground. If you're given a
+
+227
+00:14:42,233 --> 00:14:43,758
+height, add Earth's radius.
+
+228
+00:14:44,208 --> 00:14:49,153
+Tip: the satellite's own mass never
+appears. Every object in this orbit moves
+
+229
+00:14:49,153 --> 00:14:50,309
+at the same speed.
+
+230
+00:14:50,759 --> 00:14:54,748
+Tip: keep the units in meters, or the
+square root gives a wrong answer.
+
+231
+00:14:55,898 --> 00:15:01,248
+Your turn. A second satellite orbits at
+four times the radius, two point eight
+
+232
+00:15:01,248 --> 00:15:05,157
+times ten to the seven meters. Find its
+speed and period.
+
+233
+00:15:05,607 --> 00:15:06,802
+Pause the video now.
+
+234
+00:15:07,252 --> 00:15:11,937
+Four times the radius means half the
+speed, about three point eight kilometers
+
+235
+00:15:11,937 --> 00:15:16,923
+per second. The path is four times longer
+at half the speed, so the period is eight
+
+236
+00:15:16,923 --> 00:15:21,609
+times longer, about seven hundred seventy
+five minutes, almost thirteen hours.
+
+237
+00:15:21,909 --> 00:15:26,646
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+238
+00:15:26,646 --> 00:15:27,861
+idea from this unit.
+
+239
+00:15:29,011 --> 00:15:34,287
+Scientists put a two thousand kilogram
+probe into a circular orbit around a newly
+
+240
+00:15:34,287 --> 00:15:35,134
+found planet.
+
+241
+00:15:35,584 --> 00:15:40,919
+The orbit's radius is eight point zero
+times ten to the six meters, and the probe
+
+242
+00:15:40,919 --> 00:15:43,093
+goes around once every two hours.
+
+243
+00:15:43,543 --> 00:15:48,429
+Find the probe's speed, its centripetal
+acceleration, and the gravitational force
+
+244
+00:15:48,429 --> 00:15:48,791
+on it.
+
+245
+00:15:49,241 --> 00:15:54,448
+Then use the orbit to find the planet's
+mass, and the gravity on its surface, if
+
+246
+00:15:54,448 --> 00:15:58,222
+its radius is four point zero times ten to
+the six meters.
+
+247
+00:15:59,372 --> 00:16:03,874
+Lesson one gives the speed from the
+period, and the centripetal acceleration.
+
+248
+00:16:04,324 --> 00:16:08,761
+Lesson two: gravity is the centripetal
+force, so F equals m a c.
+
+249
+00:16:09,211 --> 00:16:15,013
+Lessons three and four: that force is G M
+m over r squared. So the acceleration
+
+250
+00:16:15,013 --> 00:16:18,832
+equals G M over r squared, which we can
+solve for M.
+
+251
+00:16:19,282 --> 00:16:23,037
+And the inverse square law takes us from
+the orbit down to the surface.
+
+252
+00:16:24,187 --> 00:16:25,318
+Part a, the speed.
+
+253
+00:16:25,768 --> 00:16:30,960
+Two pi times eight times ten to the six,
+divided by seventy two hundred. That's
+
+254
+00:16:30,960 --> 00:16:34,706
+about six thousand nine hundred eighty
+meters per second.
+
+255
+00:16:35,156 --> 00:16:40,411
+Part b: v squared over r. About four point
+eight seven times ten to the seven,
+
+256
+00:16:40,411 --> 00:16:45,666
+divided by eight times ten to the six,
+which is six point zero nine meters per
+
+257
+00:16:45,666 --> 00:16:46,676
+second squared.
+
+258
+00:16:47,126 --> 00:16:48,300
+Part c, the force.
+
+259
+00:16:48,750 --> 00:16:53,850
+Gravity is the centripetal force: two
+thousand times six point zero nine, about
+
+260
+00:16:53,850 --> 00:16:58,563
+twelve thousand two hundred newtons,
+pointing toward the planet's center.
+
+261
+00:16:59,013 --> 00:17:00,506
+Part d, the planet's mass.
+
+262
+00:17:00,956 --> 00:17:06,389
+M equals a c r squared over G. Six point
+zero nine times six point four times ten
+
+263
+00:17:06,389 --> 00:17:11,621
+to the thirteen, divided by six point six
+seven times ten to the minus eleven.
+
+264
+00:17:11,621 --> 00:17:16,852
+That's about five point eight times ten to
+the twenty four kilograms, close to
+
+265
+00:17:16,852 --> 00:17:17,724
+Earth's mass.
+
+266
+00:17:18,174 --> 00:17:23,524
+Part e: the surface is half as far from
+the center as the orbit. Half the distance
+
+267
+00:17:23,524 --> 00:17:28,809
+means four times the gravity. Four times
+six point zero nine is about twenty four
+
+268
+00:17:28,809 --> 00:17:30,505
+meters per second squared.
+
+269
+00:17:31,655 --> 00:17:36,268
+So the probe moves at about seven
+kilometers per second, the planet is about
+
+270
+00:17:36,268 --> 00:17:40,760
+as massive as Earth, and its surface
+gravity is about two and a half times
+
+271
+00:17:40,760 --> 00:17:41,063
+ours.
+
+272
+00:17:41,513 --> 00:17:46,637
+This is exactly how astronomers weigh
+planets and stars: watch something orbit,
+
+273
+00:17:46,637 --> 00:17:47,934
+and measure r and T.
+
+274
+00:17:48,384 --> 00:17:51,307
+Tip: convert the period to seconds before
+you start.
+
+275
+00:17:51,757 --> 00:17:56,621
+Tip: in part e, compare distances from the
+center, not heights above the surface.
+
+276
+00:17:57,771 --> 00:18:02,466
+Your turn. A seventy kilogram astronaut
+rides inside the probe. What is the
+
+277
+00:18:02,466 --> 00:18:07,286
+gravitational force on the astronaut, and
+why does the astronaut still float?
+
+278
+00:18:07,736 --> 00:18:08,930
+Pause the video now.
+
+279
+00:18:09,380 --> 00:18:13,852
+F equals seventy times six point zero
+nine, about four hundred twenty six
+
+280
+00:18:13,852 --> 00:18:18,569
+newtons. That's a real force, but the
+astronaut and the probe fall around the
+
+281
+00:18:18,569 --> 00:18:22,244
+planet together, so the astronaut's
+apparent weight is zero.
+
+282
+00:18:22,694 --> 00:18:28,241
 That completes Unit 4. Next, a new way to
-solve problems without forces: energy,
+solve problems: energy, work and power.
 
-123
-00:08:16,290 --> 00:08:17,429
-work and power.
-
-124
-00:08:18,579 --> 00:08:23,414
+283
+00:18:29,391 --> 00:18:34,091
 If this lesson helped, subscribe to School
-Physics, Explained, and tap the bell so
+STEM, Explained, and tap the bell so you
 
-125
-00:08:23,414 --> 00:08:25,064
-you don't miss the next one.
+284
+00:18:34,091 --> 00:18:35,450
+don't miss the next one.
 
