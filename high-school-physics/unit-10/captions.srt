@@ -1,0 +1,1042 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,448
+This is High School Physics, Unit 10,
+Magnetism. In this video, we'll cover
+
+3
+00:00:07,448 --> 00:00:10,178
+three topics, each with a worked example.
+
+4
+00:00:10,628 --> 00:00:12,292
+Magnets and Magnetic Fields.
+
+5
+00:00:12,742 --> 00:00:15,345
+Magnetic Force on Moving Charges and
+Wires.
+
+6
+00:00:15,795 --> 00:00:18,248
+Electromagnetic Induction and Generators.
+
+7
+00:00:18,698 --> 00:00:22,453
+And at the end, one bigger problem that
+puts the whole unit together.
+
+8
+00:00:22,903 --> 00:00:23,991
+Let's get started.
+
+9
+00:00:25,633 --> 00:00:28,684
+A compass needle always swings around to
+point north.
+
+10
+00:00:29,134 --> 00:00:33,960
+It's responding to something invisible
+that surrounds the whole Earth: a magnetic
+
+11
+00:00:33,960 --> 00:00:34,318
+field.
+
+12
+00:00:35,468 --> 00:00:40,531
+Every magnet has two poles, north and
+south. Like poles repel. Opposite poles
+
+13
+00:00:40,531 --> 00:00:41,057
+attract.
+
+14
+00:00:41,507 --> 00:00:46,059
+Cut a magnet in half, and you don't get a
+separate north and south. You get two
+
+15
+00:00:46,059 --> 00:00:48,248
+smaller magnets, each with both poles.
+
+16
+00:00:49,398 --> 00:00:54,576
+We draw magnetic field lines just like
+electric ones. Outside a magnet, they run
+
+17
+00:00:54,576 --> 00:00:57,036
+from the north pole to the south pole.
+
+18
+00:00:57,486 --> 00:01:02,664
+The field, B, is measured in teslas. A
+fridge magnet is about a hundredth of a
+
+19
+00:01:02,664 --> 00:01:07,576
+tesla. The Earth's field is far weaker,
+about fifty millionths of a tesla.
+
+20
+00:01:08,726 --> 00:01:11,500
+The Earth itself acts like a giant bar
+magnet.
+
+21
+00:01:11,950 --> 00:01:15,939
+A compass needle is a small magnet that
+lines up with the Earth's field.
+
+22
+00:01:17,089 --> 00:01:22,159
+In eighteen twenty, Hans Christian Oersted
+noticed something surprising: a wire
+
+23
+00:01:22,159 --> 00:01:24,598
+carrying a current deflects a compass.
+
+24
+00:01:25,048 --> 00:01:30,471
+Electric currents create magnetic fields.
+Around a straight wire, the field lines
+
+25
+00:01:30,471 --> 00:01:31,342
+form circles.
+
+26
+00:01:31,792 --> 00:01:35,972
+Here's the right hand rule: point your
+right thumb along the current, and your
+
+27
+00:01:35,972 --> 00:01:38,277
+fingers curl in the direction of the
+field.
+
+28
+00:01:39,427 --> 00:01:44,075
+Wind the wire into a coil, and the fields
+of all the loops add up. That's an
+
+29
+00:01:44,075 --> 00:01:44,931
+electromagnet.
+
+30
+00:01:45,381 --> 00:01:49,957
+More current, or more loops, makes it
+stronger. And unlike a permanent magnet,
+
+31
+00:01:49,957 --> 00:01:51,248
+you can switch it off.
+
+32
+00:01:52,398 --> 00:01:53,763
+Now try one yourself.
+
+33
+00:01:54,213 --> 00:01:59,015
+A current runs straight up a vertical
+wire. Looking down from above, does the
+
+34
+00:01:59,015 --> 00:02:02,320
+magnetic field circle clockwise, or
+counterclockwise?
+
+35
+00:02:02,770 --> 00:02:03,964
+Pause the video now.
+
+36
+00:02:04,414 --> 00:02:09,129
+Point your right thumb up. Your fingers
+curl counterclockwise, as seen from above.
+
+37
+00:02:09,429 --> 00:02:12,586
+Now let's work through a complete example,
+step by step.
+
+38
+00:02:13,736 --> 00:02:16,424
+A long straight cable carries a current of
+ten amps.
+
+39
+00:02:16,874 --> 00:02:21,690
+A compass sits two centimeters from the
+cable. The Earth's field there is five
+
+40
+00:02:21,690 --> 00:02:23,850
+times ten to the minus five teslas.
+
+41
+00:02:24,300 --> 00:02:28,929
+Find the field made by the cable at the
+compass. Then find how far away the
+
+42
+00:02:28,929 --> 00:02:32,386
+cable's field drops to the same strength
+as the Earth's.
+
+43
+00:02:33,536 --> 00:02:39,168
+Here's a new formula. The field near a
+long straight wire is mu zero times I,
+
+44
+00:02:39,168 --> 00:02:40,192
+over two pi r.
+
+45
+00:02:40,642 --> 00:02:46,155
+The constant mu zero over two pi is
+exactly two times ten to the minus seven,
+
+46
+00:02:46,155 --> 00:02:47,874
+in tesla meters per amp.
+
+47
+00:02:48,324 --> 00:02:51,140
+For part b, solve the same formula for r.
+
+48
+00:02:52,290 --> 00:02:53,015
+Part a.
+
+49
+00:02:53,465 --> 00:02:56,622
+Two centimeters is zero point zero two
+meters.
+
+50
+00:02:57,072 --> 00:03:03,345
+B equals two times ten to the minus seven,
+times ten, over zero point zero two. One
+
+51
+00:03:03,345 --> 00:03:05,990
+times ten to the minus four teslas.
+
+52
+00:03:06,440 --> 00:03:10,664
+That's twice the Earth's field, so the
+compass will swing well away from north.
+
+53
+00:03:11,114 --> 00:03:11,946
+Part b.
+
+54
+00:03:12,396 --> 00:03:18,397
+r equals two times ten to the minus seven,
+times ten, over five times ten to the
+
+55
+00:03:18,397 --> 00:03:21,398
+minus five. Zero point zero four meters.
+
+56
+00:03:22,548 --> 00:03:27,361
+At two centimeters the cable's field is
+twice the Earth's. At four centimeters,
+
+57
+00:03:27,361 --> 00:03:28,458
+the two are equal.
+
+58
+00:03:28,908 --> 00:03:33,913
+Notice the pattern: double the distance,
+and the field halves. For a wire, the
+
+59
+00:03:33,913 --> 00:03:37,057
+field goes as one over r, not one over r
+squared.
+
+60
+00:03:37,507 --> 00:03:39,726
+Tip: convert centimeters to meters first.
+
+61
+00:03:40,176 --> 00:03:44,375
+Tip: keep compasses away from
+current-carrying wires if you want a true
+
+62
+00:03:44,375 --> 00:03:44,848
+reading.
+
+63
+00:03:45,998 --> 00:03:51,070
+Your turn. A jumper cable carries fifty
+amps while starting a car. What is the
+
+64
+00:03:51,070 --> 00:03:54,062
+magnetic field ten centimeters from the
+cable?
+
+65
+00:03:54,512 --> 00:03:55,706
+Pause the video now.
+
+66
+00:03:56,156 --> 00:04:02,063
+B equals two times ten to the minus seven,
+times fifty, over zero point one. One
+
+67
+00:04:02,063 --> 00:04:04,647
+times ten to the minus four teslas.
+
+68
+00:04:04,947 --> 00:04:08,680
+Hold a magnet near an old tube television,
+and the picture bends.
+
+69
+00:04:09,130 --> 00:04:12,842
+The magnet is pushing on the moving
+electrons that draw the picture.
+
+70
+00:04:13,992 --> 00:04:19,145
+A magnetic field pushes on a charge only
+if the charge is moving, and only if it
+
+71
+00:04:19,145 --> 00:04:20,627
+moves across the field.
+
+72
+00:04:21,077 --> 00:04:26,282
+For a charge moving perpendicular to the
+field, the force is F equals q v B.
+
+73
+00:04:27,432 --> 00:04:32,164
+The force is perpendicular to both the
+velocity and the field. Use your right
+
+74
+00:04:32,164 --> 00:04:36,835
+hand: point your fingers along the
+velocity, curl them toward the field, and
+
+75
+00:04:36,835 --> 00:04:39,784
+your thumb gives the force on a positive
+charge.
+
+76
+00:04:40,234 --> 00:04:45,312
+Because the force is always sideways, it
+changes the charge's direction, but not
+
+77
+00:04:45,312 --> 00:04:47,850
+its speed. The charge moves in a circle.
+
+78
+00:04:49,000 --> 00:04:54,750
+A current is just many moving charges. So
+a wire carrying current in a magnetic
+
+79
+00:04:54,750 --> 00:04:57,662
+field feels a force too: F equals B I L.
+
+80
+00:04:58,112 --> 00:05:00,352
+L is the length of wire inside the field.
+
+81
+00:05:01,502 --> 00:05:07,241
+Example: a wire zero point five meters
+long carries four amps, perpendicular to a
+
+82
+00:05:07,241 --> 00:05:09,438
+field of zero point two teslas.
+
+83
+00:05:09,888 --> 00:05:15,583
+The force is zero point two, times four,
+times zero point five: zero point four
+
+84
+00:05:15,583 --> 00:05:16,160
+newtons.
+
+85
+00:05:17,310 --> 00:05:22,424
+Put a loop of wire in a magnetic field,
+and the forces on its two sides push in
+
+86
+00:05:22,424 --> 00:05:24,755
+opposite directions. The loop turns.
+
+87
+00:05:25,205 --> 00:05:29,194
+That's an electric motor. It turns
+electrical energy into motion.
+
+88
+00:05:30,344 --> 00:05:31,710
+Now try one yourself.
+
+89
+00:05:32,160 --> 00:05:37,154
+A proton, with a charge of one point six
+times ten to the minus nineteenth
+
+90
+00:05:37,154 --> 00:05:42,620
+coulombs, moves at two times ten to the
+sixth meters per second, perpendicular to
+
+91
+00:05:42,620 --> 00:05:46,602
+a field of zero point five teslas. What is
+the force on it?
+
+92
+00:05:47,052 --> 00:05:48,247
+Pause the video now.
+
+93
+00:05:48,697 --> 00:05:54,905
+F equals q v B: one point six times ten to
+the minus nineteenth, times two times ten
+
+94
+00:05:54,905 --> 00:06:00,375
+to the sixth, times zero point five.
+That's one point six times ten to the
+
+95
+00:06:00,375 --> 00:06:02,222
+minus thirteenth newtons.
+
+96
+00:06:02,522 --> 00:06:05,679
+Now let's work through a complete example,
+step by step.
+
+97
+00:06:06,829 --> 00:06:12,581
+A proton moves at three times ten to the
+sixth meters per second, perpendicular to
+
+98
+00:06:12,581 --> 00:06:15,597
+a magnetic field of zero point five
+teslas.
+
+99
+00:06:16,047 --> 00:06:22,104
+A proton's charge is one point six times
+ten to the minus nineteenth coulombs. Its
+
+100
+00:06:22,104 --> 00:06:27,717
+mass is one point six seven times ten to
+the minus twenty seventh kilograms.
+
+101
+00:06:28,167 --> 00:06:33,031
+Find the magnetic force on the proton, and
+the radius of the circle it moves in.
+
+102
+00:06:34,181 --> 00:06:36,293
+The magnetic force on a moving charge.
+
+103
+00:06:36,743 --> 00:06:41,938
+This force always points toward the center
+of the circle, so it is the centripetal
+
+104
+00:06:41,938 --> 00:06:43,079
+force from Unit 4.
+
+105
+00:06:43,529 --> 00:06:44,745
+Solve for the radius.
+
+106
+00:06:45,895 --> 00:06:51,547
+Force: one point six times ten to the
+minus nineteenth, times three times ten to
+
+107
+00:06:51,547 --> 00:06:56,563
+the sixth, times zero point five. Two
+point four times ten to the minus
+
+108
+00:06:56,563 --> 00:06:57,905
+thirteenth newtons.
+
+109
+00:06:58,355 --> 00:07:03,731
+For the radius, first m times v: about
+five times ten to the minus twenty first.
+
+110
+00:07:04,181 --> 00:07:07,595
+Then q times B: eight times ten to the
+minus twentieth.
+
+111
+00:07:08,045 --> 00:07:11,223
+Divide: about zero point zero six three
+meters.
+
+112
+00:07:12,373 --> 00:07:17,778
+The force is tiny, but so is the proton.
+It whips around a circle only about six
+
+113
+00:07:17,778 --> 00:07:19,264
+centimeters in radius.
+
+114
+00:07:19,714 --> 00:07:24,514
+This is how particle accelerators and mass
+spectrometers steer charged particles.
+
+115
+00:07:24,964 --> 00:07:30,055
+Tip: a faster or heavier particle makes a
+bigger circle. A stronger field makes a
+
+116
+00:07:30,055 --> 00:07:30,809
+smaller one.
+
+117
+00:07:31,259 --> 00:07:35,761
+Tip: the magnetic force does no work. The
+proton's speed never changes.
+
+118
+00:07:36,911 --> 00:07:42,377
+Your turn. A wire two meters long carries
+five amps, perpendicular to a field of
+
+119
+00:07:42,377 --> 00:07:45,999
+zero point one teslas. What is the force
+on the wire?
+
+120
+00:07:46,449 --> 00:07:47,643
+Pause the video now.
+
+121
+00:07:48,093 --> 00:07:53,107
+F equals B I L: zero point one, times
+five, times two. One newton.
+
+122
+00:07:53,407 --> 00:07:57,908
+Currents create magnetic fields. So can a
+magnetic field create a current?
+
+123
+00:07:58,358 --> 00:08:02,993
+Michael Faraday found the answer in
+eighteen thirty one: yes, but only when
+
+124
+00:08:02,993 --> 00:08:04,353
+the field is changing.
+
+125
+00:08:05,503 --> 00:08:10,588
+Push a magnet into a coil of wire, and a
+current flows. Hold the magnet still, and
+
+126
+00:08:10,588 --> 00:08:14,804
+the current stops. Pull it out, and the
+current flows the other way.
+
+127
+00:08:15,254 --> 00:08:17,665
+This is called electromagnetic induction.
+
+128
+00:08:18,815 --> 00:08:23,711
+Faraday's law says the induced voltage
+depends on how fast the magnetic flux
+
+129
+00:08:23,711 --> 00:08:25,322
+through the coil changes.
+
+130
+00:08:25,772 --> 00:08:31,541
+Flux is the field times the area it passes
+through. And more turns of wire give more
+
+131
+00:08:31,541 --> 00:08:36,417
+voltage: the voltage equals N, times the
+change in flux, over the time.
+
+132
+00:08:37,567 --> 00:08:42,495
+Lenz's law gives the direction: the
+induced current always opposes the change
+
+133
+00:08:42,495 --> 00:08:43,455
+that caused it.
+
+134
+00:08:43,905 --> 00:08:47,148
+Push a north pole toward a coil, and the
+coil pushes back.
+
+135
+00:08:48,298 --> 00:08:53,252
+A generator is a coil spinning in a
+magnetic field. The flux through the coil
+
+136
+00:08:53,252 --> 00:08:56,212
+keeps changing, so it keeps producing
+voltage.
+
+137
+00:08:56,662 --> 00:09:01,748
+It's a motor run backwards: motion in,
+electricity out. Nearly all the world's
+
+138
+00:09:01,748 --> 00:09:03,638
+electricity is made this way.
+
+139
+00:09:04,788 --> 00:09:10,015
+A transformer uses induction to change
+voltage. Two coils share an iron core.
+
+140
+00:09:10,465 --> 00:09:17,309
+The voltages are in the same ratio as the
+number of turns: V s over V p equals N s
+
+141
+00:09:17,309 --> 00:09:18,060
+over N p.
+
+142
+00:09:19,210 --> 00:09:24,446
+Example: a transformer has five hundred
+turns on its primary coil, and twenty five
+
+143
+00:09:24,446 --> 00:09:28,980
+on its secondary. The primary is connected
+to one hundred twenty volts.
+
+144
+00:09:29,430 --> 00:09:34,998
+The secondary voltage is one twenty, times
+twenty five over five hundred: six volts.
+
+145
+00:09:36,148 --> 00:09:37,514
+Now try one yourself.
+
+146
+00:09:37,964 --> 00:09:43,389
+The flux through a coil of one hundred
+turns changes by zero point zero two
+
+147
+00:09:43,389 --> 00:09:47,585
+webers in zero point one seconds. What
+voltage is induced?
+
+148
+00:09:48,035 --> 00:09:49,230
+Pause the video now.
+
+149
+00:09:49,680 --> 00:09:55,286
+Voltage equals N, times the change in
+flux, over the time: one hundred times
+
+150
+00:09:55,286 --> 00:09:59,344
+zero point zero two, over zero point one.
+Twenty volts.
+
+151
+00:09:59,644 --> 00:10:02,801
+Now let's work through a complete example,
+step by step.
+
+152
+00:10:03,951 --> 00:10:09,520
+A hand-crank generator has a coil of two
+hundred turns. Each turn has an area of
+
+153
+00:10:09,520 --> 00:10:11,887
+zero point zero one square meters.
+
+154
+00:10:12,337 --> 00:10:17,591
+As you crank, the field through the coil
+changes from zero to zero point five
+
+155
+00:10:17,591 --> 00:10:19,911
+teslas, in zero point one seconds.
+
+156
+00:10:20,361 --> 00:10:25,341
+Find the induced voltage. Then find the
+current and power when it's connected to a
+
+157
+00:10:25,341 --> 00:10:26,313
+twenty ohm bulb.
+
+158
+00:10:27,463 --> 00:10:32,747
+Flux is field times area, so the change in
+flux is the change in field, times the
+
+159
+00:10:32,747 --> 00:10:33,073
+area.
+
+160
+00:10:33,523 --> 00:10:35,337
+Faraday's law gives the voltage.
+
+161
+00:10:35,787 --> 00:10:40,309
+Then Unit 9: Ohm's law for the current,
+and P equals I V for the power.
+
+162
+00:10:41,459 --> 00:10:42,185
+Part a.
+
+163
+00:10:42,635 --> 00:10:49,409
+Change in flux: zero point five times zero
+point zero one, zero point zero zero five
+
+164
+00:10:49,409 --> 00:10:49,973
+webers.
+
+165
+00:10:50,423 --> 00:10:56,372
+Voltage: two hundred, times zero point
+zero zero five, over zero point one. Ten
+
+166
+00:10:56,372 --> 00:10:56,823
+volts.
+
+167
+00:10:57,273 --> 00:10:58,105
+Part b.
+
+168
+00:10:58,555 --> 00:11:01,414
+Current: ten over twenty, zero point five
+amps.
+
+169
+00:11:01,864 --> 00:11:04,701
+Power: zero point five times ten, five
+watts.
+
+170
+00:11:05,851 --> 00:11:10,576
+The generator produces ten volts, driving
+half an amp through the bulb, for five
+
+171
+00:11:10,576 --> 00:11:11,462
+watts of power.
+
+172
+00:11:11,912 --> 00:11:16,731
+That five watts comes from you. By Lenz's
+law, the coil pushes back, so the crank
+
+173
+00:11:16,731 --> 00:11:19,528
+gets harder to turn when the bulb is
+connected.
+
+174
+00:11:19,978 --> 00:11:24,784
+Tip: crank twice as fast, and the flux
+changes in half the time. The voltage
+
+175
+00:11:24,784 --> 00:11:25,290
+doubles.
+
+176
+00:11:25,740 --> 00:11:30,220
+Tip: more turns means more voltage, for
+the same magnet and the same speed.
+
+177
+00:11:31,370 --> 00:11:36,554
+Your turn. A transformer must step one
+hundred twenty volts down to twelve volts.
+
+178
+00:11:36,554 --> 00:11:41,674
+Its primary coil has one thousand turns.
+How many turns does the secondary need?
+
+179
+00:11:42,124 --> 00:11:43,319
+Pause the video now.
+
+180
+00:11:43,769 --> 00:11:49,025
+The turns are in the same ratio as the
+voltages. Twelve over one twenty is one
+
+181
+00:11:49,025 --> 00:11:52,259
+tenth, so the secondary needs one hundred
+turns.
+
+182
+00:11:52,559 --> 00:11:57,296
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+183
+00:11:57,296 --> 00:11:58,511
+idea from this unit.
+
+184
+00:11:59,661 --> 00:12:05,303
+A wind turbine spins a coil of five
+hundred turns. The flux through the coil
+
+185
+00:12:05,303 --> 00:12:10,797
+changes by zero point zero four webers
+every zero point zero five seconds.
+
+186
+00:12:11,247 --> 00:12:16,291
+A transformer steps the voltage up to
+twenty thousand volts. Its primary coil
+
+187
+00:12:16,291 --> 00:12:17,732
+has one hundred turns.
+
+188
+00:12:18,182 --> 00:12:23,613
+The power cable then carries thirty amps.
+The Earth's field is five times ten to the
+
+189
+00:12:23,613 --> 00:12:26,588
+minus five teslas, perpendicular to the
+cable.
+
+190
+00:12:27,038 --> 00:12:32,165
+Find the generator voltage, the secondary
+turns, the cable's field one point five
+
+191
+00:12:32,165 --> 00:12:36,659
+meters away, and the force of the Earth's
+field on ten meters of cable.
+
+192
+00:12:37,809 --> 00:12:41,350
+Lesson three: Faraday's law gives the
+generator voltage.
+
+193
+00:12:41,800 --> 00:12:45,939
+Lesson three again: transformer voltages
+follow the turns ratio.
+
+194
+00:12:46,389 --> 00:12:50,080
+Lesson one: a current makes a magnetic
+field around the cable.
+
+195
+00:12:50,530 --> 00:12:53,900
+Lesson two: a current in a magnetic field
+feels a force.
+
+196
+00:12:55,050 --> 00:12:55,776
+Part a.
+
+197
+00:12:56,226 --> 00:13:02,303
+Five hundred, times zero point zero four,
+over zero point zero five. Four hundred
+
+198
+00:13:02,303 --> 00:13:02,754
+volts.
+
+199
+00:13:03,204 --> 00:13:04,036
+Part b.
+
+200
+00:13:04,486 --> 00:13:09,616
+Twenty thousand over four hundred is a
+ratio of fifty. So the secondary needs
+
+201
+00:13:09,616 --> 00:13:12,614
+fifty times one hundred, five thousand
+turns.
+
+202
+00:13:13,064 --> 00:13:13,874
+Part c.
+
+203
+00:13:14,324 --> 00:13:19,884
+Two times ten to the minus seven, times
+thirty, over one point five. Four times
+
+204
+00:13:19,884 --> 00:13:21,855
+ten to the minus six teslas.
+
+205
+00:13:22,305 --> 00:13:23,137
+Part d.
+
+206
+00:13:23,587 --> 00:13:29,384
+Five times ten to the minus five, times
+thirty, times ten. Zero point zero one
+
+207
+00:13:29,384 --> 00:13:30,350
+five newtons.
+
+208
+00:13:31,500 --> 00:13:36,215
+The generator makes four hundred volts.
+The transformer needs five thousand
+
+209
+00:13:36,215 --> 00:13:41,183
+secondary turns. The cable's field is four
+millionths of a tesla, and the Earth
+
+210
+00:13:41,183 --> 00:13:44,641
+pushes on it with only fifteen thousandths
+of a newton.
+
+211
+00:13:45,091 --> 00:13:49,795
+Why step the voltage up? For the same
+power, a higher voltage means a lower
+
+212
+00:13:49,795 --> 00:13:53,496
+current, and much less energy wasted as
+heat in the cables.
+
+213
+00:13:53,946 --> 00:13:58,287
+Tip: the cable's field at one and a half
+meters is less than a tenth of the
+
+214
+00:13:58,287 --> 00:14:00,602
+Earth's. It fades quickly with distance.
+
+215
+00:14:01,052 --> 00:14:06,683
+Tip: generators, motors and transformers
+are all the same physics: electricity and
+
+216
+00:14:06,683 --> 00:14:09,223
+magnetism are two sides of one force.
+
+217
+00:14:10,373 --> 00:14:16,195
+Your turn. The wind picks up, and the same
+flux change now happens in zero point zero
+
+218
+00:14:16,195 --> 00:14:19,482
+two five seconds. What is the generator
+voltage?
+
+219
+00:14:19,932 --> 00:14:21,127
+Pause the video now.
+
+220
+00:14:21,577 --> 00:14:27,283
+Half the time means twice the voltage.
+Five hundred, times zero point zero four,
+
+221
+00:14:27,283 --> 00:14:30,921
+over zero point zero two five: eight
+hundred volts.
+
+222
+00:14:31,371 --> 00:14:35,830
+That completes Unit 10. Next, Unit 11:
+thermal and modern physics.
+
+223
+00:14:36,980 --> 00:14:41,679
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+224
+00:14:41,679 --> 00:14:43,038
+don't miss the next one.
+
