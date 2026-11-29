@@ -1,44 +1,74 @@
-Put Newton's laws to work: draw free-body diagrams, understand weight, the normal force and apparent weight in an elevator, static and kinetic friction, objects on inclined planes, and tension in ropes, pulleys and Atwood machines. Each section ends with a practice problem you can pause and try.
+Put Newton's laws to work: draw free-body diagrams, understand weight, the normal force and apparent weight in an elevator, static and kinetic friction, objects on inclined planes, and tension in ropes, pulleys and Atwood machines. Every lesson is followed by a step-by-step worked example with a work table, common-mistake tips and a practice problem you can pause and try. The video ends with one bigger problem that puts the whole unit together.
 
 Course: High School Physics · Unit 3: Forces and Newton's Laws · Part 2 of 2
 Previous: Forces and Newton's Three Laws of Motion (Unit 3, Part 1)
 Next: High School Physics, Unit 4: Circular Motion and Gravity
 
 0:00 Introduction
-0:24 Free-Body Diagrams
-0:36 How to draw one
-0:54 Rules: forces on the object
-1:10 Hanging lamp
-1:22 Pulled box
+0:29 Free-Body Diagrams
+0:40 How to draw one
+0:57 Rules: forces on the object
+1:11 Hanging lamp
+1:23 Pulled box
 1:40 Adding the forces
-2:00 Your turn
-2:30 Weight W = mg
-2:49 The normal force
-3:05 Apparent weight
-3:16 Elevator going up
-3:35 Going down and free fall
-3:57 Your turn
-4:18 Friction
-4:31 What friction is
-4:41 Static friction
-5:02 Kinetic friction
-5:20 Crate example
-5:51 Coefficients of friction
-6:06 Your turn
-6:36 Inclined Planes
-6:47 Tilted axes
-7:02 Splitting gravity
-7:17 Normal force on a ramp
-7:28 Frictionless ramp
-7:49 Ramp with friction
-8:08 Your turn
-8:37 Tension, Pulleys and Connected Objects
-8:49 What tension is
-9:09 Hanging bucket
-9:35 Two blocks on a table
-10:13 Atwood machine
-10:38 The method
-10:52 Your turn
+1:59 Your turn
+2:18 Worked example: A Box Pulled at an Angle
+2:45 The plan
+2:58 Work table
+3:19 Result and tips
+3:40 Your turn
+4:04 Weight, Normal Force and Apparent Weight
+4:30 The normal force
+4:46 Apparent weight
+4:56 Elevator going up
+5:14 Going down and free fall
+5:35 Your turn
+5:55 Worked example: Weighing Yourself in an Elevator
+6:17 The plan
+6:28 Work table
+6:48 Result and tips
+7:09 Your turn
+7:27 Friction
+7:38 What friction is
+7:48 Static friction
+8:09 Kinetic friction
+8:25 Crate example
+8:54 Coefficients of friction
+9:08 Your turn
+9:36 Worked example: Getting a Box Moving
+10:00 The plan
+10:13 Work table
+10:40 Result and tips
+11:05 Your turn
+11:26 Inclined Planes
+11:36 Tilted axes
+11:50 Splitting gravity
+12:04 Normal force on a ramp
+12:15 Frictionless ramp
+12:35 Ramp with friction
+12:52 Your turn
+13:20 Worked example: A Box Resting on a Ramp
+13:44 The plan
+13:56 Work table
+14:21 Result and tips
+14:45 Your turn
+15:05 Tension, Pulleys and Connected Objects
+15:16 What tension is
+15:35 Hanging bucket
+15:59 Two blocks on a table
+16:34 Atwood machine
+16:57 The method
+17:10 Your turn
+17:38 Worked example: Lifting Two Hanging Blocks
+18:01 The plan
+18:13 Work table
+18:36 Result and tips
+18:55 Your turn
+19:19 Putting it together: Hauling a Crate Up a Ramp
+19:57 The plan
+20:22 Work table
+21:26 Result and tips
+21:56 Your turn
 
 High School Physics, the complete course (11 units, full syllabus):
 • Unit 1: Measurement and Motion Basics
@@ -54,5 +84,5 @@ High School Physics, the complete course (11 units, full syllabus):
 • Unit 11: Thermal and Modern Physics
 Follow the whole course in order in the "High School Physics (Full Course)" playlist.
 
-School Physics, Explained covers the full physics syllabus: High School Physics, AP Physics 1, AP Physics 2 and AP Physics C.
+School Physics, Explained is the physics series on the School STEM, Explained channel, which covers full courses in math, physics and computer science. Physics courses: High School Physics, AP Physics 1, AP Physics 2 and AP Physics C.
 #physics #highschoolphysics #forces
