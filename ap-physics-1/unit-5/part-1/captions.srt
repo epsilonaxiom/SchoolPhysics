@@ -1,0 +1,1055 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,144
+This is AP Physics 1, Unit 5, Torque and
+Rotational Dynamics, Part 1. In this
+
+3
+00:00:08,144 --> 00:00:12,503
+video, we'll cover four topics, each with
+a worked example.
+
+4
+00:00:12,953 --> 00:00:14,361
+Rotational Kinematics.
+
+5
+00:00:14,811 --> 00:00:17,222
+Connecting Linear and Rotational Motion.
+
+6
+00:00:17,672 --> 00:00:18,269
+Torque.
+
+7
+00:00:18,719 --> 00:00:20,042
+Rotational Inertia.
+
+8
+00:00:20,492 --> 00:00:21,580
+Let's get started.
+
+9
+00:00:23,216 --> 00:00:27,748
+Watch a spinning wheel. Every point on it
+moves at a different speed, but they all
+
+10
+00:00:27,748 --> 00:00:30,235
+turn through the same angle in the same
+time.
+
+11
+00:00:30,685 --> 00:00:33,181
+So to describe rotation, we measure
+angles.
+
+12
+00:00:34,331 --> 00:00:39,847
+Angular position, theta, is measured in
+radians. One radian is the angle where the
+
+13
+00:00:39,847 --> 00:00:41,797
+arc length equals the radius.
+
+14
+00:00:42,247 --> 00:00:45,959
+A full circle is two pi radians, about six
+point two eight.
+
+15
+00:00:47,109 --> 00:00:53,081
+Angular velocity, omega, is the rate of
+change of angle: delta theta over delta t,
+
+16
+00:00:53,081 --> 00:00:54,683
+in radians per second.
+
+17
+00:00:55,133 --> 00:01:00,789
+Angular acceleration, alpha, is the rate
+of change of omega, in radians per second
+
+18
+00:01:00,789 --> 00:01:01,341
+squared.
+
+19
+00:01:01,791 --> 00:01:04,607
+By convention, counterclockwise is
+positive.
+
+20
+00:01:05,757 --> 00:01:11,946
+These match linear motion exactly. Theta
+replaces x, omega replaces v, and alpha
+
+21
+00:01:11,946 --> 00:01:12,797
+replaces a.
+
+22
+00:01:13,247 --> 00:01:17,556
+So for constant angular acceleration, we
+get the same three equations.
+
+23
+00:01:18,006 --> 00:01:24,253
+Omega equals omega zero plus alpha t.
+Theta equals theta zero, plus omega zero
+
+24
+00:01:24,253 --> 00:01:30,500
+t, plus one half alpha t squared. And
+omega squared equals omega zero squared,
+
+25
+00:01:30,500 --> 00:01:32,662
+plus two alpha delta theta.
+
+26
+00:01:33,812 --> 00:01:39,151
+Example: a fan starts from rest and speeds
+up at four radians per second squared for
+
+27
+00:01:39,151 --> 00:01:39,977
+five seconds.
+
+28
+00:01:40,427 --> 00:01:45,334
+Its final angular velocity is four times
+five, twenty radians per second.
+
+29
+00:01:45,784 --> 00:01:50,644
+It turns through one half, times four,
+times twenty five: fifty radians. That's
+
+30
+00:01:50,644 --> 00:01:52,120
+about eight revolutions.
+
+31
+00:01:53,270 --> 00:01:58,251
+The graphs work the same way too. The
+slope of an omega versus time graph is
+
+32
+00:01:58,251 --> 00:02:01,462
+alpha, and the area under it is the angle
+turned.
+
+33
+00:02:02,612 --> 00:02:03,977
+Now try one yourself.
+
+34
+00:02:04,427 --> 00:02:09,447
+A wheel spinning at thirty radians per
+second slows steadily to rest in six
+
+35
+00:02:09,447 --> 00:02:14,198
+seconds. Find its angular acceleration,
+and the angle it turns through.
+
+36
+00:02:14,648 --> 00:02:15,843
+Pause the video now.
+
+37
+00:02:16,293 --> 00:02:21,826
+Alpha is minus thirty over six, minus five
+radians per second squared. The average
+
+38
+00:02:21,826 --> 00:02:25,402
+omega is fifteen, so it turns through
+ninety radians.
+
+39
+00:02:25,702 --> 00:02:28,859
+Now let's work through a complete example,
+step by step.
+
+40
+00:02:30,009 --> 00:02:34,990
+A washing machine drum starts from rest,
+and reaches one hundred twenty radians per
+
+41
+00:02:34,990 --> 00:02:36,431
+second in eight seconds.
+
+42
+00:02:36,881 --> 00:02:40,593
+When the cycle ends, it slows steadily to
+rest in twelve seconds.
+
+43
+00:02:41,043 --> 00:02:45,860
+Find the angular acceleration and the
+number of revolutions while speeding up.
+
+44
+00:02:45,860 --> 00:02:48,701
+Then find the angle turned while slowing
+down.
+
+45
+00:02:49,851 --> 00:02:53,563
+Angular acceleration is the change in
+omega over time.
+
+46
+00:02:54,013 --> 00:02:58,131
+The angle turned is the average angular
+velocity times the time.
+
+47
+00:02:58,581 --> 00:03:00,949
+And one revolution is two pi radians.
+
+48
+00:03:02,099 --> 00:03:06,899
+Speeding up: one hundred twenty over
+eight. Fifteen radians per second squared.
+
+49
+00:03:07,349 --> 00:03:12,042
+The average omega is sixty, for eight
+seconds: four hundred eighty radians.
+
+50
+00:03:12,492 --> 00:03:15,756
+Divide by two pi: about seventy six
+revolutions.
+
+51
+00:03:16,206 --> 00:03:21,226
+Slowing down: the average is again sixty,
+but for twelve seconds. Seven hundred
+
+52
+00:03:21,226 --> 00:03:22,179
+twenty radians.
+
+53
+00:03:23,329 --> 00:03:28,522
+The drum speeds up at fifteen radians per
+second squared through about seventy six
+
+54
+00:03:28,522 --> 00:03:33,335
+revolutions, then turns another seven
+hundred twenty radians while stopping.
+
+55
+00:03:33,785 --> 00:03:39,339
+While slowing, the angular acceleration is
+minus ten radians per second squared:
+
+56
+00:03:39,339 --> 00:03:41,145
+opposite in sign to omega.
+
+57
+00:03:41,595 --> 00:03:45,648
+Tip: these are the same equations as for
+linear motion, with new letters.
+
+58
+00:03:46,098 --> 00:03:48,978
+Tip: keep angles in radians until the very
+end.
+
+59
+00:03:50,128 --> 00:03:55,047
+Your turn. A wheel speeds up from ten
+radians per second to thirty radians per
+
+60
+00:03:55,047 --> 00:04:00,155
+second, while turning through one hundred
+radians. Find its angular acceleration.
+
+61
+00:04:00,605 --> 00:04:01,799
+Pause the video now.
+
+62
+00:04:02,249 --> 00:04:07,792
+Use omega squared equals omega zero
+squared plus two alpha delta theta. Nine
+
+63
+00:04:07,792 --> 00:04:13,407
+hundred minus one hundred, over two
+hundred. Four radians per second squared.
+
+64
+00:04:13,707 --> 00:04:18,315
+On a merry go round, the rider at the edge
+moves much faster than the rider near the
+
+65
+00:04:18,315 --> 00:04:18,699
+middle.
+
+66
+00:04:19,149 --> 00:04:24,184
+Yet both have the same angular velocity.
+The link between them is the radius.
+
+67
+00:04:25,334 --> 00:04:29,451
+With the angle in radians, the arc length
+is s equals r theta.
+
+68
+00:04:29,901 --> 00:04:34,317
+Divide by time, and the tangential speed
+is v equals r omega.
+
+69
+00:04:35,467 --> 00:04:40,608
+So for the same omega, a point twice as
+far from the axis moves twice as fast.
+
+70
+00:04:41,058 --> 00:04:45,424
+That's why the outside of a spinning disk
+can be a blur, while the center barely
+
+71
+00:04:45,424 --> 00:04:45,752
+moves.
+
+72
+00:04:46,902 --> 00:04:53,069
+If the rotation is speeding up, each point
+also has a tangential acceleration: a t
+
+73
+00:04:53,069 --> 00:04:54,198
+equals r alpha.
+
+74
+00:04:54,648 --> 00:05:00,305
+And because it moves in a circle, it has a
+centripetal acceleration: v squared over
+
+75
+00:05:00,305 --> 00:05:03,032
+r, which is the same as omega squared r.
+
+76
+00:05:03,482 --> 00:05:08,093
+The two are perpendicular. One changes the
+speed, and the other changes the
+
+77
+00:05:08,093 --> 00:05:08,708
+direction.
+
+78
+00:05:09,858 --> 00:05:15,448
+Example: a disk of radius zero point two
+meters spins at ten radians per second.
+
+79
+00:05:15,898 --> 00:05:20,826
+A point on the rim moves at zero point two
+times ten, two meters per second.
+
+80
+00:05:21,276 --> 00:05:26,166
+Its centripetal acceleration is one
+hundred times zero point two: twenty
+
+81
+00:05:26,166 --> 00:05:27,932
+meters per second squared.
+
+82
+00:05:29,082 --> 00:05:34,533
+This also connects a rope to a pulley. If
+a string unwinds without slipping, the
+
+83
+00:05:34,533 --> 00:05:38,554
+string's speed is r omega, and its
+acceleration is r alpha.
+
+84
+00:05:39,704 --> 00:05:41,069
+Now try one yourself.
+
+85
+00:05:41,519 --> 00:05:46,983
+A car's tires have a radius of zero point
+three meters, and the car moves at fifteen
+
+86
+00:05:46,983 --> 00:05:52,058
+meters per second without slipping. What
+is the angular velocity of the tires?
+
+87
+00:05:52,508 --> 00:05:53,702
+Pause the video now.
+
+88
+00:05:54,152 --> 00:06:00,104
+Omega equals v over r: fifteen over zero
+point three. Fifty radians per second.
+
+89
+00:06:00,404 --> 00:06:03,561
+Now let's work through a complete example,
+step by step.
+
+90
+00:06:04,711 --> 00:06:10,075
+A grinding wheel of radius zero point one
+five meters starts from rest, with an
+
+91
+00:06:10,075 --> 00:06:14,013
+angular acceleration of twenty radians per
+second squared.
+
+92
+00:06:14,463 --> 00:06:17,812
+Consider a point on its rim, three seconds
+after the start.
+
+93
+00:06:18,262 --> 00:06:22,714
+Find the angular velocity, the speed of
+the point, and its tangential and
+
+94
+00:06:22,714 --> 00:06:24,299
+centripetal accelerations.
+
+95
+00:06:25,449 --> 00:06:27,967
+First, the angular velocity from
+kinematics.
+
+96
+00:06:28,417 --> 00:06:31,979
+Then the radius converts angular
+quantities into linear ones.
+
+97
+00:06:32,429 --> 00:06:35,821
+And the centripetal acceleration is omega
+squared r.
+
+98
+00:06:36,971 --> 00:06:40,683
+Omega is twenty times three: sixty radians
+per second.
+
+99
+00:06:41,133 --> 00:06:46,147
+The rim speed is zero point one five times
+sixty: nine meters per second.
+
+100
+00:06:46,597 --> 00:06:52,051
+The tangential acceleration is zero point
+one five times twenty: three meters per
+
+101
+00:06:52,051 --> 00:06:53,061
+second squared.
+
+102
+00:06:53,511 --> 00:06:59,160
+The centripetal acceleration is thirty six
+hundred times zero point one five: five
+
+103
+00:06:59,160 --> 00:07:01,916
+hundred forty meters per second squared.
+
+104
+00:07:03,066 --> 00:07:07,659
+The rim point moves at nine meters per
+second, with three meters per second
+
+105
+00:07:07,659 --> 00:07:11,578
+squared along the rim, and five hundred
+forty toward the center.
+
+106
+00:07:12,028 --> 00:07:16,895
+The centripetal acceleration is about
+fifty five g. That's why a cracked
+
+107
+00:07:16,895 --> 00:07:18,855
+grinding wheel can fly apart.
+
+108
+00:07:19,305 --> 00:07:24,583
+Tip: the tangential acceleration stays
+constant, but the centripetal acceleration
+
+109
+00:07:24,583 --> 00:07:26,473
+grows as the wheel speeds up.
+
+110
+00:07:26,923 --> 00:07:30,891
+Tip: these formulas need radians, not
+degrees or revolutions.
+
+111
+00:07:32,041 --> 00:07:37,135
+Your turn. A rider sits zero point five
+meters from the center of a platform
+
+112
+00:07:37,135 --> 00:07:42,028
+turning at two radians per second. Find
+the rider's speed and centripetal
+
+113
+00:07:42,028 --> 00:07:42,899
+acceleration.
+
+114
+00:07:43,349 --> 00:07:44,544
+Pause the video now.
+
+115
+00:07:44,994 --> 00:07:50,596
+The speed is zero point five times two:
+one meter per second. The centripetal
+
+116
+00:07:50,596 --> 00:07:55,981
+acceleration is four times zero point
+five: two meters per second squared.
+
+117
+00:07:56,281 --> 00:08:01,239
+Push a door near its hinges, and it barely
+moves. Push at the handle, and it swings
+
+118
+00:08:01,239 --> 00:08:01,657
+easily.
+
+119
+00:08:02,107 --> 00:08:06,379
+The same force can have a very different
+turning effect. That turning effect is
+
+120
+00:08:06,379 --> 00:08:06,758
+torque.
+
+121
+00:08:07,908 --> 00:08:13,748
+Torque is r times F times sine theta. r is
+the distance from the axis to where the
+
+122
+00:08:13,748 --> 00:08:17,380
+force acts, and theta is the angle between
+r and F.
+
+123
+00:08:17,830 --> 00:08:19,430
+The unit is the newton meter.
+
+124
+00:08:20,580 --> 00:08:25,745
+Only the perpendicular part of the force
+produces torque. A force aimed straight at
+
+125
+00:08:25,745 --> 00:08:28,857
+the axis, or straight away from it,
+produces none.
+
+126
+00:08:29,307 --> 00:08:34,097
+So you get the most torque by pushing at
+ninety degrees, as far from the axis as
+
+127
+00:08:34,097 --> 00:08:34,576
+you can.
+
+128
+00:08:35,726 --> 00:08:39,438
+Another way to see it: torque is the force
+times its lever arm.
+
+129
+00:08:39,888 --> 00:08:44,162
+The lever arm is the perpendicular
+distance from the axis to the line of
+
+130
+00:08:44,162 --> 00:08:45,350
+action of the force.
+
+131
+00:08:46,500 --> 00:08:51,364
+Torque has a direction. Counterclockwise
+is positive, and clockwise is negative.
+
+132
+00:08:51,814 --> 00:08:54,928
+The net torque is the sum of all the
+torques, with their signs.
+
+133
+00:08:56,078 --> 00:09:01,182
+Example: you push on a wrench zero point
+two five meters from the bolt, with forty
+
+134
+00:09:01,182 --> 00:09:02,862
+newtons, at ninety degrees.
+
+135
+00:09:03,312 --> 00:09:07,664
+The torque is zero point two five times
+forty: ten newton meters.
+
+136
+00:09:08,114 --> 00:09:12,104
+Push at thirty degrees instead, and it
+drops to five newton meters.
+
+137
+00:09:13,254 --> 00:09:14,619
+Now try one yourself.
+
+138
+00:09:15,069 --> 00:09:20,005
+A sixty newton force acts on a door, zero
+point eight meters from the hinge, at
+
+139
+00:09:20,005 --> 00:09:22,941
+thirty degrees to the door. What is the
+torque?
+
+140
+00:09:23,391 --> 00:09:24,586
+Pause the video now.
+
+141
+00:09:25,036 --> 00:09:30,006
+Zero point eight, times sixty, times sine
+thirty. Twenty four newton meters.
+
+142
+00:09:30,306 --> 00:09:33,463
+Now let's work through a complete example,
+step by step.
+
+143
+00:09:34,613 --> 00:09:39,029
+A two meter rod is pivoted at its left
+end. Four forces act on it.
+
+144
+00:09:39,479 --> 00:09:44,426
+At the far end: thirty newtons straight
+up, and forty newtons directed along the
+
+145
+00:09:44,426 --> 00:09:47,394
+rod. At the middle: fifty newtons straight
+down.
+
+146
+00:09:47,844 --> 00:09:53,048
+And zero point five meters from the pivot:
+twenty newtons upward, at thirty degrees
+
+147
+00:09:53,048 --> 00:09:56,057
+to the rod. Find the net torque about the
+pivot.
+
+148
+00:09:57,207 --> 00:09:59,554
+Use r F sine theta for each force.
+
+149
+00:10:00,004 --> 00:10:04,569
+Give counterclockwise torques a plus sign,
+and clockwise torques a minus sign.
+
+150
+00:10:05,019 --> 00:10:05,958
+Then add them.
+
+151
+00:10:07,108 --> 00:10:12,253
+Thirty newtons up at two meters turns the
+rod counterclockwise. Plus sixty newton
+
+152
+00:10:12,253 --> 00:10:12,697
+meters.
+
+153
+00:10:13,147 --> 00:10:17,073
+Forty newtons along the rod points through
+the pivot. Zero torque.
+
+154
+00:10:17,523 --> 00:10:21,768
+Fifty newtons down at one meter turns it
+clockwise. Minus fifty.
+
+155
+00:10:22,218 --> 00:10:27,793
+Twenty newtons at thirty degrees: zero
+point five, times twenty, times one half.
+
+156
+00:10:27,793 --> 00:10:28,490
+Plus five.
+
+157
+00:10:28,940 --> 00:10:34,039
+Net: sixty, plus zero, minus fifty, plus
+five. Plus fifteen newton meters.
+
+158
+00:10:35,189 --> 00:10:38,517
+The net torque is fifteen newton meters,
+counterclockwise.
+
+159
+00:10:38,967 --> 00:10:44,103
+The largest force, fifty newtons, did not
+give the largest torque. Distance and
+
+160
+00:10:44,103 --> 00:10:45,793
+angle matter just as much.
+
+161
+00:10:46,243 --> 00:10:49,891
+Tip: a force whose line passes through the
+pivot has zero torque.
+
+162
+00:10:50,341 --> 00:10:55,013
+Tip: decide each sign by asking which way
+that force alone would turn the rod.
+
+163
+00:10:56,163 --> 00:11:00,986
+Your turn. You push on a door with twenty
+five newtons, perpendicular to the door.
+
+164
+00:11:00,986 --> 00:11:05,102
+How far from the hinge must you push to
+produce fifteen newton meters?
+
+165
+00:11:05,552 --> 00:11:06,747
+Pause the video now.
+
+166
+00:11:07,197 --> 00:11:12,466
+r equals torque over force: fifteen over
+twenty five. Zero point six meters.
+
+167
+00:11:12,766 --> 00:11:18,057
+Hold a long stick at its middle, and twist
+it back and forth. Easy. Now hold it at
+
+168
+00:11:18,057 --> 00:11:20,702
+one end, and try again. It's much harder.
+
+169
+00:11:21,152 --> 00:11:26,123
+The mass hasn't changed. What changed is
+where the mass is, relative to the axis.
+
+170
+00:11:27,273 --> 00:11:32,563
+Rotational inertia, I, measures how hard
+it is to change an object's rotation.
+
+171
+00:11:33,013 --> 00:11:38,477
+For a single point mass, I equals m r
+squared, where r is the distance from the
+
+172
+00:11:38,477 --> 00:11:41,589
+axis. The unit is the kilogram meter
+squared.
+
+173
+00:11:42,739 --> 00:11:46,558
+For several masses, add them up: I is the
+sum of m r squared.
+
+174
+00:11:47,008 --> 00:11:50,677
+Mass far from the axis counts much more,
+because r is squared.
+
+175
+00:11:51,827 --> 00:11:57,423
+For solid objects, the results are
+standard. A hoop: M R squared. A solid
+
+176
+00:11:57,423 --> 00:12:02,558
+disk: one half M R squared. A solid
+sphere: two fifths M R squared.
+
+177
+00:12:03,008 --> 00:12:08,400
+A rod about its center: one twelfth M L
+squared. About its end: one third M L
+
+178
+00:12:08,400 --> 00:12:08,960
+squared.
+
+179
+00:12:10,110 --> 00:12:14,483
+The same object has different rotational
+inertia about different axes.
+
+180
+00:12:14,933 --> 00:12:20,582
+The parallel axis theorem connects them: I
+equals I at the center of mass, plus M d
+
+181
+00:12:20,582 --> 00:12:24,597
+squared, where d is the distance the axis
+has been shifted.
+
+182
+00:12:25,747 --> 00:12:30,999
+Example: two one kilogram masses on a
+light rod, each zero point five meters
+
+183
+00:12:30,999 --> 00:12:32,105
+from the center.
+
+184
+00:12:32,555 --> 00:12:38,348
+About the center, I is two, times one,
+times zero point two five: zero point five
+
+185
+00:12:38,348 --> 00:12:40,064
+kilogram meters squared.
+
+186
+00:12:40,514 --> 00:12:45,779
+About one end, one mass is on the axis and
+the other is one meter away. I is one
+
+187
+00:12:45,779 --> 00:12:48,279
+kilogram meter squared: twice as much.
+
+188
+00:12:49,429 --> 00:12:50,795
+Now try one yourself.
+
+189
+00:12:51,245 --> 00:12:56,938
+A solid disk has a mass of four kilograms
+and a radius of zero point five meters.
+
+190
+00:12:56,938 --> 00:13:00,311
+What is its rotational inertia about its
+center?
+
+191
+00:13:00,761 --> 00:13:01,956
+Pause the video now.
+
+192
+00:13:02,406 --> 00:13:08,244
+One half, times four, times zero point two
+five. Zero point five kilogram meters
+
+193
+00:13:08,244 --> 00:13:08,827
+squared.
+
+194
+00:13:09,128 --> 00:13:12,285
+Now let's work through a complete example,
+step by step.
+
+195
+00:13:13,435 --> 00:13:19,189
+A baton is a uniform rod, zero point eight
+meters long, with a mass of zero point
+
+196
+00:13:19,189 --> 00:13:20,326
+three kilograms.
+
+197
+00:13:20,776 --> 00:13:24,296
+A small zero point two kilogram cap is
+fixed to each end.
+
+198
+00:13:24,746 --> 00:13:28,522
+Find the rotational inertia about the
+center, and about one end.
+
+199
+00:13:29,672 --> 00:13:32,808
+Add the rod and the two caps. Each cap is
+a point mass.
+
+200
+00:13:33,258 --> 00:13:38,213
+For the rod: one twelfth M L squared about
+the center, and one third M L squared
+
+201
+00:13:38,213 --> 00:13:39,018
+about an end.
+
+202
+00:13:40,168 --> 00:13:41,811
+First, the axis at the center.
+
+203
+00:13:42,261 --> 00:13:48,922
+Rod: one twelfth, times zero point three,
+times zero point six four. Zero point zero
+
+204
+00:13:48,922 --> 00:13:49,557
+one six.
+
+205
+00:13:50,007 --> 00:13:56,421
+Caps: each is zero point four meters away.
+Two, times zero point two, times zero
+
+206
+00:13:56,421 --> 00:13:59,628
+point one six. Zero point zero six four.
+
+207
+00:14:00,078 --> 00:14:01,507
+Now, the axis at one end.
+
+208
+00:14:01,957 --> 00:14:08,474
+Rod: one third, times zero point three,
+times zero point six four. Zero point zero
+
+209
+00:14:08,474 --> 00:14:09,189
+six four.
+
+210
+00:14:09,639 --> 00:14:15,097
+Caps: one is on the axis, and the other is
+zero point eight meters away. Zero point
+
+211
+00:14:15,097 --> 00:14:16,018
+one two eight.
+
+212
+00:14:17,168 --> 00:14:22,681
+About the center, I is zero point zero
+eight. About one end, it's zero point one
+
+213
+00:14:22,681 --> 00:14:24,955
+nine two kilogram meters squared.
+
+214
+00:14:25,405 --> 00:14:31,365
+Check with the parallel axis theorem: zero
+point zero eight, plus zero point seven
+
+215
+00:14:31,365 --> 00:14:35,218
+times zero point one six, is zero point
+one nine two.
+
+216
+00:14:35,668 --> 00:14:40,191
+Tip: the caps hold less than half the
+mass, but most of the rotational inertia.
+
+217
+00:14:40,641 --> 00:14:43,137
+Tip: a mass on the axis contributes
+nothing.
+
+218
+00:14:44,287 --> 00:14:49,685
+Your turn. A hoop has a mass of two
+kilograms and a radius of zero point three
+
+219
+00:14:49,685 --> 00:14:53,353
+meters. Find its rotational inertia about
+its center.
+
+220
+00:14:53,803 --> 00:14:54,998
+Pause the video now.
+
+221
+00:14:55,448 --> 00:15:01,587
+For a hoop, I is M R squared: two times
+zero point zero nine. Zero point one eight
+
+222
+00:15:01,587 --> 00:15:03,384
+kilogram meters squared.
+
+223
+00:15:03,834 --> 00:15:05,605
+Next, rotational equilibrium.
+
+224
+00:15:06,755 --> 00:15:11,454
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+225
+00:15:11,454 --> 00:15:12,813
+don't miss the next one.
+
