@@ -1,587 +1,1353 @@
 1
-00:00:00,000 --> 00:00:02,240
+00:00:00,000 --> 00:00:02,005
 Welcome to School Physics, Explained.
 
 2
-00:00:02,690 --> 00:00:09,406
+00:00:02,455 --> 00:00:08,399
 This is AP Physics 1, Unit 1, Kinematics,
 Part 2. In this video, we'll cover four
 
 3
-00:00:09,406 --> 00:00:09,986
-topics.
+00:00:08,399 --> 00:00:10,967
+topics, each with a worked example.
 
 4
-00:00:10,436 --> 00:00:11,801
+00:00:11,417 --> 00:00:12,676
 Free Fall Problems.
 
 5
-00:00:12,251 --> 00:00:13,766
+00:00:13,126 --> 00:00:14,491
 Vectors and Components.
 
 6
-00:00:14,216 --> 00:00:15,517
+00:00:14,941 --> 00:00:16,179
 Projectile Motion.
 
 7
-00:00:15,967 --> 00:00:17,226
+00:00:16,629 --> 00:00:17,781
 Relative Motion.
 
 8
-00:00:17,676 --> 00:00:18,892
-Let's get started.
+00:00:18,231 --> 00:00:21,985
+And at the end, one bigger problem that
+puts the whole unit together.
 
 9
-00:00:20,533 --> 00:00:23,840
+00:00:22,435 --> 00:00:23,523
+Let's get started.
+
+10
+00:00:25,166 --> 00:00:28,238
 Free fall problems show up all over the A
 P exam.
 
-10
-00:00:24,290 --> 00:00:29,369
+11
+00:00:28,688 --> 00:00:33,451
 They're just constant acceleration
 problems, with the acceleration equal to
 
-11
-00:00:29,369 --> 00:00:30,114
+12
+00:00:33,451 --> 00:00:34,149
 negative g.
 
-12
-00:00:31,264 --> 00:00:33,717
+13
+00:00:35,299 --> 00:00:37,603
 Set up carefully. Choose up as positive.
 
-13
-00:00:34,167 --> 00:00:39,719
+14
+00:00:38,053 --> 00:00:43,091
 Then a is negative nine point eight meters
 per second squared, for the whole flight:
 
-14
-00:00:39,719 --> 00:00:42,231
+15
+00:00:43,091 --> 00:00:45,371
 going up, at the top, and coming down.
 
-15
-00:00:43,381 --> 00:00:48,727
+16
+00:00:46,521 --> 00:00:51,540
 Example: a ball is thrown straight up from
 the ground at fifteen meters per second.
 
-16
-00:00:48,727 --> 00:00:50,016
+17
+00:00:51,540 --> 00:00:52,750
 How high does it go?
 
-17
-00:00:50,466 --> 00:00:56,414
+18
+00:00:53,200 --> 00:00:58,733
 At the top, v is zero. Use v squared
 equals v naught squared, plus two a delta
 
-18
-00:00:56,414 --> 00:00:56,567
+19
+00:00:58,733 --> 00:00:58,875
 y.
 
-19
-00:00:57,017 --> 00:01:03,392
+20
+00:00:59,325 --> 00:01:05,369
 Zero equals two hundred twenty five, minus
 nineteen point six delta y. So the maximum
 
-20
-00:01:03,392 --> 00:01:06,468
+21
+00:01:05,369 --> 00:01:08,285
 height is about eleven point five meters.
 
-21
-00:01:07,618 --> 00:01:09,303
+22
+00:01:09,435 --> 00:01:10,992
 How long is the ball in the air?
 
-22
-00:01:09,753 --> 00:01:13,316
+23
+00:01:11,442 --> 00:01:14,770
 It lands back at its starting height, so
 delta y is zero.
 
-23
-00:01:13,766 --> 00:01:20,411
+24
+00:01:15,220 --> 00:01:21,387
 Zero equals fifteen t, minus four point
 nine t squared. So t is fifteen over four
 
-24
-00:01:20,411 --> 00:01:23,856
+25
+00:01:21,387 --> 00:01:24,585
 point nine, about three point one seconds.
 
-25
-00:01:25,006 --> 00:01:26,265
+26
+00:01:25,735 --> 00:01:26,866
 Notice the symmetry.
 
-26
-00:01:26,715 --> 00:01:31,643
+27
+00:01:27,316 --> 00:01:31,945
 The trip up takes as long as the trip
 down, about one point five seconds each.
 
-27
-00:01:32,093 --> 00:01:36,830
+28
+00:01:32,395 --> 00:01:36,797
 And the ball lands with the same speed it
 was thrown with, fifteen meters per
 
-28
-00:01:36,830 --> 00:01:38,429
+29
+00:01:36,797 --> 00:01:38,283
 second, but pointing down.
 
-29
-00:01:39,579 --> 00:01:40,880
+30
+00:01:39,433 --> 00:01:40,628
 Here's a common trap.
 
-30
-00:01:41,330 --> 00:01:47,190
+31
+00:01:41,078 --> 00:01:46,568
 At the top, the velocity is zero, but the
 acceleration is not. It's still nine point
 
-31
-00:01:47,190 --> 00:01:50,120
+32
+00:01:46,568 --> 00:01:49,313
 eight meters per second squared, downward.
 
-32
-00:01:51,270 --> 00:01:52,742
+33
+00:01:50,463 --> 00:01:51,828
 Now try one yourself.
 
-33
-00:01:53,192 --> 00:01:58,804
+34
+00:01:52,278 --> 00:01:57,562
 A stone is dropped from a bridge, and hits
 the water two point five seconds later.
 
-34
-00:01:58,804 --> 00:02:04,280
+35
+00:01:57,562 --> 00:02:02,718
 How high is the bridge, and how fast is
 the stone moving at impact? Use g equals
 
-35
-00:02:04,280 --> 00:02:06,333
+36
+00:02:02,718 --> 00:02:04,651
 ten meters per second squared.
 
-36
-00:02:06,783 --> 00:02:08,063
+37
+00:02:05,101 --> 00:02:06,296
 Pause the video now.
 
-37
-00:02:08,513 --> 00:02:13,935
+38
+00:02:06,746 --> 00:02:11,908
 The height is one half, times ten, times
 two point five squared, which is about
 
-38
-00:02:13,935 --> 00:02:19,288
+39
+00:02:11,908 --> 00:02:17,005
 thirty one meters. The speed is ten times
 two point five, which is twenty five
 
-39
-00:02:19,288 --> 00:02:20,524
+40
+00:02:17,005 --> 00:02:18,181
 meters per second.
 
-40
-00:02:20,824 --> 00:02:25,411
+41
+00:02:18,481 --> 00:02:21,638
+Now let's work through a complete example,
+step by step.
+
+42
+00:02:22,788 --> 00:02:27,960
+A ball is thrown straight up at twenty
+meters per second, from the edge of a roof
+
+43
+00:02:27,960 --> 00:02:31,407
+twenty five meters above the ground. Use g
+equals ten.
+
+44
+00:02:31,857 --> 00:02:36,822
+It misses the roof on the way down. Find
+its maximum height above the ground, the
+
+45
+00:02:36,822 --> 00:02:39,580
+time until it lands, and its speed at
+impact.
+
+46
+00:02:40,730 --> 00:02:43,332
+Put the origin on the ground, with up
+positive.
+
+47
+00:02:43,782 --> 00:02:47,281
+Landing means y equals zero, which gives a
+quadratic.
+
+48
+00:02:47,731 --> 00:02:51,123
+For speeds, use v equals v zero minus g t.
+
+49
+00:02:52,273 --> 00:02:57,206
+Rise above the roof: twenty squared over
+twenty, twenty meters. So the peak is
+
+50
+00:02:57,206 --> 00:02:59,420
+forty five meters above the ground.
+
+51
+00:02:59,870 --> 00:03:05,675
+Landing: divide the quadratic by minus
+five. t squared minus four t minus five
+
+52
+00:03:05,675 --> 00:03:06,568
+equals zero.
+
+53
+00:03:07,018 --> 00:03:12,757
+It factors as t minus five, times t plus
+one. The positive root is five seconds.
+
+54
+00:03:13,207 --> 00:03:17,879
+Velocity at impact: twenty minus fifty,
+minus thirty meters per second.
+
+55
+00:03:18,329 --> 00:03:23,641
+Check: v squared equals four hundred plus
+two times ten times twenty five, which is
+
+56
+00:03:23,641 --> 00:03:26,009
+nine hundred. So the speed is thirty.
+
+57
+00:03:27,159 --> 00:03:32,278
+The ball peaks forty five meters above the
+ground, lands after five seconds, and hits
+
+58
+00:03:32,278 --> 00:03:33,964
+at thirty meters per second.
+
+59
+00:03:34,414 --> 00:03:39,699
+Tip: the negative root, minus one second,
+is not physical here. Always say why you
+
+60
+00:03:39,699 --> 00:03:40,601
+reject a root.
+
+61
+00:03:41,051 --> 00:03:45,442
+Tip: the whole flight is one free fall.
+You don't need to split it into up and
+
+62
+00:03:45,442 --> 00:03:45,723
+down.
+
+63
+00:03:46,873 --> 00:03:52,003
+Your turn. A ball is thrown straight down
+at ten meters per second from a forty
+
+64
+00:03:52,003 --> 00:03:57,198
+meter roof. Use g equals ten. How long
+until it lands, and how fast is it going?
+
+65
+00:03:57,648 --> 00:03:58,843
+Pause the video now.
+
+66
+00:03:59,293 --> 00:04:05,266
+Forty equals ten t plus five t squared, so
+t squared plus two t minus eight is zero.
+
+67
+00:04:05,266 --> 00:04:11,026
+That's t minus two, times t plus four, so
+t is two seconds. The speed is ten plus
+
+68
+00:04:11,026 --> 00:04:13,373
+twenty, thirty meters per second.
+
+69
+00:04:13,673 --> 00:04:18,046
 So far, everything moved along a line. Now
 we go to two dimensions.
 
-41
-00:02:25,861 --> 00:02:29,871
+70
+00:04:18,496 --> 00:04:22,230
 To do that, we need one tool: breaking a
 vector into components.
 
-42
-00:02:31,021 --> 00:02:34,861
+71
+00:04:23,380 --> 00:04:26,921
 A vector has a size and a direction. We
 draw it as an arrow.
 
-43
-00:02:35,311 --> 00:02:39,948
+72
+00:04:27,371 --> 00:04:31,767
 Here's a velocity of ten meters per
 second, at thirty degrees above the
 
-44
-00:02:39,948 --> 00:02:40,666
+73
+00:04:31,767 --> 00:04:32,448
 horizontal.
 
-45
-00:02:41,816 --> 00:02:47,433
+74
+00:04:33,598 --> 00:04:38,810
 Any vector can be replaced by two
 perpendicular pieces: one along x, and one
 
-46
-00:02:47,433 --> 00:02:48,024
+75
+00:04:38,810 --> 00:04:39,358
 along y.
 
-47
-00:02:48,474 --> 00:02:52,549
+76
+00:04:39,808 --> 00:04:43,563
 Drop a line straight down from the tip.
 That makes a right triangle.
 
-48
-00:02:52,999 --> 00:02:58,417
+77
+00:04:44,013 --> 00:04:49,048
 The horizontal side is the x component.
 The vertical side is the y component.
 
-49
-00:02:59,567 --> 00:03:01,103
+78
+00:04:50,198 --> 00:04:51,627
 Use trig on the triangle.
 
-50
-00:03:01,553 --> 00:03:07,435
+79
+00:04:52,077 --> 00:04:57,571
 The x component is the magnitude times
 cosine of the angle. The y component is
 
-51
-00:03:07,435 --> 00:03:10,300
+80
+00:04:57,571 --> 00:05:00,248
 the magnitude times sine of the angle.
 
-52
-00:03:10,750 --> 00:03:17,424
+81
+00:05:00,698 --> 00:05:06,915
 So v x is ten cosine thirty, about eight
 point seven meters per second. And v y is
 
-53
-00:03:17,424 --> 00:03:21,331
+82
+00:05:06,915 --> 00:05:10,554
 ten sine thirty, exactly five meters per
 second.
 
-54
-00:03:22,481 --> 00:03:26,492
+83
+00:05:11,704 --> 00:05:15,416
 You can also go backwards. Given the
 components, find the vector.
 
-55
-00:03:26,942 --> 00:03:32,766
+84
+00:05:15,866 --> 00:05:21,250
 The magnitude comes from the Pythagorean
 theorem: the square root of v x squared
 
-56
-00:03:32,766 --> 00:03:34,003
+85
+00:05:21,250 --> 00:05:22,394
 plus v y squared.
 
-57
-00:03:34,453 --> 00:03:38,485
+86
+00:05:22,844 --> 00:05:26,513
 And the angle is the inverse tangent of v
 y over v x.
 
-58
-00:03:39,635 --> 00:03:41,875
+87
+00:05:27,663 --> 00:05:29,668
 Components make adding vectors easy.
 
-59
-00:03:42,325 --> 00:03:46,208
+88
+00:05:30,118 --> 00:05:33,809
 Just add the x parts together, and add the
 y parts together.
 
-60
-00:03:46,658 --> 00:03:51,010
+89
+00:05:34,259 --> 00:05:38,440
 For example, three, four, plus one,
 negative two, gives four, two.
 
-61
-00:03:52,160 --> 00:03:53,632
+90
+00:05:39,590 --> 00:05:40,956
 Now try one yourself.
 
-62
-00:03:54,082 --> 00:04:00,267
+91
+00:05:41,406 --> 00:05:47,042
 A force of twenty newtons points at sixty
 degrees above the horizontal. Find its x
 
-63
-00:04:00,267 --> 00:04:01,549
+92
+00:05:47,042 --> 00:05:48,211
 and y components.
 
-64
-00:04:01,999 --> 00:04:03,279
+93
+00:05:48,661 --> 00:05:49,856
 Pause the video now.
 
-65
-00:04:03,729 --> 00:04:10,251
+94
+00:05:50,306 --> 00:05:56,315
 F x is twenty cosine sixty, which is ten
 newtons. F y is twenty sine sixty, about
 
-66
-00:04:10,251 --> 00:04:12,667
+95
+00:05:56,315 --> 00:05:58,540
 seventeen point three newtons.
 
-67
-00:04:12,967 --> 00:04:15,740
+96
+00:05:58,840 --> 00:06:01,997
+Now let's work through a complete example,
+step by step.
+
+97
+00:06:03,147 --> 00:06:05,067
+A delivery drone makes three moves.
+
+98
+00:06:05,517 --> 00:06:10,490
+First, thirty meters at fifty three
+degrees north of east. Then forty meters
+
+99
+00:06:10,490 --> 00:06:12,323
+west. Then ten meters south.
+
+100
+00:06:12,773 --> 00:06:18,226
+Use cosine fifty three equals zero point
+six, and sine fifty three equals zero
+
+101
+00:06:18,226 --> 00:06:21,093
+point eight. Find the total displacement.
+
+102
+00:06:22,243 --> 00:06:26,957
+Find the x and y components of each
+vector, with east and north positive.
+
+103
+00:06:27,407 --> 00:06:30,778
+Add the columns, then convert back to a
+size and a direction.
+
+104
+00:06:31,928 --> 00:06:37,618
+A: thirty times zero point six is eighteen
+east. Thirty times zero point eight is
+
+105
+00:06:37,618 --> 00:06:38,883
+twenty four north.
+
+106
+00:06:39,333 --> 00:06:40,847
+B: minus forty, zero.
+
+107
+00:06:41,297 --> 00:06:42,727
+C: zero, minus ten.
+
+108
+00:06:43,177 --> 00:06:46,206
+Add: x is minus twenty two, y is plus
+fourteen.
+
+109
+00:06:46,656 --> 00:06:51,306
+Size: the square root of twenty two
+squared plus fourteen squared, about
+
+110
+00:06:51,306 --> 00:06:56,667
+twenty six meters. Angle: inverse tangent
+of fourteen over twenty two, about thirty
+
+111
+00:06:56,667 --> 00:06:58,347
+two degrees north of west.
+
+112
+00:06:59,497 --> 00:07:04,446
+The drone ends up about twenty six meters
+away, thirty two degrees north of west.
+
+113
+00:07:04,896 --> 00:07:09,923
+Tip: your calculator's inverse tangent
+can't tell which quadrant you're in. Use
+
+114
+00:07:09,923 --> 00:07:12,341
+the signs of the components to decide.
+
+115
+00:07:12,791 --> 00:07:17,735
+Tip: a table of components keeps the signs
+organized. That's where most mistakes
+
+116
+00:07:17,735 --> 00:07:18,167
+happen.
+
+117
+00:07:19,317 --> 00:07:24,391
+Your turn. Two forces act on a crate:
+fifty newtons at thirty seven degrees
+
+118
+00:07:24,391 --> 00:07:29,802
+above the positive x axis, and thirty
+newtons straight down. Find the net force.
+
+119
+00:07:29,802 --> 00:07:32,779
+Use sine thirty seven equals zero point
+six.
+
+120
+00:07:33,229 --> 00:07:34,423
+Pause the video now.
+
+121
+00:07:34,873 --> 00:07:40,601
+F one is forty along x, and thirty up. F
+two is thirty down. The y parts cancel, so
+
+122
+00:07:40,601 --> 00:07:43,983
+the net force is forty newtons, along
+positive x.
+
+123
+00:07:44,283 --> 00:07:46,779
 Throw a ball sideways, and it follows a
 curve.
 
-68
-00:04:16,190 --> 00:04:21,222
+124
+00:07:47,229 --> 00:07:51,919
 That curve looks complicated, but it's
 really two simple motions happening at the
 
-69
-00:04:21,222 --> 00:04:21,844
+125
+00:07:51,919 --> 00:07:52,498
 same time.
 
-70
-00:04:22,994 --> 00:04:27,580
+126
+00:07:53,648 --> 00:07:57,958
 Here's the key idea. Horizontal and
 vertical motion are independent.
 
-71
-00:04:28,030 --> 00:04:32,894
+127
+00:07:58,408 --> 00:08:02,930
 Watch two balls. One is dropped, and one
 is launched sideways at the same moment.
 
-72
-00:04:33,344 --> 00:04:37,974
+128
+00:08:03,380 --> 00:08:07,690
 They hit the ground at the same time.
 Gravity pulls both down the same way.
 
-73
-00:04:39,124 --> 00:04:40,553
+129
+00:08:08,840 --> 00:08:10,184
 So we split the motion.
 
-74
-00:04:41,003 --> 00:04:46,486
+130
+00:08:10,634 --> 00:08:15,583
 Horizontally, there is no acceleration, so
 the velocity v x stays constant.
 
-75
-00:04:46,936 --> 00:04:51,373
+131
+00:08:16,033 --> 00:08:20,150
 Vertically, the acceleration is negative
 g, just like free fall.
 
-76
-00:04:52,523 --> 00:04:57,930
+132
+00:08:21,300 --> 00:08:26,452
 Example: a ball rolls off a table one
 point two meters high, at three meters per
 
-77
-00:04:57,930 --> 00:04:59,755
+133
+00:08:26,452 --> 00:08:28,191
 second. Where does it land?
 
-78
-00:05:00,205 --> 00:05:06,432
+134
+00:08:28,641 --> 00:08:34,405
 First, the vertical part gives the time.
 One point two equals four point nine t
 
-79
-00:05:06,432 --> 00:05:10,530
+135
+00:08:34,405 --> 00:08:38,198
 squared, so t is about zero point four
 nine seconds.
 
-80
-00:05:10,980 --> 00:05:16,845
+136
+00:08:38,648 --> 00:08:44,062
 Then the horizontal part gives the
 distance. x equals three times zero point
 
-81
-00:05:16,845 --> 00:05:19,855
+137
+00:08:44,062 --> 00:08:46,840
 four nine, about one point five meters.
 
-82
-00:05:21,005 --> 00:05:25,549
+138
+00:08:47,990 --> 00:08:52,257
 Now a launch at an angle. Twenty meters
 per second, at thirty degrees.
 
-83
-00:05:25,999 --> 00:05:31,947
+139
+00:08:52,707 --> 00:08:58,206
 Split the launch velocity. v x is about
 seventeen point three, and v y is ten
 
-84
-00:05:31,947 --> 00:05:33,338
+140
+00:08:58,206 --> 00:08:59,491
 meters per second.
 
-85
-00:05:33,788 --> 00:05:39,677
+141
+00:08:59,941 --> 00:09:05,580
 At the peak, v y is zero, but v x is still
 seventeen point three. The ball never
 
-86
-00:05:39,677 --> 00:05:41,297
+142
+00:09:05,580 --> 00:09:07,130
 stops moving sideways.
 
-87
-00:05:42,447 --> 00:05:48,220
+143
+00:09:08,280 --> 00:09:13,724
 For level ground, the time of flight is
 two v y over g, about two point oh four
 
-88
-00:05:48,220 --> 00:05:48,804
+144
+00:09:13,724 --> 00:09:14,275
 seconds.
 
-89
-00:05:49,254 --> 00:05:54,865
+145
+00:09:14,725 --> 00:09:20,022
 So the range is seventeen point three
 times two point oh four, about thirty five
 
-90
-00:05:54,865 --> 00:05:55,356
+146
+00:09:20,022 --> 00:09:20,485
 meters.
 
-91
-00:05:56,506 --> 00:05:57,978
+147
+00:09:21,635 --> 00:09:23,000
 Now try one yourself.
 
-92
-00:05:58,428 --> 00:06:03,796
+148
+00:09:23,450 --> 00:09:28,505
 A stone is thrown horizontally at eight
 meters per second from a cliff twenty
 
-93
-00:06:03,796 --> 00:06:09,582
+149
+00:09:28,505 --> 00:09:33,954
 meters high. Use g equals ten meters per
 second squared. How far from the base does
 
-94
-00:06:09,582 --> 00:06:10,140
+150
+00:09:33,954 --> 00:09:34,480
 it land?
 
-95
-00:06:10,590 --> 00:06:11,870
+151
+00:09:34,930 --> 00:09:36,124
 Pause the video now.
 
-96
-00:06:12,320 --> 00:06:18,047
+152
+00:09:36,574 --> 00:09:41,778
 From twenty equals five t squared, t is
 two seconds. Then x is eight times two,
 
-97
-00:06:18,047 --> 00:06:19,786
+153
+00:09:41,778 --> 00:09:43,358
 which is sixteen meters.
 
-98
-00:06:20,086 --> 00:06:24,673
+154
+00:09:43,658 --> 00:09:46,815
+Now let's work through a complete example,
+step by step.
+
+155
+00:09:47,965 --> 00:09:53,022
+A ball is kicked off the edge of a twenty
+meter cliff, at twenty meters per second,
+
+156
+00:09:53,022 --> 00:09:55,581
+thirty seven degrees above the horizontal.
+
+157
+00:09:56,031 --> 00:10:01,681
+Use g equals ten, cosine thirty seven
+equals zero point eight, sine equals zero
+
+158
+00:10:01,681 --> 00:10:07,402
+point six. Find the time in the air, how
+far out it lands, and its impact speed.
+
+159
+00:10:08,552 --> 00:10:12,499
+Components first: sixteen meters per
+second across, and twelve up.
+
+160
+00:10:12,949 --> 00:10:18,175
+Vertical: put the origin at the bottom of
+the cliff. Landing means y equals zero.
+
+161
+00:10:18,625 --> 00:10:23,378
+Horizontal: constant velocity. Then
+combine the final components for the
+
+162
+00:10:23,378 --> 00:10:24,236
+impact speed.
+
+163
+00:10:25,386 --> 00:10:30,165
+Rearrange: five t squared minus twelve t
+minus twenty equals zero.
+
+164
+00:10:30,615 --> 00:10:35,977
+Quadratic formula: twelve plus the square
+root of one forty four plus four hundred,
+
+165
+00:10:35,977 --> 00:10:39,724
+all over ten. That's about three point
+five three seconds.
+
+166
+00:10:40,174 --> 00:10:44,462
+Range: sixteen times three point five
+three, about fifty six meters.
+
+167
+00:10:44,912 --> 00:10:50,404
+Final vertical velocity: twelve minus ten
+times three point five three, about minus
+
+168
+00:10:50,404 --> 00:10:52,059
+twenty three point three.
+
+169
+00:10:52,509 --> 00:10:57,244
+Impact speed: the square root of sixteen
+squared plus twenty three point three
+
+170
+00:10:57,244 --> 00:11:00,765
+squared, about twenty eight point three
+meters per second.
+
+171
+00:11:01,915 --> 00:11:07,002
+The ball flies for about three and a half
+seconds, lands about fifty six meters out,
+
+172
+00:11:07,002 --> 00:11:09,424
+at about twenty eight meters per second.
+
+173
+00:11:09,874 --> 00:11:14,835
+Tip: the time-up-times-two shortcut fails
+here, because it lands lower than it
+
+174
+00:11:14,835 --> 00:11:16,679
+started. Solve the quadratic.
+
+175
+00:11:17,129 --> 00:11:22,445
+Tip: a quick check: v squared should equal
+v zero squared plus two g h. Four hundred
+
+176
+00:11:22,445 --> 00:11:27,571
+plus four hundred is eight hundred, and
+twenty eight point three squared is about
+
+177
+00:11:27,571 --> 00:11:28,457
+eight hundred.
+
+178
+00:11:29,607 --> 00:11:35,120
+Your turn. A stone is thrown horizontally
+at fifteen meters per second from a forty
+
+179
+00:11:35,120 --> 00:11:40,167
+five meter cliff. Find its time in the
+air, its range, and its impact speed.
+
+180
+00:11:40,617 --> 00:11:41,812
+Pause the video now.
+
+181
+00:11:42,262 --> 00:11:47,272
+Forty five equals five t squared, so t is
+three seconds. The range is forty five
+
+182
+00:11:47,272 --> 00:11:52,095
+meters. The final vertical speed is
+thirty, so the impact speed is the square
+
+183
+00:11:52,095 --> 00:11:56,729
+root of fifteen squared plus thirty
+squared, about thirty three point five
+
+184
+00:11:56,729 --> 00:11:57,857
+meters per second.
+
+185
+00:11:58,157 --> 00:12:02,381
 You're on a train, and you toss a ball
 straight up. It lands back in your hand.
 
-99
-00:06:25,123 --> 00:06:30,221
+186
+00:12:02,831 --> 00:12:07,546
 But someone on the platform sees the ball
 fly forward in a curve. Who is right?
 
-100
-00:06:31,371 --> 00:06:35,672
+187
+00:12:08,696 --> 00:12:12,689
 Both are. Velocity depends on the
 reference frame, the point of view you
 
-101
-00:06:35,672 --> 00:06:36,449
+188
+00:12:12,689 --> 00:12:13,410
 measure from.
 
-102
-00:06:36,899 --> 00:06:42,120
+189
+00:12:13,860 --> 00:12:18,784
 On the train, the ball moves only up and
 down. From the platform, it also moves
 
-103
-00:06:42,120 --> 00:06:43,640
+190
+00:12:18,784 --> 00:12:20,218
 forward with the train.
 
-104
-00:06:44,790 --> 00:06:46,987
+191
+00:12:21,368 --> 00:12:23,480
 Here's the rule for adding velocities.
 
-105
-00:06:47,437 --> 00:06:53,379
+192
+00:12:23,930 --> 00:12:29,461
 The velocity of A relative to C equals the
 velocity of A relative to B, plus the
 
-106
-00:06:53,379 --> 00:06:55,459
+193
+00:12:29,461 --> 00:12:31,396
 velocity of B relative to C.
 
-107
-00:06:55,909 --> 00:06:59,941
+194
+00:12:31,846 --> 00:12:35,516
 Read the subscripts like a chain: the
 inner letters match and cancel.
 
-108
-00:07:01,091 --> 00:07:06,159
+195
+00:12:36,666 --> 00:12:41,471
 Example: you walk forward at one point
 five meters per second inside a train
 
-109
-00:07:06,159 --> 00:07:08,493
+196
+00:12:41,471 --> 00:12:43,684
 moving at twenty meters per second.
 
-110
-00:07:08,943 --> 00:07:13,658
+197
+00:12:44,134 --> 00:12:48,529
 Relative to the ground, you move at twenty
 one point five meters per second.
 
-111
-00:07:14,108 --> 00:07:19,000
+198
+00:12:48,979 --> 00:12:53,559
 Walk toward the back instead, and it's
 twenty minus one point five, which is
 
-112
-00:07:19,000 --> 00:07:21,447
+199
+00:12:53,559 --> 00:12:55,848
 eighteen point five meters per second.
 
-113
-00:07:22,597 --> 00:07:25,135
+200
+00:12:56,998 --> 00:12:59,366
 It works in two dimensions too, with
 vectors.
 
-114
-00:07:25,585 --> 00:07:30,987
+201
+00:12:59,816 --> 00:13:04,913
 A boat heads straight across a river at
 four meters per second. The current flows
 
-115
-00:07:30,987 --> 00:07:33,521
+202
+00:13:04,913 --> 00:13:07,304
 downstream at three meters per second.
 
-116
-00:07:33,971 --> 00:07:39,124
+203
+00:13:07,754 --> 00:13:12,616
 Add them as vectors. The speed relative to
 the shore is the square root of four
 
-117
-00:07:39,124 --> 00:07:43,038
+204
+00:13:12,616 --> 00:13:16,309
 squared plus three squared, which is five
 meters per second.
 
-118
-00:07:43,488 --> 00:07:48,987
+205
+00:13:16,759 --> 00:13:21,918
 The boat drifts downstream as it crosses,
 at an angle of about thirty seven degrees
 
-119
-00:07:48,987 --> 00:07:50,379
+206
+00:13:21,918 --> 00:13:23,223
 from straight across.
 
-120
-00:07:51,529 --> 00:07:53,001
+207
+00:13:24,373 --> 00:13:25,738
 Now try one yourself.
 
-121
-00:07:53,451 --> 00:07:59,109
+208
+00:13:26,188 --> 00:13:31,511
 A plane flies north at two hundred forty
 meters per second relative to the air. A
 
-122
-00:07:59,109 --> 00:08:04,697
+209
+00:13:31,511 --> 00:13:36,767
 wind blows east at seventy meters per
 second. What is the plane's speed relative
 
-123
-00:08:04,697 --> 00:08:05,675
+210
+00:13:36,767 --> 00:13:37,687
 to the ground?
 
-124
-00:08:06,125 --> 00:08:07,405
+211
+00:13:38,137 --> 00:13:39,332
 Pause the video now.
 
-125
-00:08:07,855 --> 00:08:12,477
+212
+00:13:39,782 --> 00:13:43,991
 The square root of two hundred forty
 squared plus seventy squared is two
 
-126
-00:08:12,477 --> 00:08:14,532
+213
+00:13:43,991 --> 00:13:45,862
 hundred fifty meters per second.
 
-127
-00:08:14,982 --> 00:08:20,401
-That's the end of Unit 1. Next, we start
-Unit 2: forces and Newton's laws.
+214
+00:13:46,162 --> 00:13:49,319
+Now let's work through a complete example,
+step by step.
 
-128
-00:08:21,551 --> 00:08:26,385
+215
+00:13:50,469 --> 00:13:55,039
+A pilot wants to fly due north. The
+plane's airspeed is two hundred fifty
+
+216
+00:13:55,039 --> 00:13:56,165
+meters per second.
+
+217
+00:13:56,615 --> 00:14:00,007
+A wind blows toward the east at fifty
+meters per second.
+
+218
+00:14:00,457 --> 00:14:04,747
+Which way should the pilot point the
+plane? What is the ground speed, and how
+
+219
+00:14:04,747 --> 00:14:07,199
+long does a six hundred kilometer trip
+take?
+
+220
+00:14:08,349 --> 00:14:13,330
+Velocity relative to the ground equals
+velocity relative to the air, plus the
+
+221
+00:14:13,330 --> 00:14:14,365
+wind's velocity.
+
+222
+00:14:14,815 --> 00:14:20,047
+To end up going due north, the plane's
+east-west part must cancel the wind. So it
+
+223
+00:14:20,047 --> 00:14:21,791
+points a bit west of north.
+
+224
+00:14:22,941 --> 00:14:28,591
+Heading: sine theta equals fifty over two
+fifty, zero point two. Theta is about
+
+225
+00:14:28,591 --> 00:14:31,453
+eleven point five degrees west of north.
+
+226
+00:14:31,903 --> 00:14:36,576
+Ground speed: the north part of the
+airspeed. The square root of two fifty
+
+227
+00:14:36,576 --> 00:14:41,375
+squared minus fifty squared, about two
+hundred forty five meters per second.
+
+228
+00:14:41,825 --> 00:14:46,867
+Time: six hundred thousand meters divided
+by two forty five, about twenty four
+
+229
+00:14:46,867 --> 00:14:48,289
+hundred fifty seconds.
+
+230
+00:14:48,739 --> 00:14:50,168
+That's about forty one minutes.
+
+231
+00:14:51,318 --> 00:14:56,328
+Point about eleven and a half degrees west
+of north. The plane moves north at about
+
+232
+00:14:56,328 --> 00:15:01,096
+two hundred forty five meters per second,
+and makes the trip in about forty one
+
+233
+00:15:01,096 --> 00:15:01,579
+minutes.
+
+234
+00:15:02,029 --> 00:15:06,303
+Tip: here the wind is a leg of the
+triangle, and the airspeed is the
+
+235
+00:15:06,303 --> 00:15:10,136
+hypotenuse. That's why we subtract squares
+instead of adding.
+
+236
+00:15:10,586 --> 00:15:15,912
+Tip: label each velocity with two letters:
+what moves, and relative to what. Then the
+
+237
+00:15:15,912 --> 00:15:17,541
+subscripts chain together.
+
+238
+00:15:18,691 --> 00:15:23,733
+Your turn. A boat moves at five meters per
+second relative to the water, and wants to
+
+239
+00:15:23,733 --> 00:15:28,598
+go straight across a river with a three
+meter per second current. The river is one
+
+240
+00:15:28,598 --> 00:15:31,149
+hundred meters wide. How long does it
+take?
+
+241
+00:15:31,599 --> 00:15:32,794
+Pause the video now.
+
+242
+00:15:33,244 --> 00:15:38,311
+The boat must aim upstream so that three
+meters per second of its velocity cancels
+
+243
+00:15:38,311 --> 00:15:43,069
+the current. The remaining part is the
+square root of twenty five minus nine,
+
+244
+00:15:43,069 --> 00:15:46,961
+four meters per second across. So it takes
+twenty five seconds.
+
+245
+00:15:47,261 --> 00:15:51,998
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+246
+00:15:51,998 --> 00:15:53,213
+idea from this unit.
+
+247
+00:15:54,363 --> 00:15:59,628
+A hot-air balloon rises at a steady five
+meters per second, while a wind carries it
+
+248
+00:15:59,628 --> 00:16:01,595
+east at four meters per second.
+
+249
+00:16:02,045 --> 00:16:07,115
+At thirty meters above the ground, a
+passenger lets go of a sandbag. Use g
+
+250
+00:16:07,115 --> 00:16:07,869
+equals ten.
+
+251
+00:16:08,319 --> 00:16:13,044
+Find the sandbag's starting velocity
+relative to the ground, its highest point,
+
+252
+00:16:13,044 --> 00:16:15,316
+when it lands, and how fast and where.
+
+253
+00:16:15,766 --> 00:16:19,457
+Then find how far the balloon is above the
+sandbag when it lands.
+
+254
+00:16:20,607 --> 00:16:24,872
+Relative motion: released from rest
+relative to the balloon, the sandbag
+
+255
+00:16:24,872 --> 00:16:28,308
+starts with the balloon's velocity
+relative to the ground.
+
+256
+00:16:28,758 --> 00:16:34,497
+Projectile motion: horizontal and vertical
+are independent. Horizontally, constant
+
+257
+00:16:34,497 --> 00:16:36,737
+velocity. Vertically, free fall.
+
+258
+00:16:37,187 --> 00:16:39,491
+Vectors: combine the components at the
+end.
+
+259
+00:16:40,641 --> 00:16:45,670
+Part a: the sandbag starts at four meters
+per second east, and five meters per
+
+260
+00:16:45,670 --> 00:16:49,345
+second up. That's about six point four
+meters per second.
+
+261
+00:16:49,795 --> 00:16:55,290
+Part b: it keeps rising at first. Extra
+height: five squared over twenty, one
+
+262
+00:16:55,290 --> 00:16:59,715
+point two five meters. Peak: thirty one
+point two five meters.
+
+263
+00:17:00,165 --> 00:17:06,572
+Part c: set y to zero. Thirty plus five t
+minus five t squared equals zero, or t
+
+264
+00:17:06,572 --> 00:17:09,616
+squared minus t minus six equals zero.
+
+265
+00:17:10,066 --> 00:17:14,674
+That's t minus three, times t plus two. It
+lands after three seconds.
+
+266
+00:17:15,124 --> 00:17:15,956
+Part d.
+
+267
+00:17:16,406 --> 00:17:21,959
+Vertical velocity at impact: five minus
+thirty, minus twenty five. Horizontal:
+
+268
+00:17:21,959 --> 00:17:22,742
+still four.
+
+269
+00:17:23,192 --> 00:17:27,930
+Impact speed: about twenty five point
+three meters per second. It lands four
+
+270
+00:17:27,930 --> 00:17:31,234
+times three, twelve meters east of the
+release point.
+
+271
+00:17:31,684 --> 00:17:37,079
+Part e: the balloon rose five times three,
+fifteen meters, to forty five meters. It
+
+272
+00:17:37,079 --> 00:17:42,149
+drifted twelve meters east too, so it's
+directly above the sandbag, forty five
+
+273
+00:17:42,149 --> 00:17:42,799
+meters up.
+
+274
+00:17:43,249 --> 00:17:48,554
+Check with a velocity graph: v y goes from
+plus five to minus twenty five in a
+
+275
+00:17:48,554 --> 00:17:53,722
+straight line. The area is the average,
+minus ten, times three, minus thirty
+
+276
+00:17:53,722 --> 00:17:56,646
+meters. That matches the thirty meter
+drop.
+
+277
+00:17:57,796 --> 00:18:03,152
+The sandbag rises to thirty one point two
+five meters, lands after three seconds,
+
+278
+00:18:03,152 --> 00:18:08,442
+twelve meters east, at about twenty five
+meters per second. The balloon is forty
+
+279
+00:18:08,442 --> 00:18:10,426
+five meters straight above it.
+
+280
+00:18:10,876 --> 00:18:15,705
+Notice: a dropped object is not at rest
+relative to the ground. It shares the
+
+281
+00:18:15,705 --> 00:18:18,214
+balloon's velocity, so it goes up first.
+
+282
+00:18:18,664 --> 00:18:23,336
+Tip: the sideways drift never affects the
+vertical motion or the time in the air.
+
+283
+00:18:23,786 --> 00:18:28,096
+Tip: check answers two ways when you can:
+equations and graphs should agree.
+
+284
+00:18:29,246 --> 00:18:34,070
+Your turn. Just before the sandbag hits
+the ground, what is its velocity relative
+
+285
+00:18:34,070 --> 00:18:34,963
+to the balloon?
+
+286
+00:18:35,413 --> 00:18:36,608
+Pause the video now.
+
+287
+00:18:37,058 --> 00:18:41,665
+Subtract the balloon's velocity.
+Horizontally, four minus four is zero.
+
+288
+00:18:41,665 --> 00:18:46,596
+Vertically, minus twenty five minus five
+is minus thirty. So relative to the
+
+289
+00:18:46,596 --> 00:18:51,074
+balloon, the sandbag falls straight down
+at thirty meters per second.
+
+290
+00:18:51,524 --> 00:18:56,601
+That completes Unit 1. Next, Unit 2: force
+and translational dynamics.
+
+291
+00:18:57,751 --> 00:19:02,451
 If this lesson helped, subscribe to School
-Physics, Explained, and tap the bell so
+STEM, Explained, and tap the bell so you
 
-129
-00:08:26,385 --> 00:08:28,036
-you don't miss the next one.
+292
+00:19:02,451 --> 00:19:03,810
+don't miss the next one.
 
