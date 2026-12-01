@@ -1,0 +1,873 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,423
+This is AP Physics 2, Unit 14, Waves,
+Sound and Physical Optics, Part 1. In this
+
+3
+00:00:08,423 --> 00:00:12,823
+video, we'll cover four topics, each with
+a worked example.
+
+4
+00:00:13,273 --> 00:00:15,449
+Mechanical Waves and Wave Equations.
+
+5
+00:00:15,899 --> 00:00:17,841
+Periodic Waves and Intensity.
+
+6
+00:00:18,291 --> 00:00:19,571
+Interference and Beats.
+
+7
+00:00:20,021 --> 00:00:21,919
+Standing Waves in Strings and Pipes.
+
+8
+00:00:22,369 --> 00:00:23,457
+Let's get started.
+
+9
+00:00:25,100 --> 00:00:29,674
+Do the wave at a stadium, and a shape
+travels around the stands, while every fan
+
+10
+00:00:29,674 --> 00:00:30,817
+stays at their seat.
+
+11
+00:00:31,267 --> 00:00:32,974
+That's the key idea of a wave.
+
+12
+00:00:34,124 --> 00:00:37,772
+A mechanical wave is a disturbance that
+travels through a medium.
+
+13
+00:00:38,222 --> 00:00:43,001
+It carries energy from place to place, but
+the medium itself doesn't travel along.
+
+14
+00:00:44,151 --> 00:00:49,375
+In a transverse wave, the medium moves
+perpendicular to the wave's direction. A
+
+15
+00:00:49,375 --> 00:00:51,425
+wave on a string is transverse.
+
+16
+00:00:51,875 --> 00:00:57,592
+In a longitudinal wave, the medium moves
+back and forth along the wave's direction.
+
+17
+00:00:57,592 --> 00:00:59,107
+Sound is longitudinal.
+
+18
+00:01:00,257 --> 00:01:05,164
+A periodic wave has a wavelength, lambda:
+the distance from one crest to the next.
+
+19
+00:01:05,614 --> 00:01:10,713
+Its period is the time for one cycle, and
+its frequency is one over the period.
+
+20
+00:01:11,863 --> 00:01:14,807
+In one period, the wave advances one
+wavelength.
+
+21
+00:01:15,257 --> 00:01:18,713
+So the wave speed equals the wavelength
+times the frequency.
+
+22
+00:01:19,863 --> 00:01:22,551
+The speed is set by the medium, not by the
+source.
+
+23
+00:01:23,001 --> 00:01:28,057
+On a string, it equals the square root of
+the tension, divided by the mass per unit
+
+24
+00:01:28,057 --> 00:01:28,483
+length.
+
+25
+00:01:29,633 --> 00:01:30,999
+Now try one yourself.
+
+26
+00:01:31,449 --> 00:01:36,579
+A wave has a frequency of five hertz, and
+a wavelength of two meters. Find its
+
+27
+00:01:36,579 --> 00:01:36,974
+speed.
+
+28
+00:01:37,424 --> 00:01:38,619
+Pause the video now.
+
+29
+00:01:39,069 --> 00:01:42,290
+Two meters times five hertz is ten meters
+per second.
+
+30
+00:01:42,590 --> 00:01:45,747
+Now let's work through a complete example,
+step by step.
+
+31
+00:01:46,897 --> 00:01:52,219
+A guitar string is under a tension of
+eighty newtons. Its mass per unit length
+
+32
+00:01:52,219 --> 00:01:55,495
+is zero point zero zero two kilograms per
+meter.
+
+33
+00:01:55,945 --> 00:01:59,891
+A wave with a frequency of two hundred
+fifty hertz travels along it.
+
+34
+00:02:00,341 --> 00:02:03,008
+Find the wave speed, the wavelength and
+the period.
+
+35
+00:02:04,158 --> 00:02:07,657
+The speed on a string comes from the
+tension and the mass per length.
+
+36
+00:02:08,107 --> 00:02:11,285
+Then use the wave equation, and the
+definition of period.
+
+37
+00:02:12,435 --> 00:02:17,891
+Eighty over zero point zero zero two is
+forty thousand. The square root is two
+
+38
+00:02:17,891 --> 00:02:19,710
+hundred meters per second.
+
+39
+00:02:20,160 --> 00:02:24,320
+Two hundred, over two hundred fifty hertz,
+is zero point eight meters.
+
+40
+00:02:24,770 --> 00:02:30,487
+One over two hundred fifty is zero point
+zero zero four seconds: four milliseconds.
+
+41
+00:02:31,637 --> 00:02:36,655
+The wave travels at two hundred meters per
+second, with a wavelength of zero point
+
+42
+00:02:36,655 --> 00:02:39,531
+eight meters and a period of four
+milliseconds.
+
+43
+00:02:39,981 --> 00:02:43,970
+Tighten the string, and the speed goes up.
+That's how a guitar is tuned.
+
+44
+00:02:44,420 --> 00:02:48,047
+Tip: the medium sets the speed. The source
+sets the frequency.
+
+45
+00:02:48,497 --> 00:02:50,993
+Tip: mu is mass per length, not the total
+mass.
+
+46
+00:02:52,143 --> 00:02:57,142
+Your turn. Sound travels at three hundred
+forty three meters per second. Find the
+
+47
+00:02:57,142 --> 00:03:00,228
+wavelength of a six hundred eighty six
+hertz tone.
+
+48
+00:03:00,678 --> 00:03:01,873
+Pause the video now.
+
+49
+00:03:02,323 --> 00:03:07,251
+Three hundred forty three over six hundred
+eighty six is zero point five meters.
+
+50
+00:03:07,550 --> 00:03:09,769
+A whisper and a shout can have the same
+pitch.
+
+51
+00:03:10,219 --> 00:03:13,803
+What's different is the amplitude, and the
+energy the wave carries.
+
+52
+00:03:14,953 --> 00:03:18,409
+Freeze a wave in time, and its shape is a
+sine curve in space.
+
+53
+00:03:18,859 --> 00:03:24,192
+The displacement equals the amplitude,
+times the cosine of two pi x over lambda.
+
+54
+00:03:25,342 --> 00:03:29,651
+Watch a single point instead, and it moves
+in simple harmonic motion.
+
+55
+00:03:30,101 --> 00:03:35,029
+Its displacement equals the amplitude,
+times the cosine of two pi f t.
+
+56
+00:03:36,179 --> 00:03:39,059
+The energy a wave carries depends on its
+amplitude.
+
+57
+00:03:39,509 --> 00:03:44,442
+Energy is proportional to the amplitude
+squared. Double the amplitude, and the
+
+58
+00:03:44,442 --> 00:03:46,656
+wave carries four times the energy.
+
+59
+00:03:47,806 --> 00:03:50,537
+Intensity is the power delivered per unit
+area.
+
+60
+00:03:50,987 --> 00:03:53,013
+It's measured in watts per square meter.
+
+61
+00:03:54,163 --> 00:03:58,451
+A source that radiates in all directions
+spreads its power over a sphere.
+
+62
+00:03:58,901 --> 00:04:04,263
+So intensity equals power over four pi r
+squared. Double the distance, and the
+
+63
+00:04:04,263 --> 00:04:06,325
+intensity drops to one fourth.
+
+64
+00:04:07,475 --> 00:04:08,841
+Now try one yourself.
+
+65
+00:04:09,291 --> 00:04:14,188
+The intensity of a sound is eight
+milliwatts per square meter, at a distance
+
+66
+00:04:14,188 --> 00:04:18,571
+of one meter from a small speaker. Find
+the intensity at two meters.
+
+67
+00:04:19,021 --> 00:04:20,215
+Pause the video now.
+
+68
+00:04:20,665 --> 00:04:25,011
+Doubling the distance divides the
+intensity by four: two milliwatts per
+
+69
+00:04:25,011 --> 00:04:25,807
+square meter.
+
+70
+00:04:26,107 --> 00:04:29,264
+Now let's work through a complete example,
+step by step.
+
+71
+00:04:30,414 --> 00:04:36,114
+A wave on a rope has an amplitude of zero
+point zero two meters, and a frequency of
+
+72
+00:04:36,114 --> 00:04:40,441
+four hertz. A point on the rope starts at
+its highest position.
+
+73
+00:04:40,891 --> 00:04:45,179
+Find that point's displacement after zero
+point one two five seconds.
+
+74
+00:04:45,629 --> 00:04:51,157
+Separately, a speaker radiates fifty watts
+of sound equally in all directions. Find
+
+75
+00:04:51,157 --> 00:04:54,354
+the intensity at five meters, and at ten
+meters.
+
+76
+00:04:55,504 --> 00:04:58,555
+A point on the wave moves in simple
+harmonic motion.
+
+77
+00:04:59,005 --> 00:05:01,202
+Intensity is power spread over a sphere.
+
+78
+00:05:02,352 --> 00:05:08,003
+Two pi, times four, times zero point one
+two five, is pi radians. That's half a
+
+79
+00:05:08,003 --> 00:05:08,432
+cycle.
+
+80
+00:05:08,882 --> 00:05:14,596
+The cosine of pi is negative one, so the
+point is at its lowest position: negative
+
+81
+00:05:14,596 --> 00:05:16,477
+zero point zero two meters.
+
+82
+00:05:16,927 --> 00:05:22,797
+At five meters, four pi r squared is three
+hundred fourteen square meters. Fifty over
+
+83
+00:05:22,797 --> 00:05:26,250
+that is zero point one six watts per
+square meter.
+
+84
+00:05:26,700 --> 00:05:32,131
+At ten meters, the area is four times
+larger, so the intensity is one fourth:
+
+85
+00:05:32,131 --> 00:05:33,612
+zero point zero four.
+
+86
+00:05:34,762 --> 00:05:40,343
+After an eighth of a second, the point is
+at negative zero point zero two meters.
+
+87
+00:05:40,343 --> 00:05:46,062
+The intensity is zero point one six watts
+per square meter at five meters, and zero
+
+88
+00:05:46,062 --> 00:05:47,647
+point zero four at ten.
+
+89
+00:05:48,097 --> 00:05:52,470
+Double the distance, one fourth the
+intensity. That's the inverse square law.
+
+90
+00:05:52,920 --> 00:05:56,462
+Tip: set your calculator to radians for
+two pi f t.
+
+91
+00:05:56,912 --> 00:06:00,240
+Tip: energy and intensity go with the
+amplitude squared.
+
+92
+00:06:01,390 --> 00:06:06,142
+Your turn. The amplitude of a wave is
+tripled. By what factor does its energy
+
+93
+00:06:06,142 --> 00:06:06,574
+change?
+
+94
+00:06:07,024 --> 00:06:08,218
+Pause the video now.
+
+95
+00:06:08,668 --> 00:06:13,588
+Energy is proportional to amplitude
+squared, so it increases by a factor of
+
+96
+00:06:13,588 --> 00:06:13,916
+nine.
+
+97
+00:06:14,216 --> 00:06:18,269
+Noise-cancelling headphones make sound
+disappear by adding more sound.
+
+98
+00:06:18,719 --> 00:06:20,362
+That works because of interference.
+
+99
+00:06:21,512 --> 00:06:25,602
+When two waves overlap, their
+displacements add. That's the principle of
+
+100
+00:06:25,602 --> 00:06:26,397
+superposition.
+
+101
+00:06:26,847 --> 00:06:30,517
+Afterward, each wave continues on as if
+nothing had happened.
+
+102
+00:06:31,667 --> 00:06:36,732
+When crest meets crest, the waves add to a
+larger amplitude. That's constructive
+
+103
+00:06:36,732 --> 00:06:37,555
+interference.
+
+104
+00:06:38,005 --> 00:06:41,525
+It happens when the path difference is a
+whole number of wavelengths.
+
+105
+00:06:42,675 --> 00:06:46,941
+When crest meets trough, the waves cancel.
+That's destructive interference.
+
+106
+00:06:47,391 --> 00:06:51,487
+It happens when the path difference is a
+half-integer number of wavelengths.
+
+107
+00:06:52,637 --> 00:06:56,627
+Two sounds with slightly different
+frequencies drift in and out of step.
+
+108
+00:06:57,077 --> 00:07:00,810
+The loudness rises and falls. Those pulses
+are called beats.
+
+109
+00:07:01,960 --> 00:07:05,523
+The beat frequency is the difference
+between the two frequencies.
+
+110
+00:07:05,973 --> 00:07:09,983
+Musicians tune by listening for the beats
+to slow down and disappear.
+
+111
+00:07:11,133 --> 00:07:12,499
+Now try one yourself.
+
+112
+00:07:12,949 --> 00:07:17,740
+Two tuning forks have frequencies of four
+hundred forty hertz, and four hundred
+
+113
+00:07:17,740 --> 00:07:20,287
+forty four hertz. Find the beat frequency.
+
+114
+00:07:20,737 --> 00:07:21,932
+Pause the video now.
+
+115
+00:07:22,382 --> 00:07:27,054
+Four hundred forty four minus four hundred
+forty is four beats per second.
+
+116
+00:07:27,354 --> 00:07:30,511
+Now let's work through a complete example,
+step by step.
+
+117
+00:07:31,661 --> 00:07:36,706
+Two speakers play the same six hundred
+eighty six hertz tone, in step. The speed
+
+118
+00:07:36,706 --> 00:07:40,237
+of sound is three hundred forty three
+meters per second.
+
+119
+00:07:40,687 --> 00:07:45,575
+A listener stands three meters from one
+speaker, and three point seven five meters
+
+120
+00:07:45,575 --> 00:07:46,469
+from the other.
+
+121
+00:07:46,919 --> 00:07:51,697
+Is the sound loud or quiet there? And what
+if the second distance is four meters?
+
+122
+00:07:52,847 --> 00:07:53,914
+Find the wavelength.
+
+123
+00:07:54,364 --> 00:07:56,775
+Then compare the path difference with the
+wavelength.
+
+124
+00:07:57,925 --> 00:08:02,853
+Three hundred forty three over six hundred
+eighty six is zero point five meters.
+
+125
+00:08:03,303 --> 00:08:07,672
+The path difference is zero point seven
+five meters. That's one and a half
+
+126
+00:08:07,672 --> 00:08:08,380
+wavelengths.
+
+127
+00:08:08,830 --> 00:08:13,215
+A half-integer number of wavelengths means
+crest meets trough: destructive
+
+128
+00:08:13,215 --> 00:08:14,697
+interference. It's quiet.
+
+129
+00:08:15,147 --> 00:08:19,712
+At four meters, the difference is one
+meter: two full wavelengths. Constructive
+
+130
+00:08:19,712 --> 00:08:21,099
+interference. It's loud.
+
+131
+00:08:22,249 --> 00:08:27,171
+At three point seven five meters, the
+listener hears a quiet spot. At four
+
+132
+00:08:27,171 --> 00:08:28,435
+meters, a loud one.
+
+133
+00:08:28,885 --> 00:08:33,451
+Walking across a room with two speakers,
+you pass through loud and quiet spots.
+
+134
+00:08:33,901 --> 00:08:36,973
+Tip: always divide the path difference by
+the wavelength.
+
+135
+00:08:37,423 --> 00:08:41,561
+Tip: this only works if the speakers play
+the same frequency, in step.
+
+136
+00:08:42,711 --> 00:08:47,427
+Your turn. A guitar string is played with
+a four hundred forty hertz tuning fork,
+
+137
+00:08:47,427 --> 00:08:51,968
+and three beats per second are heard. What
+are the possible frequencies of the
+
+138
+00:08:51,968 --> 00:08:52,375
+string?
+
+139
+00:08:52,825 --> 00:08:54,020
+Pause the video now.
+
+140
+00:08:54,470 --> 00:08:58,903
+The frequencies differ by three hertz, so
+the string is at four hundred thirty
+
+141
+00:08:58,903 --> 00:09:01,233
+seven, or four hundred forty three hertz.
+
+142
+00:09:01,533 --> 00:09:05,522
+Pluck a guitar string, and it produces one
+clear note, not a jumble.
+
+143
+00:09:05,972 --> 00:09:09,535
+The string only supports certain patterns,
+called standing waves.
+
+144
+00:09:10,685 --> 00:09:14,738
+A standing wave forms when a wave
+interferes with its own reflection.
+
+145
+00:09:15,188 --> 00:09:19,577
+Nodes are points that never move.
+Antinodes are points with the largest
+
+146
+00:09:19,577 --> 00:09:20,010
+motion.
+
+147
+00:09:21,160 --> 00:09:24,189
+A string fixed at both ends must have a
+node at each end.
+
+148
+00:09:24,639 --> 00:09:29,489
+So a whole number of half wavelengths fits
+on the string. The wavelength is two L
+
+149
+00:09:29,489 --> 00:09:29,908
+over n.
+
+150
+00:09:31,058 --> 00:09:34,578
+The lowest frequency is the fundamental: v
+over two L.
+
+151
+00:09:35,028 --> 00:09:39,018
+The others are harmonics, whole number
+multiples of the fundamental.
+
+152
+00:09:40,168 --> 00:09:45,582
+Air in a pipe makes standing waves too. An
+open end is an antinode, and a closed end
+
+153
+00:09:45,582 --> 00:09:46,226
+is a node.
+
+154
+00:09:46,676 --> 00:09:50,943
+A pipe open at both ends behaves like the
+string, with every harmonic.
+
+155
+00:09:52,093 --> 00:09:54,909
+A pipe closed at one end fits a quarter
+wavelength.
+
+156
+00:09:55,359 --> 00:09:59,818
+Its fundamental is v over four L, and it
+has only the odd harmonics.
+
+157
+00:10:00,968 --> 00:10:02,333
+Now try one yourself.
+
+158
+00:10:02,783 --> 00:10:08,178
+A string is zero point five meters long,
+and waves travel along it at two hundred
+
+159
+00:10:08,178 --> 00:10:11,508
+meters per second. Find the fundamental
+frequency.
+
+160
+00:10:11,958 --> 00:10:13,153
+Pause the video now.
+
+161
+00:10:13,603 --> 00:10:18,424
+Two hundred, divided by two times zero
+point five, is two hundred hertz.
+
+162
+00:10:18,724 --> 00:10:21,881
+Now let's work through a complete example,
+step by step.
+
+163
+00:10:23,031 --> 00:10:28,169
+A pipe is zero point six meters long. The
+speed of sound is three hundred forty
+
+164
+00:10:28,169 --> 00:10:29,730
+three meters per second.
+
+165
+00:10:30,180 --> 00:10:35,023
+Find its fundamental frequency and next
+harmonic when it's open at both ends.
+
+166
+00:10:35,473 --> 00:10:37,798
+Then find them again when one end is
+closed.
+
+167
+00:10:38,948 --> 00:10:43,001
+Open at both ends: half a wavelength fits,
+and all harmonics appear.
+
+168
+00:10:43,451 --> 00:10:47,867
+Closed at one end: a quarter wavelength
+fits, and only odd harmonics appear.
+
+169
+00:10:49,017 --> 00:10:54,170
+Three hundred forty three, over two times
+zero point six, is two hundred eighty six
+
+170
+00:10:54,170 --> 00:10:54,543
+hertz.
+
+171
+00:10:54,993 --> 00:10:58,683
+The next harmonic is twice that: five
+hundred seventy two hertz.
+
+172
+00:10:59,133 --> 00:11:04,413
+With one end closed, three hundred forty
+three, over four times zero point six, is
+
+173
+00:11:04,413 --> 00:11:06,344
+one hundred forty three hertz.
+
+174
+00:11:06,794 --> 00:11:10,719
+The next one is the third harmonic: four
+hundred twenty nine hertz.
+
+175
+00:11:11,869 --> 00:11:16,634
+Open pipe: two hundred eighty six, then
+five hundred seventy two hertz. Closed
+
+176
+00:11:16,634 --> 00:11:20,360
+pipe: one hundred forty three, then four
+hundred twenty nine.
+
+177
+00:11:20,810 --> 00:11:24,714
+Closing one end drops the pitch by an
+octave: half the frequency.
+
+178
+00:11:25,164 --> 00:11:30,028
+Tip: sketch the standing wave. Node at a
+closed end, antinode at an open end.
+
+179
+00:11:30,478 --> 00:11:33,017
+Tip: a closed pipe has no even harmonics.
+
+180
+00:11:34,167 --> 00:11:39,843
+Your turn. A string zero point five meters
+long carries waves at two hundred meters
+
+181
+00:11:39,843 --> 00:11:43,468
+per second. Find the frequency of its
+third harmonic.
+
+182
+00:11:43,918 --> 00:11:45,113
+Pause the video now.
+
+183
+00:11:45,563 --> 00:11:50,171
+The fundamental is two hundred hertz, so
+the third harmonic is six hundred hertz.
+
+184
+00:11:50,621 --> 00:11:52,029
+Next, the Doppler effect.
+
+185
+00:11:53,179 --> 00:11:57,878
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+186
+00:11:57,878 --> 00:11:59,237
+don't miss the next one.
+
