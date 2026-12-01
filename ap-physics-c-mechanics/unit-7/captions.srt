@@ -1,0 +1,1394 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,411
+This is AP Physics C: Mechanics, Unit 7,
+Oscillations. In this video, we'll cover
+
+3
+00:00:08,411 --> 00:00:11,351
+five topics, each with a worked example.
+
+4
+00:00:11,801 --> 00:00:14,916
+Simple Harmonic Motion as a Differential
+Equation.
+
+5
+00:00:15,366 --> 00:00:18,907
+Solving x(t) = A cos(ωt + φ).
+
+6
+00:00:19,357 --> 00:00:21,469
+Energy in Simple Harmonic Motion.
+
+7
+00:00:21,919 --> 00:00:23,775
+Physical and Torsion Pendulums.
+
+8
+00:00:24,225 --> 00:00:25,441
+Damped Oscillations.
+
+9
+00:00:25,891 --> 00:00:29,646
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:30,096 --> 00:00:31,184
+Let's get started.
+
+11
+00:00:32,833 --> 00:00:38,172
+A mass on a spring, a swinging pendulum, a
+vibrating guitar string: they all move in
+
+12
+00:00:38,172 --> 00:00:38,998
+the same way.
+
+13
+00:00:39,448 --> 00:00:41,838
+That's because they all obey the same
+equation.
+
+14
+00:00:42,988 --> 00:00:48,571
+Simple harmonic motion needs a restoring
+force: one that always points back toward
+
+15
+00:00:48,571 --> 00:00:49,388
+equilibrium.
+
+16
+00:00:49,838 --> 00:00:54,616
+And it must be proportional to the
+displacement. For a spring, F equals
+
+17
+00:00:54,616 --> 00:00:55,491
+negative k x.
+
+18
+00:00:56,641 --> 00:01:02,135
+Put that into Newton's second law. M times
+the second derivative of x, equals
+
+19
+00:01:02,135 --> 00:01:03,062
+negative k x.
+
+20
+00:01:03,512 --> 00:01:08,270
+So the second derivative of x, equals
+negative k over m, times x.
+
+21
+00:01:09,420 --> 00:01:14,510
+This is a differential equation. Its
+solution isn't a number. It's a function,
+
+22
+00:01:14,510 --> 00:01:14,966
+x of t.
+
+23
+00:01:15,416 --> 00:01:20,020
+We need a function whose second derivative
+is the negative of itself, times a
+
+24
+00:01:20,020 --> 00:01:20,558
+constant.
+
+25
+00:01:21,708 --> 00:01:23,756
+Sine and cosine do exactly that.
+
+26
+00:01:24,206 --> 00:01:30,187
+Differentiate cosine omega t twice, and
+you get negative omega squared, times
+
+27
+00:01:30,187 --> 00:01:31,352
+cosine omega t.
+
+28
+00:01:32,502 --> 00:01:36,705
+Matching the two equations, omega squared
+must equal k over m.
+
+29
+00:01:37,155 --> 00:01:43,015
+So the angular frequency is the square
+root of k over m, and the period is two pi
+
+30
+00:01:43,015 --> 00:01:43,811
+over omega.
+
+31
+00:01:44,961 --> 00:01:46,326
+Now try one yourself.
+
+32
+00:01:46,776 --> 00:01:52,375
+A two kilogram mass is on a spring, with k
+equal to fifty newtons per meter. Find the
+
+33
+00:01:52,375 --> 00:01:53,560
+angular frequency.
+
+34
+00:01:54,010 --> 00:01:55,205
+Pause the video now.
+
+35
+00:01:55,655 --> 00:02:00,823
+Omega is the square root of fifty over
+two: the square root of twenty five, which
+
+36
+00:02:00,823 --> 00:02:02,546
+is five radians per second.
+
+37
+00:02:02,846 --> 00:02:06,003
+Now let's work through a complete example,
+step by step.
+
+38
+00:02:07,153 --> 00:02:12,745
+A mass of zero point five kilograms is
+hung on a vertical spring. At rest, it
+
+39
+00:02:12,745 --> 00:02:17,393
+stretches the spring by zero point two
+meters. Use g equals ten.
+
+40
+00:02:17,843 --> 00:02:20,403
+The mass is then pulled down a little, and
+released.
+
+41
+00:02:20,853 --> 00:02:24,416
+Find the spring constant, the angular
+frequency, and the period.
+
+42
+00:02:25,566 --> 00:02:28,510
+At equilibrium, the spring force balances
+the weight.
+
+43
+00:02:28,960 --> 00:02:34,360
+Measured from equilibrium, the net force
+is negative k y. Gravity only shifts the
+
+44
+00:02:34,360 --> 00:02:34,827
+center.
+
+45
+00:02:35,277 --> 00:02:40,603
+So the motion is simple harmonic, with
+omega equal to the square root of k over
+
+46
+00:02:40,603 --> 00:02:40,738
+m.
+
+47
+00:02:41,888 --> 00:02:47,241
+The weight is five newtons. Five over zero
+point two is twenty five newtons per
+
+48
+00:02:47,241 --> 00:02:47,648
+meter.
+
+49
+00:02:48,098 --> 00:02:53,954
+Twenty five over zero point five is fifty.
+Its square root is seven point one radians
+
+50
+00:02:53,954 --> 00:02:54,711
+per second.
+
+51
+00:02:55,161 --> 00:02:59,279
+Two pi over seven point one is zero point
+eight nine seconds.
+
+52
+00:03:00,429 --> 00:03:05,875
+The spring constant is twenty five newtons
+per meter. The mass oscillates at seven
+
+53
+00:03:05,875 --> 00:03:10,989
+point one radians per second, with a
+period of zero point eight nine seconds.
+
+54
+00:03:11,439 --> 00:03:17,156
+Notice that omega squared is also g over
+the stretch: ten over zero point two.
+
+55
+00:03:17,606 --> 00:03:22,347
+Tip: for a vertical spring, measure the
+displacement from the new equilibrium, and
+
+56
+00:03:22,347 --> 00:03:23,387
+gravity drops out.
+
+57
+00:03:23,837 --> 00:03:27,485
+Tip: the period doesn't depend on how far
+you pull the mass down.
+
+58
+00:03:28,635 --> 00:03:33,674
+Your turn. The mass is replaced by one of
+two kilograms, on the same spring. Find
+
+59
+00:03:33,674 --> 00:03:35,291
+the new angular frequency.
+
+60
+00:03:35,741 --> 00:03:36,936
+Pause the video now.
+
+61
+00:03:37,386 --> 00:03:42,919
+Twenty five over two is twelve point five.
+Its square root is about three point five
+
+62
+00:03:42,919 --> 00:03:44,170
+radians per second.
+
+63
+00:03:44,470 --> 00:03:47,030
+Knowing that the motion is a cosine isn't
+enough.
+
+64
+00:03:47,480 --> 00:03:51,877
+To predict where the mass is at any
+moment, we need to know how big the swing
+
+65
+00:03:51,877 --> 00:03:53,304
+is, and where it started.
+
+66
+00:03:54,454 --> 00:03:59,787
+The general solution is: x equals A, times
+cosine of omega t plus phi.
+
+67
+00:04:00,237 --> 00:04:05,403
+It has three parts: the amplitude A, the
+angular frequency omega, and the phase
+
+68
+00:04:05,403 --> 00:04:06,253
+constant phi.
+
+69
+00:04:07,403 --> 00:04:11,051
+The amplitude is the maximum displacement
+from equilibrium.
+
+70
+00:04:11,501 --> 00:04:16,886
+The phase constant shifts the curve left
+or right. It's set by where the mass is at
+
+71
+00:04:16,886 --> 00:04:17,795
+t equals zero.
+
+72
+00:04:18,945 --> 00:04:24,346
+Differentiate to get the velocity:
+negative A omega, times sine of omega t
+
+73
+00:04:24,346 --> 00:04:25,003
+plus phi.
+
+74
+00:04:25,453 --> 00:04:30,373
+So the maximum speed is A omega, and it
+happens as the mass passes through
+
+75
+00:04:30,373 --> 00:04:31,171
+equilibrium.
+
+76
+00:04:32,321 --> 00:04:37,468
+Differentiate again to get the
+acceleration: negative A omega squared,
+
+77
+00:04:37,468 --> 00:04:39,894
+times cosine of omega t plus phi.
+
+78
+00:04:40,344 --> 00:04:45,875
+That's just negative omega squared times
+x. The maximum acceleration is A omega
+
+79
+00:04:45,875 --> 00:04:48,045
+squared, at the turning points.
+
+80
+00:04:49,195 --> 00:04:51,350
+The initial conditions fix A and phi.
+
+81
+00:04:51,800 --> 00:04:57,537
+If the mass is released from rest at x
+equals A, then phi is zero, and x is
+
+82
+00:04:57,537 --> 00:04:59,373
+simply A cosine omega t.
+
+83
+00:05:00,523 --> 00:05:01,889
+Now try one yourself.
+
+84
+00:05:02,339 --> 00:05:08,203
+An oscillator has an amplitude of zero
+point two meters, and an angular frequency
+
+85
+00:05:08,203 --> 00:05:11,896
+of five radians per second. Find its
+maximum speed.
+
+86
+00:05:12,346 --> 00:05:13,541
+Pause the video now.
+
+87
+00:05:13,991 --> 00:05:19,815
+Maximum speed is A omega: zero point two
+times five, which is one meter per second.
+
+88
+00:05:20,114 --> 00:05:23,271
+Now let's work through a complete example,
+step by step.
+
+89
+00:05:24,421 --> 00:05:28,816
+An oscillator has an angular frequency of
+four radians per second.
+
+90
+00:05:29,266 --> 00:05:35,182
+At t equals zero, it's at x equals zero
+point three meters, moving at positive one
+
+91
+00:05:35,182 --> 00:05:37,202
+point six meters per second.
+
+92
+00:05:37,652 --> 00:05:41,279
+Find the amplitude, the phase constant,
+and the maximum speed.
+
+93
+00:05:42,429 --> 00:05:45,373
+Start from the general solution, and its
+derivative.
+
+94
+00:05:45,823 --> 00:05:47,657
+Set t equal to zero in both.
+
+95
+00:05:48,107 --> 00:05:50,987
+Square and add to find A. Divide to find
+phi.
+
+96
+00:05:52,137 --> 00:05:57,364
+V zero over omega is one point six over
+four: zero point four meters.
+
+97
+00:05:57,814 --> 00:06:04,021
+Zero point three squared, plus zero point
+four squared, is zero point two five. So A
+
+98
+00:06:04,021 --> 00:06:05,942
+is zero point five meters.
+
+99
+00:06:06,392 --> 00:06:12,388
+Tan phi is negative zero point four over
+zero point three. Phi is negative zero
+
+100
+00:06:12,388 --> 00:06:14,285
+point nine three radians.
+
+101
+00:06:14,735 --> 00:06:20,292
+The maximum speed is A omega: zero point
+five times four, which is two meters per
+
+102
+00:06:20,292 --> 00:06:20,773
+second.
+
+103
+00:06:21,923 --> 00:06:27,605
+The amplitude is zero point five meters,
+the phase constant is negative zero point
+
+104
+00:06:27,605 --> 00:06:32,248
+nine three radians, and the maximum speed
+is two meters per second.
+
+105
+00:06:32,698 --> 00:06:38,825
+Check: cosine of negative zero point nine
+three is zero point six. Times zero point
+
+106
+00:06:38,825 --> 00:06:41,039
+five, that's zero point three.
+
+107
+00:06:41,489 --> 00:06:46,773
+Tip: a negative phase means the peak comes
+a little after t equals zero. That fits,
+
+108
+00:06:46,773 --> 00:06:49,383
+because the mass is still moving outward.
+
+109
+00:06:49,833 --> 00:06:54,575
+Tip: check the sign of the sine as well as
+the tangent, so that phi lands in the
+
+110
+00:06:54,575 --> 00:06:55,465
+right quadrant.
+
+111
+00:06:56,615 --> 00:07:00,519
+Your turn. For this oscillator, find the
+maximum acceleration.
+
+112
+00:07:00,969 --> 00:07:02,163
+Pause the video now.
+
+113
+00:07:02,613 --> 00:07:08,309
+A omega squared is zero point five times
+sixteen: eight meters per second squared.
+
+114
+00:07:08,610 --> 00:07:13,389
+Pull a mass on a spring to one side, and
+let go. It keeps going, back and forth.
+
+115
+00:07:13,839 --> 00:07:18,084
+Energy is sloshing between two forms, and
+the total never changes.
+
+116
+00:07:19,234 --> 00:07:22,797
+The potential energy of a spring is one
+half k x squared.
+
+117
+00:07:23,247 --> 00:07:26,681
+It's greatest at the turning points, and
+zero at equilibrium.
+
+118
+00:07:27,831 --> 00:07:30,647
+The kinetic energy is one half m v
+squared.
+
+119
+00:07:31,097 --> 00:07:34,425
+It's zero at the turning points, and
+greatest at equilibrium.
+
+120
+00:07:35,575 --> 00:07:39,010
+Add them, and the total is constant: one
+half k A squared.
+
+121
+00:07:39,460 --> 00:07:44,422
+The total energy depends on the square of
+the amplitude. Double the amplitude, and
+
+122
+00:07:44,422 --> 00:07:45,753
+the energy quadruples.
+
+123
+00:07:46,903 --> 00:07:50,039
+Energy conservation gives the speed at any
+position.
+
+124
+00:07:50,489 --> 00:07:54,927
+V equals omega, times the square root of A
+squared minus x squared.
+
+125
+00:07:56,077 --> 00:08:01,693
+On an energy diagram, the potential energy
+is a parabola, and the total energy is a
+
+126
+00:08:01,693 --> 00:08:02,775
+horizontal line.
+
+127
+00:08:03,225 --> 00:08:07,599
+The mass is trapped between the two points
+where they meet, at plus and minus A.
+
+128
+00:08:08,749 --> 00:08:10,114
+Now try one yourself.
+
+129
+00:08:10,564 --> 00:08:15,701
+A spring, with k equal to two hundred
+newtons per meter, oscillates with an
+
+130
+00:08:15,701 --> 00:08:19,673
+amplitude of zero point one meters. Find
+the total energy.
+
+131
+00:08:20,123 --> 00:08:21,318
+Pause the video now.
+
+132
+00:08:21,768 --> 00:08:26,504
+One half, times two hundred, times zero
+point zero one, is one joule.
+
+133
+00:08:26,804 --> 00:08:29,961
+Now let's work through a complete example,
+step by step.
+
+134
+00:08:31,111 --> 00:08:35,753
+A one kilogram block oscillates on a
+spring, with k equal to one hundred
+
+135
+00:08:35,753 --> 00:08:36,914
+newtons per meter.
+
+136
+00:08:37,364 --> 00:08:39,817
+The amplitude is zero point two meters.
+
+137
+00:08:40,267 --> 00:08:44,913
+Find the total energy, the speed at x
+equals zero point one meters, and the
+
+138
+00:08:44,913 --> 00:08:48,630
+position where the kinetic and potential
+energies are equal.
+
+139
+00:08:49,780 --> 00:08:52,191
+The total energy is set by the amplitude.
+
+140
+00:08:52,641 --> 00:08:56,971
+At any position, the kinetic and potential
+energies add up to that total.
+
+141
+00:08:57,421 --> 00:08:59,640
+When they're equal, each is half the
+total.
+
+142
+00:09:00,790 --> 00:09:05,654
+One half, times one hundred, times zero
+point zero four, is two joules.
+
+143
+00:09:06,104 --> 00:09:11,746
+At zero point one meters, the potential
+energy is one half, times one hundred,
+
+144
+00:09:11,746 --> 00:09:15,363
+times zero point zero one: zero point five
+joules.
+
+145
+00:09:15,813 --> 00:09:20,762
+That leaves one point five joules of
+kinetic energy. So v squared is three.
+
+146
+00:09:21,212 --> 00:09:23,900
+The speed is one point seven meters per
+second.
+
+147
+00:09:24,350 --> 00:09:29,886
+For equal energies, x squared is half of A
+squared. So x is A over root two: zero
+
+148
+00:09:29,886 --> 00:09:31,390
+point one four meters.
+
+149
+00:09:32,540 --> 00:09:38,124
+The total energy is two joules. At zero
+point one meters, the speed is one point
+
+150
+00:09:38,124 --> 00:09:43,569
+seven meters per second. The energies are
+equal at zero point one four meters.
+
+151
+00:09:44,019 --> 00:09:48,542
+At half the amplitude, the block still has
+three quarters of its kinetic energy.
+
+152
+00:09:48,992 --> 00:09:53,536
+Tip: the energies are equal at A over root
+two. Not at half the amplitude.
+
+153
+00:09:53,986 --> 00:09:59,042
+Tip: energy gives the speed, but not the
+direction. The block passes each point
+
+154
+00:09:59,042 --> 00:10:00,066
+going both ways.
+
+155
+00:10:01,216 --> 00:10:04,352
+Your turn. For the same block, find its
+maximum speed.
+
+156
+00:10:04,802 --> 00:10:05,997
+Pause the video now.
+
+157
+00:10:06,447 --> 00:10:11,199
+At equilibrium, all two joules are
+kinetic. V squared is four, so the speed
+
+158
+00:10:11,199 --> 00:10:12,783
+is two meters per second.
+
+159
+00:10:13,082 --> 00:10:18,509
+A simple pendulum is a point mass on a
+string. But a swinging leg, a door, or a
+
+160
+00:10:18,509 --> 00:10:21,189
+clock's pendulum is an extended object.
+
+161
+00:10:21,639 --> 00:10:23,281
+For those, we need rotation.
+
+162
+00:10:24,431 --> 00:10:28,933
+For a simple pendulum, at small angles,
+the motion is simple harmonic.
+
+163
+00:10:29,383 --> 00:10:34,948
+Omega is the square root of g over L, so
+the period is two pi, times the square
+
+164
+00:10:34,948 --> 00:10:36,145
+root of L over g.
+
+165
+00:10:37,295 --> 00:10:42,749
+A physical pendulum is any rigid object,
+swinging about a pivot. Gravity acts at
+
+166
+00:10:42,749 --> 00:10:46,021
+the center of mass, a distance d from the
+pivot.
+
+167
+00:10:46,471 --> 00:10:50,140
+For small angles, the torque is negative m
+g d theta.
+
+168
+00:10:51,290 --> 00:10:56,026
+Setting that equal to I alpha gives the
+same differential equation as before.
+
+169
+00:10:56,476 --> 00:10:59,783
+So omega is the square root of m g d over
+I.
+
+170
+00:11:00,933 --> 00:11:06,594
+A torsion pendulum twists, rather than
+swings. A wire provides a restoring torque
+
+171
+00:11:06,594 --> 00:11:08,271
+of negative kappa theta.
+
+172
+00:11:08,721 --> 00:11:11,452
+Then omega is the square root of kappa
+over I.
+
+173
+00:11:12,602 --> 00:11:14,607
+In every case, the pattern is the same.
+
+174
+00:11:15,057 --> 00:11:19,452
+Omega squared equals the restoring
+stiffness, divided by the inertia.
+
+175
+00:11:20,602 --> 00:11:21,967
+Now try one yourself.
+
+176
+00:11:22,417 --> 00:11:27,864
+A simple pendulum has a length of two
+point five meters. Using g equals ten,
+
+177
+00:11:27,864 --> 00:11:29,799
+find its angular frequency.
+
+178
+00:11:30,249 --> 00:11:31,443
+Pause the video now.
+
+179
+00:11:31,893 --> 00:11:37,222
+Omega is the square root of ten over two
+point five: the square root of four, which
+
+180
+00:11:37,222 --> 00:11:38,891
+is two radians per second.
+
+181
+00:11:39,191 --> 00:11:42,348
+Now let's work through a complete example,
+step by step.
+
+182
+00:11:43,498 --> 00:11:48,256
+A uniform rod, one point two meters long,
+swings from a pivot at one end.
+
+183
+00:11:48,706 --> 00:11:54,439
+About its end, the rod's moment of inertia
+is one third m L squared. Use g equals
+
+184
+00:11:54,439 --> 00:11:54,722
+ten.
+
+185
+00:11:55,172 --> 00:12:00,469
+Find the angular frequency and the period
+for small swings. Then find the length of
+
+186
+00:12:00,469 --> 00:12:02,958
+a simple pendulum with the same period.
+
+187
+00:12:04,108 --> 00:12:09,036
+For a physical pendulum, omega is the
+square root of m g d over I.
+
+188
+00:12:09,486 --> 00:12:12,750
+The center of mass of a uniform rod is at
+its middle.
+
+189
+00:12:13,200 --> 00:12:18,064
+A simple pendulum has omega equal to the
+square root of g over its length.
+
+190
+00:12:19,214 --> 00:12:23,844
+Substitute d and I. The mass cancels,
+leaving three g over two L.
+
+191
+00:12:24,294 --> 00:12:30,125
+Thirty over two point four is twelve point
+five. Omega is three point five radians
+
+192
+00:12:30,125 --> 00:12:30,907
+per second.
+
+193
+00:12:31,357 --> 00:12:35,709
+The period is two pi over three point
+five: one point eight seconds.
+
+194
+00:12:36,159 --> 00:12:42,095
+Matching g over l to three g over two L
+gives l equal to two thirds of L: zero
+
+195
+00:12:42,095 --> 00:12:43,540
+point eight meters.
+
+196
+00:12:44,690 --> 00:12:50,088
+The rod swings at three point five radians
+per second, with a period of one point
+
+197
+00:12:50,088 --> 00:12:55,485
+eight seconds. It keeps time with a simple
+pendulum zero point eight meters long.
+
+198
+00:12:55,935 --> 00:13:00,559
+The rod swings faster than a simple
+pendulum of its own full length, because
+
+199
+00:13:00,559 --> 00:13:02,932
+much of its mass is close to the pivot.
+
+200
+00:13:03,382 --> 00:13:08,374
+Tip: d is the distance from the pivot to
+the center of mass. It's not the length of
+
+201
+00:13:08,374 --> 00:13:09,036
+the object.
+
+202
+00:13:09,486 --> 00:13:14,627
+Tip: I must be taken about the pivot. Use
+the parallel axis theorem if you need to.
+
+203
+00:13:15,777 --> 00:13:21,156
+Your turn. A torsion pendulum has kappa
+equal to zero point eight newton meters
+
+204
+00:13:21,156 --> 00:13:26,808
+per radian, and I equal to zero point two
+kilogram meters squared. Find its angular
+
+205
+00:13:26,808 --> 00:13:27,489
+frequency.
+
+206
+00:13:27,939 --> 00:13:29,134
+Pause the video now.
+
+207
+00:13:29,584 --> 00:13:34,939
+Zero point eight over zero point two is
+four. Its square root is two radians per
+
+208
+00:13:34,939 --> 00:13:35,408
+second.
+
+209
+00:13:35,708 --> 00:13:39,015
+Push a swing once, and walk away. It
+doesn't swing forever.
+
+210
+00:13:39,465 --> 00:13:42,665
+Each swing is a little smaller than the
+last. That's damping.
+
+211
+00:13:43,815 --> 00:13:47,527
+Real oscillators lose energy to friction
+and air resistance.
+
+212
+00:13:47,977 --> 00:13:53,430
+We can model this with a damping force,
+proportional to the velocity: negative b
+
+213
+00:13:53,430 --> 00:13:53,566
+v.
+
+214
+00:13:54,716 --> 00:13:57,340
+Newton's second law now has two force
+terms.
+
+215
+00:13:57,790 --> 00:14:02,419
+M times the acceleration, equals negative
+k x, minus b v.
+
+216
+00:14:03,569 --> 00:14:08,144
+For light damping, the solution is a
+cosine, with an amplitude that decays
+
+217
+00:14:08,144 --> 00:14:09,009
+exponentially.
+
+218
+00:14:09,459 --> 00:14:13,705
+The amplitude is A, times e to the
+negative b t over two m.
+
+219
+00:14:14,855 --> 00:14:19,315
+The oscillation still has a steady
+frequency, slightly lower than without
+
+220
+00:14:19,315 --> 00:14:19,804
+damping.
+
+221
+00:14:20,254 --> 00:14:24,286
+But the energy falls away, as e to the
+negative b t over m.
+
+222
+00:14:25,436 --> 00:14:30,123
+With more damping, the system stops
+oscillating altogether. At critical
+
+223
+00:14:30,123 --> 00:14:35,207
+damping, it returns to equilibrium as fast
+as possible, without overshooting.
+
+224
+00:14:35,657 --> 00:14:38,537
+That's what a car's shock absorbers are
+designed to do.
+
+225
+00:14:39,687 --> 00:14:41,052
+Now try one yourself.
+
+226
+00:14:41,502 --> 00:14:46,827
+A damped oscillator has m equal to one
+kilogram, and b equal to two kilograms per
+
+227
+00:14:46,827 --> 00:14:51,823
+second. How long does it take for the
+amplitude to fall to one over e of its
+
+228
+00:14:51,823 --> 00:14:52,809
+starting value?
+
+229
+00:14:53,259 --> 00:14:54,453
+Pause the video now.
+
+230
+00:14:54,903 --> 00:15:01,174
+Set b t over two m equal to one. Then t is
+two m over b: two divided by two, which is
+
+231
+00:15:01,174 --> 00:15:01,986
+one second.
+
+232
+00:15:02,286 --> 00:15:05,443
+Now let's work through a complete example,
+step by step.
+
+233
+00:15:06,593 --> 00:15:12,118
+A block of mass zero point five kilograms
+is on a spring, with k equal to fifty
+
+234
+00:15:12,118 --> 00:15:13,377
+newtons per meter.
+
+235
+00:15:13,827 --> 00:15:19,112
+The damping constant, b, is zero point two
+kilograms per second. The starting
+
+236
+00:15:19,112 --> 00:15:21,102
+amplitude is ten centimeters.
+
+237
+00:15:21,552 --> 00:15:26,673
+Find the amplitude after five seconds, the
+time for the amplitude to halve, and the
+
+238
+00:15:26,673 --> 00:15:29,573
+fraction of the energy left after five
+seconds.
+
+239
+00:15:30,723 --> 00:15:32,729
+The amplitude decays exponentially.
+
+240
+00:15:33,179 --> 00:15:37,445
+The energy goes as the amplitude squared,
+so it decays twice as fast.
+
+241
+00:15:37,895 --> 00:15:42,205
+Check that the damping is light, by
+comparing b over two m with omega.
+
+242
+00:15:43,355 --> 00:15:49,272
+B over two m is zero point two over one:
+zero point two per second. Omega is the
+
+243
+00:15:49,272 --> 00:15:53,488
+square root of one hundred: ten. So the
+damping is light.
+
+244
+00:15:53,938 --> 00:15:59,143
+At five seconds, the exponent is negative
+one. Ten centimeters, times e to the
+
+245
+00:15:59,143 --> 00:16:02,279
+negative one, is three point seven
+centimeters.
+
+246
+00:16:02,729 --> 00:16:08,385
+For half the amplitude, zero point two t
+equals the natural log of two. So t is
+
+247
+00:16:08,385 --> 00:16:10,175
+three point five seconds.
+
+248
+00:16:10,625 --> 00:16:16,453
+The energy falls as e to the negative zero
+point four t. At five seconds, that's e to
+
+249
+00:16:16,453 --> 00:16:19,265
+the negative two: about fourteen percent.
+
+250
+00:16:20,415 --> 00:16:25,952
+After five seconds, the amplitude is three
+point seven centimeters, and only fourteen
+
+251
+00:16:25,952 --> 00:16:30,773
+percent of the energy is left. The
+amplitude halves every three point five
+
+252
+00:16:30,773 --> 00:16:31,295
+seconds.
+
+253
+00:16:31,745 --> 00:16:35,585
+In those five seconds, the block completes
+about eight oscillations.
+
+254
+00:16:36,035 --> 00:16:40,749
+Tip: the amplitude uses b over two m. The
+energy uses b over m.
+
+255
+00:16:41,199 --> 00:16:46,466
+Tip: an exponential halves in equal time
+steps. After seven seconds, the amplitude
+
+256
+00:16:46,466 --> 00:16:47,301
+is a quarter.
+
+257
+00:16:48,451 --> 00:16:52,909
+Your turn. For the same oscillator, find
+the amplitude after ten seconds.
+
+258
+00:16:53,359 --> 00:16:54,554
+Pause the video now.
+
+259
+00:16:55,004 --> 00:17:00,493
+The exponent is negative two. Ten times e
+to the negative two is about one point
+
+260
+00:17:00,493 --> 00:17:01,660
+four centimeters.
+
+261
+00:17:01,960 --> 00:17:06,857
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+262
+00:17:06,857 --> 00:17:07,229
+ideas.
+
+263
+00:17:08,379 --> 00:17:13,812
+A block of mass one point five kilograms
+rests on a frictionless table, attached to
+
+264
+00:17:13,812 --> 00:17:18,918
+a spring with k equal to two hundred
+newtons per meter. The spring is relaxed.
+
+265
+00:17:19,368 --> 00:17:24,073
+A ball of clay, of mass zero point five
+kilograms, moving at eight meters per
+
+266
+00:17:24,073 --> 00:17:27,923
+second along the line of the spring, hits
+the block and sticks.
+
+267
+00:17:28,373 --> 00:17:33,587
+Find the speed just after the collision,
+the angular frequency and amplitude of the
+
+268
+00:17:33,587 --> 00:17:38,677
+motion, the equation for x of t, and the
+time to first reach maximum compression.
+
+269
+00:17:39,827 --> 00:17:42,600
+During the short collision, momentum is
+conserved.
+
+270
+00:17:43,050 --> 00:17:45,866
+After it, the combined mass oscillates on
+the spring.
+
+271
+00:17:46,316 --> 00:17:49,687
+The motion starts at equilibrium, at
+maximum speed.
+
+272
+00:17:50,837 --> 00:17:51,562
+Part a.
+
+273
+00:17:52,012 --> 00:17:57,449
+The clay's momentum is zero point five
+times eight: four. Divide by the total
+
+274
+00:17:57,449 --> 00:18:01,121
+mass of two kilograms, to get two meters
+per second.
+
+275
+00:18:01,571 --> 00:18:02,403
+Part b.
+
+276
+00:18:02,853 --> 00:18:07,525
+Two hundred over two is one hundred. Omega
+is ten radians per second.
+
+277
+00:18:07,975 --> 00:18:13,563
+The block starts at equilibrium, so two
+meters per second is the maximum speed. A
+
+278
+00:18:13,563 --> 00:18:16,253
+is two over ten: zero point two meters.
+
+279
+00:18:16,703 --> 00:18:17,513
+Part c.
+
+280
+00:18:17,963 --> 00:18:23,866
+At t equals zero, x is zero and the
+velocity is positive. That's a sine: x
+
+281
+00:18:23,866 --> 00:18:26,817
+equals zero point two, sine of ten t.
+
+282
+00:18:27,267 --> 00:18:28,099
+Part d.
+
+283
+00:18:28,549 --> 00:18:34,294
+From equilibrium to a turning point is a
+quarter of a period. The period is two pi
+
+284
+00:18:34,294 --> 00:18:39,828
+over ten: zero point six three seconds. A
+quarter of that is zero point one six
+
+285
+00:18:39,828 --> 00:18:40,389
+seconds.
+
+286
+00:18:41,539 --> 00:18:47,071
+The block and clay move off at two meters
+per second, then oscillate at ten radians
+
+287
+00:18:47,071 --> 00:18:52,403
+per second with an amplitude of zero point
+two meters, first stopping after zero
+
+288
+00:18:52,403 --> 00:18:53,869
+point one six seconds.
+
+289
+00:18:54,319 --> 00:18:58,979
+The collision turned sixteen joules into
+four. Those four joules are the
+
+290
+00:18:58,979 --> 00:19:02,085
+oscillator's total energy: one half k A
+squared.
+
+291
+00:19:02,535 --> 00:19:07,612
+Tip: use momentum for the collision, and
+energy or S H M only afterwards.
+
+292
+00:19:08,062 --> 00:19:13,266
+Tip: the angular frequency uses the total
+mass after the collision, not the block
+
+293
+00:19:13,266 --> 00:19:13,651
+alone.
+
+294
+00:19:14,801 --> 00:19:18,449
+Your turn. Find the maximum acceleration
+of the block and clay.
+
+295
+00:19:18,899 --> 00:19:20,094
+Pause the video now.
+
+296
+00:19:20,544 --> 00:19:25,723
+A omega squared is zero point two times
+one hundred: twenty meters per second
+
+297
+00:19:25,723 --> 00:19:26,261
+squared.
+
+298
+00:19:26,711 --> 00:19:31,981
+That completes AP Physics C: Mechanics.
+Next, electricity and magnetism.
+
+299
+00:19:33,131 --> 00:19:37,830
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+300
+00:19:37,830 --> 00:19:39,189
+don't miss the next one.
+
