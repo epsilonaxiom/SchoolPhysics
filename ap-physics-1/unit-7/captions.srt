@@ -1,0 +1,1422 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,696
+This is AP Physics 1, Unit 7,
+Oscillations. In this video, we'll cover
+
+3
+00:00:07,696 --> 00:00:10,690
+five topics, each with a worked example.
+
+4
+00:00:11,140 --> 00:00:12,633
+Simple Harmonic Motion.
+
+5
+00:00:13,083 --> 00:00:14,449
+Period and Frequency.
+
+6
+00:00:14,899 --> 00:00:16,179
+The Simple Pendulum.
+
+7
+00:00:16,629 --> 00:00:18,869
+Representing Simple Harmonic Motion.
+
+8
+00:00:19,319 --> 00:00:21,431
+Energy in Simple Harmonic Motion.
+
+9
+00:00:21,881 --> 00:00:25,635
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:26,085 --> 00:00:27,173
+Let's get started.
+
+11
+00:00:28,816 --> 00:00:33,872
+Pull a mass on a spring to one side and
+let go. It slides back, overshoots, and
+
+12
+00:00:33,872 --> 00:00:35,472
+returns, again and again.
+
+13
+00:00:35,922 --> 00:00:39,207
+This repeating motion is called simple
+harmonic motion.
+
+14
+00:00:40,357 --> 00:00:44,901
+Every oscillator has an equilibrium
+position, where the net force is zero.
+
+15
+00:00:45,351 --> 00:00:49,575
+Move it away, and a restoring force pushes
+it back toward equilibrium.
+
+16
+00:00:50,725 --> 00:00:55,653
+For a spring, the restoring force follows
+Hooke's law: F equals minus k x.
+
+17
+00:00:56,103 --> 00:01:00,477
+The minus sign says the force always
+points opposite to the displacement.
+
+18
+00:01:00,927 --> 00:01:05,203
+Whenever the restoring force is
+proportional to the displacement, the
+
+19
+00:01:05,203 --> 00:01:06,815
+motion is simple harmonic.
+
+20
+00:01:07,965 --> 00:01:11,890
+The maximum displacement from equilibrium
+is the amplitude, A.
+
+21
+00:01:12,340 --> 00:01:16,052
+The object moves back and forth between
+plus A and minus A.
+
+22
+00:01:17,202 --> 00:01:22,586
+At the ends, the object is momentarily at
+rest, and the force and acceleration are
+
+23
+00:01:22,586 --> 00:01:23,111
+largest.
+
+24
+00:01:23,561 --> 00:01:27,188
+At equilibrium, the force is zero, but the
+speed is greatest.
+
+25
+00:01:27,638 --> 00:01:32,896
+The acceleration is a equals minus k x
+over m. It isn't constant, so the
+
+26
+00:01:32,896 --> 00:01:35,233
+kinematic equations don't apply.
+
+27
+00:01:36,383 --> 00:01:41,495
+Example: a spring with a constant of two
+hundred newtons per meter is stretched
+
+28
+00:01:41,495 --> 00:01:46,025
+zero point one meters, with a zero point
+five kilogram block attached.
+
+29
+00:01:46,475 --> 00:01:51,412
+The restoring force is twenty newtons, so
+the block's acceleration at release is
+
+30
+00:01:51,412 --> 00:01:53,387
+forty meters per second squared.
+
+31
+00:01:54,537 --> 00:01:55,903
+Now try one yourself.
+
+32
+00:01:56,353 --> 00:02:01,578
+A one kilogram block on a spring with a
+constant of fifty newtons per meter is
+
+33
+00:02:01,578 --> 00:02:06,603
+pulled zero point two meters from
+equilibrium. Find its acceleration at the
+
+34
+00:02:06,603 --> 00:02:07,809
+moment of release.
+
+35
+00:02:08,259 --> 00:02:09,453
+Pause the video now.
+
+36
+00:02:09,903 --> 00:02:15,430
+The force is fifty times zero point two,
+ten newtons. So the acceleration is ten
+
+37
+00:02:15,430 --> 00:02:18,607
+meters per second squared, toward
+equilibrium.
+
+38
+00:02:18,908 --> 00:02:22,065
+Now let's work through a complete example,
+step by step.
+
+39
+00:02:23,215 --> 00:02:28,527
+A zero point four kilogram block sits on a
+frictionless table, attached to a spring.
+
+40
+00:02:28,977 --> 00:02:34,471
+A force of six newtons holds it zero point
+one five meters from equilibrium. Then
+
+41
+00:02:34,471 --> 00:02:35,420
+it's released.
+
+42
+00:02:35,870 --> 00:02:40,760
+Find the spring constant, and the
+acceleration at release, at zero point
+
+43
+00:02:40,760 --> 00:02:43,273
+zero five meters, and at equilibrium.
+
+44
+00:02:44,423 --> 00:02:48,007
+While it's held, the spring force balances
+the six newton force.
+
+45
+00:02:48,457 --> 00:02:51,059
+After release, the spring force is the net
+force.
+
+46
+00:02:52,209 --> 00:02:56,327
+k is six over zero point one five: forty
+newtons per meter.
+
+47
+00:02:56,777 --> 00:03:00,553
+k over m is forty over zero point four:
+one hundred.
+
+48
+00:03:01,003 --> 00:03:06,210
+At release: one hundred times zero point
+one five. Fifteen meters per second
+
+49
+00:03:06,210 --> 00:03:08,128
+squared, toward equilibrium.
+
+50
+00:03:08,578 --> 00:03:12,973
+At zero point zero five meters: five
+meters per second squared.
+
+51
+00:03:13,423 --> 00:03:17,284
+At equilibrium, x is zero, so the
+acceleration is zero.
+
+52
+00:03:18,434 --> 00:03:23,521
+The spring constant is forty newtons per
+meter. The acceleration shrinks from
+
+53
+00:03:23,521 --> 00:03:25,239
+fifteen, to five, to zero.
+
+54
+00:03:25,689 --> 00:03:30,375
+One third of the displacement gives one
+third of the acceleration. That
+
+55
+00:03:30,375 --> 00:03:33,476
+proportionality defines simple harmonic
+motion.
+
+56
+00:03:33,926 --> 00:03:38,534
+Tip: the minus sign means the acceleration
+points back toward equilibrium.
+
+57
+00:03:38,984 --> 00:03:44,184
+Tip: zero acceleration at equilibrium
+doesn't mean zero speed. The block is
+
+58
+00:03:44,184 --> 00:03:45,640
+moving fastest there.
+
+59
+00:03:46,790 --> 00:03:51,993
+Your turn. A zero point six kilogram block
+is on a spring with a constant of one
+
+60
+00:03:51,993 --> 00:03:57,391
+hundred twenty newtons per meter. Find its
+acceleration when it's at x equals minus
+
+61
+00:03:57,391 --> 00:03:58,822
+zero point one meters.
+
+62
+00:03:59,272 --> 00:04:00,467
+Pause the video now.
+
+63
+00:04:00,917 --> 00:04:06,202
+k over m is two hundred. Minus two
+hundred, times minus zero point one, is
+
+64
+00:04:06,202 --> 00:04:08,917
+plus twenty meters per second squared.
+
+65
+00:04:09,216 --> 00:04:14,342
+A heavy truck bounces slowly on its
+springs. A guitar string vibrates hundreds
+
+66
+00:04:14,342 --> 00:04:15,723
+of times each second.
+
+67
+00:04:16,173 --> 00:04:18,434
+What sets how fast an oscillator repeats?
+
+68
+00:04:19,584 --> 00:04:22,763
+The period, T, is the time for one
+complete cycle.
+
+69
+00:04:23,213 --> 00:04:28,882
+The frequency, f, is the number of cycles
+per second, in hertz. They're reciprocals:
+
+70
+00:04:28,882 --> 00:04:30,231
+f equals one over T.
+
+71
+00:04:31,381 --> 00:04:36,288
+For a mass on a spring, the period is two
+pi times the square root of m over k.
+
+72
+00:04:36,738 --> 00:04:39,661
+More mass means more inertia, so a longer
+period.
+
+73
+00:04:40,111 --> 00:04:43,524
+A stiffer spring means a larger force, so
+a shorter period.
+
+74
+00:04:44,674 --> 00:04:49,794
+Example: a zero point five kilogram block
+is on a spring with a constant of two
+
+75
+00:04:49,794 --> 00:04:51,479
+hundred newtons per meter.
+
+76
+00:04:51,929 --> 00:04:58,339
+m over k is zero point zero zero two five,
+and its square root is zero point zero
+
+77
+00:04:58,339 --> 00:04:58,735
+five.
+
+78
+00:04:59,185 --> 00:05:05,047
+So the period is two pi times zero point
+zero five: about zero point three one
+
+79
+00:05:05,047 --> 00:05:05,649
+seconds.
+
+80
+00:05:06,799 --> 00:05:09,807
+Notice what's missing from the formula:
+the amplitude.
+
+81
+00:05:10,257 --> 00:05:15,153
+Pull the block back twice as far, and it
+travels twice the distance, but at twice
+
+82
+00:05:15,153 --> 00:05:17,873
+the average speed. The period stays the
+same.
+
+83
+00:05:19,023 --> 00:05:24,534
+The formula holds for a vertical spring as
+well. Gravity only shifts the equilibrium
+
+84
+00:05:24,534 --> 00:05:25,124
+position.
+
+85
+00:05:25,574 --> 00:05:29,265
+And to make the period twice as long, you
+need four times the mass.
+
+86
+00:05:30,415 --> 00:05:31,780
+Now try one yourself.
+
+87
+00:05:32,230 --> 00:05:37,230
+A two kilogram mass oscillates on a spring
+with a constant of eight newtons per
+
+88
+00:05:37,230 --> 00:05:39,825
+meter. Find the period and the frequency.
+
+89
+00:05:40,275 --> 00:05:41,469
+Pause the video now.
+
+90
+00:05:41,919 --> 00:05:47,170
+m over k is one quarter, and its square
+root is one half. So the period is pi
+
+91
+00:05:47,170 --> 00:05:52,625
+seconds, about three point one four. The
+frequency is about zero point three two
+
+92
+00:05:52,625 --> 00:05:53,034
+hertz.
+
+93
+00:05:53,334 --> 00:05:56,491
+Now let's work through a complete example,
+step by step.
+
+94
+00:05:57,641 --> 00:06:02,853
+In orbit, a scale doesn't work. Instead,
+an astronaut sits in a chair attached to a
+
+95
+00:06:02,853 --> 00:06:04,297
+spring, and oscillates.
+
+96
+00:06:04,747 --> 00:06:10,004
+The spring constant is six hundred newtons
+per meter, and the empty chair has a mass
+
+97
+00:06:10,004 --> 00:06:11,318
+of fifteen kilograms.
+
+98
+00:06:11,768 --> 00:06:16,497
+With the astronaut in the chair, the
+period is two point two seconds. Find the
+
+99
+00:06:16,497 --> 00:06:17,528
+astronaut's mass.
+
+100
+00:06:18,678 --> 00:06:20,875
+Start with the period of a mass on a
+spring.
+
+101
+00:06:21,325 --> 00:06:23,587
+Square both sides, and solve for the mass.
+
+102
+00:06:24,037 --> 00:06:26,341
+That's the total mass. Subtract the chair.
+
+103
+00:06:27,491 --> 00:06:29,453
+T squared is four point eight four.
+
+104
+00:06:29,903 --> 00:06:32,271
+Four pi squared is thirty nine point five.
+
+105
+00:06:32,721 --> 00:06:38,147
+Six hundred times four point eight four,
+over thirty nine point five: about seventy
+
+106
+00:06:38,147 --> 00:06:39,847
+three point six kilograms.
+
+107
+00:06:40,297 --> 00:06:44,201
+Subtract fifteen for the chair: fifty
+eight point six kilograms.
+
+108
+00:06:45,351 --> 00:06:48,465
+The astronaut's mass is about fifty nine
+kilograms.
+
+109
+00:06:48,915 --> 00:06:53,423
+This works without gravity, because the
+period of a spring depends on mass, not
+
+110
+00:06:53,423 --> 00:06:53,822
+weight.
+
+111
+00:06:54,272 --> 00:06:57,003
+Tip: square the period before you do
+anything else.
+
+112
+00:06:57,453 --> 00:07:02,018
+Tip: the oscillating mass includes
+everything that moves, here the chair too.
+
+113
+00:07:03,168 --> 00:07:08,756
+Your turn. A zero point two five kilogram
+mass is on a spring with a constant of one
+
+114
+00:07:08,756 --> 00:07:11,616
+hundred newtons per meter. Find the
+period.
+
+115
+00:07:12,066 --> 00:07:13,261
+Pause the video now.
+
+116
+00:07:13,711 --> 00:07:20,114
+m over k is zero point zero zero two five,
+and its square root is zero point zero
+
+117
+00:07:20,114 --> 00:07:24,463
+five. Times two pi: about zero point three
+one seconds.
+
+118
+00:07:24,763 --> 00:07:27,579
+A grandfather clock keeps time with a
+swinging weight.
+
+119
+00:07:28,029 --> 00:07:30,376
+Why does a pendulum make such a good
+clock?
+
+120
+00:07:31,526 --> 00:07:35,408
+A simple pendulum is a small mass on a
+light string of length L.
+
+121
+00:07:35,858 --> 00:07:41,061
+When it's pulled aside, the component of
+gravity along the arc pulls it back: m g
+
+122
+00:07:41,061 --> 00:07:41,768
+sine theta.
+
+123
+00:07:42,918 --> 00:07:47,773
+For small angles, sine theta is nearly
+equal to theta in radians. So the
+
+124
+00:07:47,773 --> 00:07:51,280
+restoring force is proportional to the
+displacement.
+
+125
+00:07:51,730 --> 00:07:56,711
+That makes the motion simple harmonic, as
+long as the angle stays below about
+
+126
+00:07:56,711 --> 00:07:57,746
+fifteen degrees.
+
+127
+00:07:58,896 --> 00:08:02,438
+The period is two pi times the square root
+of L over g.
+
+128
+00:08:02,888 --> 00:08:05,128
+A longer pendulum swings more slowly.
+
+129
+00:08:05,578 --> 00:08:10,186
+And the mass doesn't appear at all. A
+heavy bob and a light bob swing together.
+
+130
+00:08:11,336 --> 00:08:14,002
+Example: a pendulum one meter long, on
+Earth.
+
+131
+00:08:14,452 --> 00:08:19,886
+One over nine point eight is zero point
+one zero two, and its square root is zero
+
+132
+00:08:19,886 --> 00:08:20,959
+point three two.
+
+133
+00:08:21,409 --> 00:08:27,020
+So the period is two pi times zero point
+three two: almost exactly two seconds.
+
+134
+00:08:28,170 --> 00:08:34,011
+The period also depends on g. On the Moon,
+where gravity is weaker, the same pendulum
+
+135
+00:08:34,011 --> 00:08:35,316
+swings more slowly.
+
+136
+00:08:35,766 --> 00:08:38,092
+So a pendulum can be used to measure g.
+
+137
+00:08:39,242 --> 00:08:40,607
+Now try one yourself.
+
+138
+00:08:41,057 --> 00:08:46,515
+A pendulum has a period of two seconds. If
+its length is made four times longer, what
+
+139
+00:08:46,515 --> 00:08:47,670
+is the new period?
+
+140
+00:08:48,120 --> 00:08:49,315
+Pause the video now.
+
+141
+00:08:49,765 --> 00:08:54,562
+The period depends on the square root of
+the length. Four times the length gives
+
+142
+00:08:54,562 --> 00:08:56,421
+twice the period: four seconds.
+
+143
+00:08:56,721 --> 00:08:59,878
+Now let's work through a complete example,
+step by step.
+
+144
+00:09:01,028 --> 00:09:04,506
+A student builds a pendulum zero point
+eight meters long.
+
+145
+00:09:04,956 --> 00:09:09,393
+She times twenty complete swings, and gets
+thirty five point nine seconds.
+
+146
+00:09:09,843 --> 00:09:15,585
+Find the period, and the value of g. Then,
+on another planet, the same pendulum has a
+
+147
+00:09:15,585 --> 00:09:18,760
+period of two point nine seconds. Find g
+there.
+
+148
+00:09:19,910 --> 00:09:23,516
+The period is the total time divided by
+the number of swings.
+
+149
+00:09:23,966 --> 00:09:26,142
+Solve the pendulum formula for g.
+
+150
+00:09:27,292 --> 00:09:31,900
+Thirty five point nine over twenty: about
+one point eight zero seconds.
+
+151
+00:09:32,350 --> 00:09:35,592
+Four pi squared times L is thirty one
+point six.
+
+152
+00:09:36,042 --> 00:09:41,843
+T squared is three point two two. So g is
+thirty one point six over three point two
+
+153
+00:09:41,843 --> 00:09:43,381
+two: nine point eight.
+
+154
+00:09:43,831 --> 00:09:48,737
+On the other planet, T squared is eight
+point four one. So g is about three point
+
+155
+00:09:48,737 --> 00:09:49,100
+eight.
+
+156
+00:09:50,250 --> 00:09:54,761
+She measures nine point eight meters per
+second squared on Earth, and about three
+
+157
+00:09:54,761 --> 00:09:56,544
+point eight on the other planet.
+
+158
+00:09:56,994 --> 00:09:59,746
+Three point eight is close to the value on
+Mars.
+
+159
+00:10:00,196 --> 00:10:05,017
+Tip: timing many swings and dividing
+reduces the error from your reaction time.
+
+160
+00:10:05,467 --> 00:10:09,094
+Tip: keep the swings small, or the formula
+stops being accurate.
+
+161
+00:10:10,244 --> 00:10:15,065
+Your turn. How long must a pendulum be, to
+have a period of one second on Earth?
+
+162
+00:10:15,515 --> 00:10:16,710
+Pause the video now.
+
+163
+00:10:17,160 --> 00:10:23,232
+L equals g T squared over four pi squared:
+nine point eight over thirty nine point
+
+164
+00:10:23,232 --> 00:10:26,120
+five. About zero point two five meters.
+
+165
+00:10:26,420 --> 00:10:30,708
+Attach a pen to an oscillating mass, and
+pull a strip of paper past it.
+
+166
+00:10:31,158 --> 00:10:33,739
+The pen draws a smooth wave: a sine curve.
+
+167
+00:10:34,889 --> 00:10:40,589
+If the object starts at its maximum
+displacement, its position is x equals A
+
+168
+00:10:40,589 --> 00:10:42,164
+cosine of two pi f t.
+
+169
+00:10:42,614 --> 00:10:45,217
+A is the amplitude, and f is the
+frequency.
+
+170
+00:10:46,367 --> 00:10:50,932
+On a position versus time graph, read the
+amplitude from the height of a peak.
+
+171
+00:10:51,382 --> 00:10:53,942
+Read the period from the time between two
+peaks.
+
+172
+00:10:54,392 --> 00:10:59,043
+Here the amplitude is zero point two
+meters, and the period is four seconds.
+
+173
+00:11:00,193 --> 00:11:02,923
+The velocity is the slope of the position
+graph.
+
+174
+00:11:03,373 --> 00:11:07,875
+It's zero at the peaks, and largest as the
+object passes through equilibrium.
+
+175
+00:11:08,325 --> 00:11:10,970
+The maximum speed is two pi f times A.
+
+176
+00:11:12,120 --> 00:11:17,880
+The acceleration is always opposite to the
+position: a equals minus k x over m.
+
+177
+00:11:18,330 --> 00:11:22,533
+So the acceleration graph is the position
+graph flipped upside down.
+
+178
+00:11:22,983 --> 00:11:26,204
+Its maximum value is two pi f, squared,
+times A.
+
+179
+00:11:27,354 --> 00:11:33,318
+Example: an oscillator has an amplitude of
+zero point two meters and a period of four
+
+180
+00:11:33,318 --> 00:11:36,335
+seconds, so f is zero point two five
+hertz.
+
+181
+00:11:36,785 --> 00:11:42,629
+Its maximum speed is two pi, times zero
+point two five, times zero point two:
+
+182
+00:11:42,629 --> 00:11:46,044
+about zero point three one meters per
+second.
+
+183
+00:11:47,194 --> 00:11:48,559
+Now try one yourself.
+
+184
+00:11:49,009 --> 00:11:55,218
+An object's position is x equals zero
+point one, cosine of four pi t, in meters
+
+185
+00:11:55,218 --> 00:11:59,463
+and seconds. Find its amplitude, frequency
+and period.
+
+186
+00:11:59,913 --> 00:12:01,107
+Pause the video now.
+
+187
+00:12:01,557 --> 00:12:07,204
+The amplitude is zero point one meters.
+Two pi f equals four pi, so the frequency
+
+188
+00:12:07,204 --> 00:12:10,411
+is two hertz, and the period is half a
+second.
+
+189
+00:12:10,710 --> 00:12:13,867
+Now let's work through a complete example,
+step by step.
+
+190
+00:12:15,017 --> 00:12:20,447
+A position versus time graph for an
+oscillator starts at a peak of zero point
+
+191
+00:12:20,447 --> 00:12:22,633
+zero five meters, at time zero.
+
+192
+00:12:23,083 --> 00:12:25,814
+The next peak comes at zero point eight
+seconds.
+
+193
+00:12:26,264 --> 00:12:31,213
+Write the equation for x, and find the
+maximum speed and maximum acceleration.
+
+194
+00:12:32,363 --> 00:12:35,926
+Read the amplitude and the period from the
+graph, then find f.
+
+195
+00:12:36,376 --> 00:12:38,467
+It starts at a peak, so use cosine.
+
+196
+00:12:38,917 --> 00:12:41,519
+Then use the formulas for the maximum
+values.
+
+197
+00:12:42,669 --> 00:12:48,138
+The amplitude is zero point zero five
+meters, and the period is zero point eight
+
+198
+00:12:48,138 --> 00:12:48,685
+seconds.
+
+199
+00:12:49,135 --> 00:12:54,492
+So the frequency is one point two five
+hertz, and two pi f is seven point eight
+
+200
+00:12:54,492 --> 00:12:54,831
+five.
+
+201
+00:12:55,281 --> 00:13:01,745
+The equation is x equals zero point zero
+five, cosine of seven point eight five t.
+
+202
+00:13:02,195 --> 00:13:07,727
+The maximum speed is seven point eight
+five times zero point zero five: about
+
+203
+00:13:07,727 --> 00:13:10,601
+zero point three nine meters per second.
+
+204
+00:13:11,051 --> 00:13:16,811
+The maximum acceleration is seven point
+eight five squared, times zero point zero
+
+205
+00:13:16,811 --> 00:13:20,651
+five: about three point one meters per
+second squared.
+
+206
+00:13:21,801 --> 00:13:27,628
+x equals zero point zero five cosine of
+seven point eight five t. The maximum
+
+207
+00:13:27,628 --> 00:13:33,683
+speed is zero point three nine, and the
+maximum acceleration is three point one.
+
+208
+00:13:34,133 --> 00:13:39,153
+The speed is largest when the graph
+crosses zero. The acceleration is largest
+
+209
+00:13:39,153 --> 00:13:40,000
+at the peaks.
+
+210
+00:13:40,450 --> 00:13:44,141
+Tip: measure the period from peak to peak,
+not from peak to trough.
+
+211
+00:13:44,591 --> 00:13:48,068
+Tip: your calculator must be in radians
+for this equation.
+
+212
+00:13:49,218 --> 00:13:54,705
+Your turn. For the same oscillator, where
+is the object at t equals zero point four
+
+213
+00:13:54,705 --> 00:13:55,234
+seconds?
+
+214
+00:13:55,684 --> 00:13:56,879
+Pause the video now.
+
+215
+00:13:57,329 --> 00:14:03,271
+Zero point four seconds is half a period.
+Half a cycle after a peak, the object is
+
+216
+00:14:03,271 --> 00:14:07,547
+at the opposite extreme: minus zero point
+zero five meters.
+
+217
+00:14:07,848 --> 00:14:11,283
+An oscillator keeps trading one kind of
+energy for another.
+
+218
+00:14:11,733 --> 00:14:14,655
+Follow the energy, and you can find the
+speed anywhere.
+
+219
+00:14:15,805 --> 00:14:21,508
+A mass on a spring has kinetic energy, one
+half m v squared, and spring potential
+
+220
+00:14:21,508 --> 00:14:23,549
+energy, one half k x squared.
+
+221
+00:14:23,999 --> 00:14:26,282
+Without friction, their sum stays
+constant.
+
+222
+00:14:27,432 --> 00:14:32,250
+At the ends, the mass is at rest, so all
+the energy is potential: one half k A
+
+223
+00:14:32,250 --> 00:14:32,744
+squared.
+
+224
+00:14:33,194 --> 00:14:37,269
+At equilibrium, the spring is relaxed, so
+all the energy is kinetic.
+
+225
+00:14:37,719 --> 00:14:38,892
+In between, it's shared.
+
+226
+00:14:40,042 --> 00:14:42,687
+So the total energy is one half k A
+squared.
+
+227
+00:14:43,137 --> 00:14:46,956
+Double the amplitude, and the energy
+becomes four times larger.
+
+228
+00:14:48,106 --> 00:14:53,690
+Setting the maximum kinetic energy equal
+to the total gives the maximum speed: A
+
+229
+00:14:53,690 --> 00:14:56,063
+times the square root of k over m.
+
+230
+00:14:56,513 --> 00:15:02,192
+Example: k is two hundred newtons per
+meter, m is zero point five kilograms, and
+
+231
+00:15:02,192 --> 00:15:04,108
+A is zero point one meters.
+
+232
+00:15:04,558 --> 00:15:09,487
+The square root of four hundred is twenty,
+so the maximum speed is two meters per
+
+233
+00:15:09,487 --> 00:15:09,913
+second.
+
+234
+00:15:11,063 --> 00:15:15,930
+A pendulum works the same way, trading
+kinetic energy with gravitational
+
+235
+00:15:15,930 --> 00:15:17,079
+potential energy.
+
+236
+00:15:17,529 --> 00:15:21,838
+It's fastest at the bottom of its swing,
+and stops for an instant at the top.
+
+237
+00:15:22,988 --> 00:15:24,353
+Now try one yourself.
+
+238
+00:15:24,803 --> 00:15:29,994
+A spring with a constant of one hundred
+newtons per meter oscillates with an
+
+239
+00:15:29,994 --> 00:15:33,955
+amplitude of zero point two meters. Find
+the total energy.
+
+240
+00:15:34,405 --> 00:15:35,600
+Pause the video now.
+
+241
+00:15:36,050 --> 00:15:40,701
+One half, times one hundred, times zero
+point zero four. Two joules.
+
+242
+00:15:41,000 --> 00:15:44,157
+Now let's work through a complete example,
+step by step.
+
+243
+00:15:45,307 --> 00:15:50,462
+A zero point two kilogram block oscillates
+on a spring with a constant of eighty
+
+244
+00:15:50,462 --> 00:15:51,622
+newtons per meter.
+
+245
+00:15:52,072 --> 00:15:54,568
+The amplitude is zero point one meters.
+
+246
+00:15:55,018 --> 00:16:00,562
+Find the total energy, the maximum speed,
+and the speed when the block is zero point
+
+247
+00:16:00,562 --> 00:16:02,741
+zero six meters from equilibrium.
+
+248
+00:16:03,891 --> 00:16:06,301
+The total energy is set by the amplitude.
+
+249
+00:16:06,751 --> 00:16:10,293
+At any position, kinetic plus potential
+equals that total.
+
+250
+00:16:11,443 --> 00:16:16,776
+One half, times eighty, times zero point
+zero one. Zero point four joules.
+
+251
+00:16:17,226 --> 00:16:22,396
+At equilibrium, it's all kinetic. So v
+squared is four, and the maximum speed is
+
+252
+00:16:22,396 --> 00:16:23,818
+two meters per second.
+
+253
+00:16:24,268 --> 00:16:29,500
+At zero point zero six meters, the
+potential energy is zero point one four
+
+254
+00:16:29,500 --> 00:16:30,348
+four joules.
+
+255
+00:16:30,798 --> 00:16:36,458
+That leaves zero point two five six joules
+of kinetic energy. So the speed is one
+
+256
+00:16:36,458 --> 00:16:38,414
+point six meters per second.
+
+257
+00:16:39,564 --> 00:16:44,850
+The total energy is zero point four
+joules, the maximum speed is two meters
+
+258
+00:16:44,850 --> 00:16:49,996
+per second, and at zero point zero six
+meters the speed is one point six.
+
+259
+00:16:50,446 --> 00:16:54,971
+At sixty percent of the amplitude, the
+block still has eighty percent of its top
+
+260
+00:16:54,971 --> 00:16:55,310
+speed.
+
+261
+00:16:55,760 --> 00:16:59,472
+Tip: the energy method gives speed, but
+not direction or time.
+
+262
+00:16:59,922 --> 00:17:03,058
+Tip: the same speed occurs at plus x and
+minus x.
+
+263
+00:17:04,208 --> 00:17:09,310
+Your turn. For the same oscillator, find
+the speed at x equals zero point zero
+
+264
+00:17:09,310 --> 00:17:10,160
+eight meters.
+
+265
+00:17:10,610 --> 00:17:11,805
+Pause the video now.
+
+266
+00:17:12,255 --> 00:17:17,801
+The potential energy is zero point two
+five six joules, leaving zero point one
+
+267
+00:17:17,801 --> 00:17:23,348
+four four. So v squared is one point four
+four, and the speed is one point two
+
+268
+00:17:23,348 --> 00:17:24,628
+meters per second.
+
+269
+00:17:24,928 --> 00:17:29,665
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+270
+00:17:29,665 --> 00:17:30,880
+idea from this unit.
+
+271
+00:17:32,030 --> 00:17:37,701
+A zero point five kilogram mass is hung
+from a spring. At rest, it stretches the
+
+272
+00:17:37,701 --> 00:17:40,819
+spring by zero point zero nine eight
+meters.
+
+273
+00:17:41,269 --> 00:17:45,749
+It's then pulled down a further zero point
+zero six meters, and released.
+
+274
+00:17:46,199 --> 00:17:51,238
+Find the spring constant, the period, the
+maximum speed and acceleration, and the
+
+275
+00:17:51,238 --> 00:17:52,855
+energy of the oscillation.
+
+276
+00:17:54,005 --> 00:17:56,288
+At rest, the spring force balances the
+weight.
+
+277
+00:17:56,738 --> 00:17:59,597
+The period comes from the mass and the
+spring constant.
+
+278
+00:18:00,047 --> 00:18:05,332
+The amplitude is the extra distance it was
+pulled. That sets the maximum speed,
+
+279
+00:18:05,332 --> 00:18:06,937
+acceleration and energy.
+
+280
+00:18:08,087 --> 00:18:08,813
+Part a.
+
+281
+00:18:09,263 --> 00:18:14,370
+The weight is four point nine newtons.
+Divide by zero point zero nine eight:
+
+282
+00:18:14,370 --> 00:18:15,983
+fifty newtons per meter.
+
+283
+00:18:16,433 --> 00:18:17,265
+Part b.
+
+284
+00:18:17,715 --> 00:18:23,586
+m over k is zero point zero one, and its
+square root is zero point one. So the
+
+285
+00:18:23,586 --> 00:18:26,973
+period is about zero point six three
+seconds.
+
+286
+00:18:27,423 --> 00:18:28,234
+Part c.
+
+287
+00:18:28,684 --> 00:18:35,318
+The square root of k over m is ten. So the
+maximum speed is zero point zero six times
+
+288
+00:18:35,318 --> 00:18:38,284
+ten: zero point six meters per second.
+
+289
+00:18:38,734 --> 00:18:44,602
+The maximum acceleration is one hundred
+times zero point zero six: six meters per
+
+290
+00:18:44,602 --> 00:18:45,689
+second squared.
+
+291
+00:18:46,139 --> 00:18:52,610
+The energy is one half, times fifty, times
+zero point zero zero three six: zero point
+
+292
+00:18:52,610 --> 00:18:53,904
+zero nine joules.
+
+293
+00:18:55,054 --> 00:19:00,461
+k is fifty newtons per meter, and the
+period is zero point six three seconds.
+
+294
+00:19:00,461 --> 00:19:05,868
+The maximum speed is zero point six, the
+maximum acceleration is six, and the
+
+295
+00:19:05,868 --> 00:19:08,537
+energy is zero point zero nine joules.
+
+296
+00:19:08,987 --> 00:19:13,189
+Gravity set the equilibrium position, but
+it doesn't appear in the period.
+
+297
+00:19:13,639 --> 00:19:18,553
+Tip: for a vertical spring, measure x and
+the amplitude from the hanging equilibrium
+
+298
+00:19:18,553 --> 00:19:19,079
+position.
+
+299
+00:19:19,529 --> 00:19:24,436
+Tip: the amplitude is zero point zero six
+meters, not the total stretch.
+
+300
+00:19:25,586 --> 00:19:30,258
+Your turn. What length of simple pendulum
+would have the same period as this spring?
+
+301
+00:19:30,708 --> 00:19:31,903
+Pause the video now.
+
+302
+00:19:32,353 --> 00:19:38,505
+Set L over g equal to m over k. L is nine
+point eight times zero point zero one:
+
+303
+00:19:38,505 --> 00:19:44,811
+zero point zero nine eight meters. That's
+exactly the amount the spring stretched.
+
+304
+00:19:45,261 --> 00:19:48,504
+That completes Unit 7. Next, Unit 8:
+fluids.
+
+305
+00:19:49,654 --> 00:19:54,354
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+306
+00:19:54,354 --> 00:19:55,713
+don't miss the next one.
+
