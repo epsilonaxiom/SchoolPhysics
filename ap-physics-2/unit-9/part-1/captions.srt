@@ -1,0 +1,1203 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,545
+This is AP Physics 2, Unit 9,
+Thermodynamics, Part 1. In this video,
+
+3
+00:00:07,545 --> 00:00:11,437
+we'll cover five topics, each with a
+worked example.
+
+4
+00:00:11,887 --> 00:00:14,127
+Kinetic Theory of Temperature and
+Pressure.
+
+5
+00:00:14,577 --> 00:00:15,878
+The Ideal Gas Law.
+
+6
+00:00:16,328 --> 00:00:18,803
+Thermal Energy Transfer and Equilibrium.
+
+7
+00:00:19,253 --> 00:00:21,471
+Internal Energy and Energy Transfer.
+
+8
+00:00:21,921 --> 00:00:23,649
+The First Law of Thermodynamics.
+
+9
+00:00:24,099 --> 00:00:25,187
+Let's get started.
+
+10
+00:00:26,833 --> 00:00:29,734
+Pump up a bike tire, and it gets firm, and
+warm.
+
+11
+00:00:30,184 --> 00:00:34,728
+Both effects come from the same thing:
+tiny molecules in constant motion.
+
+12
+00:00:35,878 --> 00:00:40,209
+A gas is a huge number of molecules,
+flying in random directions.
+
+13
+00:00:40,659 --> 00:00:44,755
+They collide elastically with each other,
+and with the walls of their container.
+
+14
+00:00:45,905 --> 00:00:51,354
+Each time a molecule bounces off a wall,
+its momentum changes, so it pushes on the
+
+15
+00:00:51,354 --> 00:00:51,686
+wall.
+
+16
+00:00:52,136 --> 00:00:56,083
+Add up billions of collisions every
+second, and you get a steady pressure.
+
+17
+00:00:57,233 --> 00:01:01,094
+Temperature measures the average kinetic
+energy of the molecules.
+
+18
+00:01:01,544 --> 00:01:06,745
+The average kinetic energy equals three
+halves, times Boltzmann's constant, times
+
+19
+00:01:06,745 --> 00:01:08,222
+the kelvin temperature.
+
+20
+00:01:08,672 --> 00:01:13,803
+Boltzmann's constant is one point three
+eight times ten to the minus twenty third
+
+21
+00:01:13,803 --> 00:01:14,944
+joules per kelvin.
+
+22
+00:01:16,094 --> 00:01:20,702
+Always use kelvin: add two hundred seventy
+three to the Celsius temperature.
+
+23
+00:01:21,152 --> 00:01:26,503
+At room temperature, three hundred kelvin,
+the average kinetic energy is about six
+
+24
+00:01:26,503 --> 00:01:29,962
+point two times ten to the minus twenty
+first joules.
+
+25
+00:01:31,112 --> 00:01:35,848
+Not every molecule has the same speed.
+There's a whole distribution of speeds.
+
+26
+00:01:36,298 --> 00:01:40,757
+Heating the gas shifts the distribution
+toward higher speeds, and spreads it out.
+
+27
+00:01:41,207 --> 00:01:45,282
+The root mean square speed is the square
+root of three k T over m.
+
+28
+00:01:46,432 --> 00:01:47,797
+Now try one yourself.
+
+29
+00:01:48,247 --> 00:01:53,599
+A gas is heated from three hundred kelvin
+to six hundred kelvin. By what factor does
+
+30
+00:01:53,599 --> 00:01:57,804
+the average kinetic energy change? And the
+root mean square speed?
+
+31
+00:01:58,254 --> 00:01:59,449
+Pause the video now.
+
+32
+00:01:59,899 --> 00:02:04,689
+The kinetic energy doubles, because it's
+proportional to temperature. The speed
+
+33
+00:02:04,689 --> 00:02:07,963
+grows by the square root of two: about one
+point four.
+
+34
+00:02:08,263 --> 00:02:11,420
+Now let's work through a complete example,
+step by step.
+
+35
+00:02:12,570 --> 00:02:15,493
+A tank holds helium gas at three hundred
+kelvin.
+
+36
+00:02:15,943 --> 00:02:21,416
+Each helium atom has a mass of six point
+six four times ten to the minus twenty
+
+37
+00:02:21,416 --> 00:02:22,663
+seventh kilograms.
+
+38
+00:02:23,113 --> 00:02:28,008
+Find the average kinetic energy of an
+atom, and the root mean square speed. Then
+
+39
+00:02:28,008 --> 00:02:31,006
+find the temperature at which that speed
+doubles.
+
+40
+00:02:32,156 --> 00:02:35,292
+The average kinetic energy is three halves
+k T.
+
+41
+00:02:35,742 --> 00:02:39,668
+The r m s speed is the square root of
+three k T over m.
+
+42
+00:02:40,818 --> 00:02:46,429
+Three halves, times one point three eight
+times ten to the minus twenty third, times
+
+43
+00:02:46,429 --> 00:02:51,506
+three hundred: six point two one times ten
+to the minus twenty first joules.
+
+44
+00:02:51,956 --> 00:02:57,647
+Three k T is one point two four times ten
+to the minus twentieth. Divide by the
+
+45
+00:02:57,647 --> 00:03:01,321
+mass: one point eight seven times ten to
+the sixth.
+
+46
+00:03:01,771 --> 00:03:06,038
+Take the square root: about one thousand
+three hundred seventy meters per second.
+
+47
+00:03:06,488 --> 00:03:10,883
+Speed goes as the square root of
+temperature. To double the speed, the
+
+48
+00:03:10,883 --> 00:03:15,341
+temperature must be four times larger: one
+thousand two hundred kelvin.
+
+49
+00:03:16,491 --> 00:03:21,435
+The average kinetic energy is six point
+two one times ten to the minus twenty
+
+50
+00:03:21,435 --> 00:03:26,828
+first joules, and the r m s speed is about
+one thousand three hundred seventy meters
+
+51
+00:03:26,828 --> 00:03:29,910
+per second. It doubles at twelve hundred
+kelvin.
+
+52
+00:03:30,360 --> 00:03:32,770
+That's faster than a kilometer every
+second.
+
+53
+00:03:33,220 --> 00:03:35,204
+Tip: the temperature must be in kelvin.
+
+54
+00:03:35,654 --> 00:03:39,921
+Tip: use the mass of one molecule in
+kilograms, not the molar mass.
+
+55
+00:03:41,071 --> 00:03:46,942
+Your turn. Nitrogen gas is at twenty seven
+degrees Celsius. Find the average kinetic
+
+56
+00:03:46,942 --> 00:03:48,410
+energy of a molecule.
+
+57
+00:03:48,860 --> 00:03:50,054
+Pause the video now.
+
+58
+00:03:50,504 --> 00:03:55,936
+Twenty seven Celsius is three hundred
+kelvin. So the answer is the same as for
+
+59
+00:03:55,936 --> 00:04:01,855
+helium: six point two one times ten to the
+minus twenty first joules. It depends only
+
+60
+00:04:01,855 --> 00:04:02,899
+on temperature.
+
+61
+00:04:03,199 --> 00:04:08,480
+Squeeze a balloon, heat it, or add more
+air. Pressure, volume and temperature all
+
+62
+00:04:08,480 --> 00:04:09,002
+respond.
+
+63
+00:04:09,452 --> 00:04:11,222
+One equation ties them together.
+
+64
+00:04:12,372 --> 00:04:16,682
+The ideal gas law says: pressure times
+volume equals n R T.
+
+65
+00:04:17,132 --> 00:04:22,038
+n is the number of moles, and R is eight
+point three one joules per mole kelvin.
+
+66
+00:04:22,488 --> 00:04:24,195
+The temperature must be in kelvin.
+
+67
+00:04:25,345 --> 00:04:30,934
+In terms of molecules, P V equals N k T,
+where N is the number of molecules.
+
+68
+00:04:31,384 --> 00:04:35,928
+One mole is six point zero two times ten
+to the twenty third molecules.
+
+69
+00:04:37,078 --> 00:04:41,132
+Hold the temperature fixed, and pressure
+times volume stays constant.
+
+70
+00:04:41,582 --> 00:04:43,694
+Halve the volume, and the pressure
+doubles.
+
+71
+00:04:44,844 --> 00:04:49,921
+For a fixed amount of gas, P V over T is
+the same before and after any change.
+
+72
+00:04:50,371 --> 00:04:53,891
+That lets you compare two states without
+knowing the number of moles.
+
+73
+00:04:55,041 --> 00:05:00,140
+Example: one mole of gas at two hundred
+seventy three kelvin, and one atmosphere.
+
+74
+00:05:00,590 --> 00:05:06,618
+The volume is n R T over P: zero point
+zero two two four cubic meters. That's
+
+75
+00:05:06,618 --> 00:05:08,888
+twenty two point four liters.
+
+76
+00:05:10,038 --> 00:05:11,404
+Now try one yourself.
+
+77
+00:05:11,854 --> 00:05:16,435
+A sealed, rigid tank holds gas at three
+hundred kelvin and two hundred
+
+78
+00:05:16,435 --> 00:05:21,475
+kilopascals. It's heated to four hundred
+fifty kelvin. Find the new pressure.
+
+79
+00:05:21,925 --> 00:05:23,120
+Pause the video now.
+
+80
+00:05:23,570 --> 00:05:28,665
+The volume is fixed, so pressure is
+proportional to temperature. Two hundred
+
+81
+00:05:28,665 --> 00:05:32,018
+times one point five is three hundred
+kilopascals.
+
+82
+00:05:32,318 --> 00:05:35,475
+Now let's work through a complete example,
+step by step.
+
+83
+00:05:36,625 --> 00:05:42,492
+A rigid tank with a volume of zero point
+zero five cubic meters holds oxygen.
+
+84
+00:05:42,942 --> 00:05:47,631
+The pressure is two times ten to the fifth
+pascals, and the temperature is three
+
+85
+00:05:47,631 --> 00:05:48,510
+hundred kelvin.
+
+86
+00:05:48,960 --> 00:05:53,912
+Find the number of moles, and the number
+of molecules. Then find the pressure after
+
+87
+00:05:53,912 --> 00:05:56,597
+the tank warms to three hundred sixty
+kelvin.
+
+88
+00:05:57,747 --> 00:05:59,625
+Solve the ideal gas law for n.
+
+89
+00:06:00,075 --> 00:06:04,742
+The tank is rigid, so the volume is fixed,
+and pressure over temperature stays
+
+90
+00:06:04,742 --> 00:06:05,280
+constant.
+
+91
+00:06:06,430 --> 00:06:08,627
+P times V is ten thousand joules.
+
+92
+00:06:09,077 --> 00:06:14,434
+R times T is two thousand four hundred
+ninety three. So n is about four point
+
+93
+00:06:14,434 --> 00:06:15,477
+zero one moles.
+
+94
+00:06:15,927 --> 00:06:21,540
+Multiply by Avogadro's number: two point
+four one times ten to the twenty fourth
+
+95
+00:06:21,540 --> 00:06:22,242
+molecules.
+
+96
+00:06:22,692 --> 00:06:27,831
+The temperature ratio is three sixty over
+three hundred: one point two. So the
+
+97
+00:06:27,831 --> 00:06:31,652
+pressure is two point four times ten to
+the fifth pascals.
+
+98
+00:06:32,802 --> 00:06:38,049
+The tank holds about four moles, or two
+point four times ten to the twenty fourth
+
+99
+00:06:38,049 --> 00:06:43,426
+molecules, and the pressure rises to two
+point four times ten to the fifth pascals.
+
+100
+00:06:43,876 --> 00:06:48,384
+A twenty percent rise in kelvin
+temperature gives a twenty percent rise in
+
+101
+00:06:48,384 --> 00:06:48,932
+pressure.
+
+102
+00:06:49,382 --> 00:06:53,990
+Tip: use pascals and cubic meters with R
+equals eight point three one.
+
+103
+00:06:54,440 --> 00:06:57,704
+Tip: ratios only work with kelvin, never
+Celsius.
+
+104
+00:06:58,854 --> 00:07:03,665
+Your turn. A balloon has a volume of two
+liters at three hundred kelvin. It's
+
+105
+00:07:03,665 --> 00:07:08,475
+cooled to one hundred fifty kelvin at
+constant pressure. Find the new volume.
+
+106
+00:07:08,925 --> 00:07:10,120
+Pause the video now.
+
+107
+00:07:10,570 --> 00:07:14,805
+At constant pressure, volume is
+proportional to temperature. Half the
+
+108
+00:07:14,805 --> 00:07:17,567
+temperature gives half the volume: one
+liter.
+
+109
+00:07:17,867 --> 00:07:22,155
+Leave a hot coffee on the table, and it
+cools. A cold soda warms up.
+
+110
+00:07:22,605 --> 00:07:25,421
+Energy flows until both reach room
+temperature.
+
+111
+00:07:26,571 --> 00:07:30,304
+Heat, Q, is energy transferred because of
+a temperature difference.
+
+112
+00:07:30,754 --> 00:07:34,466
+It flows spontaneously from the hotter
+object to the colder one.
+
+113
+00:07:35,616 --> 00:07:40,537
+At the molecular level, faster molecules
+collide with slower ones, and pass on
+
+114
+00:07:40,537 --> 00:07:41,483
+kinetic energy.
+
+115
+00:07:41,933 --> 00:07:46,989
+The hot object's molecules slow down, and
+the cold object's molecules speed up.
+
+116
+00:07:48,139 --> 00:07:51,894
+The transfer stops when both objects reach
+the same temperature.
+
+117
+00:07:52,344 --> 00:07:54,562
+That state is called thermal equilibrium.
+
+118
+00:07:55,712 --> 00:07:57,398
+There are three ways heat can move.
+
+119
+00:07:57,848 --> 00:08:03,306
+Conduction is through direct contact.
+Convection is carried by a moving fluid.
+
+120
+00:08:03,306 --> 00:08:06,594
+And radiation travels as electromagnetic
+waves.
+
+121
+00:08:07,744 --> 00:08:10,496
+In an insulated system, energy is
+conserved.
+
+122
+00:08:10,946 --> 00:08:15,597
+The heat lost by the hot object equals the
+heat gained by the cold object.
+
+123
+00:08:16,747 --> 00:08:18,112
+Now try one yourself.
+
+124
+00:08:18,562 --> 00:08:23,817
+A hot metal block is dropped into cool
+water in an insulated cup. The block loses
+
+125
+00:08:23,817 --> 00:08:29,331
+eight hundred joules. How much energy does
+the water gain, and when does the transfer
+
+126
+00:08:29,331 --> 00:08:29,656
+stop?
+
+127
+00:08:30,106 --> 00:08:31,300
+Pause the video now.
+
+128
+00:08:31,750 --> 00:08:36,359
+The water gains eight hundred joules. The
+transfer stops when the block and the
+
+129
+00:08:36,359 --> 00:08:38,342
+water are at the same temperature.
+
+130
+00:08:38,642 --> 00:08:41,799
+Now let's work through a complete example,
+step by step.
+
+131
+00:08:42,949 --> 00:08:48,654
+A hot metal block at one hundred degrees
+Celsius is placed in cool water at twenty
+
+132
+00:08:48,654 --> 00:08:50,949
+degrees, inside an insulated cup.
+
+133
+00:08:51,399 --> 00:08:56,651
+The block gives up five hundred joules for
+every degree it cools. The water takes in
+
+134
+00:08:56,651 --> 00:08:59,527
+two thousand joules for every degree it
+warms.
+
+135
+00:08:59,977 --> 00:09:03,007
+Find the final temperature, and the energy
+transferred.
+
+136
+00:09:04,157 --> 00:09:09,202
+The cup is insulated, so the heat lost by
+the block equals the heat gained by the
+
+137
+00:09:09,202 --> 00:09:09,575
+water.
+
+138
+00:09:10,025 --> 00:09:13,567
+At equilibrium, both are at the same final
+temperature, T.
+
+139
+00:09:14,717 --> 00:09:20,064
+Expand both sides: fifty thousand minus
+five hundred T, equals two thousand T
+
+140
+00:09:20,064 --> 00:09:21,522
+minus forty thousand.
+
+141
+00:09:21,972 --> 00:09:25,897
+Collect terms: ninety thousand equals two
+thousand five hundred T.
+
+142
+00:09:26,347 --> 00:09:28,459
+So T is thirty six degrees Celsius.
+
+143
+00:09:28,909 --> 00:09:33,709
+The block cools by sixty four degrees, so
+it gives up thirty two thousand joules.
+
+144
+00:09:34,859 --> 00:09:39,500
+The final temperature is thirty six
+degrees Celsius, and thirty two thousand
+
+145
+00:09:39,500 --> 00:09:41,942
+joules move from the block to the water.
+
+146
+00:09:42,392 --> 00:09:48,026
+Check: the water warms by sixteen degrees.
+Two thousand times sixteen is also thirty
+
+147
+00:09:48,026 --> 00:09:49,368
+two thousand joules.
+
+148
+00:09:49,818 --> 00:09:54,170
+Tip: the final temperature is always
+between the two starting temperatures.
+
+149
+00:09:54,620 --> 00:09:59,592
+Tip: it ends closer to the object that
+needs more energy per degree. Here, the
+
+150
+00:09:59,592 --> 00:09:59,975
+water.
+
+151
+00:10:01,125 --> 00:10:06,024
+Your turn. A block at thirty degrees is
+placed in water at thirty six degrees.
+
+152
+00:10:06,024 --> 00:10:09,039
+Which way does heat flow, and when does it
+stop?
+
+153
+00:10:09,489 --> 00:10:10,684
+Pause the video now.
+
+154
+00:10:11,134 --> 00:10:15,935
+Heat flows from the warmer water into the
+cooler block, until both are at the same
+
+155
+00:10:15,935 --> 00:10:16,638
+temperature.
+
+156
+00:10:16,938 --> 00:10:20,778
+A gas sitting still in a tank stores an
+enormous amount of energy.
+
+157
+00:10:21,228 --> 00:10:23,831
+That hidden energy is called internal
+energy.
+
+158
+00:10:24,981 --> 00:10:30,731
+Internal energy, U, is the total kinetic
+energy of all the molecules in an ideal
+
+159
+00:10:30,731 --> 00:10:31,018
+gas.
+
+160
+00:10:31,468 --> 00:10:35,543
+For a monatomic ideal gas, U equals three
+halves n R T.
+
+161
+00:10:36,693 --> 00:10:41,173
+So internal energy depends only on the
+temperature, and the amount of gas.
+
+162
+00:10:41,623 --> 00:10:45,612
+If the temperature doesn't change, the
+internal energy doesn't change.
+
+163
+00:10:46,762 --> 00:10:50,623
+There are two ways to change internal
+energy: heating, and work.
+
+164
+00:10:51,073 --> 00:10:55,534
+Heating transfers energy through a
+temperature difference. Work transfers
+
+165
+00:10:55,534 --> 00:10:57,367
+energy by pushing on a piston.
+
+166
+00:10:58,517 --> 00:11:04,400
+For solids and liquids, heating changes
+the temperature according to Q equals m c
+
+167
+00:11:04,400 --> 00:11:04,981
+delta T.
+
+168
+00:11:05,431 --> 00:11:10,342
+c is the specific heat. For water, it's
+four thousand one hundred eighty six
+
+169
+00:11:10,342 --> 00:11:12,087
+joules per kilogram kelvin.
+
+170
+00:11:13,237 --> 00:11:17,823
+Example: two moles of helium warm from
+three hundred to four hundred kelvin.
+
+171
+00:11:18,273 --> 00:11:23,366
+The change in internal energy is three
+halves, times two, times eight point three
+
+172
+00:11:23,366 --> 00:11:27,767
+one, times one hundred: about two thousand
+four hundred ninety joules.
+
+173
+00:11:28,917 --> 00:11:30,282
+Now try one yourself.
+
+174
+00:11:30,732 --> 00:11:36,236
+How much heat is needed to warm zero point
+five kilograms of water by twenty kelvin?
+
+175
+00:11:36,686 --> 00:11:37,881
+Pause the video now.
+
+176
+00:11:38,331 --> 00:11:43,379
+Zero point five, times four thousand one
+hundred eighty six, times twenty: about
+
+177
+00:11:43,379 --> 00:11:45,840
+forty one thousand nine hundred joules.
+
+178
+00:11:46,140 --> 00:11:49,297
+Now let's work through a complete example,
+step by step.
+
+179
+00:11:50,447 --> 00:11:55,552
+A copper block with a mass of zero point
+three kilograms, at one hundred fifty
+
+180
+00:11:55,552 --> 00:12:00,590
+degrees Celsius, is dropped into zero
+point five kilograms of water at twenty
+
+181
+00:12:00,590 --> 00:12:01,114
+degrees.
+
+182
+00:12:01,564 --> 00:12:06,252
+The specific heat of copper is three
+hundred eighty seven joules per kilogram
+
+183
+00:12:06,252 --> 00:12:09,905
+kelvin, and water's is four thousand one
+hundred eighty six.
+
+184
+00:12:10,355 --> 00:12:15,424
+The container is insulated. Find the final
+temperature, and the heat gained by the
+
+185
+00:12:15,424 --> 00:12:15,795
+water.
+
+186
+00:12:16,945 --> 00:12:19,377
+Each object's heat is m c delta T.
+
+187
+00:12:19,827 --> 00:12:23,006
+Heat lost by the copper equals heat gained
+by the water.
+
+188
+00:12:24,156 --> 00:12:28,231
+For the copper, m times c is one hundred
+sixteen joules per kelvin.
+
+189
+00:12:28,681 --> 00:12:33,225
+For the water, m times c is two thousand
+ninety three joules per kelvin.
+
+190
+00:12:33,675 --> 00:12:37,920
+Solve the balance for T: about twenty six
+point eight degrees Celsius.
+
+191
+00:12:38,370 --> 00:12:42,521
+The water warms by six point eight
+degrees, so it gains about fourteen
+
+192
+00:12:42,521 --> 00:12:44,301
+thousand three hundred joules.
+
+193
+00:12:45,451 --> 00:12:50,654
+The final temperature is about twenty six
+point eight degrees Celsius, and the water
+
+194
+00:12:50,654 --> 00:12:53,813
+gains about fourteen thousand three
+hundred joules.
+
+195
+00:12:54,263 --> 00:12:57,911
+The water barely warms, because its
+specific heat is so large.
+
+196
+00:12:58,361 --> 00:13:02,863
+Tip: a temperature change is the same size
+in kelvin and in Celsius.
+
+197
+00:13:03,313 --> 00:13:07,729
+Tip: write each delta T so that both sides
+of the balance are positive.
+
+198
+00:13:08,879 --> 00:13:14,412
+Your turn. Find the internal energy of one
+mole of a monatomic ideal gas at four
+
+199
+00:13:14,412 --> 00:13:15,449
+hundred kelvin.
+
+200
+00:13:15,899 --> 00:13:17,094
+Pause the video now.
+
+201
+00:13:17,544 --> 00:13:22,771
+Three halves, times one, times eight point
+three one, times four hundred: about four
+
+202
+00:13:22,771 --> 00:13:25,011
+thousand nine hundred ninety joules.
+
+203
+00:13:25,311 --> 00:13:29,791
+Push down fast on a bike pump, and the
+barrel gets hot, though nothing heated it.
+
+204
+00:13:30,241 --> 00:13:33,036
+The first law of thermodynamics explains
+why.
+
+205
+00:13:34,186 --> 00:13:37,940
+The first law is conservation of energy
+for a thermal system.
+
+206
+00:13:38,390 --> 00:13:43,390
+The change in internal energy equals the
+heat added to the system, plus the work
+
+207
+00:13:43,390 --> 00:13:44,577
+done on the system.
+
+208
+00:13:45,727 --> 00:13:46,666
+Signs matter.
+
+209
+00:13:47,116 --> 00:13:51,212
+Q is positive when heat flows in, and
+negative when it flows out.
+
+210
+00:13:51,662 --> 00:13:56,547
+W is positive when the gas is compressed,
+and negative when the gas expands.
+
+211
+00:13:57,697 --> 00:14:01,857
+At constant pressure, the work done on the
+gas is minus P delta V.
+
+212
+00:14:02,307 --> 00:14:07,768
+When the gas expands, delta V is positive,
+so the work done on the gas is negative.
+
+213
+00:14:07,768 --> 00:14:09,347
+The gas gives up energy.
+
+214
+00:14:10,497 --> 00:14:15,655
+Example: a gas absorbs five hundred joules
+of heat, and expands, doing two hundred
+
+215
+00:14:15,655 --> 00:14:17,857
+joules of work on its surroundings.
+
+216
+00:14:18,307 --> 00:14:24,069
+Q is plus five hundred, W is minus two
+hundred, and the internal energy rises by
+
+217
+00:14:24,069 --> 00:14:25,582
+three hundred joules.
+
+218
+00:14:26,732 --> 00:14:31,607
+Back to the pump: the compression is too
+fast for heat to escape, so Q is about
+
+219
+00:14:31,607 --> 00:14:31,916
+zero.
+
+220
+00:14:32,366 --> 00:14:37,089
+The work done on the gas goes straight
+into internal energy, and the temperature
+
+221
+00:14:37,089 --> 00:14:37,443
+rises.
+
+222
+00:14:38,593 --> 00:14:39,958
+Now try one yourself.
+
+223
+00:14:40,408 --> 00:14:45,703
+A gas is compressed with four hundred
+joules of work, while it loses one hundred
+
+224
+00:14:45,703 --> 00:14:49,475
+fifty joules as heat. Find the change in
+internal energy.
+
+225
+00:14:49,925 --> 00:14:51,120
+Pause the video now.
+
+226
+00:14:51,570 --> 00:14:57,484
+W is plus four hundred, and Q is minus one
+hundred fifty. So delta U is plus two
+
+227
+00:14:57,484 --> 00:14:59,036
+hundred fifty joules.
+
+228
+00:14:59,336 --> 00:15:02,493
+Now let's work through a complete example,
+step by step.
+
+229
+00:15:03,643 --> 00:15:09,113
+Two moles of a monatomic ideal gas sit in
+a cylinder under a piston that's free to
+
+230
+00:15:09,113 --> 00:15:09,446
+move.
+
+231
+00:15:09,896 --> 00:15:15,949
+The gas is heated at a constant pressure
+of one times ten to the fifth pascals. Its
+
+232
+00:15:15,949 --> 00:15:21,565
+volume grows from zero point zero five to
+zero point zero seven cubic meters.
+
+233
+00:15:22,015 --> 00:15:26,602
+Find the work done on the gas, the change
+in internal energy, and the heat added.
+
+234
+00:15:27,752 --> 00:15:31,912
+At constant pressure, the work done on the
+gas is minus P delta V.
+
+235
+00:15:32,362 --> 00:15:39,009
+For a monatomic gas, delta U is three
+halves n R delta T, and n R delta T equals
+
+236
+00:15:39,009 --> 00:15:40,255
+P delta V here.
+
+237
+00:15:40,705 --> 00:15:42,327
+Then the first law gives the heat.
+
+238
+00:15:43,477 --> 00:15:49,842
+P delta V is one times ten to the fifth,
+times zero point zero two: two thousand
+
+239
+00:15:49,842 --> 00:15:53,183
+joules. So W is minus two thousand joules.
+
+240
+00:15:53,633 --> 00:15:58,604
+The temperature rise is two thousand, over
+n R: about one hundred twenty kelvin.
+
+241
+00:15:59,054 --> 00:16:03,086
+Delta U is three halves of two thousand:
+plus three thousand joules.
+
+242
+00:16:03,536 --> 00:16:08,528
+Q is three thousand, minus negative two
+thousand: plus five thousand joules.
+
+243
+00:16:09,678 --> 00:16:14,942
+The work on the gas is minus two thousand
+joules, the internal energy rises by three
+
+244
+00:16:14,942 --> 00:16:18,702
+thousand joules, and five thousand joules
+of heat are added.
+
+245
+00:16:19,152 --> 00:16:23,989
+Of the five thousand joules of heat, three
+thousand warm the gas, and two thousand
+
+246
+00:16:23,989 --> 00:16:24,933
+lift the piston.
+
+247
+00:16:25,383 --> 00:16:30,055
+Tip: decide first whether W means work on
+the gas, or work by the gas.
+
+248
+00:16:30,505 --> 00:16:34,196
+Tip: an expanding gas always has negative
+work done on it.
+
+249
+00:16:35,346 --> 00:16:40,535
+Your turn. An insulated gas expands, doing
+three hundred joules of work on its
+
+250
+00:16:40,535 --> 00:16:43,794
+surroundings. Find the change in internal
+energy.
+
+251
+00:16:44,244 --> 00:16:45,439
+Pause the video now.
+
+252
+00:16:45,889 --> 00:16:51,568
+Q is zero, and the work done on the gas is
+minus three hundred joules. So delta U is
+
+253
+00:16:51,568 --> 00:16:54,678
+minus three hundred joules, and the gas
+cools.
+
+254
+00:16:55,128 --> 00:16:58,691
+Next, thermodynamic processes on P V
+diagrams.
+
+255
+00:16:59,841 --> 00:17:04,540
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+256
+00:17:04,540 --> 00:17:05,899
+don't miss the next one.
+
