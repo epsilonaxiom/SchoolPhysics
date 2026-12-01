@@ -1,0 +1,1390 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,623
+This is AP Physics C: Electricity and
+Magnetism, Unit 10, Conductors and
+
+3
+00:00:07,623 --> 00:00:13,293
+Capacitors. In this video, we'll cover
+five topics, each with a worked example.
+
+4
+00:00:13,743 --> 00:00:16,324
+Conductors in Electrostatic Equilibrium.
+
+5
+00:00:16,774 --> 00:00:19,206
+Capacitance and Parallel Plate Capacitors.
+
+6
+00:00:19,656 --> 00:00:21,789
+Spherical and Cylindrical Capacitors.
+
+7
+00:00:22,239 --> 00:00:23,199
+Dielectrics.
+
+8
+00:00:23,649 --> 00:00:25,847
+Energy Stored in Capacitors and Fields.
+
+9
+00:00:26,297 --> 00:00:30,051
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:30,501 --> 00:00:31,589
+Let's get started.
+
+11
+00:00:33,233 --> 00:00:37,670
+During a thunderstorm, one of the safest
+places to be is inside a car.
+
+12
+00:00:38,120 --> 00:00:41,278
+The reason is the way charge behaves on a
+conductor.
+
+13
+00:00:42,428 --> 00:00:47,210
+In a conductor, charges are free to move.
+They keep moving until there's no force
+
+14
+00:00:47,210 --> 00:00:48,273
+left to push them.
+
+15
+00:00:48,723 --> 00:00:54,270
+So in electrostatic equilibrium, the
+electric field inside a conductor is zero.
+
+16
+00:00:55,420 --> 00:01:00,181
+Now draw a Gaussian surface just inside
+the conductor. The field is zero
+
+17
+00:01:00,181 --> 00:01:02,694
+everywhere on it, so the flux is zero.
+
+18
+00:01:03,144 --> 00:01:08,030
+That means there's no net charge inside.
+Any excess charge sits on the surface.
+
+19
+00:01:09,180 --> 00:01:12,572
+Just outside the surface, the field is
+perpendicular to it.
+
+20
+00:01:13,022 --> 00:01:16,712
+Gauss's law gives its size: sigma over
+epsilon zero.
+
+21
+00:01:17,862 --> 00:01:21,489
+What if the conductor has a hollow cavity,
+with no charge in it?
+
+22
+00:01:21,939 --> 00:01:27,167
+The field in the cavity is zero too. The
+conductor shields its inside from outside
+
+23
+00:01:27,167 --> 00:01:27,614
+fields.
+
+24
+00:01:28,764 --> 00:01:33,887
+If a charge q is placed inside the cavity,
+the inner wall picks up a charge of
+
+25
+00:01:33,887 --> 00:01:34,609
+negative q.
+
+26
+00:01:35,059 --> 00:01:40,190
+That keeps the field in the metal at zero,
+and pushes an extra plus q to the outer
+
+27
+00:01:40,190 --> 00:01:40,691
+surface.
+
+28
+00:01:41,841 --> 00:01:43,206
+Now try one yourself.
+
+29
+00:01:43,656 --> 00:01:49,185
+A conductor's surface has a charge density
+of eight point eight five times ten to the
+
+30
+00:01:49,185 --> 00:01:54,453
+negative ten coulombs per square meter.
+Find the field just outside. Epsilon zero
+
+31
+00:01:54,453 --> 00:01:58,291
+is eight point eight five times ten to the
+negative twelve.
+
+32
+00:01:58,741 --> 00:01:59,936
+Pause the video now.
+
+33
+00:02:00,386 --> 00:02:04,588
+Sigma over epsilon zero is one hundred
+newtons per coulomb.
+
+34
+00:02:04,888 --> 00:02:08,045
+Now let's work through a complete example,
+step by step.
+
+35
+00:02:09,195 --> 00:02:14,682
+A conducting spherical shell has an inner
+radius of zero point two meters, and an
+
+36
+00:02:14,682 --> 00:02:19,899
+outer radius of zero point three meters.
+It carries a net charge of plus five
+
+37
+00:02:19,899 --> 00:02:20,779
+nanocoulombs.
+
+38
+00:02:21,229 --> 00:02:26,098
+A point charge of negative two
+nanocoulombs sits at the center of the
+
+39
+00:02:26,098 --> 00:02:29,485
+cavity. Use k equals nine times ten to the
+nine.
+
+40
+00:02:29,935 --> 00:02:34,496
+Find the charge on the inner and outer
+surfaces, and the field just outside the
+
+41
+00:02:34,496 --> 00:02:34,842
+shell.
+
+42
+00:02:35,992 --> 00:02:41,443
+Inside the metal, the field is zero. So a
+Gaussian sphere in the metal encloses zero
+
+43
+00:02:41,443 --> 00:02:42,157
+net charge.
+
+44
+00:02:42,607 --> 00:02:45,871
+The shell's net charge is shared between
+its two surfaces.
+
+45
+00:02:46,321 --> 00:02:49,223
+Outside, use Gauss's law with everything
+enclosed.
+
+46
+00:02:50,373 --> 00:02:55,279
+The inner surface must cancel the point
+charge. It carries plus two nanocoulombs.
+
+47
+00:02:55,729 --> 00:02:59,783
+Five minus two leaves plus three
+nanocoulombs on the outer surface.
+
+48
+00:03:00,233 --> 00:03:03,923
+Everything enclosed adds up to plus three
+nanocoulombs as well.
+
+49
+00:03:04,373 --> 00:03:09,374
+Nine times three, over zero point zero
+nine, is three hundred newtons per
+
+50
+00:03:09,374 --> 00:03:10,539
+coulomb, outward.
+
+51
+00:03:11,689 --> 00:03:16,388
+The inner surface carries plus two
+nanocoulombs, and the outer surface plus
+
+52
+00:03:16,388 --> 00:03:21,150
+three. The field just outside is three
+hundred newtons per coulomb, pointing
+
+53
+00:03:21,150 --> 00:03:21,651
+outward.
+
+54
+00:03:22,101 --> 00:03:26,366
+From outside, you can't tell there's a
+cavity at all. You only see three
+
+55
+00:03:26,366 --> 00:03:27,136
+nanocoulombs.
+
+56
+00:03:27,586 --> 00:03:32,533
+Tip: always start with a Gaussian surface
+inside the metal, where you know the field
+
+57
+00:03:32,533 --> 00:03:33,005
+is zero.
+
+58
+00:03:33,455 --> 00:03:38,132
+Tip: the inner surface charge is fixed by
+the charge in the cavity. It doesn't
+
+59
+00:03:38,132 --> 00:03:40,111
+depend on the shell's net charge.
+
+60
+00:03:41,261 --> 00:03:46,277
+Your turn. For the same setup, find the
+field in the cavity, zero point one meters
+
+61
+00:03:46,277 --> 00:03:47,255
+from the center.
+
+62
+00:03:47,705 --> 00:03:48,900
+Pause the video now.
+
+63
+00:03:49,350 --> 00:03:54,850
+Only the point charge is enclosed. Nine
+times two, over zero point zero one, is
+
+64
+00:03:54,850 --> 00:03:58,609
+eighteen hundred newtons per coulomb,
+pointing inward.
+
+65
+00:03:58,909 --> 00:04:03,581
+A camera flash needs a burst of energy,
+faster than a battery can supply it.
+
+66
+00:04:04,031 --> 00:04:06,420
+So it stores charge in a capacitor first.
+
+67
+00:04:07,570 --> 00:04:13,065
+A capacitor is two conductors, carrying
+equal and opposite charges, plus Q and
+
+68
+00:04:13,065 --> 00:04:13,629
+minus Q.
+
+69
+00:04:14,079 --> 00:04:17,919
+The potential difference between them is
+proportional to the charge.
+
+70
+00:04:19,069 --> 00:04:22,354
+Capacitance is the ratio: C equals Q over
+V.
+
+71
+00:04:22,804 --> 00:04:26,538
+It's measured in farads. One farad is one
+coulomb per volt.
+
+72
+00:04:27,688 --> 00:04:30,077
+To find a capacitance, follow three steps.
+
+73
+00:04:30,527 --> 00:04:35,199
+Put charge Q on the plates, find the
+field, then integrate the field to get V.
+
+74
+00:04:36,349 --> 00:04:42,155
+For parallel plates, the field between
+them is sigma over epsilon zero, which is
+
+75
+00:04:42,155 --> 00:04:43,752
+Q over epsilon zero A.
+
+76
+00:04:44,202 --> 00:04:49,172
+So the potential difference is E times d:
+Q d over epsilon zero A.
+
+77
+00:04:50,322 --> 00:04:55,933
+Dividing Q by V, the charge cancels. C
+equals epsilon zero A over d.
+
+78
+00:04:56,383 --> 00:05:01,670
+Capacitance depends only on geometry:
+bigger plates, or a smaller gap, give more
+
+79
+00:05:01,670 --> 00:05:02,463
+capacitance.
+
+80
+00:05:03,613 --> 00:05:04,978
+Now try one yourself.
+
+81
+00:05:05,428 --> 00:05:10,559
+A capacitor holds six microcoulombs when
+connected to three volts. Find its
+
+82
+00:05:10,559 --> 00:05:11,380
+capacitance.
+
+83
+00:05:11,830 --> 00:05:13,025
+Pause the video now.
+
+84
+00:05:13,475 --> 00:05:19,064
+C is Q over V: six microcoulombs over
+three volts, which is two microfarads.
+
+85
+00:05:19,364 --> 00:05:22,521
+Now let's work through a complete example,
+step by step.
+
+86
+00:05:23,671 --> 00:05:29,181
+Two metal plates, each with an area of
+zero point zero two square meters, are one
+
+87
+00:05:29,181 --> 00:05:30,882
+millimeter apart, in air.
+
+88
+00:05:31,332 --> 00:05:36,460
+They're connected to a twelve volt
+battery. Epsilon zero is eight point eight
+
+89
+00:05:36,460 --> 00:05:38,991
+five times ten to the negative twelve.
+
+90
+00:05:39,441 --> 00:05:43,430
+Find the capacitance, the charge on the
+plates, and the field between them.
+
+91
+00:05:44,580 --> 00:05:47,716
+For parallel plates, C is epsilon zero A
+over d.
+
+92
+00:05:48,166 --> 00:05:49,809
+The charge is C times V.
+
+93
+00:05:50,259 --> 00:05:53,459
+The field between the plates is uniform: V
+over d.
+
+94
+00:05:54,609 --> 00:06:00,054
+Eight point eight five times ten to the
+negative twelve, times zero point zero
+
+95
+00:06:00,054 --> 00:06:05,500
+two, over ten to the negative three, is
+one point seven seven times ten to the
+
+96
+00:06:05,500 --> 00:06:06,897
+negative ten farads.
+
+97
+00:06:07,347 --> 00:06:09,843
+That's one hundred seventy seven
+picofarads.
+
+98
+00:06:10,293 --> 00:06:15,132
+Times twelve volts, the charge is two
+point one times ten to the negative nine
+
+99
+00:06:15,132 --> 00:06:15,690
+coulombs.
+
+100
+00:06:16,140 --> 00:06:20,215
+Twelve volts over one millimeter is twelve
+thousand volts per meter.
+
+101
+00:06:21,365 --> 00:06:26,289
+The capacitance is one hundred seventy
+seven picofarads. The plates hold two
+
+102
+00:06:26,289 --> 00:06:31,408
+point one nanocoulombs, and the field
+between them is twelve thousand volts per
+
+103
+00:06:31,408 --> 00:06:31,797
+meter.
+
+104
+00:06:32,247 --> 00:06:37,774
+Even with plates the size of a sheet of
+paper, the capacitance is tiny. A farad is
+
+105
+00:06:37,774 --> 00:06:38,583
+a huge unit.
+
+106
+00:06:39,033 --> 00:06:41,849
+Tip: convert the gap to meters before you
+divide.
+
+107
+00:06:42,299 --> 00:06:46,629
+Tip: the capacitance doesn't depend on the
+battery. Only the charge does.
+
+108
+00:06:47,779 --> 00:06:52,424
+Your turn. The gap is halved, to zero
+point five millimeters. Find the new
+
+109
+00:06:52,424 --> 00:06:53,177
+capacitance.
+
+110
+00:06:53,627 --> 00:06:54,821
+Pause the video now.
+
+111
+00:06:55,271 --> 00:07:00,288
+Capacitance is inversely proportional to
+the gap. Halving the gap doubles it, to
+
+112
+00:07:00,288 --> 00:07:02,546
+three hundred fifty four picofarads.
+
+113
+00:07:02,846 --> 00:07:08,034
+Not every capacitor is a pair of flat
+plates. A coaxial cable is a capacitor
+
+114
+00:07:08,034 --> 00:07:08,307
+too.
+
+115
+00:07:08,757 --> 00:07:10,741
+The same three steps handle any shape.
+
+116
+00:07:11,891 --> 00:07:17,011
+A spherical capacitor is a sphere of
+radius a, inside a shell of radius b.
+
+117
+00:07:17,461 --> 00:07:21,643
+Between them, Gauss's law gives the field:
+k Q over r squared.
+
+118
+00:07:22,793 --> 00:07:28,772
+Integrate that from a to b. The potential
+difference is k Q, times one over a, minus
+
+119
+00:07:28,772 --> 00:07:29,555
+one over b.
+
+120
+00:07:30,005 --> 00:07:35,360
+So the capacitance is four pi epsilon
+zero, times a b, over b minus a.
+
+121
+00:07:36,510 --> 00:07:41,240
+Let the outer shell go to infinity, and
+you get the capacitance of a single
+
+122
+00:07:41,240 --> 00:07:42,249
+isolated sphere.
+
+123
+00:07:42,699 --> 00:07:47,712
+It's four pi epsilon zero R. A bigger
+sphere holds more charge per volt.
+
+124
+00:07:48,862 --> 00:07:54,619
+A cylindrical capacitor is a wire of
+radius a, inside a tube of radius b, with
+
+125
+00:07:54,619 --> 00:07:55,283
+length L.
+
+126
+00:07:55,733 --> 00:07:59,851
+The field between them is lambda, over two
+pi epsilon zero r.
+
+127
+00:08:01,001 --> 00:08:07,061
+Integrating gives a natural log. The
+capacitance is two pi epsilon zero L, over
+
+128
+00:08:07,061 --> 00:08:08,595
+the log of b over a.
+
+129
+00:08:09,045 --> 00:08:13,909
+It's proportional to the length, so cables
+are rated by their capacitance per meter.
+
+130
+00:08:15,059 --> 00:08:16,425
+Now try one yourself.
+
+131
+00:08:16,875 --> 00:08:23,422
+Find the capacitance of an isolated sphere
+of radius nine centimeters. One over four
+
+132
+00:08:23,422 --> 00:08:27,008
+pi epsilon zero is nine times ten to the
+nine.
+
+133
+00:08:27,458 --> 00:08:28,653
+Pause the video now.
+
+134
+00:08:29,103 --> 00:08:35,499
+C is R over k: zero point zero nine, over
+nine times ten to the nine. That's ten to
+
+135
+00:08:35,499 --> 00:08:39,044
+the negative eleven farads, or ten
+picofarads.
+
+136
+00:08:39,344 --> 00:08:42,501
+Now let's work through a complete example,
+step by step.
+
+137
+00:08:43,651 --> 00:08:49,292
+A coaxial cable has an inner wire of
+radius zero point five millimeters, and an
+
+138
+00:08:49,292 --> 00:08:52,291
+outer conductor of radius two millimeters.
+
+139
+00:08:52,741 --> 00:08:58,625
+Treat the gap as empty. Two pi epsilon
+zero is five point five six times ten to
+
+140
+00:08:58,625 --> 00:09:01,381
+the negative eleven farads per meter.
+
+141
+00:09:01,831 --> 00:09:06,226
+Find the capacitance per meter, and the
+capacitance of a five meter cable.
+
+142
+00:09:07,376 --> 00:09:13,119
+Put charge lambda per meter on the wire.
+The field in the gap is lambda, over two
+
+143
+00:09:13,119 --> 00:09:14,395
+pi epsilon zero r.
+
+144
+00:09:14,845 --> 00:09:17,661
+Integrate from a to b to get the potential
+difference.
+
+145
+00:09:18,111 --> 00:09:20,820
+The capacitance per meter is lambda over
+V.
+
+146
+00:09:21,970 --> 00:09:26,919
+The ratio of the radii is four. Its
+natural log is one point three nine.
+
+147
+00:09:27,369 --> 00:09:32,550
+Five point five six times ten to the
+negative eleven, over one point three
+
+148
+00:09:32,550 --> 00:09:37,801
+nine, is four point zero times ten to the
+negative eleven farads per meter.
+
+149
+00:09:38,251 --> 00:09:40,235
+That's forty picofarads per meter.
+
+150
+00:09:40,685 --> 00:09:44,589
+For five meters, multiply by five: two
+hundred picofarads.
+
+151
+00:09:45,739 --> 00:09:50,859
+The cable has forty picofarads for every
+meter, so five meters of it has two
+
+152
+00:09:50,859 --> 00:09:52,139
+hundred picofarads.
+
+153
+00:09:52,589 --> 00:09:56,557
+Only the ratio of the radii matters, not
+their actual sizes.
+
+154
+00:09:57,007 --> 00:10:01,743
+Tip: the units of a and b cancel inside
+the log, so millimeters are fine there.
+
+155
+00:10:02,193 --> 00:10:06,927
+Tip: the three steps are always the same.
+Charge, then field, then potential
+
+156
+00:10:06,927 --> 00:10:07,612
+difference.
+
+157
+00:10:08,762 --> 00:10:13,690
+Your turn. The five meter cable is
+connected to ten volts. Find the charge on
+
+158
+00:10:13,690 --> 00:10:14,650
+the inner wire.
+
+159
+00:10:15,100 --> 00:10:16,295
+Pause the video now.
+
+160
+00:10:16,745 --> 00:10:22,910
+Q is C V: two hundred picofarads times ten
+volts, which is two thousand picocoulombs,
+
+161
+00:10:22,910 --> 00:10:24,361
+or two nanocoulombs.
+
+162
+00:10:24,661 --> 00:10:28,949
+Open up a real capacitor, and the space
+between its plates isn't empty.
+
+163
+00:10:29,399 --> 00:10:32,002
+It's filled with an insulator, called a
+dielectric.
+
+164
+00:10:33,152 --> 00:10:38,469
+In an electric field, the molecules of a
+dielectric stretch and turn. They become
+
+165
+00:10:38,469 --> 00:10:39,125
+polarized.
+
+166
+00:10:39,575 --> 00:10:43,799
+This leaves a thin layer of bound charge
+on each face of the dielectric.
+
+167
+00:10:44,949 --> 00:10:48,746
+The bound charge makes its own field,
+opposite to the original.
+
+168
+00:10:49,196 --> 00:10:53,804
+So the field inside is reduced, by a
+factor kappa, the dielectric constant.
+
+169
+00:10:54,954 --> 00:10:58,474
+A weaker field means a smaller voltage for
+the same charge.
+
+170
+00:10:58,924 --> 00:11:03,682
+So the capacitance goes up by the same
+factor: C equals kappa C zero.
+
+171
+00:11:04,832 --> 00:11:10,180
+What happens next depends on the battery.
+If the capacitor is isolated, Q stays
+
+172
+00:11:10,180 --> 00:11:11,466
+fixed, and V drops.
+
+173
+00:11:11,916 --> 00:11:15,607
+If it stays connected, V is fixed, and
+more charge flows on.
+
+174
+00:11:16,757 --> 00:11:19,466
+Dielectrics also do two practical jobs.
+
+175
+00:11:19,916 --> 00:11:24,572
+They hold the plates apart, and they let
+the capacitor survive a higher voltage
+
+176
+00:11:24,572 --> 00:11:25,868
+before it breaks down.
+
+177
+00:11:27,018 --> 00:11:28,384
+Now try one yourself.
+
+178
+00:11:28,834 --> 00:11:34,074
+A capacitor of two microfarads is filled
+with a dielectric, with kappa equal to
+
+179
+00:11:34,074 --> 00:11:36,130
+four. Find the new capacitance.
+
+180
+00:11:36,580 --> 00:11:37,774
+Pause the video now.
+
+181
+00:11:38,224 --> 00:11:42,256
+Kappa times C zero is four times two:
+eight microfarads.
+
+182
+00:11:42,556 --> 00:11:45,713
+Now let's work through a complete example,
+step by step.
+
+183
+00:11:46,863 --> 00:11:52,139
+A capacitor of four microfarads is charged
+to twelve volts. Then the battery is
+
+184
+00:11:52,139 --> 00:11:53,007
+disconnected.
+
+185
+00:11:53,457 --> 00:11:57,575
+A dielectric, with kappa equal to three,
+is slid in to fill the gap.
+
+186
+00:11:58,025 --> 00:12:02,441
+Find the new capacitance, the new voltage,
+and the energy before and after.
+
+187
+00:12:03,591 --> 00:12:06,961
+The capacitor is isolated, so the charge
+can't change.
+
+188
+00:12:07,411 --> 00:12:10,547
+The dielectric multiplies the capacitance
+by kappa.
+
+189
+00:12:10,997 --> 00:12:13,536
+The stored energy is Q squared over two C.
+
+190
+00:12:14,686 --> 00:12:18,355
+The charge is four times twelve: forty
+eight microcoulombs.
+
+191
+00:12:18,805 --> 00:12:22,496
+The new capacitance is three times four:
+twelve microfarads.
+
+192
+00:12:22,946 --> 00:12:26,167
+The new voltage is forty eight over
+twelve: four volts.
+
+193
+00:12:26,617 --> 00:12:31,852
+Before: one half, times four microfarads,
+times one forty four, is two hundred
+
+194
+00:12:31,852 --> 00:12:33,529
+eighty eight microjoules.
+
+195
+00:12:33,979 --> 00:12:38,758
+After: one half, times twelve, times
+sixteen, is ninety six microjoules.
+
+196
+00:12:39,908 --> 00:12:44,703
+The capacitance rises to twelve
+microfarads, and the voltage falls to four
+
+197
+00:12:44,703 --> 00:12:49,562
+volts. The stored energy drops from two
+hundred eighty eight, to ninety six
+
+198
+00:12:49,562 --> 00:12:50,340
+microjoules.
+
+199
+00:12:50,790 --> 00:12:55,345
+The missing energy did work on the
+dielectric. The field pulls the slab into
+
+200
+00:12:55,345 --> 00:12:55,825
+the gap.
+
+201
+00:12:56,275 --> 00:13:01,693
+Tip: decide first what stays constant.
+Isolated means Q. Connected means V.
+
+202
+00:13:02,143 --> 00:13:07,353
+Tip: with Q fixed, everything electrical
+falls by kappa: the voltage, the field,
+
+203
+00:13:07,353 --> 00:13:08,330
+and the energy.
+
+204
+00:13:09,480 --> 00:13:14,287
+Your turn. Suppose instead the battery
+stays connected while the dielectric is
+
+205
+00:13:14,287 --> 00:13:16,136
+inserted. Find the new charge.
+
+206
+00:13:16,586 --> 00:13:17,781
+Pause the video now.
+
+207
+00:13:18,231 --> 00:13:23,432
+Now V stays at twelve volts. Twelve
+microfarads times twelve volts is one
+
+208
+00:13:23,432 --> 00:13:25,783
+hundred forty four microcoulombs.
+
+209
+00:13:26,083 --> 00:13:30,776
+A defibrillator delivers a jolt of energy
+in a few thousandths of a second.
+
+210
+00:13:31,226 --> 00:13:33,338
+That energy was waiting in a capacitor.
+
+211
+00:13:34,488 --> 00:13:40,802
+Charging a capacitor takes work. To move a
+bit of charge d q across, you do work V d
+
+212
+00:13:40,802 --> 00:13:40,952
+q.
+
+213
+00:13:41,402 --> 00:13:45,392
+And V is q over C, so it gets harder as
+the charge builds up.
+
+214
+00:13:46,542 --> 00:13:51,320
+Integrate from zero to Q. The stored
+energy is Q squared, over two C.
+
+215
+00:13:51,770 --> 00:13:57,317
+Using Q equals C V, that's also one half C
+V squared, or one half Q V.
+
+216
+00:13:58,467 --> 00:14:02,158
+Where is the energy? It's in the electric
+field between the plates.
+
+217
+00:14:02,608 --> 00:14:06,853
+Divide the energy by the volume, A d, to
+find the energy density.
+
+218
+00:14:08,003 --> 00:14:11,886
+The result is: u equals one half epsilon
+zero E squared.
+
+219
+00:14:12,336 --> 00:14:16,133
+This is true for any electric field, not
+just in a capacitor.
+
+220
+00:14:17,283 --> 00:14:20,120
+So wherever there's an electric field,
+there's energy.
+
+221
+00:14:20,570 --> 00:14:24,410
+To find the total, integrate the energy
+density over the volume.
+
+222
+00:14:25,560 --> 00:14:26,926
+Now try one yourself.
+
+223
+00:14:27,376 --> 00:14:32,804
+A capacitor of two microfarads is charged
+to one hundred volts. Find the stored
+
+224
+00:14:32,804 --> 00:14:33,285
+energy.
+
+225
+00:14:33,735 --> 00:14:34,930
+Pause the video now.
+
+226
+00:14:35,380 --> 00:14:40,821
+One half, times two times ten to the
+negative six, times ten thousand, is zero
+
+227
+00:14:40,821 --> 00:14:42,356
+point zero one joules.
+
+228
+00:14:42,656 --> 00:14:45,813
+Now let's work through a complete example,
+step by step.
+
+229
+00:14:46,963 --> 00:14:52,425
+A parallel-plate capacitor has plates of
+area zero point zero one square meters,
+
+230
+00:14:52,425 --> 00:14:54,473
+two millimeters apart, in air.
+
+231
+00:14:54,923 --> 00:15:00,686
+It's charged to one hundred volts. Epsilon
+zero is eight point eight five times ten
+
+232
+00:15:00,686 --> 00:15:02,283
+to the negative twelve.
+
+233
+00:15:02,733 --> 00:15:07,789
+Find the energy density in the gap, and
+the total stored energy. Then check the
+
+234
+00:15:07,789 --> 00:15:09,901
+answer with one half C V squared.
+
+235
+00:15:11,051 --> 00:15:12,501
+The field is V over d.
+
+236
+00:15:12,951 --> 00:15:16,706
+The energy density is one half epsilon
+zero E squared.
+
+237
+00:15:17,156 --> 00:15:20,932
+The total energy is the density times the
+volume of the gap.
+
+238
+00:15:22,082 --> 00:15:26,498
+One hundred volts over two millimeters is
+fifty thousand volts per meter.
+
+239
+00:15:26,948 --> 00:15:32,384
+One half, times eight point eight five
+times ten to the negative twelve, times
+
+240
+00:15:32,384 --> 00:15:38,029
+two point five times ten to the nine, is
+zero point zero one one joules per cubic
+
+241
+00:15:38,029 --> 00:15:38,447
+meter.
+
+242
+00:15:38,897 --> 00:15:45,358
+The volume is zero point zero one, times
+zero point zero zero two: two times ten to
+
+243
+00:15:45,358 --> 00:15:47,771
+the negative five cubic meters.
+
+244
+00:15:48,221 --> 00:15:52,616
+Multiply, to get two point two times ten
+to the negative seven joules.
+
+245
+00:15:53,066 --> 00:15:58,244
+Check: C is forty four picofarads. One
+half, times that, times ten thousand,
+
+246
+00:15:58,244 --> 00:15:59,743
+gives the same answer.
+
+247
+00:16:00,893 --> 00:16:06,190
+The energy density is zero point zero one
+one joules per cubic meter, and the
+
+248
+00:16:06,190 --> 00:16:11,005
+capacitor stores two point two times ten
+to the negative seven joules.
+
+249
+00:16:11,455 --> 00:16:15,231
+Both methods agree, because the energy
+really is stored in the field.
+
+250
+00:16:15,681 --> 00:16:20,812
+Tip: energy density goes as E squared.
+Double the field, and the energy density
+
+251
+00:16:20,812 --> 00:16:21,527
+quadruples.
+
+252
+00:16:21,977 --> 00:16:27,031
+Tip: for a field that isn't uniform, you'd
+integrate u over the volume instead of
+
+253
+00:16:27,031 --> 00:16:27,779
+multiplying.
+
+254
+00:16:28,929 --> 00:16:34,007
+Your turn. The voltage is doubled, to two
+hundred volts. Find the new stored energy.
+
+255
+00:16:34,457 --> 00:16:35,651
+Pause the video now.
+
+256
+00:16:36,101 --> 00:16:41,444
+Energy goes as V squared. Four times two
+point two is eight point eight, times ten
+
+257
+00:16:41,444 --> 00:16:43,333
+to the negative seven joules.
+
+258
+00:16:43,633 --> 00:16:48,530
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+259
+00:16:48,530 --> 00:16:48,902
+ideas.
+
+260
+00:16:50,052 --> 00:16:55,686
+A capacitor of two microfarads is charged
+by a fifty volt battery. Then the battery
+
+261
+00:16:55,686 --> 00:16:56,772
+is disconnected.
+
+262
+00:16:57,222 --> 00:17:02,918
+A dielectric, with kappa equal to five, is
+slid in to fill the gap. Later, the fifty
+
+263
+00:17:02,918 --> 00:17:04,817
+volt battery is reconnected.
+
+264
+00:17:05,267 --> 00:17:10,407
+Find the charge and energy at the start,
+the voltage and energy with the dielectric
+
+265
+00:17:10,407 --> 00:17:15,486
+in, the work done on the dielectric, and
+the charge and energy after reconnecting.
+
+266
+00:17:16,636 --> 00:17:22,374
+Charge and energy come from Q equals C V,
+and U equals one half C V squared.
+
+267
+00:17:22,824 --> 00:17:26,408
+While isolated, Q is fixed. While
+connected, V is fixed.
+
+268
+00:17:26,858 --> 00:17:29,141
+The dielectric multiplies C by kappa.
+
+269
+00:17:30,291 --> 00:17:31,016
+Part a.
+
+270
+00:17:31,466 --> 00:17:37,245
+Two microfarads times fifty volts is one
+hundred microcoulombs. The energy is one
+
+271
+00:17:37,245 --> 00:17:42,666
+half, times two, times twenty five
+hundred: twenty five hundred microjoules.
+
+272
+00:17:43,116 --> 00:17:43,948
+Part b.
+
+273
+00:17:44,398 --> 00:17:49,852
+The capacitance becomes ten microfarads.
+With the same charge, the voltage is one
+
+274
+00:17:49,852 --> 00:17:51,737
+hundred over ten: ten volts.
+
+275
+00:17:52,187 --> 00:17:57,179
+The energy is one half, times ten, times
+one hundred: five hundred microjoules.
+
+276
+00:17:57,629 --> 00:17:58,440
+Part c.
+
+277
+00:17:58,890 --> 00:18:03,118
+The energy fell by two thousand
+microjoules. That's the work the field
+
+278
+00:18:03,118 --> 00:18:04,628
+did, pulling the slab in.
+
+279
+00:18:05,078 --> 00:18:05,910
+Part d.
+
+280
+00:18:06,360 --> 00:18:12,014
+Now V returns to fifty volts. Ten
+microfarads times fifty is five hundred
+
+281
+00:18:12,014 --> 00:18:15,576
+microcoulombs. An extra four hundred flows
+on.
+
+282
+00:18:16,026 --> 00:18:21,257
+The energy is one half, times ten, times
+twenty five hundred: twelve thousand five
+
+283
+00:18:21,257 --> 00:18:22,533
+hundred microjoules.
+
+284
+00:18:23,683 --> 00:18:27,970
+The capacitor starts with one hundred
+microcoulombs and two point five
+
+285
+00:18:27,970 --> 00:18:32,931
+millijoules. With the dielectric in, it
+drops to ten volts and half a millijoule.
+
+286
+00:18:32,931 --> 00:18:37,647
+After reconnecting, it holds five hundred
+microcoulombs and twelve point five
+
+287
+00:18:37,647 --> 00:18:38,382
+millijoules.
+
+288
+00:18:38,832 --> 00:18:43,716
+The dielectric lowers the energy when the
+charge is fixed, but raises it when the
+
+289
+00:18:43,716 --> 00:18:44,741
+voltage is fixed.
+
+290
+00:18:45,191 --> 00:18:49,714
+Tip: at each stage, ask what's being held
+constant before you pick a formula.
+
+291
+00:18:50,164 --> 00:18:55,332
+Tip: use Q squared over two C when the
+charge is fixed, and one half C V squared
+
+292
+00:18:55,332 --> 00:18:57,012
+when the voltage is fixed.
+
+293
+00:18:58,162 --> 00:19:03,335
+Your turn. In the isolated stage, by what
+factor did the electric field in the gap
+
+294
+00:19:03,335 --> 00:19:05,543
+change when the dielectric went in?
+
+295
+00:19:05,993 --> 00:19:07,188
+Pause the video now.
+
+296
+00:19:07,638 --> 00:19:13,056
+The field is V over d. The voltage fell by
+a factor of five, so the field did too.
+
+297
+00:19:13,056 --> 00:19:14,443
+That factor is kappa.
+
+298
+00:19:14,893 --> 00:19:18,029
+That completes Unit 10. Next, electric
+circuits.
+
+299
+00:19:19,179 --> 00:19:23,879
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+300
+00:19:23,879 --> 00:19:25,238
+don't miss the next one.
+
