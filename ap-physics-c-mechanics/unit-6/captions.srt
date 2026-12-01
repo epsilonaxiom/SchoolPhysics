@@ -1,0 +1,1363 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,387
+This is AP Physics C: Mechanics, Unit 6,
+Energy and Momentum of Rotating Systems.
+
+3
+00:00:08,387 --> 00:00:13,293
+In this video, we'll cover five topics,
+each with a worked example.
+
+4
+00:00:13,743 --> 00:00:15,876
+Rotational Kinetic Energy and Work.
+
+5
+00:00:16,326 --> 00:00:17,329
+Rolling Motion.
+
+6
+00:00:17,779 --> 00:00:20,829
+Angular Momentum of Particles and Rigid
+Bodies.
+
+7
+00:00:21,279 --> 00:00:23,349
+Conservation of Angular Momentum.
+
+8
+00:00:23,799 --> 00:00:26,529
+Orbits: Kepler's Laws from Conservation
+Laws.
+
+9
+00:00:26,979 --> 00:00:30,734
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:31,184 --> 00:00:32,272
+Let's get started.
+
+11
+00:00:33,916 --> 00:00:38,594
+A flywheel sitting in one place, but
+spinning fast, can store enough energy to
+
+12
+00:00:38,594 --> 00:00:39,313
+power a bus.
+
+13
+00:00:39,763 --> 00:00:44,606
+It isn't going anywhere, yet it has
+kinetic energy: the energy of rotation.
+
+14
+00:00:45,756 --> 00:00:49,767
+Every piece of a spinning object is
+moving, with speed r omega.
+
+15
+00:00:50,217 --> 00:00:55,062
+Add up one half m v squared for every
+piece, and you get one half I omega
+
+16
+00:00:55,062 --> 00:00:55,593
+squared.
+
+17
+00:00:56,743 --> 00:01:00,860
+So rotational kinetic energy is one half I
+omega squared.
+
+18
+00:01:01,310 --> 00:01:06,780
+It has the same form as one half m v
+squared, with I in place of m, and omega
+
+19
+00:01:06,780 --> 00:01:07,774
+in place of v.
+
+20
+00:01:08,924 --> 00:01:11,975
+A torque does work when it turns an object
+through an angle.
+
+21
+00:01:12,425 --> 00:01:15,390
+The work is the integral of torque with
+respect to angle.
+
+22
+00:01:16,540 --> 00:01:18,823
+The work-energy theorem carries over, too.
+
+23
+00:01:19,273 --> 00:01:24,286
+The net work done by torques equals the
+change in rotational kinetic energy.
+
+24
+00:01:25,436 --> 00:01:29,148
+And power, for rotation, is torque times
+angular velocity.
+
+25
+00:01:29,598 --> 00:01:31,817
+That's the twin of force times velocity.
+
+26
+00:01:32,967 --> 00:01:34,332
+Now try one yourself.
+
+27
+00:01:34,782 --> 00:01:40,096
+A wheel has a moment of inertia of two
+kilogram meters squared, and spins at
+
+28
+00:01:40,096 --> 00:01:44,361
+three radians per second. Find its
+rotational kinetic energy.
+
+29
+00:01:44,811 --> 00:01:46,005
+Pause the video now.
+
+30
+00:01:46,455 --> 00:01:49,399
+One half, times two, times nine, is nine
+joules.
+
+31
+00:01:49,700 --> 00:01:52,857
+Now let's work through a complete example,
+step by step.
+
+32
+00:01:54,007 --> 00:01:59,514
+A disk, with a moment of inertia of zero
+point five kilogram meters squared, starts
+
+33
+00:01:59,514 --> 00:02:00,045
+at rest.
+
+34
+00:02:00,495 --> 00:02:05,760
+A torque acts on it. In newton meters, the
+torque is six theta, as the disk turns
+
+35
+00:02:05,760 --> 00:02:07,385
+from zero to two radians.
+
+36
+00:02:07,835 --> 00:02:12,166
+Find the work done, the final angular
+velocity, and the power at the end.
+
+37
+00:02:13,316 --> 00:02:15,620
+Work is the integral of torque over angle.
+
+38
+00:02:16,070 --> 00:02:19,761
+The work equals the change in rotational
+kinetic energy.
+
+39
+00:02:20,211 --> 00:02:22,728
+Power is torque times angular velocity.
+
+40
+00:02:23,878 --> 00:02:28,747
+Integrate six theta to get three theta
+squared. At two radians, that's twelve
+
+41
+00:02:28,747 --> 00:02:29,190
+joules.
+
+42
+00:02:29,640 --> 00:02:35,544
+One half, times zero point five, times
+omega squared, is twelve. So omega squared
+
+43
+00:02:35,544 --> 00:02:36,637
+is forty eight.
+
+44
+00:02:37,087 --> 00:02:40,863
+The angular velocity is six point nine
+radians per second.
+
+45
+00:02:41,313 --> 00:02:46,447
+At the end, the torque is twelve newton
+meters. Times six point nine, the power is
+
+46
+00:02:46,447 --> 00:02:48,012
+about eighty three watts.
+
+47
+00:02:49,162 --> 00:02:54,349
+The torque does twelve joules of work. The
+disk reaches six point nine radians per
+
+48
+00:02:54,349 --> 00:02:58,207
+second, and the power at the end is about
+eighty three watts.
+
+49
+00:02:58,657 --> 00:03:03,393
+This is the rotational copy of a force
+that grows with distance, like a spring.
+
+50
+00:03:03,843 --> 00:03:07,875
+Tip: the angle must be in radians for the
+work to come out in joules.
+
+51
+00:03:08,325 --> 00:03:13,765
+Tip: energy gives omega directly. There's
+no need to find the angular acceleration.
+
+52
+00:03:14,915 --> 00:03:19,596
+Your turn. For the same disk, find its
+kinetic energy when it spins at four
+
+53
+00:03:19,596 --> 00:03:20,782
+radians per second.
+
+54
+00:03:21,232 --> 00:03:22,427
+Pause the video now.
+
+55
+00:03:22,877 --> 00:03:26,973
+One half, times zero point five, times
+sixteen, is four joules.
+
+56
+00:03:27,272 --> 00:03:30,067
+Race a hoop and a solid ball down the same
+ramp.
+
+57
+00:03:30,517 --> 00:03:36,021
+The ball wins every time, whatever their
+masses or sizes. Rolling explains why.
+
+58
+00:03:37,171 --> 00:03:40,392
+A rolling wheel moves forward and spins at
+the same time.
+
+59
+00:03:40,842 --> 00:03:46,090
+If it rolls without slipping, the speed of
+its center equals the radius times omega.
+
+60
+00:03:47,240 --> 00:03:50,184
+The point touching the ground is
+momentarily at rest.
+
+61
+00:03:50,634 --> 00:03:54,261
+That's why the friction there is static
+friction, and it does no work.
+
+62
+00:03:55,411 --> 00:03:58,419
+A rolling object has two kinds of kinetic
+energy.
+
+63
+00:03:58,869 --> 00:04:04,264
+One half m v squared for the motion of its
+center, plus one half I omega squared for
+
+64
+00:04:04,264 --> 00:04:04,842
+the spin.
+
+65
+00:04:05,992 --> 00:04:10,152
+Rolling down a ramp, the potential energy
+has to be shared between the two.
+
+66
+00:04:10,602 --> 00:04:14,463
+The more that goes into spinning, the less
+is left for moving forward.
+
+67
+00:04:15,613 --> 00:04:20,437
+Solving for the speed at the bottom, the
+mass and radius cancel. Only the shape
+
+68
+00:04:20,437 --> 00:04:20,925
+matters.
+
+69
+00:04:21,375 --> 00:04:24,277
+A solid sphere beats a disk, and a disk
+beats a hoop.
+
+70
+00:04:25,427 --> 00:04:26,792
+Now try one yourself.
+
+71
+00:04:27,242 --> 00:04:32,299
+A hoop rolls without slipping at four
+meters per second. Its mass is two
+
+72
+00:04:32,299 --> 00:04:35,178
+kilograms. Find its total kinetic energy.
+
+73
+00:04:35,628 --> 00:04:36,823
+Pause the video now.
+
+74
+00:04:37,273 --> 00:04:42,521
+For a hoop, the two parts are equal. The
+total is m v squared: two times sixteen,
+
+75
+00:04:42,521 --> 00:04:44,270
+which is thirty two joules.
+
+76
+00:04:44,570 --> 00:04:47,727
+Now let's work through a complete example,
+step by step.
+
+77
+00:04:48,877 --> 00:04:54,172
+A solid sphere starts from rest, and rolls
+without slipping down a ramp. It drops
+
+78
+00:04:54,172 --> 00:04:58,093
+through a height of one point four meters.
+Use g equals ten.
+
+79
+00:04:58,543 --> 00:05:02,767
+For a solid sphere, the moment of inertia
+is two fifths m R squared.
+
+80
+00:05:03,217 --> 00:05:05,948
+Find its speed at the bottom, and compare
+with a hoop.
+
+81
+00:05:07,098 --> 00:05:10,021
+Energy is conserved. Static friction does
+no work.
+
+82
+00:05:10,471 --> 00:05:12,839
+Rolling without slipping links the two
+speeds.
+
+83
+00:05:13,989 --> 00:05:19,535
+Substitute I and omega. The rotational
+part becomes one fifth m v squared.
+
+84
+00:05:19,985 --> 00:05:24,679
+So m g h equals seven tenths m v squared.
+The mass cancels.
+
+85
+00:05:25,129 --> 00:05:30,057
+V squared is ten sevenths g h: ten
+sevenths of fourteen, which is twenty.
+
+86
+00:05:30,507 --> 00:05:33,131
+The speed is four point five meters per
+second.
+
+87
+00:05:33,581 --> 00:05:39,902
+For a hoop, I is m R squared, so m g h
+equals m v squared. V squared is fourteen:
+
+88
+00:05:39,902 --> 00:05:42,711
+three point seven meters per second.
+
+89
+00:05:43,861 --> 00:05:49,189
+The sphere reaches four point five meters
+per second. A hoop on the same ramp would
+
+90
+00:05:49,189 --> 00:05:51,051
+reach only three point seven.
+
+91
+00:05:51,501 --> 00:05:55,748
+The hoop puts half its energy into
+spinning. The sphere puts in only two
+
+92
+00:05:55,748 --> 00:05:56,279
+sevenths.
+
+93
+00:05:56,729 --> 00:05:59,865
+Tip: neither the mass nor the radius
+appears in the answer.
+
+94
+00:06:00,315 --> 00:06:05,084
+Tip: a block sliding without friction
+would be faster still, because none of its
+
+95
+00:06:05,084 --> 00:06:06,395
+energy goes into spin.
+
+96
+00:06:07,545 --> 00:06:13,033
+Your turn. A solid disk, with I equal to
+one half m R squared, rolls down the same
+
+97
+00:06:13,033 --> 00:06:15,375
+ramp. Find its speed at the bottom.
+
+98
+00:06:15,825 --> 00:06:17,019
+Pause the video now.
+
+99
+00:06:17,469 --> 00:06:23,900
+M g h equals three quarters m v squared. V
+squared is fourteen over zero point seven
+
+100
+00:06:23,900 --> 00:06:28,264
+five, so the speed is four point three
+meters per second.
+
+101
+00:06:28,564 --> 00:06:32,681
+A spinning top stays upright. A moving
+bicycle is easy to balance.
+
+102
+00:06:33,131 --> 00:06:36,630
+Both are showing off the same quantity:
+angular momentum.
+
+103
+00:06:37,780 --> 00:06:43,117
+For a single particle, angular momentum is
+the cross product of its position and its
+
+104
+00:06:43,117 --> 00:06:43,689
+momentum.
+
+105
+00:06:44,139 --> 00:06:49,643
+L equals r cross p. Its magnitude is r,
+times m v, times sine theta.
+
+106
+00:06:50,793 --> 00:06:55,908
+Even a particle moving in a straight line
+has angular momentum about a point off its
+
+107
+00:06:55,908 --> 00:06:56,212
+path.
+
+108
+00:06:56,662 --> 00:07:01,206
+It equals m v times the perpendicular
+distance from the point to the line.
+
+109
+00:07:02,356 --> 00:07:06,772
+For a rigid body spinning about a fixed
+axis, add up all the particles.
+
+110
+00:07:07,222 --> 00:07:10,059
+The result is simple: L equals I omega.
+
+111
+00:07:11,209 --> 00:07:15,476
+Torque changes angular momentum, just as
+force changes momentum.
+
+112
+00:07:15,926 --> 00:07:20,747
+The net torque equals the rate of change
+of angular momentum: d L d t.
+
+113
+00:07:21,897 --> 00:07:24,073
+Integrating gives an angular impulse.
+
+114
+00:07:24,523 --> 00:07:29,131
+The integral of torque over time equals
+the change in angular momentum.
+
+115
+00:07:30,281 --> 00:07:31,647
+Now try one yourself.
+
+116
+00:07:32,097 --> 00:07:37,156
+A two kilogram particle moves at three
+meters per second, along a line that
+
+117
+00:07:37,156 --> 00:07:42,486
+passes four meters from the origin. Find
+its angular momentum about the origin.
+
+118
+00:07:42,936 --> 00:07:44,131
+Pause the video now.
+
+119
+00:07:44,581 --> 00:07:50,322
+M v times the perpendicular distance: two,
+times three, times four, is twenty four
+
+120
+00:07:50,322 --> 00:07:52,773
+kilogram meters squared per second.
+
+121
+00:07:53,073 --> 00:07:56,230
+Now let's work through a complete example,
+step by step.
+
+122
+00:07:57,380 --> 00:08:02,935
+A flywheel has a moment of inertia of zero
+point five kilogram meters squared, and
+
+123
+00:08:02,935 --> 00:08:03,951
+starts at rest.
+
+124
+00:08:04,401 --> 00:08:08,838
+A motor applies a torque of four t, in
+newton meters, for three seconds.
+
+125
+00:08:09,288 --> 00:08:14,686
+Find the final angular momentum, the final
+angular velocity, and the average torque.
+
+126
+00:08:15,836 --> 00:08:20,124
+The change in angular momentum is the
+integral of torque over time.
+
+127
+00:08:20,574 --> 00:08:23,240
+For a rigid body, L equals I omega.
+
+128
+00:08:23,690 --> 00:08:26,805
+The average torque is the change in L over
+the time.
+
+129
+00:08:27,955 --> 00:08:32,456
+Integrate four t to get two t squared. At
+three seconds, that's eighteen.
+
+130
+00:08:32,906 --> 00:08:38,218
+Divide by I. Eighteen over zero point five
+is thirty six radians per second.
+
+131
+00:08:38,668 --> 00:08:42,402
+The average torque is eighteen over three:
+six newton meters.
+
+132
+00:08:43,552 --> 00:08:48,891
+The flywheel ends with an angular momentum
+of eighteen kilogram meters squared per
+
+133
+00:08:48,891 --> 00:08:54,360
+second, spinning at thirty six radians per
+second. The average torque was six newton
+
+134
+00:08:54,360 --> 00:08:54,816
+meters.
+
+135
+00:08:55,266 --> 00:08:58,508
+This is the rotational twin of impulse and
+momentum.
+
+136
+00:08:58,958 --> 00:09:03,877
+Tip: the average torque is half the final
+torque here, because the torque rises in a
+
+137
+00:09:03,877 --> 00:09:04,697
+straight line.
+
+138
+00:09:05,147 --> 00:09:09,520
+Tip: angular momentum and torque must be
+taken about the same axis.
+
+139
+00:09:10,670 --> 00:09:15,385
+Your turn. For the same flywheel, find the
+angular momentum after one second.
+
+140
+00:09:15,835 --> 00:09:17,030
+Pause the video now.
+
+141
+00:09:17,480 --> 00:09:21,426
+Two times one squared is two kilogram
+meters squared per second.
+
+142
+00:09:21,726 --> 00:09:26,598
+A diver leaves the board turning slowly,
+tucks into a ball, and suddenly spins
+
+143
+00:09:26,598 --> 00:09:26,910
+fast.
+
+144
+00:09:27,360 --> 00:09:31,264
+Nothing pushed the diver around. So where
+did the extra spin come from?
+
+145
+00:09:32,414 --> 00:09:37,982
+If the net external torque on a system is
+zero, its angular momentum doesn't change.
+
+146
+00:09:38,432 --> 00:09:41,419
+That's the law of conservation of angular
+momentum.
+
+147
+00:09:42,569 --> 00:09:45,897
+For a body that changes shape, I omega
+stays constant.
+
+148
+00:09:46,347 --> 00:09:50,741
+So when the moment of inertia goes down,
+the angular velocity must go up.
+
+149
+00:09:51,891 --> 00:09:54,323
+The kinetic energy is not conserved,
+though.
+
+150
+00:09:54,773 --> 00:10:00,179
+Pulling mass inward takes work, and that
+work shows up as extra rotational kinetic
+
+151
+00:10:00,179 --> 00:10:00,640
+energy.
+
+152
+00:10:01,790 --> 00:10:06,886
+The law also covers collisions. Drop a
+ring onto a spinning disk, and they end up
+
+153
+00:10:06,886 --> 00:10:07,955
+turning together.
+
+154
+00:10:08,405 --> 00:10:13,606
+The total angular momentum before equals
+the total after. It's a rotational,
+
+155
+00:10:13,606 --> 00:10:15,659
+perfectly inelastic collision.
+
+156
+00:10:16,809 --> 00:10:20,777
+It even applies when a moving object hits
+something that can rotate.
+
+157
+00:10:21,227 --> 00:10:26,506
+Use the object's angular momentum about
+the pivot: m v times the perpendicular
+
+158
+00:10:26,506 --> 00:10:27,115
+distance.
+
+159
+00:10:28,265 --> 00:10:29,630
+Now try one yourself.
+
+160
+00:10:30,080 --> 00:10:35,628
+A skater spins at two radians per second,
+with a moment of inertia of six kilogram
+
+161
+00:10:35,628 --> 00:10:41,311
+meters squared. Pulling in, the moment of
+inertia drops to two. Find the new angular
+
+162
+00:10:41,311 --> 00:10:41,920
+velocity.
+
+163
+00:10:42,370 --> 00:10:43,565
+Pause the video now.
+
+164
+00:10:44,015 --> 00:10:49,199
+I omega stays at twelve. Twelve divided by
+two is six radians per second.
+
+165
+00:10:49,499 --> 00:10:52,656
+Now let's work through a complete example,
+step by step.
+
+166
+00:10:53,806 --> 00:10:59,366
+A disk, with a moment of inertia of zero
+point five kilogram meters squared, spins
+
+167
+00:10:59,366 --> 00:11:01,806
+freely at twelve radians per second.
+
+168
+00:11:02,256 --> 00:11:07,619
+A ring that isn't rotating is dropped onto
+it, centered on the axis. The ring's
+
+169
+00:11:07,619 --> 00:11:10,470
+moment of inertia is also zero point five.
+
+170
+00:11:10,920 --> 00:11:15,652
+Friction makes them turn together. Find
+the final angular velocity, and the
+
+171
+00:11:15,652 --> 00:11:16,914
+kinetic energy lost.
+
+172
+00:11:18,064 --> 00:11:22,843
+No external torque acts about the axis, so
+angular momentum is conserved.
+
+173
+00:11:23,293 --> 00:11:26,706
+Compare the rotational kinetic energy
+before and after.
+
+174
+00:11:27,856 --> 00:11:32,656
+The initial angular momentum is zero point
+five times twelve: six.
+
+175
+00:11:33,106 --> 00:11:38,896
+The total moment of inertia is one. So the
+final angular velocity is six radians per
+
+176
+00:11:38,896 --> 00:11:39,378
+second.
+
+177
+00:11:39,828 --> 00:11:45,103
+Before: one half, times zero point five,
+times one forty four, is thirty six
+
+178
+00:11:45,103 --> 00:11:45,588
+joules.
+
+179
+00:11:46,038 --> 00:11:49,878
+After: one half, times one, times thirty
+six, is eighteen joules.
+
+180
+00:11:51,028 --> 00:11:56,320
+The pair turns at six radians per second,
+and eighteen joules of kinetic energy are
+
+181
+00:11:56,320 --> 00:11:56,639
+lost.
+
+182
+00:11:57,089 --> 00:12:01,197
+Half the energy went into heat, through
+the friction that brought the ring up to
+
+183
+00:12:01,197 --> 00:12:01,505
+speed.
+
+184
+00:12:01,955 --> 00:12:07,278
+Tip: this is a perfectly inelastic
+collision, in rotational form. Angular
+
+185
+00:12:07,278 --> 00:12:09,976
+momentum is conserved. Energy is not.
+
+186
+00:12:10,426 --> 00:12:15,471
+Tip: the friction between the ring and the
+disk is internal, so it can't change the
+
+187
+00:12:15,471 --> 00:12:16,869
+total angular momentum.
+
+188
+00:12:18,019 --> 00:12:23,356
+Your turn. Suppose the ring's moment of
+inertia were one kilogram meter squared
+
+189
+00:12:23,356 --> 00:12:26,126
+instead. Find the final angular velocity.
+
+190
+00:12:26,576 --> 00:12:27,770
+Pause the video now.
+
+191
+00:12:28,220 --> 00:12:32,188
+Six, divided by one point five, is four
+radians per second.
+
+192
+00:12:32,488 --> 00:12:37,772
+Four hundred years ago, Kepler found three
+rules for how planets move, by studying
+
+193
+00:12:37,772 --> 00:12:38,739
+tables of data.
+
+194
+00:12:39,189 --> 00:12:42,730
+He didn't know why they worked. With
+conservation laws, we do.
+
+195
+00:12:43,880 --> 00:12:48,915
+Kepler's first law says each planet moves
+in an ellipse, with the Sun at one focus.
+
+196
+00:12:49,365 --> 00:12:52,842
+That shape follows from gravity being an
+inverse square force.
+
+197
+00:12:53,992 --> 00:12:59,304
+The second law says a line from the Sun to
+a planet sweeps out equal areas in equal
+
+198
+00:12:59,304 --> 00:12:59,688
+times.
+
+199
+00:13:00,138 --> 00:13:05,545
+That's conservation of angular momentum.
+Gravity points along r, so it exerts no
+
+200
+00:13:05,545 --> 00:13:06,965
+torque about the Sun.
+
+201
+00:13:08,115 --> 00:13:12,360
+So at the closest point and the farthest
+point, m v r is the same.
+
+202
+00:13:12,810 --> 00:13:16,821
+The planet moves fastest when it's
+closest, and slowest when it's farthest.
+
+203
+00:13:17,971 --> 00:13:24,470
+Energy is conserved too. The gravitational
+potential energy is negative big G M m
+
+204
+00:13:24,470 --> 00:13:25,032
+over r.
+
+205
+00:13:25,482 --> 00:13:30,709
+For a circular orbit, the total energy is
+negative G M m over two r.
+
+206
+00:13:31,859 --> 00:13:36,864
+Kepler's third law links the period and
+the size of the orbit. For a circular
+
+207
+00:13:36,864 --> 00:13:40,115
+orbit, set gravity equal to the
+centripetal force.
+
+208
+00:13:40,565 --> 00:13:45,407
+The result: T squared equals four pi
+squared over G M, times r cubed.
+
+209
+00:13:46,557 --> 00:13:47,923
+Now try one yourself.
+
+210
+00:13:48,373 --> 00:13:53,507
+A comet moves at forty kilometers per
+second, at its closest point, one unit
+
+211
+00:13:53,507 --> 00:13:58,101
+from the Sun. Find its speed at its
+farthest point, four units away.
+
+212
+00:13:58,551 --> 00:13:59,745
+Pause the video now.
+
+213
+00:14:00,195 --> 00:14:06,016
+V times r is conserved. Forty times one,
+divided by four, is ten kilometers per
+
+214
+00:14:06,016 --> 00:14:06,531
+second.
+
+215
+00:14:06,832 --> 00:14:09,989
+Now let's work through a complete example,
+step by step.
+
+216
+00:14:11,139 --> 00:14:16,260
+A satellite orbits Earth in an ellipse. At
+its closest point, it's eight thousand
+
+217
+00:14:16,260 --> 00:14:21,571
+kilometers from Earth's center, moving at
+eight point six six kilometers per second.
+
+218
+00:14:22,021 --> 00:14:27,361
+At its farthest point, it's twenty four
+thousand kilometers from Earth's center.
+
+219
+00:14:27,361 --> 00:14:31,365
+For Earth, G M is four point zero times
+ten to the fourteen.
+
+220
+00:14:31,815 --> 00:14:36,284
+Find its speed at the farthest point,
+check that energy is conserved, and find
+
+221
+00:14:36,284 --> 00:14:36,914
+the period.
+
+222
+00:14:38,064 --> 00:14:43,437
+Angular momentum is conserved. At the
+closest and farthest points, the velocity
+
+223
+00:14:43,437 --> 00:14:44,933
+is perpendicular to r.
+
+224
+00:14:45,383 --> 00:14:48,157
+The energy per kilogram is the same
+everywhere.
+
+225
+00:14:48,607 --> 00:14:53,917
+For an ellipse, Kepler's third law uses
+the semi-major axis, a: half the long
+
+226
+00:14:53,917 --> 00:14:54,537
+diameter.
+
+227
+00:14:55,687 --> 00:15:00,157
+The distance triples, so the speed drops
+to one third: two point eight nine
+
+228
+00:15:00,157 --> 00:15:01,469
+kilometers per second.
+
+229
+00:15:01,919 --> 00:15:07,643
+Energy at the closest point: three point
+seven five, minus five point zero, times
+
+230
+00:15:07,643 --> 00:15:12,943
+ten to the seven. That's negative one
+point two five times ten to the seven
+
+231
+00:15:12,943 --> 00:15:14,356
+joules per kilogram.
+
+232
+00:15:14,806 --> 00:15:20,302
+At the farthest point: zero point four
+two, minus one point six seven, times ten
+
+233
+00:15:20,302 --> 00:15:22,294
+to the seven. The same value.
+
+234
+00:15:22,744 --> 00:15:26,200
+The semi-major axis is sixteen thousand
+kilometers.
+
+235
+00:15:26,650 --> 00:15:31,872
+The period is two pi, times the square
+root of a cubed over G M. That's about
+
+236
+00:15:31,872 --> 00:15:34,991
+twenty thousand seconds: five point six
+hours.
+
+237
+00:15:36,141 --> 00:15:41,335
+The satellite slows to two point eight
+nine kilometers per second at its farthest
+
+238
+00:15:41,335 --> 00:15:46,336
+point. Its energy is the same at both
+ends, and it completes an orbit in about
+
+239
+00:15:46,336 --> 00:15:47,683
+five point six hours.
+
+240
+00:15:48,133 --> 00:15:51,951
+The total energy is negative. That's the
+sign of a bound orbit.
+
+241
+00:15:52,401 --> 00:15:57,674
+Tip: m v r is only that simple at the
+closest and farthest points, where the
+
+242
+00:15:57,674 --> 00:15:59,825
+velocity is perpendicular to r.
+
+243
+00:16:00,275 --> 00:16:03,603
+Tip: the satellite's mass cancels from
+every equation here.
+
+244
+00:16:04,753 --> 00:16:09,886
+Your turn. Another satellite moves at ten
+kilometers per second at its closest
+
+245
+00:16:09,886 --> 00:16:15,281
+point. Its farthest point is five times as
+far from Earth's center. Find its speed
+
+246
+00:16:15,281 --> 00:16:15,676
+there.
+
+247
+00:16:16,126 --> 00:16:17,321
+Pause the video now.
+
+248
+00:16:17,771 --> 00:16:22,805
+V times r is conserved, so the speed is
+one fifth: two kilometers per second.
+
+249
+00:16:23,105 --> 00:16:28,002
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+250
+00:16:28,002 --> 00:16:28,374
+ideas.
+
+251
+00:16:29,524 --> 00:16:34,618
+A uniform rod, of mass three kilograms and
+length two meters, hangs straight down
+
+252
+00:16:34,618 --> 00:16:39,775
+from a frictionless pivot at its top end.
+Its moment of inertia about the pivot is
+
+253
+00:16:39,775 --> 00:16:41,599
+four kilogram meters squared.
+
+254
+00:16:42,049 --> 00:16:47,233
+A one kilogram ball of clay, moving
+horizontally at eight meters per second,
+
+255
+00:16:47,233 --> 00:16:51,393
+hits the bottom end of the rod, and
+sticks. Use g equals ten.
+
+256
+00:16:51,843 --> 00:16:57,077
+Find the angular velocity just after the
+collision, the kinetic energy lost, and
+
+257
+00:16:57,077 --> 00:17:01,983
+the maximum angle the rod swings to. Then
+check whether linear momentum was
+
+258
+00:17:01,983 --> 00:17:02,638
+conserved.
+
+259
+00:17:03,788 --> 00:17:08,619
+During the collision, the pivot exerts a
+force, but no torque about itself. So
+
+260
+00:17:08,619 --> 00:17:11,468
+angular momentum about the pivot is
+conserved.
+
+261
+00:17:11,918 --> 00:17:15,651
+After the collision, energy is conserved
+as the rod swings up.
+
+262
+00:17:16,101 --> 00:17:19,408
+Each mass rises according to the height of
+its own center.
+
+263
+00:17:20,558 --> 00:17:21,283
+Part a.
+
+264
+00:17:21,733 --> 00:17:26,494
+The clay's angular momentum about the
+pivot is one, times eight, times two:
+
+265
+00:17:26,494 --> 00:17:27,002
+sixteen.
+
+266
+00:17:27,452 --> 00:17:32,224
+The total moment of inertia is four for
+the rod, plus one times two squared for
+
+267
+00:17:32,224 --> 00:17:33,191
+the clay: eight.
+
+268
+00:17:33,641 --> 00:17:36,414
+Sixteen over eight is two radians per
+second.
+
+269
+00:17:36,864 --> 00:17:37,696
+Part b.
+
+270
+00:17:38,146 --> 00:17:43,533
+Before: one half, times one, times sixty
+four, is thirty two joules. After: one
+
+271
+00:17:43,533 --> 00:17:48,578
+half, times eight, times four, is sixteen
+joules. Sixteen joules are lost.
+
+272
+00:17:49,028 --> 00:17:49,839
+Part c.
+
+273
+00:17:50,289 --> 00:17:56,048
+The weights give thirty times one, plus
+ten times two: fifty. So sixteen equals
+
+274
+00:17:56,048 --> 00:17:58,673
+fifty, times one minus cosine theta.
+
+275
+00:17:59,123 --> 00:18:04,627
+Cosine theta is zero point six eight, so
+the angle is about forty seven degrees.
+
+276
+00:18:05,077 --> 00:18:05,909
+Part d.
+
+277
+00:18:06,359 --> 00:18:11,064
+Before, the momentum was eight. Just
+after, the rod's center moves at two
+
+278
+00:18:11,064 --> 00:18:15,383
+meters per second, and the clay at four.
+That's six plus four: ten.
+
+279
+00:18:16,533 --> 00:18:21,672
+The rod and clay start swinging at two
+radians per second, having lost sixteen
+
+280
+00:18:21,672 --> 00:18:26,285
+joules, and rise to about forty seven
+degrees. Linear momentum was not
+
+281
+00:18:26,285 --> 00:18:26,944
+conserved.
+
+282
+00:18:27,394 --> 00:18:32,070
+The pivot pushed on the rod during the
+collision. That's an external force, so it
+
+283
+00:18:32,070 --> 00:18:33,687
+changed the linear momentum.
+
+284
+00:18:34,137 --> 00:18:38,916
+Tip: choose the pivot as your axis, so the
+unknown pivot force has no torque.
+
+285
+00:18:39,366 --> 00:18:43,765
+Tip: use angular momentum for the
+collision, then energy for the swing.
+
+286
+00:18:43,765 --> 00:18:45,872
+Never energy across the collision.
+
+287
+00:18:47,022 --> 00:18:50,457
+Your turn. Find the speed of the clay just
+after the collision.
+
+288
+00:18:50,907 --> 00:18:52,102
+Pause the video now.
+
+289
+00:18:52,552 --> 00:18:57,352
+The clay is two meters from the pivot. Two
+times two is four meters per second.
+
+290
+00:18:57,802 --> 00:19:00,724
+That completes Unit 6. Next, oscillations.
+
+291
+00:19:01,874 --> 00:19:06,574
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+292
+00:19:06,574 --> 00:19:07,933
+don't miss the next one.
+
