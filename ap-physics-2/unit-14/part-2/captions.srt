@@ -1,0 +1,1134 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,386
+This is AP Physics 2, Unit 14, Waves,
+Sound and Physical Optics, Part 2. In this
+
+3
+00:00:08,386 --> 00:00:12,759
+video, we'll cover four topics, each with
+a worked example.
+
+4
+00:00:13,209 --> 00:00:14,276
+The Doppler Effect.
+
+5
+00:00:14,726 --> 00:00:16,347
+Diffraction and the Single Slit.
+
+6
+00:00:16,797 --> 00:00:18,909
+Double Slit Interference and Gratings.
+
+7
+00:00:19,359 --> 00:00:20,639
+Thin Film Interference.
+
+8
+00:00:21,089 --> 00:00:24,844
+And at the end, one bigger problem that
+puts the whole unit together.
+
+9
+00:00:25,294 --> 00:00:26,382
+Let's get started.
+
+10
+00:00:28,016 --> 00:00:32,731
+An ambulance siren sounds higher as it
+approaches, then drops as it passes.
+
+11
+00:00:33,181 --> 00:00:37,063
+The siren hasn't changed. Its motion has
+changed what you hear.
+
+12
+00:00:38,213 --> 00:00:42,459
+A source at rest sends out evenly spaced
+wavefronts in all directions.
+
+13
+00:00:42,909 --> 00:00:45,191
+Every listener hears the same frequency.
+
+14
+00:00:46,341 --> 00:00:50,307
+When the source moves, the wavefronts
+bunch up ahead of it, and spread out
+
+15
+00:00:50,307 --> 00:00:50,843
+behind it.
+
+16
+00:00:51,293 --> 00:00:55,943
+Ahead, the wavelength is shorter, so the
+frequency is higher. Behind, it's lower.
+
+17
+00:00:57,093 --> 00:00:59,163
+A moving listener changes things too.
+
+18
+00:00:59,613 --> 00:01:03,839
+Moving toward the source, you meet the
+wavefronts more often, so you hear a
+
+19
+00:01:03,839 --> 00:01:04,797
+higher frequency.
+
+20
+00:01:05,947 --> 00:01:07,099
+The rule is simple.
+
+21
+00:01:07,549 --> 00:01:12,062
+When the source and the observer get
+closer, the observed frequency goes up.
+
+22
+00:01:12,062 --> 00:01:14,141
+When they move apart, it goes down.
+
+23
+00:01:15,291 --> 00:01:17,552
+The Doppler effect works for light as
+well.
+
+24
+00:01:18,002 --> 00:01:22,934
+Light from a galaxy moving away is shifted
+toward the red. That's how we know the
+
+25
+00:01:22,934 --> 00:01:24,274
+universe is expanding.
+
+26
+00:01:25,424 --> 00:01:26,789
+Now try one yourself.
+
+27
+00:01:27,239 --> 00:01:32,084
+A train blows its horn while moving away
+from you. Is the pitch you hear higher,
+
+28
+00:01:32,084 --> 00:01:34,749
+lower, or the same as the horn's true
+pitch?
+
+29
+00:01:35,199 --> 00:01:36,393
+Pause the video now.
+
+30
+00:01:36,843 --> 00:01:41,153
+Lower. The source is moving away, so the
+wavefronts reaching you are spread out.
+
+31
+00:01:41,453 --> 00:01:44,610
+Now let's work through a complete example,
+step by step.
+
+32
+00:01:45,760 --> 00:01:51,008
+A siren emits a five hundred hertz tone.
+The speed of sound is three hundred forty
+
+33
+00:01:51,008 --> 00:01:52,544
+three meters per second.
+
+34
+00:01:52,994 --> 00:01:57,870
+The ambulance drives straight toward you
+at thirty four point three meters per
+
+35
+00:01:57,870 --> 00:02:00,120
+second, then passes and drives away.
+
+36
+00:02:00,570 --> 00:02:04,068
+Find the frequency you hear as it
+approaches, and as it leaves.
+
+37
+00:02:05,218 --> 00:02:10,848
+In one period, a wavefront travels v times
+T, but the source also moves. Ahead, the
+
+38
+00:02:10,848 --> 00:02:12,408
+wavelength is squeezed.
+
+39
+00:02:12,858 --> 00:02:14,031
+Behind, it's stretched.
+
+40
+00:02:14,481 --> 00:02:19,337
+The waves still travel at the speed of
+sound, so the frequency you hear is v over
+
+41
+00:02:19,337 --> 00:02:20,476
+the new wavelength.
+
+42
+00:02:21,626 --> 00:02:26,482
+Ahead: three hundred forty three, minus
+thirty four point three, over five
+
+43
+00:02:26,482 --> 00:02:29,370
+hundred, is zero point six one seven
+meters.
+
+44
+00:02:29,820 --> 00:02:35,202
+Three hundred forty three over zero point
+six one seven is five hundred fifty six
+
+45
+00:02:35,202 --> 00:02:35,601
+hertz.
+
+46
+00:02:36,051 --> 00:02:40,932
+Behind: three hundred forty three, plus
+thirty four point three, over five
+
+47
+00:02:40,932 --> 00:02:43,966
+hundred, is zero point seven five five
+meters.
+
+48
+00:02:44,416 --> 00:02:49,951
+Three hundred forty three over zero point
+seven five five is four hundred fifty five
+
+49
+00:02:49,951 --> 00:02:50,346
+hertz.
+
+50
+00:02:51,496 --> 00:02:56,409
+You hear five hundred fifty six hertz as
+it approaches, and four hundred fifty five
+
+51
+00:02:56,409 --> 00:02:57,534
+hertz as it leaves.
+
+52
+00:02:57,984 --> 00:03:01,632
+The pitch drops by about a hundred hertz
+at the moment it passes.
+
+53
+00:03:02,082 --> 00:03:06,647
+Tip: closer together means higher
+frequency. Moving apart means lower.
+
+54
+00:03:07,097 --> 00:03:11,854
+Tip: the siren itself never changes. Only
+the wavelength reaching you does.
+
+55
+00:03:13,004 --> 00:03:17,924
+Your turn. The ambulance is parked with
+its siren on, and you run toward it. Is
+
+56
+00:03:17,924 --> 00:03:20,727
+the pitch you hear higher, lower or the
+same?
+
+57
+00:03:21,177 --> 00:03:22,372
+Pause the video now.
+
+58
+00:03:22,822 --> 00:03:24,976
+Higher. You meet the wavefronts more
+often.
+
+59
+00:03:25,276 --> 00:03:28,775
+You can hear someone around a corner, even
+when you can't see them.
+
+60
+00:03:29,225 --> 00:03:32,915
+Sound bends around the corner. Light does
+too, just much less.
+
+61
+00:03:34,065 --> 00:03:38,878
+Diffraction is the spreading of a wave as
+it passes through an opening, or around an
+
+62
+00:03:38,878 --> 00:03:39,164
+edge.
+
+63
+00:03:39,614 --> 00:03:43,603
+It's strongest when the opening is about
+the same size as the wavelength.
+
+64
+00:03:44,753 --> 00:03:49,468
+That's why sound, with wavelengths around
+a meter, bends easily through a doorway.
+
+65
+00:03:49,918 --> 00:03:54,266
+Light's wavelength is less than a
+thousandth of a millimeter, so it needs a
+
+66
+00:03:54,266 --> 00:03:55,251
+very narrow slit.
+
+67
+00:03:56,401 --> 00:04:01,198
+Send light through a narrow slit, and a
+screen shows a wide bright central band,
+
+68
+00:04:01,198 --> 00:04:03,057
+with dimmer bands on each side.
+
+69
+00:04:03,507 --> 00:04:07,219
+The dark bands are where light from
+different parts of the slit cancels.
+
+70
+00:04:08,369 --> 00:04:12,593
+The dark bands are at angles where a, sine
+theta, equals m lambda.
+
+71
+00:04:13,043 --> 00:04:16,606
+Here a is the slit width, and m is one,
+two, three, and so on.
+
+72
+00:04:17,756 --> 00:04:19,932
+So a narrower slit spreads the light more.
+
+73
+00:04:20,382 --> 00:04:23,134
+And a longer wavelength spreads more than
+a shorter one.
+
+74
+00:04:24,284 --> 00:04:25,649
+Now try one yourself.
+
+75
+00:04:26,099 --> 00:04:31,147
+A single slit is replaced by a narrower
+one. Does the central bright band get
+
+76
+00:04:31,147 --> 00:04:32,393
+wider, or narrower?
+
+77
+00:04:32,843 --> 00:04:34,037
+Pause the video now.
+
+78
+00:04:34,487 --> 00:04:37,026
+Wider. A narrower slit means more
+diffraction.
+
+79
+00:04:37,326 --> 00:04:40,483
+Now let's work through a complete example,
+step by step.
+
+80
+00:04:41,633 --> 00:04:46,761
+Light with a wavelength of six hundred
+nanometers passes through a single slit
+
+81
+00:04:46,761 --> 00:04:48,865
+zero point one millimeters wide.
+
+82
+00:04:49,315 --> 00:04:51,769
+The pattern appears on a screen two meters
+away.
+
+83
+00:04:52,219 --> 00:04:56,565
+Find the distance from the center to the
+first dark band, and the width of the
+
+84
+00:04:56,565 --> 00:04:57,680
+central bright band.
+
+85
+00:04:58,830 --> 00:05:00,451
+Dark bands of a single slit.
+
+86
+00:05:00,901 --> 00:05:05,488
+For small angles, the position on the
+screen is L times the sine of the angle.
+
+87
+00:05:06,638 --> 00:05:12,433
+Convert first. Six hundred nanometers is
+six times ten to the minus seventh meters.
+
+88
+00:05:12,433 --> 00:05:17,390
+Zero point one millimeters is one times
+ten to the minus fourth meters.
+
+89
+00:05:17,840 --> 00:05:23,278
+For the first dark band, sine theta is
+lambda over a: six times ten to the minus
+
+90
+00:05:23,278 --> 00:05:23,685
+third.
+
+91
+00:05:24,135 --> 00:05:29,661
+Times two meters: zero point zero one two
+meters, or one point two centimeters.
+
+92
+00:05:30,111 --> 00:05:35,390
+The central band runs from the dark band
+on one side to the dark band on the other:
+
+93
+00:05:35,390 --> 00:05:37,108
+two point four centimeters.
+
+94
+00:05:38,258 --> 00:05:42,866
+The first dark band is one point two
+centimeters from the center, so the
+
+95
+00:05:42,866 --> 00:05:46,386
+central bright band is two point four
+centimeters wide.
+
+96
+00:05:46,836 --> 00:05:51,465
+A slit a tenth of a millimeter wide makes
+a band over two centimeters wide.
+
+97
+00:05:51,915 --> 00:05:56,630
+Tip: for a single slit, this equation
+gives the dark bands, not the bright ones.
+
+98
+00:05:57,080 --> 00:06:00,451
+Tip: convert nanometers and millimeters to
+meters first.
+
+99
+00:06:01,601 --> 00:06:06,406
+Your turn. The slit is replaced by one
+half as wide. Find the new width of the
+
+100
+00:06:06,406 --> 00:06:07,638
+central bright band.
+
+101
+00:06:08,088 --> 00:06:09,283
+Pause the video now.
+
+102
+00:06:09,733 --> 00:06:13,743
+Half the slit width doubles the spreading:
+four point eight centimeters.
+
+103
+00:06:14,044 --> 00:06:17,820
+In eighteen oh one, Thomas Young shined
+light through two narrow slits.
+
+104
+00:06:18,270 --> 00:06:20,659
+The pattern he saw showed that light is a
+wave.
+
+105
+00:06:21,809 --> 00:06:24,476
+Light from the two slits spreads out and
+overlaps.
+
+106
+00:06:24,926 --> 00:06:29,065
+The screen shows evenly spaced bright and
+dark bands, called fringes.
+
+107
+00:06:30,215 --> 00:06:33,839
+A bright fringe appears where the path
+difference is a whole number of
+
+108
+00:06:33,839 --> 00:06:34,460
+wavelengths.
+
+109
+00:06:34,910 --> 00:06:39,177
+d, sine theta, equals m lambda, where d is
+the slit separation.
+
+110
+00:06:40,327 --> 00:06:44,373
+A dark fringe appears where the path
+difference is a half-integer number of
+
+111
+00:06:44,373 --> 00:06:45,020
+wavelengths.
+
+112
+00:06:45,470 --> 00:06:48,094
+There, the two waves arrive out of step
+and cancel.
+
+113
+00:06:49,244 --> 00:06:54,385
+For small angles, the position on the
+screen is y equals m lambda L, over d.
+
+114
+00:06:54,835 --> 00:06:59,831
+So the fringes are farther apart for a
+longer wavelength, a more distant screen,
+
+115
+00:06:59,831 --> 00:07:00,830
+or closer slits.
+
+116
+00:07:01,980 --> 00:07:04,391
+A diffraction grating has thousands of
+slits.
+
+117
+00:07:04,841 --> 00:07:09,827
+It obeys the same equation, but its bright
+lines are very sharp, so it separates
+
+118
+00:07:09,827 --> 00:07:11,198
+light into its colors.
+
+119
+00:07:12,348 --> 00:07:13,713
+Now try one yourself.
+
+120
+00:07:14,163 --> 00:07:18,985
+In a double-slit experiment, the slit
+separation is doubled. What happens to the
+
+121
+00:07:18,985 --> 00:07:20,371
+spacing of the fringes?
+
+122
+00:07:20,821 --> 00:07:22,016
+Pause the video now.
+
+123
+00:07:22,466 --> 00:07:26,285
+The spacing is proportional to one over d,
+so it's cut in half.
+
+124
+00:07:26,584 --> 00:07:29,741
+Now let's work through a complete example,
+step by step.
+
+125
+00:07:30,891 --> 00:07:35,664
+Green light with a wavelength of five
+hundred nanometers passes through two
+
+126
+00:07:35,664 --> 00:07:38,209
+slits, zero point two millimeters apart.
+
+127
+00:07:38,659 --> 00:07:40,984
+The screen is one point five meters away.
+
+128
+00:07:41,434 --> 00:07:45,751
+Find the spacing of the bright fringes,
+and the position of the third bright
+
+129
+00:07:45,751 --> 00:07:46,149
+fringe.
+
+130
+00:07:46,599 --> 00:07:51,420
+Then the slits are replaced by a grating
+with five hundred lines per millimeter.
+
+131
+00:07:51,420 --> 00:07:53,831
+Find the angle of the first bright line.
+
+132
+00:07:54,981 --> 00:07:57,583
+Bright fringes on the screen, for small
+angles.
+
+133
+00:07:58,033 --> 00:08:01,660
+For the grating, the angles are large, so
+use the exact form.
+
+134
+00:08:02,810 --> 00:08:08,209
+Lambda L over d: five times ten to the
+minus seventh, times one point five, over
+
+135
+00:08:08,209 --> 00:08:13,135
+two times ten to the minus fourth, is
+three point seven five millimeters.
+
+136
+00:08:13,585 --> 00:08:18,631
+The third bright fringe is three spacings
+from the center: eleven point two five
+
+137
+00:08:18,631 --> 00:08:19,388
+millimeters.
+
+138
+00:08:19,838 --> 00:08:24,693
+For the grating, five hundred lines per
+millimeter means a spacing of two times
+
+139
+00:08:24,693 --> 00:08:26,537
+ten to the minus sixth meters.
+
+140
+00:08:26,987 --> 00:08:32,814
+Sine theta is five times ten to the minus
+seventh, over two times ten to the minus
+
+141
+00:08:32,814 --> 00:08:37,717
+sixth: zero point two five. The angle is
+fourteen point five degrees.
+
+142
+00:08:38,867 --> 00:08:43,641
+The fringes are three point seven five
+millimeters apart, with the third at
+
+143
+00:08:43,641 --> 00:08:48,797
+eleven point two five millimeters. The
+grating sends its first bright line out at
+
+144
+00:08:48,797 --> 00:08:50,579
+fourteen point five degrees.
+
+145
+00:08:51,029 --> 00:08:55,775
+The grating's slits are a hundred times
+closer, so its pattern is spread a hundred
+
+146
+00:08:55,775 --> 00:08:56,469
+times wider.
+
+147
+00:08:56,919 --> 00:09:01,783
+Tip: for two slits, d sine theta equals m
+lambda gives the bright fringes.
+
+148
+00:09:02,233 --> 00:09:06,393
+Tip: the small angle formula fails for
+gratings. Use the sine.
+
+149
+00:09:07,543 --> 00:09:12,659
+Your turn. The green light is replaced by
+red light, at seven hundred nanometers.
+
+150
+00:09:12,659 --> 00:09:15,565
+Find the new fringe spacing for the two
+slits.
+
+151
+00:09:16,015 --> 00:09:17,209
+Pause the video now.
+
+152
+00:09:17,659 --> 00:09:22,912
+Seven times ten to the minus seventh,
+times one point five, over two times ten
+
+153
+00:09:22,912 --> 00:09:26,683
+to the minus fourth, is five point two
+five millimeters.
+
+154
+00:09:26,984 --> 00:09:31,428
+A soap bubble and an oil slick shimmer
+with color, though neither contains any
+
+155
+00:09:31,428 --> 00:09:31,656
+dye.
+
+156
+00:09:32,106 --> 00:09:34,709
+The colors come from interference in a
+thin film.
+
+157
+00:09:35,859 --> 00:09:39,997
+Light reflects from the top surface of the
+film, and from the bottom surface.
+
+158
+00:09:40,447 --> 00:09:43,178
+The two reflected waves overlap and
+interfere.
+
+159
+00:09:44,328 --> 00:09:49,043
+The second wave travels down and back, an
+extra distance of twice the thickness.
+
+160
+00:09:49,493 --> 00:09:53,439
+Inside the film, the wavelength is
+shorter: lambda divided by n.
+
+161
+00:09:54,589 --> 00:09:56,467
+Reflection can also flip a wave.
+
+162
+00:09:56,917 --> 00:10:01,535
+When light reflects off a material with a
+higher index, it shifts by half a
+
+163
+00:10:01,535 --> 00:10:04,490
+wavelength. Off a lower index, there's no
+shift.
+
+164
+00:10:05,640 --> 00:10:10,396
+Combine the two effects. If just one
+reflection is flipped, as in a soap film
+
+165
+00:10:10,396 --> 00:10:12,125
+in air, the conditions swap.
+
+166
+00:10:12,575 --> 00:10:17,396
+Then two t equals m plus one half
+wavelengths gives a bright reflection, and
+
+167
+00:10:17,396 --> 00:10:19,743
+m whole wavelengths gives a dark one.
+
+168
+00:10:20,893 --> 00:10:25,245
+Different thicknesses reinforce different
+colors, which makes the swirling pattern.
+
+169
+00:10:25,695 --> 00:10:30,815
+Anti-reflective coatings on lenses use the
+same idea to cancel reflections.
+
+170
+00:10:31,965 --> 00:10:33,331
+Now try one yourself.
+
+171
+00:10:33,781 --> 00:10:39,060
+Light with a wavelength of six hundred
+nanometers in air enters a film with an
+
+172
+00:10:39,060 --> 00:10:43,189
+index of one point five. Find its
+wavelength inside the film.
+
+173
+00:10:43,639 --> 00:10:44,833
+Pause the video now.
+
+174
+00:10:45,283 --> 00:10:49,806
+Six hundred divided by one point five is
+four hundred nanometers.
+
+175
+00:10:50,106 --> 00:10:53,263
+Now let's work through a complete example,
+step by step.
+
+176
+00:10:54,413 --> 00:10:58,723
+A soap film in air has an index of
+refraction of one point three three.
+
+177
+00:10:59,173 --> 00:11:03,583
+Green light, with a wavelength of five
+hundred thirty two nanometers in air,
+
+178
+00:11:03,583 --> 00:11:04,975
+shines straight onto it.
+
+179
+00:11:05,425 --> 00:11:08,561
+Find the two thinnest films that reflect
+this light brightly.
+
+180
+00:11:09,711 --> 00:11:14,615
+Count the flips. The top reflection, air
+to soap, is flipped by half a wavelength.
+
+181
+00:11:14,615 --> 00:11:16,709
+The bottom one, soap to air, isn't.
+
+182
+00:11:17,159 --> 00:11:22,133
+With one flip, a bright reflection needs
+the extra path to be a half-integer number
+
+183
+00:11:22,133 --> 00:11:23,751
+of wavelengths in the film.
+
+184
+00:11:24,901 --> 00:11:30,002
+The wavelength in the film is five hundred
+thirty two over one point three three:
+
+185
+00:11:30,002 --> 00:11:31,514
+four hundred nanometers.
+
+186
+00:11:31,964 --> 00:11:37,520
+For m equals zero, two t is half of that:
+two hundred nanometers. So the thickness
+
+187
+00:11:37,520 --> 00:11:39,281
+is one hundred nanometers.
+
+188
+00:11:39,731 --> 00:11:45,388
+For m equals one, two t is one and a half
+wavelengths: six hundred nanometers. The
+
+189
+00:11:45,388 --> 00:11:48,009
+thickness is three hundred nanometers.
+
+190
+00:11:49,159 --> 00:11:53,792
+The film reflects green light brightly
+when it's one hundred nanometers thick,
+
+191
+00:11:53,792 --> 00:11:56,049
+and again at three hundred nanometers.
+
+192
+00:11:56,499 --> 00:12:01,214
+Where the film is a different thickness, a
+different color is reinforced. That makes
+
+193
+00:12:01,214 --> 00:12:02,281
+the bands of color.
+
+194
+00:12:02,731 --> 00:12:05,355
+Tip: always use the wavelength inside the
+film.
+
+195
+00:12:05,805 --> 00:12:10,199
+Tip: count the flips first. One flip swaps
+the bright and dark conditions.
+
+196
+00:12:11,349 --> 00:12:16,597
+Your turn. Light with a wavelength of six
+hundred sixty nanometers in air enters a
+
+197
+00:12:16,597 --> 00:12:21,397
+film with an index of one point three two.
+Find the wavelength in the film.
+
+198
+00:12:21,847 --> 00:12:23,042
+Pause the video now.
+
+199
+00:12:23,492 --> 00:12:28,185
+Six hundred sixty over one point three two
+is five hundred nanometers.
+
+200
+00:12:28,485 --> 00:12:33,222
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+201
+00:12:33,222 --> 00:12:34,437
+idea from this unit.
+
+202
+00:12:35,587 --> 00:12:40,110
+A red laser has a wavelength of six
+hundred thirty three nanometers in air.
+
+203
+00:12:40,560 --> 00:12:46,311
+It shines on two slits. They're zero point
+one five millimeters apart, and each one
+
+204
+00:12:46,311 --> 00:12:49,221
+is zero point zero three millimeters wide.
+
+205
+00:12:49,671 --> 00:12:51,292
+The screen is two meters away.
+
+206
+00:12:51,742 --> 00:12:56,445
+Find the light's frequency, the fringe
+spacing, and the number of bright fringes
+
+207
+00:12:56,445 --> 00:13:01,266
+inside the central diffraction band. Then
+find the fringe spacing if everything is
+
+208
+00:13:01,266 --> 00:13:04,734
+placed under water, with an index of one
+point three three.
+
+209
+00:13:05,884 --> 00:13:07,954
+The wave equation, with the speed of
+light.
+
+210
+00:13:08,404 --> 00:13:10,025
+Double-slit fringe spacing.
+
+211
+00:13:10,475 --> 00:13:14,443
+The single-slit pattern of each slit sets
+the edge of the central band.
+
+212
+00:13:14,893 --> 00:13:16,557
+In water, the wavelength shrinks.
+
+213
+00:13:17,707 --> 00:13:18,432
+Part a.
+
+214
+00:13:18,882 --> 00:13:24,037
+Three times ten to the eighth, over six
+point three three times ten to the minus
+
+215
+00:13:24,037 --> 00:13:28,418
+seventh, is four point seven four times
+ten to the fourteenth hertz.
+
+216
+00:13:28,868 --> 00:13:29,700
+Part b.
+
+217
+00:13:30,150 --> 00:13:35,384
+Six point three three times ten to the
+minus seventh, times two, over one point
+
+218
+00:13:35,384 --> 00:13:40,220
+five times ten to the minus fourth, is
+eight point four four millimeters.
+
+219
+00:13:40,670 --> 00:13:41,480
+Part c.
+
+220
+00:13:41,930 --> 00:13:47,517
+The first diffraction dark band is where a
+sine theta equals lambda. The bright
+
+221
+00:13:47,517 --> 00:13:53,315
+fringes are where d sine theta equals m
+lambda. They coincide when m equals d over
+
+222
+00:13:53,315 --> 00:13:54,517
+a, which is five.
+
+223
+00:13:54,967 --> 00:14:00,074
+So the fifth fringe on each side is
+missing. The central band holds fringes
+
+224
+00:14:00,074 --> 00:14:03,479
+from minus four to plus four: nine bright
+fringes.
+
+225
+00:14:03,929 --> 00:14:04,761
+Part d.
+
+226
+00:14:05,211 --> 00:14:10,331
+In water, the wavelength is six hundred
+thirty three over one point three three:
+
+227
+00:14:10,331 --> 00:14:12,635
+four hundred seventy six nanometers.
+
+228
+00:14:13,085 --> 00:14:17,629
+The spacing shrinks by the same factor, to
+six point three five millimeters.
+
+229
+00:14:18,779 --> 00:14:23,693
+The frequency is four point seven four
+times ten to the fourteenth hertz. The
+
+230
+00:14:23,693 --> 00:14:28,096
+fringes are eight point four four
+millimeters apart, with nine in the
+
+231
+00:14:28,096 --> 00:14:32,563
+central band. Under water, the spacing
+shrinks to six point three five
+
+232
+00:14:32,563 --> 00:14:33,328
+millimeters.
+
+233
+00:14:33,778 --> 00:14:38,365
+The frequency doesn't change in water.
+Only the speed and the wavelength do.
+
+234
+00:14:38,815 --> 00:14:44,076
+Tip: the slit separation sets the fringe
+spacing. The slit width sets the overall
+
+235
+00:14:44,076 --> 00:14:44,660
+envelope.
+
+236
+00:14:45,110 --> 00:14:47,670
+Tip: keep every length in meters until the
+end.
+
+237
+00:14:48,820 --> 00:14:53,760
+Your turn. In air, the screen is moved
+back to four meters. Find the new fringe
+
+238
+00:14:53,760 --> 00:14:54,260
+spacing.
+
+239
+00:14:54,710 --> 00:14:55,905
+Pause the video now.
+
+240
+00:14:56,355 --> 00:15:01,018
+The spacing is proportional to the screen
+distance, so it doubles: sixteen point
+
+241
+00:15:01,018 --> 00:15:02,008
+nine millimeters.
+
+242
+00:15:02,458 --> 00:15:05,573
+That completes Unit 14. Next, modern
+physics.
+
+243
+00:15:06,723 --> 00:15:11,423
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+244
+00:15:11,423 --> 00:15:12,782
+don't miss the next one.
+
