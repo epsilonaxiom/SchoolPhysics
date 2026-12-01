@@ -1,0 +1,1447 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,411
+This is AP Physics C: Mechanics, Unit 2,
+Force and Translational Dynamics. In this
+
+3
+00:00:08,411 --> 00:00:12,695
+video, we'll cover five topics, each with
+a worked example.
+
+4
+00:00:13,145 --> 00:00:14,959
+Center of Mass by Integration.
+
+5
+00:00:15,409 --> 00:00:17,009
+Newton's Laws with Calculus.
+
+6
+00:00:17,459 --> 00:00:20,531
+Velocity Dependent Drag and Terminal
+Velocity.
+
+7
+00:00:20,981 --> 00:00:24,245
+Circular Motion and Non Uniform Circular
+Motion.
+
+8
+00:00:24,695 --> 00:00:26,935
+Universal Gravitation with Calculus.
+
+9
+00:00:27,385 --> 00:00:31,139
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:31,589 --> 00:00:32,677
+Let's get started.
+
+11
+00:00:34,316 --> 00:00:37,111
+Throw a hammer, and it tumbles wildly
+through the air.
+
+12
+00:00:37,561 --> 00:00:42,211
+But one point on it follows a perfectly
+smooth parabola: the center of mass.
+
+13
+00:00:43,361 --> 00:00:47,609
+For a set of separate particles, the
+center of mass is a weighted average of
+
+14
+00:00:47,609 --> 00:00:48,503
+their positions.
+
+15
+00:00:48,953 --> 00:00:53,923
+Multiply each mass by its position, add
+them up, and divide by the total mass.
+
+16
+00:00:55,073 --> 00:00:59,532
+A solid object isn't a few particles. It's
+a continuous spread of mass.
+
+17
+00:00:59,982 --> 00:01:05,550
+So we slice it into tiny pieces, each of
+mass d m, and the sum becomes an integral.
+
+18
+00:01:06,700 --> 00:01:11,628
+The center of mass is the integral of x d
+m, divided by the total mass.
+
+19
+00:01:12,078 --> 00:01:14,937
+The whole job is to write d m in terms of
+x.
+
+20
+00:01:16,087 --> 00:01:20,908
+For a thin rod, we use the linear mass
+density, lambda: the mass per unit length.
+
+21
+00:01:21,358 --> 00:01:25,411
+A tiny piece of length d x has a mass of
+lambda times d x.
+
+22
+00:01:26,561 --> 00:01:31,489
+If the rod is uniform, lambda is constant,
+and the center of mass is at the middle.
+
+23
+00:01:31,939 --> 00:01:36,419
+If lambda grows along the rod, the center
+of mass shifts toward the heavier end.
+
+24
+00:01:37,569 --> 00:01:38,935
+Now try one yourself.
+
+25
+00:01:39,385 --> 00:01:45,082
+A uniform rod, two meters long, lies along
+the x axis, starting at the origin. Where
+
+26
+00:01:45,082 --> 00:01:46,574
+is its center of mass?
+
+27
+00:01:47,024 --> 00:01:48,219
+Pause the video now.
+
+28
+00:01:48,669 --> 00:01:53,533
+It's uniform, so the center of mass is at
+the middle: one meter from the origin.
+
+29
+00:01:53,833 --> 00:01:56,990
+Now let's work through a complete example,
+step by step.
+
+30
+00:01:58,140 --> 00:02:03,516
+A thin rod, two meters long, lies along
+the x axis, with one end at the origin.
+
+31
+00:02:03,966 --> 00:02:08,789
+Its linear mass density grows along its
+length: lambda equals three x, in
+
+32
+00:02:08,789 --> 00:02:10,110
+kilograms per meter.
+
+33
+00:02:10,560 --> 00:02:14,571
+Find the total mass of the rod, and the
+position of its center of mass.
+
+34
+00:02:15,721 --> 00:02:19,284
+A tiny piece of length d x has a mass of
+lambda d x.
+
+35
+00:02:19,734 --> 00:02:22,166
+The total mass is the integral of d m.
+
+36
+00:02:22,616 --> 00:02:27,544
+The center of mass is the integral of x d
+m, divided by the total mass.
+
+37
+00:02:28,694 --> 00:02:30,550
+Write d m as three x, d x.
+
+38
+00:02:31,000 --> 00:02:36,096
+Integrate three x from zero to two. That's
+three halves x squared, which gives six
+
+39
+00:02:36,096 --> 00:02:36,717
+kilograms.
+
+40
+00:02:37,167 --> 00:02:42,475
+Now integrate x times d m: three x
+squared, from zero to two. That's x cubed,
+
+41
+00:02:42,475 --> 00:02:43,716
+which gives eight.
+
+42
+00:02:44,166 --> 00:02:47,494
+Divide: eight over six is one point three
+three meters.
+
+43
+00:02:48,644 --> 00:02:53,515
+The rod has a mass of six kilograms, and
+its center of mass is one point three
+
+44
+00:02:53,515 --> 00:02:55,514
+three meters from the light end.
+
+45
+00:02:55,964 --> 00:03:00,168
+That's two thirds of the way along, past
+the middle, toward the heavy end. That
+
+46
+00:03:00,168 --> 00:03:00,806
+makes sense.
+
+47
+00:03:01,256 --> 00:03:05,779
+Tip: always write d m in terms of the
+variable you're integrating over.
+
+48
+00:03:06,229 --> 00:03:10,282
+Tip: check that the answer lies inside the
+object, on the heavier side.
+
+49
+00:03:11,432 --> 00:03:16,733
+Your turn. A rod with the same density,
+lambda equals three x, is three meters
+
+50
+00:03:16,733 --> 00:03:21,694
+long. Its mass is thirteen point five
+kilograms. Find its center of mass.
+
+51
+00:03:22,144 --> 00:03:23,338
+Pause the video now.
+
+52
+00:03:23,788 --> 00:03:29,089
+The integral of three x squared, from zero
+to three, is twenty seven. Divide by
+
+53
+00:03:29,089 --> 00:03:31,639
+thirteen point five to get two meters.
+
+54
+00:03:31,939 --> 00:03:36,760
+In earlier courses, forces were constant,
+so the acceleration was constant too.
+
+55
+00:03:37,210 --> 00:03:42,364
+Real forces change from moment to moment.
+Newton's second law still works: it
+
+56
+00:03:42,364 --> 00:03:44,506
+becomes a differential equation.
+
+57
+00:03:45,656 --> 00:03:50,158
+Newton's second law says the net force
+equals mass times acceleration.
+
+58
+00:03:50,608 --> 00:03:56,723
+And acceleration is the derivative of
+velocity. So the net force is m, times d v
+
+59
+00:03:56,723 --> 00:03:57,029
+d t.
+
+60
+00:03:58,179 --> 00:04:02,126
+More generally, the net force is the rate
+of change of momentum.
+
+61
+00:04:02,576 --> 00:04:07,504
+Net force equals d p d t. For constant
+mass, that's the same as m a.
+
+62
+00:04:08,654 --> 00:04:13,048
+If the force depends on time, divide by
+the mass to get the acceleration.
+
+63
+00:04:13,498 --> 00:04:17,957
+Then integrate over time to get the
+velocity, and again to get the position.
+
+64
+00:04:19,107 --> 00:04:23,731
+The method never changes. Draw the
+free-body diagram, and write Newton's
+
+65
+00:04:23,731 --> 00:04:25,464
+second law along each axis.
+
+66
+00:04:25,914 --> 00:04:29,029
+Then solve the equation, using the initial
+conditions.
+
+67
+00:04:30,179 --> 00:04:32,824
+Newton's third law still holds at every
+instant.
+
+68
+00:04:33,274 --> 00:04:38,899
+If A pushes on B, B pushes back on A with
+an equal and opposite force, no matter how
+
+69
+00:04:38,899 --> 00:04:40,506
+the forces are changing.
+
+70
+00:04:41,656 --> 00:04:43,022
+Now try one yourself.
+
+71
+00:04:43,472 --> 00:04:49,372
+A two kilogram block starts from rest. The
+net force on it is eight t, in newtons.
+
+72
+00:04:49,372 --> 00:04:52,538
+Find its velocity at t equals three
+seconds.
+
+73
+00:04:52,988 --> 00:04:54,183
+Pause the video now.
+
+74
+00:04:54,633 --> 00:04:59,605
+The acceleration is four t. Integrate to
+get two t squared. At three seconds,
+
+75
+00:04:59,605 --> 00:05:01,801
+that's eighteen meters per second.
+
+76
+00:05:02,101 --> 00:05:05,258
+Now let's work through a complete example,
+step by step.
+
+77
+00:05:06,408 --> 00:05:10,910
+A two kilogram cart starts from rest at
+the origin, on a frictionless track.
+
+78
+00:05:11,360 --> 00:05:14,837
+The net force on it, in newtons, is twelve
+minus six t.
+
+79
+00:05:15,287 --> 00:05:20,126
+Find its velocity and position as
+functions of time. Then find its maximum
+
+80
+00:05:20,126 --> 00:05:22,284
+velocity, and where that happens.
+
+81
+00:05:23,434 --> 00:05:25,824
+Newton's second law gives the
+acceleration.
+
+82
+00:05:26,274 --> 00:05:29,559
+Integrate once for the velocity, and again
+for the position.
+
+83
+00:05:30,009 --> 00:05:33,572
+The velocity is a maximum when the
+acceleration is zero.
+
+84
+00:05:34,722 --> 00:05:38,284
+Divide the force by two kilograms: six
+minus three t.
+
+85
+00:05:38,734 --> 00:05:44,320
+Integrate. It starts from rest, so the
+velocity is six t, minus one point five t
+
+86
+00:05:44,320 --> 00:05:44,878
+squared.
+
+87
+00:05:45,328 --> 00:05:50,764
+Integrate again. It starts at the origin,
+so the position is three t squared, minus
+
+88
+00:05:50,764 --> 00:05:51,878
+one half t cubed.
+
+89
+00:05:52,328 --> 00:05:54,802
+The acceleration is zero at two seconds.
+
+90
+00:05:55,252 --> 00:06:00,265
+At two seconds, the velocity is twelve
+minus six: six meters per second. The
+
+91
+00:06:00,265 --> 00:06:03,167
+position is twelve minus four: eight
+meters.
+
+92
+00:06:04,317 --> 00:06:09,798
+The cart reaches a maximum velocity of six
+meters per second, at two seconds, eight
+
+93
+00:06:09,798 --> 00:06:11,250
+meters from the start.
+
+94
+00:06:11,700 --> 00:06:16,507
+After two seconds, the force is negative,
+so the cart slows down, even though it's
+
+95
+00:06:16,507 --> 00:06:17,738
+still moving forward.
+
+96
+00:06:18,188 --> 00:06:23,500
+Tip: maximum velocity means zero
+acceleration, which means zero net force.
+
+97
+00:06:23,950 --> 00:06:27,384
+Tip: apply the initial condition after
+every integration.
+
+98
+00:06:28,534 --> 00:06:33,377
+Your turn. For the same cart, at what time
+does it come momentarily to rest again?
+
+99
+00:06:33,827 --> 00:06:35,022
+Pause the video now.
+
+100
+00:06:35,472 --> 00:06:40,656
+Factor out one point five t. The velocity
+is zero again at four seconds.
+
+101
+00:06:40,956 --> 00:06:44,028
+A skydiver doesn't keep speeding up all
+the way down.
+
+102
+00:06:44,478 --> 00:06:48,553
+After a few seconds, the speed levels off.
+That's terminal velocity.
+
+103
+00:06:49,703 --> 00:06:54,802
+Air resistance, or drag, depends on speed.
+The faster you move, the harder the air
+
+104
+00:06:54,802 --> 00:06:55,548
+pushes back.
+
+105
+00:06:55,998 --> 00:07:01,694
+A simple model is a drag force of b times
+v, directed opposite to the velocity.
+
+106
+00:07:02,844 --> 00:07:08,374
+For a falling object, take down as
+positive. Gravity pulls down with m g, and
+
+107
+00:07:08,374 --> 00:07:10,097
+drag pushes up with b v.
+
+108
+00:07:10,547 --> 00:07:15,902
+Newton's second law gives: m, d v d t,
+equals m g, minus b v.
+
+109
+00:07:17,052 --> 00:07:22,584
+As the speed grows, the drag grows, until
+it balances gravity. Then the acceleration
+
+110
+00:07:22,584 --> 00:07:23,111
+is zero.
+
+111
+00:07:23,561 --> 00:07:28,915
+Setting m g equal to b v gives the
+terminal velocity: m g over b.
+
+112
+00:07:30,065 --> 00:07:34,225
+To find the velocity at any time, separate
+the variables and integrate.
+
+113
+00:07:34,675 --> 00:07:39,952
+The result is: v equals the terminal
+velocity, times one minus e to the
+
+114
+00:07:39,952 --> 00:07:41,438
+negative b t over m.
+
+115
+00:07:42,588 --> 00:07:47,601
+The velocity climbs quickly at first, then
+levels off toward the terminal velocity.
+
+116
+00:07:48,051 --> 00:07:53,000
+The time constant, m over b, sets how
+fast. After one time constant, it's
+
+117
+00:07:53,000 --> 00:07:55,305
+reached about sixty three percent.
+
+118
+00:07:56,455 --> 00:07:57,820
+Now try one yourself.
+
+119
+00:07:58,270 --> 00:08:03,914
+A two kilogram ball falls with a drag
+force of four v, in newtons. Using g
+
+120
+00:08:03,914 --> 00:08:06,889
+equals ten, find its terminal velocity.
+
+121
+00:08:07,339 --> 00:08:08,533
+Pause the video now.
+
+122
+00:08:08,983 --> 00:08:15,169
+Terminal velocity is m g over b: twenty
+divided by four, which is five meters per
+
+123
+00:08:15,169 --> 00:08:15,703
+second.
+
+124
+00:08:16,003 --> 00:08:19,160
+Now let's work through a complete example,
+step by step.
+
+125
+00:08:20,310 --> 00:08:26,544
+A ball of mass zero point five kilograms
+is dropped from rest. The drag force on it
+
+126
+00:08:26,544 --> 00:08:31,425
+is b v, with b equal to zero point two
+five kilograms per second.
+
+127
+00:08:31,875 --> 00:08:34,606
+Use g equals ten meters per second
+squared.
+
+128
+00:08:35,056 --> 00:08:39,951
+Find the terminal velocity, the time
+constant, the speed after two seconds, and
+
+129
+00:08:39,951 --> 00:08:43,482
+the acceleration when the speed is ten
+meters per second.
+
+130
+00:08:44,632 --> 00:08:47,448
+Newton's second law, taking down as
+positive.
+
+131
+00:08:47,898 --> 00:08:50,565
+Terminal velocity is where the forces
+balance.
+
+132
+00:08:51,015 --> 00:08:55,580
+The solution approaches it exponentially,
+with time constant m over b.
+
+133
+00:08:56,730 --> 00:09:02,234
+The weight is five newtons. Divide by zero
+point two five: twenty meters per second.
+
+134
+00:09:02,684 --> 00:09:07,975
+The time constant is zero point five over
+zero point two five: two seconds.
+
+135
+00:09:08,425 --> 00:09:14,039
+At two seconds, that's exactly one time
+constant. Twenty, times one minus e to the
+
+136
+00:09:14,039 --> 00:09:17,598
+negative one, is twelve point six meters
+per second.
+
+137
+00:09:18,048 --> 00:09:23,539
+At ten meters per second, the drag is two
+point five newtons. The net force is five
+
+138
+00:09:23,539 --> 00:09:28,566
+minus two point five, so the acceleration
+is five meters per second squared.
+
+139
+00:09:29,716 --> 00:09:34,973
+The ball approaches a terminal velocity of
+twenty meters per second, with a time
+
+140
+00:09:34,973 --> 00:09:39,967
+constant of two seconds. After two
+seconds, it's falling at twelve point six
+
+141
+00:09:39,967 --> 00:09:41,150
+meters per second.
+
+142
+00:09:41,600 --> 00:09:46,115
+At half the terminal velocity, the
+acceleration is half of g. The drag has
+
+143
+00:09:46,115 --> 00:09:47,702
+cancelled half the weight.
+
+144
+00:09:48,152 --> 00:09:53,490
+Tip: you can find the terminal velocity
+without solving the differential equation.
+
+145
+00:09:53,490 --> 00:09:55,704
+Just set the acceleration to zero.
+
+146
+00:09:56,154 --> 00:10:01,536
+Tip: after one time constant, the velocity
+is at sixty three percent of its final
+
+147
+00:10:01,536 --> 00:10:01,935
+value.
+
+148
+00:10:03,085 --> 00:10:08,147
+Your turn. For the same ball, find the
+speed after four seconds. Use e to the
+
+149
+00:10:08,147 --> 00:10:11,170
+negative two equals zero point one three
+five.
+
+150
+00:10:11,620 --> 00:10:12,815
+Pause the video now.
+
+151
+00:10:13,265 --> 00:10:18,588
+Four seconds is two time constants.
+Twenty, times one minus zero point one
+
+152
+00:10:18,588 --> 00:10:22,545
+three five, is seventeen point three
+meters per second.
+
+153
+00:10:22,845 --> 00:10:26,578
+At the bottom of a roller coaster loop,
+you feel pressed into your seat.
+
+154
+00:10:27,028 --> 00:10:31,429
+And you're also speeding up or slowing
+down. That takes two components of
+
+155
+00:10:31,429 --> 00:10:32,212
+acceleration.
+
+156
+00:10:33,362 --> 00:10:37,565
+Moving in a circle means the direction of
+the velocity keeps changing.
+
+157
+00:10:38,015 --> 00:10:43,641
+That requires a centripetal acceleration,
+toward the center, equal to v squared over
+
+158
+00:10:43,641 --> 00:10:43,775
+r.
+
+159
+00:10:44,925 --> 00:10:49,208
+If the speed is changing too, there's a
+second component: the tangential
+
+160
+00:10:49,208 --> 00:10:49,981
+acceleration.
+
+161
+00:10:50,431 --> 00:10:55,551
+It points along the path, and it equals
+the rate of change of the speed: d v d t.
+
+162
+00:10:56,701 --> 00:10:58,792
+The two components are perpendicular.
+
+163
+00:10:59,242 --> 00:11:03,960
+So the magnitude of the total acceleration
+is the square root of the sum of their
+
+164
+00:11:03,960 --> 00:11:04,426
+squares.
+
+165
+00:11:05,576 --> 00:11:10,546
+Apply Newton's second law in each
+direction. Toward the center, the net
+
+166
+00:11:10,546 --> 00:11:12,786
+force equals m v squared over r.
+
+167
+00:11:13,236 --> 00:11:17,226
+Along the tangent, the net force equals m
+times d v d t.
+
+168
+00:11:18,376 --> 00:11:23,332
+Take a ball on a string, in a vertical
+circle. At the bottom, tension points up,
+
+169
+00:11:23,332 --> 00:11:24,818
+and gravity points down.
+
+170
+00:11:25,268 --> 00:11:30,951
+So tension minus m g equals m v squared
+over r. The tension is greater than the
+
+171
+00:11:30,951 --> 00:11:31,455
+weight.
+
+172
+00:11:32,605 --> 00:11:33,970
+Now try one yourself.
+
+173
+00:11:34,420 --> 00:11:39,545
+A car goes around a curve of radius fifty
+meters, at ten meters per second, while
+
+174
+00:11:39,545 --> 00:11:44,734
+speeding up at one and a half meters per
+second squared. Find the magnitude of its
+
+175
+00:11:44,734 --> 00:11:45,556
+acceleration.
+
+176
+00:11:46,006 --> 00:11:47,201
+Pause the video now.
+
+177
+00:11:47,651 --> 00:11:52,615
+The centripetal part is one hundred over
+fifty: two. With a tangential part of one
+
+178
+00:11:52,615 --> 00:11:56,611
+and a half, the total is two and a half
+meters per second squared.
+
+179
+00:11:56,911 --> 00:12:00,068
+Now let's work through a complete example,
+step by step.
+
+180
+00:12:01,218 --> 00:12:07,423
+A ball of mass zero point five kilograms
+swings on a string one meter long, along a
+
+181
+00:12:07,423 --> 00:12:09,965
+vertical circle. Use g equals ten.
+
+182
+00:12:10,415 --> 00:12:15,716
+At the bottom, its speed is six meters per
+second. When the string is horizontal, its
+
+183
+00:12:15,716 --> 00:12:17,711
+speed is four meters per second.
+
+184
+00:12:18,161 --> 00:12:22,793
+Find the tension at the bottom. Then, at
+the side, find the tension, and the
+
+185
+00:12:22,793 --> 00:12:24,988
+magnitude of the total acceleration.
+
+186
+00:12:26,138 --> 00:12:29,594
+Toward the center, the net force is m v
+squared over r.
+
+187
+00:12:30,044 --> 00:12:34,630
+Along the tangent, the net force is m
+times the tangential acceleration.
+
+188
+00:12:35,080 --> 00:12:38,750
+The total acceleration combines the two
+perpendicular parts.
+
+189
+00:12:39,900 --> 00:12:45,722
+At the bottom, tension points up, toward
+the center, and gravity points down. So
+
+190
+00:12:45,722 --> 00:12:48,924
+tension equals m g, plus m v squared over
+r.
+
+191
+00:12:49,374 --> 00:12:54,472
+That's five newtons, plus zero point five
+times thirty six: twenty three newtons.
+
+192
+00:12:54,922 --> 00:13:00,569
+At the side, the string is horizontal, so
+only the tension points toward the center.
+
+193
+00:13:00,569 --> 00:13:04,266
+It equals zero point five times sixteen:
+eight newtons.
+
+194
+00:13:04,716 --> 00:13:09,004
+The centripetal acceleration there is
+sixteen meters per second squared.
+
+195
+00:13:09,454 --> 00:13:14,731
+Gravity is the only force along the
+tangent, so the tangential acceleration is
+
+196
+00:13:14,731 --> 00:13:16,964
+g: ten meters per second squared.
+
+197
+00:13:17,414 --> 00:13:22,677
+The total is the square root of two fifty
+six plus one hundred: eighteen point nine
+
+198
+00:13:22,677 --> 00:13:24,326
+meters per second squared.
+
+199
+00:13:25,476 --> 00:13:30,421
+The tension is twenty three newtons at the
+bottom, and eight newtons at the side,
+
+200
+00:13:30,421 --> 00:13:35,182
+where the total acceleration is eighteen
+point nine meters per second squared.
+
+201
+00:13:35,632 --> 00:13:40,308
+At the bottom, the tension is more than
+four times the ball's weight. The string
+
+202
+00:13:40,308 --> 00:13:42,822
+has to hold the ball up, and bend its
+path.
+
+203
+00:13:43,272 --> 00:13:48,051
+Tip: draw the free-body diagram at each
+point. The direction toward the center
+
+204
+00:13:48,051 --> 00:13:48,541
+changes.
+
+205
+00:13:48,991 --> 00:13:53,535
+Tip: gravity can be centripetal,
+tangential, or a mix, depending on where
+
+206
+00:13:53,535 --> 00:13:54,282
+the ball is.
+
+207
+00:13:55,432 --> 00:13:59,944
+Your turn. For the same ball and string,
+what is the minimum speed at the top of
+
+208
+00:13:59,944 --> 00:14:02,088
+the circle that keeps the string taut?
+
+209
+00:14:02,538 --> 00:14:03,732
+Pause the video now.
+
+210
+00:14:04,182 --> 00:14:09,578
+At the minimum, the tension is zero, so
+gravity alone is the centripetal force.
+
+211
+00:14:09,578 --> 00:14:14,700
+The speed is the square root of g r: three
+point one six meters per second.
+
+212
+00:14:15,000 --> 00:14:18,093
+Near the ground, we treat gravity as a
+constant force.
+
+213
+00:14:18,543 --> 00:14:23,203
+But climb high enough, and it weakens. To
+handle that, we need Newton's law of
+
+214
+00:14:23,203 --> 00:14:23,919
+gravitation.
+
+215
+00:14:25,069 --> 00:14:30,381
+Every pair of masses attracts with a force
+equal to big G, times the product of the
+
+216
+00:14:30,381 --> 00:14:32,941
+masses, divided by the distance squared.
+
+217
+00:14:33,391 --> 00:14:36,357
+Double the distance, and the force drops
+to one quarter.
+
+218
+00:14:37,507 --> 00:14:40,771
+For a sphere, like a planet, a remarkable
+result holds.
+
+219
+00:14:41,221 --> 00:14:45,658
+From outside, it attracts as if all its
+mass were concentrated at its center.
+
+220
+00:14:46,808 --> 00:14:50,819
+Set the force on a mass m equal to m g,
+and the m cancels.
+
+221
+00:14:51,269 --> 00:14:57,144
+So the gravitational field, g, equals big
+G M over r squared. At Earth's surface,
+
+222
+00:14:57,144 --> 00:14:58,885
+that's nine point eight.
+
+223
+00:15:00,035 --> 00:15:03,832
+For a circular orbit, gravity provides the
+centripetal force.
+
+224
+00:15:04,282 --> 00:15:09,466
+Setting them equal gives the orbital
+speed: the square root of big G M over r.
+
+225
+00:15:10,616 --> 00:15:15,544
+Inside a uniform planet, only the mass
+closer to the center than you pulls on
+
+226
+00:15:15,544 --> 00:15:17,784
+you. The shell outside cancels out.
+
+227
+00:15:18,234 --> 00:15:23,717
+So inside, g grows in proportion to r.
+Outside, it falls as one over r squared.
+
+228
+00:15:24,867 --> 00:15:26,232
+Now try one yourself.
+
+229
+00:15:26,682 --> 00:15:31,640
+At a distance of two Earth radii from
+Earth's center, what is g, as a fraction
+
+230
+00:15:31,640 --> 00:15:32,975
+of its surface value?
+
+231
+00:15:33,425 --> 00:15:34,620
+Pause the video now.
+
+232
+00:15:35,070 --> 00:15:39,934
+Twice the distance means one quarter of
+the field: about two point four five
+
+233
+00:15:39,934 --> 00:15:41,598
+meters per second squared.
+
+234
+00:15:41,898 --> 00:15:45,055
+Now let's work through a complete example,
+step by step.
+
+235
+00:15:46,205 --> 00:15:50,862
+A satellite moves in a circular orbit
+around Earth, eight thousand kilometers
+
+236
+00:15:50,862 --> 00:15:52,072
+from Earth's center.
+
+237
+00:15:52,522 --> 00:15:58,314
+For Earth, big G times the mass is four
+point zero times ten to the fourteen, in S
+
+238
+00:15:58,314 --> 00:15:58,879
+I units.
+
+239
+00:15:59,329 --> 00:16:03,954
+Find the gravitational field at that
+distance, the satellite's speed, and its
+
+240
+00:16:03,954 --> 00:16:04,855
+orbital period.
+
+241
+00:16:06,005 --> 00:16:09,717
+The field of a sphere, from outside, is G
+M over r squared.
+
+242
+00:16:10,167 --> 00:16:14,007
+Gravity is the centripetal force, which
+gives the orbital speed.
+
+243
+00:16:14,457 --> 00:16:17,507
+The period is the circumference divided by
+the speed.
+
+244
+00:16:18,657 --> 00:16:24,342
+R squared is six point four times ten to
+the thirteen. Divide: six point two five
+
+245
+00:16:24,342 --> 00:16:26,167
+meters per second squared.
+
+246
+00:16:26,617 --> 00:16:32,940
+G M over r is five point zero times ten to
+the seven. Its square root is about seven
+
+247
+00:16:32,940 --> 00:16:35,875
+thousand and seventy meters per second.
+
+248
+00:16:36,325 --> 00:16:41,872
+The circumference is five point zero three
+times ten to the seven meters. Divide by
+
+249
+00:16:41,872 --> 00:16:44,880
+the speed: about seventy one hundred
+seconds.
+
+250
+00:16:45,330 --> 00:16:47,463
+That's about one hundred and eighteen
+minutes.
+
+251
+00:16:48,613 --> 00:16:54,052
+At that distance, g is six point two five
+meters per second squared. The satellite
+
+252
+00:16:54,052 --> 00:16:58,960
+moves at about seven kilometers per
+second, and orbits in about two hours.
+
+253
+00:16:59,410 --> 00:17:04,607
+The satellite's mass cancelled out. Every
+object at that distance orbits at the same
+
+254
+00:17:04,607 --> 00:17:04,978
+speed.
+
+255
+00:17:05,428 --> 00:17:09,695
+Tip: always measure r from the center of
+the planet, not from its surface.
+
+256
+00:17:10,145 --> 00:17:15,094
+Tip: a satellite in orbit is in free fall.
+Gravity is the only force on it.
+
+257
+00:17:16,244 --> 00:17:20,992
+Your turn. Another satellite orbits at
+twice the distance: sixteen thousand
+
+258
+00:17:20,992 --> 00:17:23,967
+kilometers from Earth's center. Find its
+speed.
+
+259
+00:17:24,417 --> 00:17:25,611
+Pause the video now.
+
+260
+00:17:26,061 --> 00:17:31,602
+G M over r is two point five times ten to
+the seven. Its square root is five
+
+261
+00:17:31,602 --> 00:17:33,571
+thousand meters per second.
+
+262
+00:17:33,870 --> 00:17:38,767
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+263
+00:17:38,767 --> 00:17:39,139
+ideas.
+
+264
+00:17:40,289 --> 00:17:44,656
+A rocket sled, of mass two hundred
+kilograms, starts from rest on a
+
+265
+00:17:44,656 --> 00:17:50,065
+frictionless track. For two seconds, its
+engine provides a thrust of twelve hundred
+
+266
+00:17:50,065 --> 00:17:50,977
+t, in newtons.
+
+267
+00:17:51,427 --> 00:17:56,807
+Then the engine shuts off, and the sled
+coasts into a braking zone, where the only
+
+268
+00:17:56,807 --> 00:18:01,923
+horizontal force is a drag of b v, with b
+equal to fifty kilograms per second.
+
+269
+00:18:02,373 --> 00:18:06,452
+Find the speed when the engine shuts off,
+the speed after four seconds in the
+
+270
+00:18:06,452 --> 00:18:10,584
+braking zone, and the total distance the
+sled coasts. On another run, the sled
+
+271
+00:18:10,584 --> 00:18:14,875
+skips the braking zone, and enters a curve
+of radius thirty six meters, while its
+
+272
+00:18:14,875 --> 00:18:19,272
+brakes slow it at three meters per second
+squared. Find the net force on it at that
+
+273
+00:18:19,272 --> 00:18:19,696
+instant.
+
+274
+00:18:20,846 --> 00:18:25,198
+With a force that depends on time, find
+the acceleration, then integrate.
+
+275
+00:18:25,648 --> 00:18:29,957
+With drag alone, Newton's second law is a
+differential equation for v.
+
+276
+00:18:30,407 --> 00:18:34,290
+On the curve, combine the centripetal and
+tangential accelerations.
+
+277
+00:18:35,440 --> 00:18:36,165
+Part a.
+
+278
+00:18:36,615 --> 00:18:39,474
+Twelve hundred t over two hundred is six
+t.
+
+279
+00:18:39,924 --> 00:18:44,583
+Integrate from rest: three t squared. At
+two seconds, that's twelve meters per
+
+280
+00:18:44,583 --> 00:18:45,001
+second.
+
+281
+00:18:45,451 --> 00:18:46,283
+Part b.
+
+282
+00:18:46,733 --> 00:18:53,305
+Separate the variables: d v over v equals
+negative b over m, d t. Integrating gives
+
+283
+00:18:53,305 --> 00:18:54,968
+an exponential decay.
+
+284
+00:18:55,418 --> 00:19:00,252
+The time constant is two hundred over
+fifty: four seconds. So after four
+
+285
+00:19:00,252 --> 00:19:05,018
+seconds, the speed is twelve over e: four
+point four meters per second.
+
+286
+00:19:05,468 --> 00:19:06,279
+Part c.
+
+287
+00:19:06,729 --> 00:19:12,463
+Integrate the velocity over all time. The
+result is v zero times the time constant:
+
+288
+00:19:12,463 --> 00:19:15,710
+twelve times four, which is forty eight
+meters.
+
+289
+00:19:16,160 --> 00:19:16,992
+Part d.
+
+290
+00:19:17,442 --> 00:19:22,426
+The centripetal acceleration is twelve
+squared over thirty six: four meters per
+
+291
+00:19:22,426 --> 00:19:23,373
+second squared.
+
+292
+00:19:23,823 --> 00:19:28,675
+With a tangential acceleration of three,
+the total is five meters per second
+
+293
+00:19:28,675 --> 00:19:32,889
+squared. Times two hundred kilograms,
+that's one thousand newtons.
+
+294
+00:19:34,039 --> 00:19:39,371
+The sled reaches twelve meters per second.
+In the braking zone it slows to four point
+
+295
+00:19:39,371 --> 00:19:44,577
+four meters per second after four seconds,
+and coasts forty eight meters in all. On
+
+296
+00:19:44,577 --> 00:19:47,650
+the curve, the net force is one thousand
+newtons.
+
+297
+00:19:48,100 --> 00:19:52,490
+With linear drag, the sled never quite
+stops, but the distance it covers is
+
+298
+00:19:52,490 --> 00:19:52,900
+finite.
+
+299
+00:19:53,350 --> 00:19:58,421
+Tip: decide first what the force depends
+on: time, velocity, or position. That
+
+300
+00:19:58,421 --> 00:20:00,177
+tells you how to integrate.
+
+301
+00:20:00,627 --> 00:20:05,103
+Tip: on a curve, the net force is not
+toward the center unless the speed is
+
+302
+00:20:05,103 --> 00:20:05,640
+constant.
+
+303
+00:20:06,790 --> 00:20:11,175
+Your turn. For the same sled, how far does
+it travel during the two seconds of
+
+304
+00:20:11,175 --> 00:20:11,569
+thrust?
+
+305
+00:20:12,019 --> 00:20:13,213
+Pause the video now.
+
+306
+00:20:13,663 --> 00:20:18,485
+Integrate three t squared to get t cubed.
+At two seconds, that's eight meters.
+
+307
+00:20:18,935 --> 00:20:23,244
+That completes Unit 2. Next, work, energy
+and power, with calculus.
+
+308
+00:20:24,394 --> 00:20:29,094
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+309
+00:20:29,094 --> 00:20:30,453
+don't miss the next one.
+
