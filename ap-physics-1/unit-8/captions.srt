@@ -1,0 +1,1376 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,359
+This is AP Physics 1, Unit 8, Fluids. In
+this video, we'll cover five topics, each
+
+3
+00:00:08,359 --> 00:00:09,943
+with a worked example.
+
+4
+00:00:10,393 --> 00:00:11,609
+Density and Pressure.
+
+5
+00:00:12,059 --> 00:00:13,190
+Pressure in a Fluid.
+
+6
+00:00:13,640 --> 00:00:15,667
+Buoyancy and Archimedes' Principle.
+
+7
+00:00:16,117 --> 00:00:17,781
+Fluid Flow and Continuity.
+
+8
+00:00:18,231 --> 00:00:19,489
+Bernoulli's Equation.
+
+9
+00:00:19,939 --> 00:00:23,694
+And at the end, one bigger problem that
+puts the whole unit together.
+
+10
+00:00:24,144 --> 00:00:25,232
+Let's get started.
+
+11
+00:00:26,866 --> 00:00:29,341
+A steel ship floats, but a steel nail
+sinks.
+
+12
+00:00:29,791 --> 00:00:33,908
+To understand fluids, we start with two
+ideas: density and pressure.
+
+13
+00:00:35,058 --> 00:00:38,173
+A fluid is anything that flows: a liquid
+or a gas.
+
+14
+00:00:38,623 --> 00:00:43,295
+Its molecules aren't locked in place, so a
+fluid takes the shape of its container.
+
+15
+00:00:44,445 --> 00:00:49,522
+Density, rho, is mass divided by volume,
+in kilograms per cubic meter.
+
+16
+00:00:49,972 --> 00:00:53,897
+Water has a density of one thousand
+kilograms per cubic meter.
+
+17
+00:00:54,347 --> 00:00:57,889
+Air is about one point two, and steel is
+about eight thousand.
+
+18
+00:00:59,039 --> 00:01:04,009
+Pressure is force divided by the area it
+acts on, perpendicular to the surface.
+
+19
+00:01:04,459 --> 00:01:07,681
+Its unit is the pascal: one newton per
+square meter.
+
+20
+00:01:08,831 --> 00:01:11,476
+The same force can produce very different
+pressures.
+
+21
+00:01:11,926 --> 00:01:17,400
+A six hundred newton person standing on
+snow in boots, with an area of zero point
+
+22
+00:01:17,400 --> 00:01:21,185
+zero five square meters, exerts twelve
+thousand pascals.
+
+23
+00:01:21,635 --> 00:01:27,075
+On skis, with an area of zero point three,
+the pressure is only two thousand pascals.
+
+24
+00:01:28,225 --> 00:01:32,235
+A fluid at rest pushes perpendicular to
+every surface it touches.
+
+25
+00:01:32,685 --> 00:01:37,503
+The air around us pushes with atmospheric
+pressure: about one hundred thousand
+
+26
+00:01:37,503 --> 00:01:37,997
+pascals.
+
+27
+00:01:39,147 --> 00:01:40,513
+Now try one yourself.
+
+28
+00:01:40,963 --> 00:01:46,656
+A block has a mass of five hundred forty
+kilograms and a volume of zero point two
+
+29
+00:01:46,656 --> 00:01:48,835
+cubic meters. Find its density.
+
+30
+00:01:49,285 --> 00:01:50,479
+Pause the video now.
+
+31
+00:01:50,929 --> 00:01:56,057
+Five hundred forty divided by zero point
+two is two thousand seven hundred
+
+32
+00:01:56,057 --> 00:01:59,036
+kilograms per cubic meter. That's
+aluminum.
+
+33
+00:01:59,336 --> 00:02:02,493
+Now let's work through a complete example,
+step by step.
+
+34
+00:02:03,643 --> 00:02:09,389
+A solid metal cube has sides of zero point
+one meters, and a mass of eight point nine
+
+35
+00:02:09,389 --> 00:02:10,065
+kilograms.
+
+36
+00:02:10,515 --> 00:02:11,731
+It rests on a table.
+
+37
+00:02:12,181 --> 00:02:15,423
+Find its density, and the pressure it
+exerts on the table.
+
+38
+00:02:16,573 --> 00:02:21,373
+Density is mass over volume. For a cube,
+the volume is the side cubed.
+
+39
+00:02:21,823 --> 00:02:25,429
+Pressure is the weight divided by the area
+of the bottom face.
+
+40
+00:02:26,579 --> 00:02:32,317
+The volume is zero point one cubed: zero
+point zero zero one cubic meters.
+
+41
+00:02:32,767 --> 00:02:37,034
+So the density is eight thousand nine
+hundred kilograms per cubic meter.
+
+42
+00:02:37,484 --> 00:02:42,025
+The weight is eight point nine times nine
+point eight: eighty seven point two
+
+43
+00:02:42,025 --> 00:02:42,497
+newtons.
+
+44
+00:02:42,947 --> 00:02:48,054
+The bottom face is zero point zero one
+square meters. So the pressure is eight
+
+45
+00:02:48,054 --> 00:02:50,542
+thousand seven hundred twenty pascals.
+
+46
+00:02:51,692 --> 00:02:56,309
+The density is eight thousand nine hundred
+kilograms per cubic meter, and the
+
+47
+00:02:56,309 --> 00:02:59,607
+pressure is about eight thousand seven
+hundred pascals.
+
+48
+00:03:00,057 --> 00:03:01,699
+That density matches copper.
+
+49
+00:03:02,149 --> 00:03:05,819
+Tip: convert centimeters to meters before
+you cube or square.
+
+50
+00:03:06,269 --> 00:03:09,959
+Tip: this pressure is less than one tenth
+of atmospheric pressure.
+
+51
+00:03:11,109 --> 00:03:16,758
+Your turn. A five hundred newton person
+balances on one heel, with an area of zero
+
+52
+00:03:16,758 --> 00:03:21,648
+point zero zero zero one square meters.
+Find the pressure on the floor.
+
+53
+00:03:22,098 --> 00:03:23,293
+Pause the video now.
+
+54
+00:03:23,743 --> 00:03:30,058
+Five hundred divided by zero point zero
+zero zero one: five million pascals. About
+
+55
+00:03:30,058 --> 00:03:31,444
+fifty atmospheres.
+
+56
+00:03:31,744 --> 00:03:35,563
+Dive to the bottom of a pool, and you feel
+the water squeeze your ears.
+
+57
+00:03:36,013 --> 00:03:37,933
+Pressure in a fluid grows with depth.
+
+58
+00:03:39,083 --> 00:03:43,349
+The water at any depth has to support the
+weight of all the fluid above it.
+
+59
+00:03:43,799 --> 00:03:46,594
+The deeper you go, the more weight there
+is to support.
+
+60
+00:03:47,744 --> 00:03:52,096
+The pressure at depth h is P equals P
+zero, plus rho g h.
+
+61
+00:03:52,546 --> 00:03:56,834
+P zero is the pressure at the surface,
+usually atmospheric pressure.
+
+62
+00:03:57,284 --> 00:04:00,569
+The term rho g h alone is called the gauge
+pressure.
+
+63
+00:04:01,719 --> 00:04:04,386
+Example: the bottom of a pool, three
+meters deep.
+
+64
+00:04:04,836 --> 00:04:10,560
+Rho g h is one thousand, times nine point
+eight, times three: twenty nine thousand
+
+65
+00:04:10,560 --> 00:04:12,025
+four hundred pascals.
+
+66
+00:04:12,475 --> 00:04:17,128
+Add atmospheric pressure, and the absolute
+pressure is about one hundred thirty
+
+67
+00:04:17,128 --> 00:04:18,129
+thousand pascals.
+
+68
+00:04:19,279 --> 00:04:22,927
+Pressure depends only on depth, not on the
+shape of the container.
+
+69
+00:04:23,377 --> 00:04:28,049
+At the same depth in a connected fluid at
+rest, the pressure is the same everywhere.
+
+70
+00:04:29,199 --> 00:04:32,911
+About ten meters of water adds one full
+atmosphere of pressure.
+
+71
+00:04:33,361 --> 00:04:36,305
+That's why deep sea submarines need such
+thick hulls.
+
+72
+00:04:37,455 --> 00:04:38,820
+Now try one yourself.
+
+73
+00:04:39,270 --> 00:04:42,811
+Find the gauge pressure twenty meters
+below the surface of a lake.
+
+74
+00:04:43,261 --> 00:04:44,456
+Pause the video now.
+
+75
+00:04:44,906 --> 00:04:49,656
+One thousand, times nine point eight,
+times twenty: one hundred ninety six
+
+76
+00:04:49,656 --> 00:04:52,287
+thousand pascals. Almost two atmospheres.
+
+77
+00:04:52,588 --> 00:04:55,745
+Now let's work through a complete example,
+step by step.
+
+78
+00:04:56,895 --> 00:05:00,714
+A diver is fifteen meters below the
+surface of a freshwater lake.
+
+79
+00:05:01,164 --> 00:05:06,049
+Atmospheric pressure is one point zero one
+times ten to the fifth pascals.
+
+80
+00:05:06,499 --> 00:05:11,304
+Find the gauge pressure and the absolute
+pressure. Then find the depth where the
+
+81
+00:05:11,304 --> 00:05:13,646
+absolute pressure is three atmospheres.
+
+82
+00:05:14,796 --> 00:05:16,737
+Gauge pressure is rho g h.
+
+83
+00:05:17,187 --> 00:05:19,854
+Absolute pressure adds the atmosphere on
+top.
+
+84
+00:05:21,004 --> 00:05:25,851
+One thousand, times nine point eight,
+times fifteen: one hundred forty seven
+
+85
+00:05:25,851 --> 00:05:26,935
+thousand pascals.
+
+86
+00:05:27,385 --> 00:05:31,481
+Add one hundred one thousand: two hundred
+forty eight thousand pascals.
+
+87
+00:05:31,931 --> 00:05:33,915
+That's about two and a half atmospheres.
+
+88
+00:05:34,365 --> 00:05:40,059
+For three atmospheres in total, the water
+must supply two: two hundred two thousand
+
+89
+00:05:40,059 --> 00:05:43,901
+pascals. Divide by rho g: about twenty
+point six meters.
+
+90
+00:05:45,051 --> 00:05:49,888
+The gauge pressure is one hundred forty
+seven thousand pascals, and the absolute
+
+91
+00:05:49,888 --> 00:05:54,543
+pressure is two hundred forty eight
+thousand. Three atmospheres is reached at
+
+92
+00:05:54,543 --> 00:05:56,357
+about twenty point six meters.
+
+93
+00:05:56,807 --> 00:06:00,519
+Each ten point three meters of fresh water
+adds one atmosphere.
+
+94
+00:06:00,969 --> 00:06:05,023
+Tip: check whether a question wants gauge
+pressure or absolute pressure.
+
+95
+00:06:05,473 --> 00:06:09,441
+Tip: the size and shape of the lake don't
+matter. Only the depth does.
+
+96
+00:06:10,591 --> 00:06:16,189
+Your turn. A tank holds oil with a density
+of nine hundred kilograms per cubic meter,
+
+97
+00:06:16,189 --> 00:06:20,404
+to a depth of two meters. Find the gauge
+pressure at the bottom.
+
+98
+00:06:20,854 --> 00:06:22,049
+Pause the video now.
+
+99
+00:06:22,499 --> 00:06:27,555
+Nine hundred, times nine point eight,
+times two: seventeen thousand six hundred
+
+100
+00:06:27,555 --> 00:06:28,451
+forty pascals.
+
+101
+00:06:28,750 --> 00:06:31,779
+A heavy rock feels lighter when you lift
+it underwater.
+
+102
+00:06:32,229 --> 00:06:34,939
+The water is pushing up on it, with a
+buoyant force.
+
+103
+00:06:36,089 --> 00:06:40,992
+Pressure increases with depth. So the
+fluid pushes up on the bottom of an object
+
+104
+00:06:40,992 --> 00:06:43,321
+harder than it pushes down on the top.
+
+105
+00:06:43,771 --> 00:06:45,435
+The difference is the buoyant force.
+
+106
+00:06:45,885 --> 00:06:47,293
+It always points upward.
+
+107
+00:06:48,443 --> 00:06:52,960
+Archimedes' principle says the buoyant
+force equals the weight of the fluid
+
+108
+00:06:52,960 --> 00:06:53,563
+displaced.
+
+109
+00:06:54,013 --> 00:06:58,898
+As an equation: F b equals rho fluid,
+times V displaced, times g.
+
+110
+00:07:00,048 --> 00:07:02,459
+Compare the buoyant force with the
+object's weight.
+
+111
+00:07:02,909 --> 00:07:06,898
+If the object is denser than the fluid,
+its weight wins, and it sinks.
+
+112
+00:07:07,348 --> 00:07:09,481
+If it's less dense, it rises, and floats.
+
+113
+00:07:10,631 --> 00:07:15,261
+A floating object sinks just far enough to
+displace its own weight of fluid.
+
+114
+00:07:15,711 --> 00:07:20,594
+So the fraction submerged equals the
+object's density divided by the fluid's
+
+115
+00:07:20,594 --> 00:07:21,108
+density.
+
+116
+00:07:21,558 --> 00:07:26,747
+Ice has ninety two percent of the density
+of water, so ninety two percent of an
+
+117
+00:07:26,747 --> 00:07:28,193
+iceberg is underwater.
+
+118
+00:07:29,343 --> 00:07:35,223
+Example: a rock with a volume of zero
+point zero zero two cubic meters is fully
+
+119
+00:07:35,223 --> 00:07:36,041
+underwater.
+
+120
+00:07:36,491 --> 00:07:42,106
+The buoyant force is one thousand, times
+zero point zero zero two, times nine point
+
+121
+00:07:42,106 --> 00:07:44,001
+eight: about twenty newtons.
+
+122
+00:07:45,151 --> 00:07:46,516
+Now try one yourself.
+
+123
+00:07:46,966 --> 00:07:51,830
+A block of wood has a density of six
+hundred kilograms per cubic meter. What
+
+124
+00:07:51,830 --> 00:07:55,222
+fraction of it is underwater when it
+floats in water?
+
+125
+00:07:55,672 --> 00:07:56,867
+Pause the video now.
+
+126
+00:07:57,317 --> 00:08:02,629
+Six hundred divided by one thousand. Sixty
+percent of the block is underwater.
+
+127
+00:08:02,929 --> 00:08:06,086
+Now let's work through a complete example,
+step by step.
+
+128
+00:08:07,236 --> 00:08:10,138
+A crown weighs seven point eight four
+newtons in air.
+
+129
+00:08:10,588 --> 00:08:15,038
+Hanging fully underwater from a scale, it
+appears to weigh six point eight six
+
+130
+00:08:15,038 --> 00:08:15,494
+newtons.
+
+131
+00:08:15,944 --> 00:08:21,257
+Find the crown's volume and density. Pure
+gold has a density of nineteen thousand
+
+132
+00:08:21,257 --> 00:08:23,880
+three hundred kilograms per cubic meter.
+
+133
+00:08:25,030 --> 00:08:27,462
+The scale reading drops by the buoyant
+force.
+
+134
+00:08:27,912 --> 00:08:32,420
+The buoyant force gives the volume of
+water displaced, which is the crown's
+
+135
+00:08:32,420 --> 00:08:32,840
+volume.
+
+136
+00:08:33,290 --> 00:08:35,424
+Then density is mass over volume.
+
+137
+00:08:36,574 --> 00:08:41,896
+The buoyant force is seven point eight
+four minus six point eight six: zero point
+
+138
+00:08:41,896 --> 00:08:43,144
+nine eight newtons.
+
+139
+00:08:43,594 --> 00:08:49,004
+Divide by rho g, nine thousand eight
+hundred. The volume is one times ten to
+
+140
+00:08:49,004 --> 00:08:50,997
+the minus four cubic meters.
+
+141
+00:08:51,447 --> 00:08:56,202
+The mass is seven point eight four over
+nine point eight: zero point eight
+
+142
+00:08:56,202 --> 00:08:56,844
+kilograms.
+
+143
+00:08:57,294 --> 00:09:00,793
+So the density is eight thousand kilograms
+per cubic meter.
+
+144
+00:09:01,943 --> 00:09:06,999
+The crown's density is eight thousand
+kilograms per cubic meter. It is not pure
+
+145
+00:09:06,999 --> 00:09:07,319
+gold.
+
+146
+00:09:07,769 --> 00:09:12,462
+Eight thousand is close to steel or brass,
+less than half the density of gold.
+
+147
+00:09:12,912 --> 00:09:16,582
+Tip: a fully submerged object displaces
+its own volume.
+
+148
+00:09:17,032 --> 00:09:21,874
+Tip: the shortcut is weight in air, over
+the buoyant force, times the density of
+
+149
+00:09:21,874 --> 00:09:22,237
+water.
+
+150
+00:09:23,387 --> 00:09:28,534
+Your turn. A zero point five kilogram
+block of wood floats in water. Find the
+
+151
+00:09:28,534 --> 00:09:32,411
+buoyant force on it, and the volume of
+water it displaces.
+
+152
+00:09:32,861 --> 00:09:34,056
+Pause the video now.
+
+153
+00:09:34,506 --> 00:09:39,980
+It floats, so the buoyant force equals its
+weight: four point nine newtons. Divide by
+
+154
+00:09:39,980 --> 00:09:44,810
+nine thousand eight hundred: five times
+ten to the minus four cubic meters.
+
+155
+00:09:45,110 --> 00:09:49,505
+Put your thumb over the end of a garden
+hose, and the water sprays out faster.
+
+156
+00:09:49,955 --> 00:09:52,259
+This is the continuity equation at work.
+
+157
+00:09:53,409 --> 00:09:58,195
+We'll model an ideal fluid: it can't be
+compressed, and it flows smoothly, without
+
+158
+00:09:58,195 --> 00:09:58,721
+friction.
+
+159
+00:09:59,171 --> 00:10:01,432
+Water in a pipe is a good approximation.
+
+160
+00:10:02,582 --> 00:10:06,401
+The volume flow rate is the volume passing
+a point each second.
+
+161
+00:10:06,851 --> 00:10:10,413
+It equals the cross sectional area times
+the speed: A v.
+
+162
+00:10:10,863 --> 00:10:13,103
+Its units are cubic meters per second.
+
+163
+00:10:14,253 --> 00:10:19,084
+Fluid can't pile up or disappear inside a
+pipe. So the flow rate is the same
+
+164
+00:10:19,084 --> 00:10:20,355
+everywhere along it.
+
+165
+00:10:20,805 --> 00:10:22,981
+A one v one equals A two v two.
+
+166
+00:10:24,131 --> 00:10:26,349
+Where a pipe narrows, the fluid speeds up.
+
+167
+00:10:26,799 --> 00:10:31,557
+Example: water moves at two meters per
+second through a pipe with an area of six
+
+168
+00:10:31,557 --> 00:10:32,687
+square centimeters.
+
+169
+00:10:33,137 --> 00:10:37,760
+The pipe narrows to two square
+centimeters. One third of the area means
+
+170
+00:10:37,760 --> 00:10:40,689
+three times the speed: six meters per
+second.
+
+171
+00:10:41,839 --> 00:10:44,762
+This is conservation of mass, applied to a
+fluid.
+
+172
+00:10:45,212 --> 00:10:50,119
+It's also why a river runs fast through a
+narrow canyon, and slowly where it's wide.
+
+173
+00:10:51,269 --> 00:10:52,634
+Now try one yourself.
+
+174
+00:10:53,084 --> 00:10:58,556
+Water flows at one point five meters per
+second through a hose with an area of four
+
+175
+00:10:58,556 --> 00:11:03,830
+square centimeters. A nozzle reduces the
+area to one square centimeter. Find the
+
+176
+00:11:03,830 --> 00:11:05,479
+speed leaving the nozzle.
+
+177
+00:11:05,929 --> 00:11:07,123
+Pause the video now.
+
+178
+00:11:07,573 --> 00:11:12,875
+The area is four times smaller, so the
+speed is four times larger: six meters per
+
+179
+00:11:12,875 --> 00:11:13,333
+second.
+
+180
+00:11:13,633 --> 00:11:16,790
+Now let's work through a complete example,
+step by step.
+
+181
+00:11:17,940 --> 00:11:23,679
+A garden hose fills a twenty liter bucket
+in forty seconds. Twenty liters is zero
+
+182
+00:11:23,679 --> 00:11:25,663
+point zero two cubic meters.
+
+183
+00:11:26,113 --> 00:11:28,865
+The hose has an inner radius of one
+centimeter.
+
+184
+00:11:29,315 --> 00:11:34,486
+Find the flow rate, and the speed of the
+water in the hose. Then a nozzle with a
+
+185
+00:11:34,486 --> 00:11:39,721
+radius of zero point two five centimeters
+is attached. Find the speed leaving the
+
+186
+00:11:39,721 --> 00:11:40,174
+nozzle.
+
+187
+00:11:41,324 --> 00:11:43,308
+The flow rate is volume over time.
+
+188
+00:11:43,758 --> 00:11:45,848
+It also equals area times speed.
+
+189
+00:11:46,298 --> 00:11:48,709
+And the flow rate through the nozzle is
+the same.
+
+190
+00:11:49,859 --> 00:11:55,809
+Zero point zero two over forty: five times
+ten to the minus four cubic meters per
+
+191
+00:11:55,809 --> 00:11:56,323
+second.
+
+192
+00:11:56,773 --> 00:12:02,607
+The hose area is pi times zero point zero
+one squared: three point one four times
+
+193
+00:12:02,607 --> 00:12:05,200
+ten to the minus four square meters.
+
+194
+00:12:05,650 --> 00:12:09,810
+Divide: the speed in the hose is about one
+point six meters per second.
+
+195
+00:12:10,260 --> 00:12:15,837
+The nozzle's radius is four times smaller,
+so its area is sixteen times smaller. The
+
+196
+00:12:15,837 --> 00:12:20,286
+speed is sixteen times larger: about
+twenty five meters per second.
+
+197
+00:12:21,436 --> 00:12:26,571
+The flow rate is five times ten to the
+minus four cubic meters per second. The
+
+198
+00:12:26,571 --> 00:12:31,903
+water moves at one point six meters per
+second in the hose, and about twenty five
+
+199
+00:12:31,903 --> 00:12:32,956
+from the nozzle.
+
+200
+00:12:33,406 --> 00:12:38,260
+The nozzle doesn't fill the bucket any
+faster. The flow rate is the same, only
+
+201
+00:12:38,260 --> 00:12:39,380
+the speed changes.
+
+202
+00:12:39,830 --> 00:12:41,942
+Tip: area depends on the radius squared.
+
+203
+00:12:42,392 --> 00:12:45,506
+Tip: one liter is one thousandth of a
+cubic meter.
+
+204
+00:12:46,656 --> 00:12:52,014
+Your turn. Blood flows at zero point three
+meters per second through an artery with
+
+205
+00:12:52,014 --> 00:12:57,113
+an area of two square centimeters. The
+artery narrows to zero point five square
+
+206
+00:12:57,113 --> 00:12:59,179
+centimeters. Find the new speed.
+
+207
+00:12:59,629 --> 00:13:00,824
+Pause the video now.
+
+208
+00:13:01,274 --> 00:13:06,498
+The area is four times smaller, so the
+speed is four times larger: one point two
+
+209
+00:13:06,498 --> 00:13:07,674
+meters per second.
+
+210
+00:13:07,974 --> 00:13:12,859
+An airplane wing, a curveball, and a
+perfume sprayer all depend on one idea.
+
+211
+00:13:13,309 --> 00:13:16,189
+Where a fluid moves faster, its pressure
+is lower.
+
+212
+00:13:17,339 --> 00:13:21,606
+Bernoulli's equation is conservation of
+energy for a flowing fluid.
+
+213
+00:13:22,056 --> 00:13:26,823
+Pressure does work on the fluid, and that
+work changes its kinetic and potential
+
+214
+00:13:26,823 --> 00:13:27,240
+energy.
+
+215
+00:13:28,390 --> 00:13:33,955
+The equation says: P, plus one half rho v
+squared, plus rho g y, is the same at
+
+216
+00:13:33,955 --> 00:13:35,857
+every point along the flow.
+
+217
+00:13:36,307 --> 00:13:40,275
+One half rho v squared is kinetic energy
+per unit volume.
+
+218
+00:13:40,725 --> 00:13:44,095
+Rho g y is potential energy per unit
+volume.
+
+219
+00:13:45,245 --> 00:13:47,827
+In a horizontal pipe, the height doesn't
+change.
+
+220
+00:13:48,277 --> 00:13:51,114
+So where the speed goes up, the pressure
+must go down.
+
+221
+00:13:52,264 --> 00:13:57,193
+Example: water flows at two meters per
+second, then speeds up to six meters per
+
+222
+00:13:57,193 --> 00:13:58,877
+second in a narrow section.
+
+223
+00:13:59,327 --> 00:14:04,191
+The pressure drop is one half rho, times v
+two squared minus v one squared.
+
+224
+00:14:04,641 --> 00:14:09,399
+One half, times one thousand, times thirty
+two: sixteen thousand pascals.
+
+225
+00:14:10,549 --> 00:14:13,983
+Now a tank with a small hole, a depth h
+below the surface.
+
+226
+00:14:14,433 --> 00:14:18,657
+Both the surface and the hole are open to
+the air, so the pressures cancel.
+
+227
+00:14:19,107 --> 00:14:24,591
+The water leaves at the square root of two
+g h: the same speed as if it had fallen
+
+228
+00:14:24,591 --> 00:14:27,534
+that distance. This is Torricelli's
+theorem.
+
+229
+00:14:28,684 --> 00:14:30,049
+Now try one yourself.
+
+230
+00:14:30,499 --> 00:14:35,446
+A large water tank has a small hole one
+point eight meters below the water's
+
+231
+00:14:35,446 --> 00:14:38,179
+surface. How fast does the water come out?
+
+232
+00:14:38,629 --> 00:14:39,824
+Pause the video now.
+
+233
+00:14:40,274 --> 00:14:45,297
+The square root of two, times nine point
+eight, times one point eight. That's the
+
+234
+00:14:45,297 --> 00:14:50,258
+square root of thirty five point three:
+about five point nine meters per second.
+
+235
+00:14:50,558 --> 00:14:53,715
+Now let's work through a complete example,
+step by step.
+
+236
+00:14:54,865 --> 00:14:59,541
+Water enters a house at ground level, at a
+pressure of three hundred thousand
+
+237
+00:14:59,541 --> 00:15:01,969
+pascals, moving at one meter per second.
+
+238
+00:15:02,419 --> 00:15:07,423
+It flows to a bathroom five meters higher,
+through a narrower pipe, where it moves at
+
+239
+00:15:07,423 --> 00:15:08,777
+four meters per second.
+
+240
+00:15:09,227 --> 00:15:10,699
+Find the pressure upstairs.
+
+241
+00:15:11,849 --> 00:15:14,217
+Write Bernoulli's equation for the two
+points.
+
+242
+00:15:14,667 --> 00:15:16,288
+Solve for the pressure upstairs.
+
+243
+00:15:17,438 --> 00:15:22,531
+The speed term: one half, times one
+thousand, times sixteen minus one. Seven
+
+244
+00:15:22,531 --> 00:15:24,542
+thousand five hundred pascals.
+
+245
+00:15:24,992 --> 00:15:29,955
+The height term: one thousand, times nine
+point eight, times five. Forty nine
+
+246
+00:15:29,955 --> 00:15:31,051
+thousand pascals.
+
+247
+00:15:31,501 --> 00:15:36,390
+Subtract both from three hundred thousand:
+two hundred forty three thousand five
+
+248
+00:15:36,390 --> 00:15:37,367
+hundred pascals.
+
+249
+00:15:38,517 --> 00:15:42,613
+The pressure upstairs is about two hundred
+forty four thousand pascals.
+
+250
+00:15:43,063 --> 00:15:46,733
+Most of the drop comes from the climb, not
+from the extra speed.
+
+251
+00:15:47,183 --> 00:15:50,831
+Tip: going up lowers the pressure, and
+speeding up lowers the pressure.
+
+252
+00:15:51,281 --> 00:15:56,093
+Tip: you can use gauge pressures or
+absolute pressures, as long as you use the
+
+253
+00:15:56,093 --> 00:15:57,574
+same kind on both sides.
+
+254
+00:15:58,724 --> 00:16:03,743
+Your turn. Water in a horizontal pipe
+speeds up from two meters per second to
+
+255
+00:16:03,743 --> 00:16:07,001
+four meters per second. Find the drop in
+pressure.
+
+256
+00:16:07,451 --> 00:16:08,646
+Pause the video now.
+
+257
+00:16:09,096 --> 00:16:14,344
+One half, times one thousand, times
+sixteen minus four. Six thousand pascals.
+
+258
+00:16:14,644 --> 00:16:19,381
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+259
+00:16:19,381 --> 00:16:20,596
+idea from this unit.
+
+260
+00:16:21,746 --> 00:16:26,866
+A water tower is open at the top. Its
+water surface is twenty meters above a tap
+
+261
+00:16:26,866 --> 00:16:27,890
+at ground level.
+
+262
+00:16:28,340 --> 00:16:33,381
+The tap's opening has an area of two
+square centimeters: two times ten to the
+
+263
+00:16:33,381 --> 00:16:35,017
+minus four square meters.
+
+264
+00:16:35,467 --> 00:16:41,419
+Inside the tank, a hollow ball with a mass
+of zero point two kilograms and a volume
+
+265
+00:16:41,419 --> 00:16:46,582
+of zero point zero zero one cubic meters
+is held underwater by a string.
+
+266
+00:16:47,032 --> 00:16:51,669
+Find the gauge pressure at the closed tap,
+the speed and flow rate when it's opened,
+
+267
+00:16:51,669 --> 00:16:53,325
+and the tension in the string.
+
+268
+00:16:54,475 --> 00:16:56,673
+With the tap closed, the water is at rest.
+
+269
+00:16:57,123 --> 00:17:01,155
+With the tap open, use Torricelli's
+theorem, then area times speed.
+
+270
+00:17:01,605 --> 00:17:05,850
+For the ball, the forces balance: buoyant
+force up, weight and tension down.
+
+271
+00:17:07,000 --> 00:17:07,725
+Part a.
+
+272
+00:17:08,175 --> 00:17:12,825
+One thousand, times nine point eight,
+times twenty: one hundred ninety six
+
+273
+00:17:12,825 --> 00:17:13,893
+thousand pascals.
+
+274
+00:17:14,343 --> 00:17:15,175
+Part b.
+
+275
+00:17:15,625 --> 00:17:20,900
+Two, times nine point eight, times twenty,
+is three hundred ninety two. Its square
+
+276
+00:17:20,900 --> 00:17:23,923
+root is nineteen point eight meters per
+second.
+
+277
+00:17:24,373 --> 00:17:29,616
+Times the area: about four times ten to
+the minus three cubic meters per second.
+
+278
+00:17:29,616 --> 00:17:31,648
+That's four liters each second.
+
+279
+00:17:32,098 --> 00:17:32,909
+Part c.
+
+280
+00:17:33,359 --> 00:17:39,194
+The buoyant force is one thousand, times
+zero point zero zero one, times nine point
+
+281
+00:17:39,194 --> 00:17:41,444
+eight: nine point eight newtons.
+
+282
+00:17:41,894 --> 00:17:47,103
+The weight is one point nine six newtons.
+So the tension is seven point eight four
+
+283
+00:17:47,103 --> 00:17:47,611
+newtons.
+
+284
+00:17:48,761 --> 00:17:53,957
+The gauge pressure is one hundred ninety
+six thousand pascals. The water leaves at
+
+285
+00:17:53,957 --> 00:17:58,900
+nineteen point eight meters per second,
+four liters per second. And the string
+
+286
+00:17:58,900 --> 00:18:01,561
+tension is seven point eight four newtons.
+
+287
+00:18:02,011 --> 00:18:06,470
+Water towers are tall for exactly this
+reason: height provides the pressure.
+
+288
+00:18:06,920 --> 00:18:11,293
+Tip: use rho g h for fluid at rest, and
+Bernoulli once it's moving.
+
+289
+00:18:11,743 --> 00:18:15,391
+Tip: the buoyant force uses the fluid's
+density, not the ball's.
+
+290
+00:18:16,541 --> 00:18:21,340
+Your turn. The string is cut, and the ball
+floats on the surface. What fraction of
+
+291
+00:18:21,340 --> 00:18:22,685
+the ball is underwater?
+
+292
+00:18:23,135 --> 00:18:24,330
+Pause the video now.
+
+293
+00:18:24,780 --> 00:18:29,753
+The ball's density is two hundred
+kilograms per cubic meter. Divide by one
+
+294
+00:18:29,753 --> 00:18:32,375
+thousand: twenty percent is underwater.
+
+295
+00:18:32,825 --> 00:18:38,051
+That completes Unit 8, and all of AP
+Physics 1. Next, AP Physics 2.
+
+296
+00:18:39,201 --> 00:18:43,901
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+297
+00:18:43,901 --> 00:18:45,260
+don't miss the next one.
+
