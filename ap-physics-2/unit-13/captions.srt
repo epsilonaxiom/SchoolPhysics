@@ -1,0 +1,1541 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,620
+This is AP Physics 2, Unit 13, Geometric
+Optics. In this video, we'll cover six
+
+3
+00:00:08,620 --> 00:00:11,351
+topics, each with a worked example.
+
+4
+00:00:11,801 --> 00:00:13,380
+Reflection and the Ray Model.
+
+5
+00:00:13,830 --> 00:00:15,921
+Images from Plane and Curved Mirrors.
+
+6
+00:00:16,371 --> 00:00:18,824
+Refraction and Total Internal Reflection.
+
+7
+00:00:19,274 --> 00:00:20,853
+Images from Thin Lenses.
+
+8
+00:00:21,303 --> 00:00:23,756
+The Thin Lens Equation and Magnification.
+
+9
+00:00:24,206 --> 00:00:27,299
+Optical Instruments: Cameras, Eyes and
+Microscopes.
+
+10
+00:00:27,749 --> 00:00:31,504
+And at the end, one bigger problem that
+puts the whole unit together.
+
+11
+00:00:31,954 --> 00:00:33,042
+Let's get started.
+
+12
+00:00:34,683 --> 00:00:37,947
+You see yourself in a still lake, but not
+in a sheet of paper.
+
+13
+00:00:38,397 --> 00:00:40,701
+Both reflect light. The difference is how.
+
+14
+00:00:41,851 --> 00:00:45,414
+In the ray model, light travels in
+straight lines called rays.
+
+15
+00:00:45,864 --> 00:00:49,789
+It works whenever objects are much larger
+than the wavelength of light.
+
+16
+00:00:50,939 --> 00:00:54,977
+When a ray hits a surface, we measure
+angles from the normal, a line
+
+17
+00:00:54,977 --> 00:00:56,699
+perpendicular to the surface.
+
+18
+00:00:57,149 --> 00:01:02,077
+The law of reflection says the angle of
+reflection equals the angle of incidence.
+
+19
+00:01:03,227 --> 00:01:08,719
+A smooth surface reflects parallel rays in
+one direction. That's specular reflection,
+
+20
+00:01:08,719 --> 00:01:10,011
+and it forms images.
+
+21
+00:01:10,461 --> 00:01:15,277
+A rough surface scatters them every way.
+That's diffuse reflection, and it's how
+
+22
+00:01:15,277 --> 00:01:16,541
+you see most objects.
+
+23
+00:01:17,691 --> 00:01:20,336
+A plane mirror forms an image behind the
+mirror.
+
+24
+00:01:20,786 --> 00:01:25,793
+The image is as far behind the mirror as
+the object is in front, and it's the same
+
+25
+00:01:25,793 --> 00:01:26,098
+size.
+
+26
+00:01:27,248 --> 00:01:29,744
+No light actually comes from behind the
+mirror.
+
+27
+00:01:30,194 --> 00:01:34,845
+The reflected rays only appear to come
+from there, so we call it a virtual image.
+
+28
+00:01:35,995 --> 00:01:37,360
+Now try one yourself.
+
+29
+00:01:37,810 --> 00:01:42,305
+A ray strikes a mirror at thirty degrees
+to the surface. Find the angle of
+
+30
+00:01:42,305 --> 00:01:42,973
+reflection.
+
+31
+00:01:43,423 --> 00:01:44,618
+Pause the video now.
+
+32
+00:01:45,068 --> 00:01:50,282
+Angles are measured from the normal, so
+the angle of incidence is sixty degrees.
+
+33
+00:01:50,282 --> 00:01:53,281
+The angle of reflection is also sixty
+degrees.
+
+34
+00:01:53,581 --> 00:01:56,738
+Now let's work through a complete example,
+step by step.
+
+35
+00:01:57,888 --> 00:02:02,219
+You stand two meters in front of a plane
+mirror. You're one point eight meters
+
+36
+00:02:02,219 --> 00:02:02,496
+tall.
+
+37
+00:02:02,946 --> 00:02:06,914
+Then you walk toward the mirror at half a
+meter per second, for two seconds.
+
+38
+00:02:07,364 --> 00:02:12,191
+Find how far you are from your image,
+before and after. Then find how fast the
+
+39
+00:02:12,191 --> 00:02:16,708
+image approaches you, and the shortest
+mirror that shows your whole body.
+
+40
+00:02:17,858 --> 00:02:21,186
+The image is as far behind the mirror as
+you are in front.
+
+41
+00:02:21,636 --> 00:02:25,583
+So the distance from you to your image is
+twice your distance to the mirror.
+
+42
+00:02:26,733 --> 00:02:29,634
+At the start, two times two meters is four
+meters.
+
+43
+00:02:30,084 --> 00:02:34,805
+You walk half a meter per second for two
+seconds: one meter. Now you're one meter
+
+44
+00:02:34,805 --> 00:02:35,738
+from the mirror.
+
+45
+00:02:36,188 --> 00:02:38,065
+So your image is two meters away.
+
+46
+00:02:38,515 --> 00:02:43,185
+You and the image each move at half a
+meter per second toward the mirror, so you
+
+47
+00:02:43,185 --> 00:02:44,936
+close at one meter per second.
+
+48
+00:02:45,386 --> 00:02:50,267
+Rays from your head and your feet reflect
+halfway up, so the mirror needs only half
+
+49
+00:02:50,267 --> 00:02:52,384
+your height: zero point nine meters.
+
+50
+00:02:53,534 --> 00:02:58,680
+Your image starts four meters away and
+ends two meters away, approaching at one
+
+51
+00:02:58,680 --> 00:03:03,304
+meter per second. A zero point nine meter
+mirror shows your whole body.
+
+52
+00:03:03,754 --> 00:03:07,360
+The half-height result doesn't depend on
+how far away you stand.
+
+53
+00:03:07,810 --> 00:03:10,946
+Tip: measure angles from the normal, never
+from the surface.
+
+54
+00:03:11,396 --> 00:03:15,406
+Tip: a plane mirror image is virtual,
+upright and the same size.
+
+55
+00:03:16,556 --> 00:03:21,515
+Your turn. A ray hits a plane mirror with
+an angle of incidence of twenty five
+
+56
+00:03:21,515 --> 00:03:26,028
+degrees. Find the angle between the
+incoming ray and the reflected ray.
+
+57
+00:03:26,478 --> 00:03:27,673
+Pause the video now.
+
+58
+00:03:28,123 --> 00:03:33,056
+The angle of reflection is also twenty
+five degrees, so the rays are fifty
+
+59
+00:03:33,056 --> 00:03:33,990
+degrees apart.
+
+60
+00:03:34,290 --> 00:03:38,816
+A makeup mirror makes your face look
+bigger. A store security mirror makes the
+
+61
+00:03:38,816 --> 00:03:40,093
+whole room look small.
+
+62
+00:03:40,543 --> 00:03:41,887
+Both are curved mirrors.
+
+63
+00:03:43,037 --> 00:03:48,192
+A concave mirror curves inward, like a
+cave. It brings parallel rays together at
+
+64
+00:03:48,192 --> 00:03:49,223
+the focal point.
+
+65
+00:03:49,673 --> 00:03:52,425
+The focal length is half the radius of
+curvature.
+
+66
+00:03:53,575 --> 00:03:57,117
+To find an image, draw two rays from the
+top of the object.
+
+67
+00:03:57,567 --> 00:04:02,559
+A ray parallel to the axis reflects
+through the focal point. A ray through the
+
+68
+00:04:02,559 --> 00:04:05,247
+focal point reflects parallel to the axis.
+
+69
+00:04:06,397 --> 00:04:11,695
+Where the reflected rays cross, a real
+image forms. Real images are inverted, and
+
+70
+00:04:11,695 --> 00:04:13,330
+can be shown on a screen.
+
+71
+00:04:13,780 --> 00:04:18,131
+That happens whenever the object is
+farther from a concave mirror than the
+
+72
+00:04:18,131 --> 00:04:18,836
+focal point.
+
+73
+00:04:19,986 --> 00:04:23,847
+Move the object inside the focal point,
+and the rays spread apart.
+
+74
+00:04:24,297 --> 00:04:28,724
+They appear to come from behind the
+mirror, so the image is virtual, upright
+
+75
+00:04:28,724 --> 00:04:29,481
+and enlarged.
+
+76
+00:04:30,631 --> 00:04:34,151
+A convex mirror bulges outward, and
+spreads rays apart.
+
+77
+00:04:34,601 --> 00:04:39,679
+Its image is always virtual, upright and
+smaller, which gives a wide field of view.
+
+78
+00:04:40,829 --> 00:04:42,194
+Now try one yourself.
+
+79
+00:04:42,644 --> 00:04:48,072
+A concave mirror has a radius of curvature
+of forty centimeters. Find its focal
+
+80
+00:04:48,072 --> 00:04:48,553
+length.
+
+81
+00:04:49,003 --> 00:04:50,198
+Pause the video now.
+
+82
+00:04:50,648 --> 00:04:53,891
+The focal length is half the radius:
+twenty centimeters.
+
+83
+00:04:54,190 --> 00:04:57,347
+Now let's work through a complete example,
+step by step.
+
+84
+00:04:58,497 --> 00:05:02,593
+A concave mirror has a radius of curvature
+of sixty centimeters.
+
+85
+00:05:03,043 --> 00:05:08,195
+An object is placed at ninety centimeters,
+then forty five centimeters, then fifteen
+
+86
+00:05:08,195 --> 00:05:09,913
+centimeters from the mirror.
+
+87
+00:05:10,363 --> 00:05:15,813
+For each position, describe the image:
+real or virtual, upright or inverted,
+
+88
+00:05:15,813 --> 00:05:17,104
+larger or smaller.
+
+89
+00:05:18,254 --> 00:05:21,262
+First find the focal point and the center
+of curvature.
+
+90
+00:05:21,712 --> 00:05:26,811
+Then compare the object's position with F
+and C, and picture the two principal rays.
+
+91
+00:05:27,961 --> 00:05:33,407
+The focal length is half of sixty: thirty
+centimeters. The center of curvature is at
+
+92
+00:05:33,407 --> 00:05:34,574
+sixty centimeters.
+
+93
+00:05:35,024 --> 00:05:40,602
+At ninety centimeters, the object is
+beyond C. The rays cross between F and C:
+
+94
+00:05:40,602 --> 00:05:42,533
+real, inverted and smaller.
+
+95
+00:05:42,983 --> 00:05:49,009
+At forty five centimeters, the object is
+between C and F. The rays cross beyond C:
+
+96
+00:05:49,009 --> 00:05:50,919
+real, inverted and larger.
+
+97
+00:05:51,369 --> 00:05:56,995
+At fifteen centimeters, the object is
+inside F. The reflected rays spread apart:
+
+98
+00:05:56,995 --> 00:05:58,964
+virtual, upright and larger.
+
+99
+00:06:00,114 --> 00:06:06,642
+Beyond C: real, inverted, smaller. Between
+C and F: real, inverted, larger. Inside F:
+
+100
+00:06:06,642 --> 00:06:08,562
+virtual, upright, larger.
+
+101
+00:06:09,012 --> 00:06:12,873
+A makeup mirror works because your face is
+inside the focal point.
+
+102
+00:06:13,323 --> 00:06:18,401
+Tip: real images are always inverted.
+Virtual images are always upright.
+
+103
+00:06:18,851 --> 00:06:23,715
+Tip: at exactly the focal point, the rays
+leave parallel, and no image forms.
+
+104
+00:06:24,865 --> 00:06:29,942
+Your turn. An object is placed in front of
+a convex mirror. Describe its image.
+
+105
+00:06:30,392 --> 00:06:31,587
+Pause the video now.
+
+106
+00:06:32,037 --> 00:06:36,111
+A convex mirror always gives a virtual,
+upright, smaller image.
+
+107
+00:06:36,412 --> 00:06:39,441
+A straw in a glass of water looks broken
+at the surface.
+
+108
+00:06:39,891 --> 00:06:42,238
+The light from it bends as it leaves the
+water.
+
+109
+00:06:43,388 --> 00:06:46,567
+Light travels more slowly in materials
+than in a vacuum.
+
+110
+00:06:47,017 --> 00:06:52,311
+The index of refraction, n, is the speed
+of light in a vacuum, divided by its speed
+
+111
+00:06:52,311 --> 00:06:53,331
+in the material.
+
+112
+00:06:54,481 --> 00:06:58,725
+When light crosses into a different
+material, it changes speed and bends.
+
+113
+00:06:58,725 --> 00:06:59,772
+That's refraction.
+
+114
+00:07:00,222 --> 00:07:04,766
+Snell's law: n one, sine theta one, equals
+n two, sine theta two.
+
+115
+00:07:05,916 --> 00:07:10,225
+Going into a higher index, light slows
+down and bends toward the normal.
+
+116
+00:07:10,675 --> 00:07:14,707
+Going into a lower index, it speeds up and
+bends away from the normal.
+
+117
+00:07:15,857 --> 00:07:20,010
+When light heads toward a lower index,
+there's a critical angle where the
+
+118
+00:07:20,010 --> 00:07:22,172
+refracted ray skims along the surface.
+
+119
+00:07:22,622 --> 00:07:26,291
+The sine of the critical angle equals n
+two over n one.
+
+120
+00:07:27,441 --> 00:07:30,428
+Beyond the critical angle, no light gets
+out at all.
+
+121
+00:07:30,878 --> 00:07:35,556
+It's all reflected back. That's total
+internal reflection, and it's how optical
+
+122
+00:07:35,556 --> 00:07:36,681
+fibers carry light.
+
+123
+00:07:37,831 --> 00:07:39,196
+Now try one yourself.
+
+124
+00:07:39,646 --> 00:07:44,517
+Light travels at two times ten to the
+eighth meters per second in a certain
+
+125
+00:07:44,517 --> 00:07:46,985
+plastic. Find its index of refraction.
+
+126
+00:07:47,435 --> 00:07:48,629
+Pause the video now.
+
+127
+00:07:49,079 --> 00:07:54,331
+Three times ten to the eighth, divided by
+two times ten to the eighth, is one point
+
+128
+00:07:54,331 --> 00:07:54,647
+five.
+
+129
+00:07:54,947 --> 00:07:58,104
+Now let's work through a complete example,
+step by step.
+
+130
+00:07:59,254 --> 00:08:04,540
+A light ray in air strikes a pool of water
+at forty degrees from the normal. The
+
+131
+00:08:04,540 --> 00:08:08,108
+index of refraction of water is one point
+three three.
+
+132
+00:08:08,558 --> 00:08:12,120
+Find the angle of refraction, and the
+speed of light in the water.
+
+133
+00:08:12,570 --> 00:08:15,920
+Then find the critical angle for light
+trying to leave the water.
+
+134
+00:08:17,070 --> 00:08:17,987
+Snell's law.
+
+135
+00:08:18,437 --> 00:08:19,760
+The speed from the index.
+
+136
+00:08:20,210 --> 00:08:22,620
+The critical angle, going from water to
+air.
+
+137
+00:08:23,770 --> 00:08:29,357
+The sine of forty degrees is zero point
+six four three. Divide by one point three
+
+138
+00:08:29,357 --> 00:08:31,770
+three: zero point four eight three.
+
+139
+00:08:32,220 --> 00:08:35,079
+The inverse sine gives twenty eight point
+nine degrees.
+
+140
+00:08:35,529 --> 00:08:40,627
+Three times ten to the eighth, over one
+point three three, is two point two six
+
+141
+00:08:40,627 --> 00:08:43,337
+times ten to the eighth meters per second.
+
+142
+00:08:43,787 --> 00:08:49,308
+For the critical angle, one over one point
+three three is zero point seven five two.
+
+143
+00:08:49,308 --> 00:08:52,726
+The inverse sine is forty eight point
+eight degrees.
+
+144
+00:08:53,876 --> 00:08:58,903
+The ray bends to twenty eight point nine
+degrees and slows to two point two six
+
+145
+00:08:58,903 --> 00:09:04,121
+times ten to the eighth meters per second.
+The critical angle is forty eight point
+
+146
+00:09:04,121 --> 00:09:05,012
+eight degrees.
+
+147
+00:09:05,462 --> 00:09:09,771
+The ray bent toward the normal, as it
+should when entering a higher index.
+
+148
+00:09:10,221 --> 00:09:15,362
+Tip: total internal reflection only
+happens going from higher index to lower
+
+149
+00:09:15,362 --> 00:09:15,768
+index.
+
+150
+00:09:16,218 --> 00:09:18,223
+Tip: set your calculator to degrees.
+
+151
+00:09:19,373 --> 00:09:24,267
+Your turn. Find the critical angle for
+light going from glass, with an index of
+
+152
+00:09:24,267 --> 00:09:25,816
+one point five, into air.
+
+153
+00:09:26,266 --> 00:09:27,460
+Pause the video now.
+
+154
+00:09:27,910 --> 00:09:33,838
+One over one point five is zero point six
+six seven. The critical angle is forty one
+
+155
+00:09:33,838 --> 00:09:35,249
+point eight degrees.
+
+156
+00:09:35,549 --> 00:09:39,880
+A magnifying glass can make a letter look
+bigger, or burn a hole in a leaf.
+
+157
+00:09:40,330 --> 00:09:43,018
+It's a lens: a piece of glass shaped to
+bend light.
+
+158
+00:09:44,168 --> 00:09:46,408
+A converging lens is thicker in the
+middle.
+
+159
+00:09:46,858 --> 00:09:51,679
+It bends parallel rays inward, so they
+meet at the focal point on the far side.
+
+160
+00:09:52,829 --> 00:09:54,941
+A diverging lens is thinner in the middle.
+
+161
+00:09:55,391 --> 00:10:00,383
+It spreads parallel rays apart, as if they
+came from a focal point on the near side.
+
+162
+00:10:01,533 --> 00:10:05,074
+To find an image, draw two rays from the
+top of the object.
+
+163
+00:10:05,524 --> 00:10:10,529
+A ray parallel to the axis bends through
+the focal point. A ray through the center
+
+164
+00:10:10,529 --> 00:10:12,116
+of the lens goes straight.
+
+165
+00:10:13,266 --> 00:10:18,771
+With the object outside the focal point of
+a converging lens, the rays cross on the
+
+166
+00:10:18,771 --> 00:10:19,368
+far side.
+
+167
+00:10:19,818 --> 00:10:21,652
+The image is real and inverted.
+
+168
+00:10:22,802 --> 00:10:27,574
+With the object inside the focal point,
+the image is virtual, upright and
+
+169
+00:10:27,574 --> 00:10:29,928
+enlarged. That's a magnifying glass.
+
+170
+00:10:30,378 --> 00:10:34,751
+A diverging lens always makes a virtual,
+upright, smaller image.
+
+171
+00:10:35,901 --> 00:10:37,266
+Now try one yourself.
+
+172
+00:10:37,716 --> 00:10:43,609
+An object is placed far beyond the focal
+point of a converging lens. Is the image
+
+173
+00:10:43,609 --> 00:10:46,591
+real or virtual, and upright or inverted?
+
+174
+00:10:47,041 --> 00:10:48,236
+Pause the video now.
+
+175
+00:10:48,686 --> 00:10:52,739
+The rays cross on the far side, so the
+image is real and inverted.
+
+176
+00:10:53,039 --> 00:10:56,196
+Now let's work through a complete example,
+step by step.
+
+177
+00:10:57,346 --> 00:11:00,824
+A converging lens has a focal length of
+ten centimeters.
+
+178
+00:11:01,274 --> 00:11:06,277
+You want to use it three ways: as a
+camera, making a small image on a sensor.
+
+179
+00:11:06,277 --> 00:11:11,215
+As a projector, making a large image on a
+screen. And as a magnifying glass.
+
+180
+00:11:11,665 --> 00:11:14,417
+For each job, decide where the object must
+be.
+
+181
+00:11:15,567 --> 00:11:20,237
+Mark the focal point at ten centimeters,
+and twice the focal length at twenty
+
+182
+00:11:20,237 --> 00:11:20,964
+centimeters.
+
+183
+00:11:21,414 --> 00:11:24,401
+Then picture the two principal rays for
+each region.
+
+184
+00:11:25,551 --> 00:11:30,513
+Beyond twenty centimeters, the rays cross
+close to the lens: a real, inverted,
+
+185
+00:11:30,513 --> 00:11:32,612
+smaller image. That's the camera.
+
+186
+00:11:33,062 --> 00:11:38,260
+Between ten and twenty centimeters, the
+rays cross far from the lens: a real,
+
+187
+00:11:38,260 --> 00:11:41,297
+inverted, larger image. That's the
+projector.
+
+188
+00:11:41,747 --> 00:11:46,719
+Inside ten centimeters, the rays never
+cross. Traced backward, they give a
+
+189
+00:11:46,719 --> 00:11:50,280
+virtual, upright, larger image. That's the
+magnifier.
+
+190
+00:11:51,430 --> 00:11:56,625
+Camera: object beyond twenty centimeters.
+Projector: between ten and twenty.
+
+191
+00:11:56,625 --> 00:11:58,470
+Magnifier: closer than ten.
+
+192
+00:11:58,920 --> 00:12:03,336
+A projector's slide goes in upside down,
+because its image is inverted.
+
+193
+00:12:03,786 --> 00:12:07,989
+Tip: a real image can be caught on a
+screen. A virtual image can't.
+
+194
+00:12:08,439 --> 00:12:13,602
+Tip: at exactly twice the focal length,
+the image is the same size as the object.
+
+195
+00:12:14,752 --> 00:12:20,042
+Your turn. An object is placed in front of
+a diverging lens. Describe its image.
+
+196
+00:12:20,492 --> 00:12:21,687
+Pause the video now.
+
+197
+00:12:22,137 --> 00:12:26,425
+A diverging lens always gives a virtual,
+upright, smaller image.
+
+198
+00:12:26,725 --> 00:12:29,029
+Ray diagrams show where an image forms.
+
+199
+00:12:29,479 --> 00:12:31,826
+One equation gives you the exact numbers.
+
+200
+00:12:32,976 --> 00:12:38,291
+The thin lens equation: one over f, equals
+one over the object distance, plus one
+
+201
+00:12:38,291 --> 00:12:39,866
+over the image distance.
+
+202
+00:12:40,316 --> 00:12:42,236
+The same equation works for mirrors.
+
+203
+00:12:43,386 --> 00:12:44,773
+The signs carry the meaning.
+
+204
+00:12:45,223 --> 00:12:50,088
+The focal length is positive for
+converging lenses and concave mirrors, and
+
+205
+00:12:50,088 --> 00:12:53,266
+negative for diverging lenses and convex
+mirrors.
+
+206
+00:12:54,416 --> 00:12:59,706
+The image distance is positive for a real
+image, and negative for a virtual image.
+
+207
+00:13:00,156 --> 00:13:04,252
+A real image is on the far side of a lens,
+or in front of a mirror.
+
+208
+00:13:05,402 --> 00:13:08,666
+Magnification is the image height over the
+object height.
+
+209
+00:13:09,116 --> 00:13:12,935
+It equals minus the image distance, over
+the object distance.
+
+210
+00:13:14,085 --> 00:13:17,456
+A negative magnification means the image
+is inverted.
+
+211
+00:13:17,906 --> 00:13:22,308
+A size greater than one means it's
+enlarged, and less than one means it's
+
+212
+00:13:22,308 --> 00:13:22,791
+reduced.
+
+213
+00:13:23,941 --> 00:13:25,306
+Now try one yourself.
+
+214
+00:13:25,756 --> 00:13:31,043
+An object is thirty centimeters from a
+converging lens with a focal length of ten
+
+215
+00:13:31,043 --> 00:13:33,458
+centimeters. Find the image distance.
+
+216
+00:13:33,908 --> 00:13:35,102
+Pause the video now.
+
+217
+00:13:35,552 --> 00:13:40,107
+One tenth minus one thirtieth is two
+thirtieths, so the image distance is
+
+218
+00:13:40,107 --> 00:13:41,355
+fifteen centimeters.
+
+219
+00:13:41,655 --> 00:13:44,812
+Now let's work through a complete example,
+step by step.
+
+220
+00:13:45,962 --> 00:13:51,315
+An object four centimeters tall is sixty
+centimeters from a converging lens with a
+
+221
+00:13:51,315 --> 00:13:53,600
+focal length of twenty centimeters.
+
+222
+00:13:54,050 --> 00:13:57,634
+Find the image distance, the magnification
+and the image height.
+
+223
+00:13:58,084 --> 00:14:02,392
+Then the object is moved to ten
+centimeters from the lens. Find the new
+
+224
+00:14:02,392 --> 00:14:02,756
+image.
+
+225
+00:14:03,906 --> 00:14:05,314
+The thin lens equation.
+
+226
+00:14:05,764 --> 00:14:06,894
+Magnification.
+
+227
+00:14:08,044 --> 00:14:13,673
+One over twenty, minus one over sixty, is
+two over sixty. So the image distance is
+
+228
+00:14:13,673 --> 00:14:14,978
+thirty centimeters.
+
+229
+00:14:15,428 --> 00:14:19,886
+The magnification is minus thirty over
+sixty: negative one half.
+
+230
+00:14:20,336 --> 00:14:25,469
+The image height is negative one half
+times four: negative two centimeters.
+
+231
+00:14:25,469 --> 00:14:27,248
+Real, inverted, half size.
+
+232
+00:14:27,698 --> 00:14:33,429
+Now at ten centimeters. One over twenty,
+minus one over ten, is negative one over
+
+233
+00:14:33,429 --> 00:14:37,533
+twenty. The image distance is negative
+twenty centimeters.
+
+234
+00:14:37,983 --> 00:14:43,921
+The magnification is minus negative twenty
+over ten: positive two. The image is eight
+
+235
+00:14:43,921 --> 00:14:45,108
+centimeters tall.
+
+236
+00:14:46,258 --> 00:14:51,405
+At sixty centimeters: a real, inverted
+image, two centimeters tall, thirty
+
+237
+00:14:51,405 --> 00:14:56,413
+centimeters past the lens. At ten
+centimeters: a virtual, upright image,
+
+238
+00:14:56,413 --> 00:14:58,013
+eight centimeters tall.
+
+239
+00:14:58,463 --> 00:15:03,524
+The signs told the whole story: negative
+image distance, virtual. Positive
+
+240
+00:15:03,524 --> 00:15:05,098
+magnification, upright.
+
+241
+00:15:05,548 --> 00:15:08,492
+Tip: don't forget to flip one over d i at
+the end.
+
+242
+00:15:08,942 --> 00:15:11,267
+Tip: keep every distance in the same unit.
+
+243
+00:15:12,417 --> 00:15:17,846
+Your turn. An object is ten centimeters
+from a diverging lens with a focal length
+
+244
+00:15:17,846 --> 00:15:21,398
+of negative ten centimeters. Find the
+image distance.
+
+245
+00:15:21,848 --> 00:15:23,043
+Pause the video now.
+
+246
+00:15:23,493 --> 00:15:29,065
+Negative one tenth, minus one tenth, is
+negative two tenths. The image distance is
+
+247
+00:15:29,065 --> 00:15:30,832
+negative five centimeters.
+
+248
+00:15:31,132 --> 00:15:35,527
+Your eye, your phone camera and a
+microscope all rely on the same idea.
+
+249
+00:15:35,977 --> 00:15:38,323
+A converging lens forms a real image.
+
+250
+00:15:39,473 --> 00:15:43,399
+A camera lens forms a real, inverted image
+on a light sensor.
+
+251
+00:15:43,849 --> 00:15:47,902
+To focus on nearer objects, the lens moves
+farther from the sensor.
+
+252
+00:15:49,052 --> 00:15:52,529
+In your eye, the cornea and lens form an
+image on the retina.
+
+253
+00:15:52,979 --> 00:15:57,869
+The distance to the retina is fixed, so
+the eye focuses by changing the shape of
+
+254
+00:15:57,869 --> 00:15:58,419
+its lens.
+
+255
+00:15:59,569 --> 00:16:03,969
+In a nearsighted eye, the image of a
+distant object forms in front of the
+
+256
+00:16:03,969 --> 00:16:04,391
+retina.
+
+257
+00:16:04,841 --> 00:16:06,547
+A diverging lens corrects it.
+
+258
+00:16:07,697 --> 00:16:12,604
+In a farsighted eye, the image of a nearby
+object would form behind the retina.
+
+259
+00:16:13,054 --> 00:16:14,761
+A converging lens corrects it.
+
+260
+00:16:15,911 --> 00:16:17,767
+A microscope uses two lenses.
+
+261
+00:16:18,217 --> 00:16:23,156
+The objective makes an enlarged real
+image, and the eyepiece magnifies that
+
+262
+00:16:23,156 --> 00:16:27,305
+image again. The total magnification is
+the product of the two.
+
+263
+00:16:28,455 --> 00:16:29,820
+Now try one yourself.
+
+264
+00:16:30,270 --> 00:16:35,787
+A microscope's objective magnifies forty
+times, and its eyepiece magnifies ten
+
+265
+00:16:35,787 --> 00:16:38,334
+times. Find the total magnification.
+
+266
+00:16:38,784 --> 00:16:39,979
+Pause the video now.
+
+267
+00:16:40,429 --> 00:16:42,391
+Forty times ten is four hundred.
+
+268
+00:16:42,691 --> 00:16:45,848
+Now let's work through a complete example,
+step by step.
+
+269
+00:16:46,998 --> 00:16:52,487
+A camera lens has a focal length of fifty
+millimeters. It focuses first on a distant
+
+270
+00:16:52,487 --> 00:16:55,297
+mountain, then on a person two meters
+away.
+
+271
+00:16:55,747 --> 00:16:57,646
+Find how far the lens must move.
+
+272
+00:16:58,096 --> 00:17:02,854
+Then, a nearsighted person can't see
+clearly beyond two meters. Find the focal
+
+273
+00:17:02,854 --> 00:17:05,050
+length of the lens that corrects it.
+
+274
+00:17:06,200 --> 00:17:09,827
+For a very distant object, the image forms
+at the focal point.
+
+275
+00:17:10,277 --> 00:17:13,050
+For the nearer object, use the thin lens
+equation.
+
+276
+00:17:13,500 --> 00:17:18,364
+The glasses must take a distant object and
+put its virtual image at the far point.
+
+277
+00:17:19,514 --> 00:17:23,184
+For the mountain, the image is fifty
+millimeters behind the lens.
+
+278
+00:17:23,634 --> 00:17:28,922
+For the person, two meters is two thousand
+millimeters. One over fifty, minus one
+
+279
+00:17:28,922 --> 00:17:32,316
+over two thousand, is thirty nine over two
+thousand.
+
+280
+00:17:32,766 --> 00:17:36,137
+So the image distance is fifty one point
+three millimeters.
+
+281
+00:17:36,587 --> 00:17:40,150
+The lens moves one point three millimeters
+away from the sensor.
+
+282
+00:17:40,600 --> 00:17:45,670
+For the glasses, the image distance is
+negative two meters, so the focal length
+
+283
+00:17:45,670 --> 00:17:48,301
+is negative two meters: a diverging lens.
+
+284
+00:17:49,451 --> 00:17:54,489
+The camera lens moves one point three
+millimeters outward. The nearsighted eye
+
+285
+00:17:54,489 --> 00:17:58,752
+needs a diverging lens with a focal length
+of negative two meters.
+
+286
+00:17:59,202 --> 00:18:04,929
+Opticians quote the power, one over f in
+meters: here, negative zero point five
+
+287
+00:18:04,929 --> 00:18:05,581
+diopters.
+
+288
+00:18:06,031 --> 00:18:11,023
+Tip: a camera focuses by moving the lens.
+An eye focuses by reshaping it.
+
+289
+00:18:11,473 --> 00:18:15,569
+Tip: nearsighted needs diverging.
+Farsighted needs converging.
+
+290
+00:18:16,719 --> 00:18:22,203
+Your turn. A microscope has a twenty times
+objective and a fifteen times eyepiece.
+
+291
+00:18:22,203 --> 00:18:24,143
+Find the total magnification.
+
+292
+00:18:24,593 --> 00:18:25,788
+Pause the video now.
+
+293
+00:18:26,238 --> 00:18:28,478
+Twenty times fifteen is three hundred.
+
+294
+00:18:28,778 --> 00:18:33,515
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+295
+00:18:33,515 --> 00:18:34,730
+idea from this unit.
+
+296
+00:18:35,880 --> 00:18:40,965
+A glowing arrow, two centimeters tall, is
+thirty centimeters from a converging lens
+
+297
+00:18:40,965 --> 00:18:43,539
+with a focal length of twenty centimeters.
+
+298
+00:18:43,989 --> 00:18:48,405
+The lens is made of glass with an index of
+refraction of one point five.
+
+299
+00:18:48,855 --> 00:18:53,420
+Later, a plane mirror is placed forty
+centimeters past the lens, facing it.
+
+300
+00:18:53,870 --> 00:18:57,998
+Find the speed of light in the glass, the
+image distance and height without the
+
+301
+00:18:57,998 --> 00:19:01,081
+mirror, and where the image forms with the
+mirror in place.
+
+302
+00:19:02,231 --> 00:19:03,639
+The speed of light in glass.
+
+303
+00:19:04,089 --> 00:19:06,542
+The thin lens equation and magnification.
+
+304
+00:19:06,992 --> 00:19:11,173
+A plane mirror reflects a point behind it
+to the same distance in front.
+
+305
+00:19:12,323 --> 00:19:13,049
+Part a.
+
+306
+00:19:13,499 --> 00:19:18,449
+Three times ten to the eighth, over one
+point five, is two times ten to the eighth
+
+307
+00:19:18,449 --> 00:19:19,536
+meters per second.
+
+308
+00:19:19,986 --> 00:19:20,818
+Part b.
+
+309
+00:19:21,268 --> 00:19:26,563
+One over twenty, minus one over thirty, is
+one over sixty. The image is sixty
+
+310
+00:19:26,563 --> 00:19:28,351
+centimeters past the lens.
+
+311
+00:19:28,801 --> 00:19:32,747
+The magnification is minus sixty over
+thirty: negative two.
+
+312
+00:19:33,197 --> 00:19:36,717
+So the image is four centimeters tall,
+real and inverted.
+
+313
+00:19:37,167 --> 00:19:37,978
+Part c.
+
+314
+00:19:38,428 --> 00:19:43,176
+The rays were heading for a point sixty
+centimeters from the lens. That's twenty
+
+315
+00:19:43,176 --> 00:19:44,956
+centimeters behind the mirror.
+
+316
+00:19:45,406 --> 00:19:49,907
+The mirror folds them back, so the image
+forms twenty centimeters in front of the
+
+317
+00:19:49,907 --> 00:19:52,574
+mirror. That's twenty centimeters from the
+lens.
+
+318
+00:19:53,724 --> 00:19:58,897
+Light travels at two times ten to the
+eighth meters per second in the glass. The
+
+319
+00:19:58,897 --> 00:20:04,069
+lens forms a real, inverted image four
+centimeters tall, sixty centimeters away.
+
+320
+00:20:04,069 --> 00:20:08,401
+With the mirror, it forms twenty
+centimeters from the lens instead.
+
+321
+00:20:08,851 --> 00:20:11,987
+The mirror changes where the image is, but
+not its size.
+
+322
+00:20:12,437 --> 00:20:17,858
+Tip: handle one optical element at a time.
+The image from the first is the object for
+
+323
+00:20:17,858 --> 00:20:18,432
+the next.
+
+324
+00:20:18,882 --> 00:20:24,108
+Tip: check the signs. Positive image
+distance, real. Negative magnification,
+
+325
+00:20:24,108 --> 00:20:24,727
+inverted.
+
+326
+00:20:25,877 --> 00:20:30,844
+Your turn. With no mirror, the arrow is
+moved to forty centimeters from the lens.
+
+327
+00:20:30,844 --> 00:20:33,664
+Find the image distance and the
+magnification.
+
+328
+00:20:34,114 --> 00:20:35,309
+Pause the video now.
+
+329
+00:20:35,759 --> 00:20:41,048
+One over twenty, minus one over forty, is
+one over forty. The image is at forty
+
+330
+00:20:41,048 --> 00:20:44,463
+centimeters, and the magnification is
+negative one.
+
+331
+00:20:44,913 --> 00:20:49,414
+That completes Unit 13. Next, waves, sound
+and physical optics.
+
+332
+00:20:50,564 --> 00:20:55,264
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+333
+00:20:55,264 --> 00:20:56,623
+don't miss the next one.
+
