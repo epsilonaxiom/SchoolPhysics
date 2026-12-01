@@ -1,0 +1,883 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,407
+This is AP Physics 2, Unit 12, Magnetism
+and Electromagnetism, Part 1. In this
+
+3
+00:00:08,407 --> 00:00:12,909
+video, we'll cover four topics, each with
+a worked example.
+
+4
+00:00:13,359 --> 00:00:15,513
+Magnetic Fields and Magnetic Materials.
+
+5
+00:00:15,963 --> 00:00:17,926
+Magnetism and Moving Charges.
+
+6
+00:00:18,376 --> 00:00:20,168
+Force on a Current Carrying Wire.
+
+7
+00:00:20,618 --> 00:00:22,389
+Fields of Wires and Solenoids.
+
+8
+00:00:22,839 --> 00:00:23,927
+Let's get started.
+
+9
+00:00:25,566 --> 00:00:29,107
+A compass needle swings to point north,
+with nothing touching it.
+
+10
+00:00:29,557 --> 00:00:31,435
+It's responding to a magnetic field.
+
+11
+00:00:32,585 --> 00:00:35,273
+Every magnet has two poles: north and
+south.
+
+12
+00:00:35,723 --> 00:00:38,411
+Like poles repel, and opposite poles
+attract.
+
+13
+00:00:39,561 --> 00:00:42,953
+Cut a magnet in half, and you don't get a
+separate north and south.
+
+14
+00:00:43,403 --> 00:00:48,652
+You get two smaller magnets, each with
+both poles. Isolated magnetic poles have
+
+15
+00:00:48,652 --> 00:00:49,781
+never been found.
+
+16
+00:00:50,931 --> 00:00:55,859
+A magnetic field, B, fills the space
+around a magnet. It's measured in teslas.
+
+17
+00:00:56,309 --> 00:01:00,741
+Field lines leave the north pole, enter
+the south pole, and form closed loops
+
+18
+00:01:00,741 --> 00:01:01,835
+through the magnet.
+
+19
+00:01:02,985 --> 00:01:05,182
+A compass needle lines up with the field.
+
+20
+00:01:05,632 --> 00:01:10,069
+Earth itself acts like a giant bar magnet,
+which is why compasses work.
+
+21
+00:01:11,219 --> 00:01:14,227
+Materials respond differently to a
+magnetic field.
+
+22
+00:01:14,677 --> 00:01:20,254
+In ferromagnetic materials like iron, tiny
+regions called domains line up, and the
+
+23
+00:01:20,254 --> 00:01:22,635
+material becomes strongly magnetic.
+
+24
+00:01:23,785 --> 00:01:25,150
+Now try one yourself.
+
+25
+00:01:25,600 --> 00:01:30,379
+A bar magnet is broken into three pieces.
+How many north poles are there now?
+
+26
+00:01:30,829 --> 00:01:32,023
+Pause the video now.
+
+27
+00:01:32,473 --> 00:01:36,783
+Three. Every piece is a complete magnet,
+with its own north and south pole.
+
+28
+00:01:37,083 --> 00:01:40,240
+Now let's work through a complete example,
+step by step.
+
+29
+00:01:41,390 --> 00:01:46,225
+At a lab bench, Earth's magnetic field
+points north, with a strength of five
+
+30
+00:01:46,225 --> 00:01:48,516
+times ten to the minus fifth teslas.
+
+31
+00:01:48,966 --> 00:01:53,541
+A bar magnet is placed so that its field
+at the compass points east, with the same
+
+32
+00:01:53,541 --> 00:01:54,043
+strength.
+
+33
+00:01:54,493 --> 00:01:58,621
+Find the direction the compass needle
+points, and the strength of the total
+
+34
+00:01:58,621 --> 00:01:58,952
+field.
+
+35
+00:02:00,102 --> 00:02:03,088
+Magnetic fields are vectors, so they add
+like vectors.
+
+36
+00:02:03,538 --> 00:02:08,424
+The two fields are perpendicular, so use
+the Pythagorean theorem and the tangent.
+
+37
+00:02:09,574 --> 00:02:14,648
+The tangent of the angle is five over
+five, which is one. So the angle is forty
+
+38
+00:02:14,648 --> 00:02:15,483
+five degrees.
+
+39
+00:02:15,933 --> 00:02:19,325
+The needle points northeast, halfway
+between the two fields.
+
+40
+00:02:19,775 --> 00:02:25,047
+The total is the square root of five
+squared plus five squared, times ten to
+
+41
+00:02:25,047 --> 00:02:30,250
+the minus fifth: about seven point one
+times ten to the minus fifth teslas.
+
+42
+00:02:31,400 --> 00:02:36,899
+The needle points forty five degrees east
+of north, in a total field of seven point
+
+43
+00:02:36,899 --> 00:02:39,549
+one times ten to the minus fifth teslas.
+
+44
+00:02:39,999 --> 00:02:44,372
+A compass always shows the direction of
+the total field at its location.
+
+45
+00:02:44,822 --> 00:02:48,748
+Tip: don't add field strengths directly
+unless they point the same way.
+
+46
+00:02:49,198 --> 00:02:54,723
+Tip: Earth's field is weak. A small magnet
+nearby easily changes a compass reading.
+
+47
+00:02:55,873 --> 00:03:01,012
+Your turn. The magnet is turned so its
+field at the compass points south, still
+
+48
+00:03:01,012 --> 00:03:05,110
+five times ten to the minus fifth teslas.
+Find the total field.
+
+49
+00:03:05,560 --> 00:03:06,755
+Pause the video now.
+
+50
+00:03:07,205 --> 00:03:12,061
+The two fields are equal and opposite, so
+the total is zero. The needle has no
+
+51
+00:03:12,061 --> 00:03:13,306
+preferred direction.
+
+52
+00:03:13,606 --> 00:03:16,870
+A magnet near an old television screen
+bends the picture.
+
+53
+00:03:17,320 --> 00:03:19,624
+The field is pushing on moving electrons.
+
+54
+00:03:20,774 --> 00:03:24,038
+A magnetic field exerts a force on a
+moving charge.
+
+55
+00:03:24,488 --> 00:03:29,777
+The force equals q, times v, times B,
+times the sine of the angle between the
+
+56
+00:03:29,777 --> 00:03:31,357
+velocity and the field.
+
+57
+00:03:32,507 --> 00:03:35,302
+So a charge at rest feels no magnetic
+force.
+
+58
+00:03:35,752 --> 00:03:40,786
+And a charge moving parallel to the field
+feels none either. The force is largest
+
+59
+00:03:40,786 --> 00:03:43,645
+when the motion is perpendicular to the
+field.
+
+60
+00:03:44,795 --> 00:03:46,971
+The direction comes from the right hand
+rule.
+
+61
+00:03:47,421 --> 00:03:52,459
+Point your fingers along the velocity,
+curl them toward the field, and your thumb
+
+62
+00:03:52,459 --> 00:03:56,936
+gives the force on a positive charge. For
+a negative charge, reverse it.
+
+63
+00:03:58,086 --> 00:04:01,073
+The force is always perpendicular to the
+velocity.
+
+64
+00:04:01,523 --> 00:04:06,919
+So it changes the direction of motion, but
+never the speed. A magnetic force does no
+
+65
+00:04:06,919 --> 00:04:07,240
+work.
+
+66
+00:04:08,390 --> 00:04:11,889
+In a uniform field, that makes the charge
+move in a circle.
+
+67
+00:04:12,339 --> 00:04:19,059
+Set q v B equal to m v squared over r. The
+radius is m v, divided by q B.
+
+68
+00:04:20,209 --> 00:04:21,574
+Now try one yourself.
+
+69
+00:04:22,024 --> 00:04:27,630
+A proton moves at two times ten to the
+fifth meters per second, perpendicular to
+
+70
+00:04:27,630 --> 00:04:31,133
+a field of zero point five teslas. Find
+the force.
+
+71
+00:04:31,583 --> 00:04:32,778
+Pause the video now.
+
+72
+00:04:33,228 --> 00:04:38,489
+One point six times ten to the minus
+nineteenth, times two times ten to the
+
+73
+00:04:38,489 --> 00:04:44,101
+fifth, times zero point five, is one point
+six times ten to the minus fourteenth
+
+74
+00:04:44,101 --> 00:04:44,663
+newtons.
+
+75
+00:04:44,963 --> 00:04:48,120
+Now let's work through a complete example,
+step by step.
+
+76
+00:04:49,270 --> 00:04:54,907
+An electron moves at three times ten to
+the sixth meters per second, perpendicular
+
+77
+00:04:54,907 --> 00:04:59,169
+to a uniform field of two times ten to the
+minus third teslas.
+
+78
+00:04:59,619 --> 00:05:04,755
+The electron's mass is nine point one one
+times ten to the minus thirty first
+
+79
+00:05:04,755 --> 00:05:05,422
+kilograms.
+
+80
+00:05:05,872 --> 00:05:11,034
+Find the magnetic force, the radius of its
+circular path, and the time for one orbit.
+
+81
+00:05:12,184 --> 00:05:15,470
+The force on a charge moving perpendicular
+to the field.
+
+82
+00:05:15,920 --> 00:05:17,989
+That force is the centripetal force.
+
+83
+00:05:18,439 --> 00:05:20,850
+The period is the circumference over the
+speed.
+
+84
+00:05:22,000 --> 00:05:27,316
+One point six times ten to the minus
+nineteenth, times three times ten to the
+
+85
+00:05:27,316 --> 00:05:32,908
+sixth, times two times ten to the minus
+third, is nine point six times ten to the
+
+86
+00:05:32,908 --> 00:05:34,565
+minus sixteenth newtons.
+
+87
+00:05:35,015 --> 00:05:40,887
+m v is two point seven three times ten to
+the minus twenty fourth. q B is three
+
+88
+00:05:40,887 --> 00:05:44,380
+point two times ten to the minus twenty
+second.
+
+89
+00:05:44,830 --> 00:05:49,682
+Divide: the radius is eight point five
+times ten to the minus third meters, or
+
+90
+00:05:49,682 --> 00:05:51,486
+eight and a half millimeters.
+
+91
+00:05:51,936 --> 00:05:57,184
+Two pi times the radius, over the speed,
+is one point eight times ten to the minus
+
+92
+00:05:57,184 --> 00:05:58,144
+eighth seconds.
+
+93
+00:05:59,294 --> 00:06:04,629
+The force is nine point six times ten to
+the minus sixteenth newtons, the radius is
+
+94
+00:06:04,629 --> 00:06:09,193
+eight and a half millimeters, and one
+orbit takes eighteen nanoseconds.
+
+95
+00:06:09,643 --> 00:06:13,440
+The speed never changes, because the
+magnetic force does no work.
+
+96
+00:06:13,890 --> 00:06:18,413
+Tip: for an electron, the force is
+opposite to the right hand rule direction.
+
+97
+00:06:18,863 --> 00:06:23,954
+Tip: a faster or heavier particle makes a
+bigger circle. A stronger field makes a
+
+98
+00:06:23,954 --> 00:06:24,708
+smaller one.
+
+99
+00:06:25,858 --> 00:06:29,762
+Your turn. The electron's speed is
+doubled. Find the new radius.
+
+100
+00:06:30,212 --> 00:06:31,407
+Pause the video now.
+
+101
+00:06:31,857 --> 00:06:36,444
+The radius is proportional to the speed,
+so it doubles: seventeen millimeters.
+
+102
+00:06:36,744 --> 00:06:41,672
+Every electric motor, from a fan to an
+electric car, spins for the same reason.
+
+103
+00:06:42,122 --> 00:06:45,258
+A magnetic field pushes on a wire that
+carries current.
+
+104
+00:06:46,408 --> 00:06:51,165
+A current is a stream of moving charges,
+so a field pushes on the whole wire.
+
+105
+00:06:51,615 --> 00:06:56,749
+The force equals the current, times the
+length of wire, times B, times the sine of
+
+106
+00:06:56,749 --> 00:06:57,375
+the angle.
+
+107
+00:06:58,525 --> 00:07:00,125
+Use the same right hand rule.
+
+108
+00:07:00,575 --> 00:07:04,931
+Point your fingers along the current, curl
+them toward the field, and your thumb
+
+109
+00:07:04,931 --> 00:07:05,802
+gives the force.
+
+110
+00:07:06,952 --> 00:07:12,184
+Here's an example. A wire half a meter
+long carries four amperes, perpendicular
+
+111
+00:07:12,184 --> 00:07:14,568
+to a field of zero point two teslas.
+
+112
+00:07:15,018 --> 00:07:20,655
+The force is four, times zero point five,
+times zero point two: zero point four
+
+113
+00:07:20,655 --> 00:07:21,226
+newtons.
+
+114
+00:07:22,376 --> 00:07:23,997
+Put a loop of wire in a field.
+
+115
+00:07:24,447 --> 00:07:28,918
+The forces on opposite sides point in
+opposite directions, so they create a
+
+116
+00:07:28,918 --> 00:07:30,527
+torque that turns the loop.
+
+117
+00:07:31,677 --> 00:07:33,085
+That's an electric motor.
+
+118
+00:07:33,535 --> 00:07:38,271
+It converts electrical energy into
+mechanical energy, by letting the field
+
+119
+00:07:38,271 --> 00:07:40,127
+turn a current-carrying coil.
+
+120
+00:07:41,277 --> 00:07:42,643
+Now try one yourself.
+
+121
+00:07:43,093 --> 00:07:48,519
+A wire two meters long carries three
+amperes, parallel to a magnetic field of
+
+122
+00:07:48,519 --> 00:07:51,690
+zero point five teslas. Find the force on
+it.
+
+123
+00:07:52,140 --> 00:07:53,335
+Pause the video now.
+
+124
+00:07:53,785 --> 00:07:58,393
+Zero. The current is parallel to the
+field, so the sine of the angle is zero.
+
+125
+00:07:58,692 --> 00:08:01,849
+Now let's work through a complete example,
+step by step.
+
+126
+00:08:02,999 --> 00:08:08,677
+A straight wire is zero point two meters
+long, with a mass of zero point zero one
+
+127
+00:08:08,677 --> 00:08:09,378
+kilograms.
+
+128
+00:08:09,828 --> 00:08:15,727
+It lies horizontally, perpendicular to a
+horizontal magnetic field of zero point
+
+129
+00:08:15,727 --> 00:08:16,612
+five teslas.
+
+130
+00:08:17,062 --> 00:08:21,883
+Find the current needed for the magnetic
+force to hold the wire up against gravity.
+
+131
+00:08:23,033 --> 00:08:25,743
+To float, the magnetic force must equal
+the weight.
+
+132
+00:08:26,193 --> 00:08:28,433
+The current is perpendicular to the field.
+
+133
+00:08:29,583 --> 00:08:35,055
+The weight is zero point zero one, times
+nine point eight: zero point zero nine
+
+134
+00:08:35,055 --> 00:08:36,025
+eight newtons.
+
+135
+00:08:36,475 --> 00:08:41,702
+L times B is zero point two times zero
+point five: zero point one.
+
+136
+00:08:42,152 --> 00:08:45,288
+Divide: the current is zero point nine
+eight amperes.
+
+137
+00:08:46,438 --> 00:08:49,297
+A current of about one ampere makes the
+wire float.
+
+138
+00:08:49,747 --> 00:08:54,525
+The current's direction must be chosen so
+the right hand rule gives an upward force.
+
+139
+00:08:54,975 --> 00:08:59,477
+Tip: the length in the formula is only the
+part of the wire inside the field.
+
+140
+00:08:59,927 --> 00:09:05,153
+Tip: draw the free body diagram first.
+Magnetic force is just one more force.
+
+141
+00:09:06,303 --> 00:09:11,215
+Your turn. The same wire carries two
+amperes, at thirty degrees to the field.
+
+142
+00:09:11,215 --> 00:09:12,746
+Find the magnetic force.
+
+143
+00:09:13,196 --> 00:09:14,391
+Pause the video now.
+
+144
+00:09:14,841 --> 00:09:20,113
+Two, times zero point two, times zero
+point five, times the sine of thirty
+
+145
+00:09:20,113 --> 00:09:22,606
+degrees, is zero point one newtons.
+
+146
+00:09:22,906 --> 00:09:27,429
+In eighteen twenty, a compass needle
+twitched next to a wire carrying current.
+
+147
+00:09:27,879 --> 00:09:31,825
+Moving charges don't just feel magnetic
+fields. They create them.
+
+148
+00:09:32,975 --> 00:09:36,154
+A long straight wire makes a field that
+circles around it.
+
+149
+00:09:36,604 --> 00:09:41,440
+The field equals mu naught times the
+current, divided by two pi r. It gets
+
+150
+00:09:41,440 --> 00:09:42,812
+weaker with distance.
+
+151
+00:09:43,962 --> 00:09:46,565
+The direction comes from a second right
+hand rule.
+
+152
+00:09:47,015 --> 00:09:51,024
+Point your thumb along the current, and
+your fingers curl the way the field
+
+153
+00:09:51,024 --> 00:09:51,452
+circles.
+
+154
+00:09:52,602 --> 00:09:55,525
+Two parallel wires exert forces on each
+other.
+
+155
+00:09:55,975 --> 00:10:00,711
+Currents in the same direction attract.
+Currents in opposite directions repel.
+
+156
+00:10:01,861 --> 00:10:04,335
+Wind a wire into a coil, called a
+solenoid.
+
+157
+00:10:04,785 --> 00:10:09,394
+Inside, the field is strong and nearly
+uniform. It grows with the current, and
+
+158
+00:10:09,394 --> 00:10:11,463
+with the number of turns per meter.
+
+159
+00:10:12,613 --> 00:10:15,855
+Put an iron core inside, and you have an
+electromagnet.
+
+160
+00:10:16,305 --> 00:10:20,785
+The iron's domains line up, and the field
+becomes hundreds of times stronger.
+
+161
+00:10:21,935 --> 00:10:23,301
+Now try one yourself.
+
+162
+00:10:23,751 --> 00:10:29,177
+The field two centimeters from a long wire
+is six microteslas. Find the field four
+
+163
+00:10:29,177 --> 00:10:30,897
+centimeters from the wire.
+
+164
+00:10:31,347 --> 00:10:32,542
+Pause the video now.
+
+165
+00:10:32,992 --> 00:10:36,277
+Doubling the distance halves the field:
+three microteslas.
+
+166
+00:10:36,578 --> 00:10:39,735
+Now let's work through a complete example,
+step by step.
+
+167
+00:10:40,885 --> 00:10:43,125
+A long straight wire carries ten amperes.
+
+168
+00:10:43,575 --> 00:10:49,248
+A solenoid has five hundred turns along a
+length of zero point two five meters, and
+
+169
+00:10:49,248 --> 00:10:50,615
+carries two amperes.
+
+170
+00:10:51,065 --> 00:10:55,865
+Find the field five centimeters from the
+wire, and the field inside the solenoid.
+
+171
+00:10:57,015 --> 00:10:58,423
+The field of a long wire.
+
+172
+00:10:58,873 --> 00:11:00,580
+The field inside a solenoid.
+
+173
+00:11:01,730 --> 00:11:07,717
+For the wire, mu naught over two pi is two
+times ten to the minus seventh. Times ten,
+
+174
+00:11:07,717 --> 00:11:12,930
+over zero point zero five, gives four
+times ten to the minus fifth teslas.
+
+175
+00:11:13,380 --> 00:11:19,043
+For the solenoid, five hundred turns over
+zero point two five meters is two thousand
+
+176
+00:11:19,043 --> 00:11:20,121
+turns per meter.
+
+177
+00:11:20,571 --> 00:11:26,016
+Four pi times ten to the minus seventh,
+times two thousand, times two, is five
+
+178
+00:11:26,016 --> 00:11:28,529
+times ten to the minus third teslas.
+
+179
+00:11:29,679 --> 00:11:34,871
+The wire makes forty microteslas, about
+the same as Earth's field. The solenoid
+
+180
+00:11:34,871 --> 00:11:39,407
+makes five milliteslas, over a hundred
+times more, with less current.
+
+181
+00:11:39,857 --> 00:11:43,739
+Coiling the wire stacks the field of every
+turn on top of the others.
+
+182
+00:11:44,189 --> 00:11:48,243
+Tip: convert centimeters to meters before
+using the wire formula.
+
+183
+00:11:48,693 --> 00:11:52,042
+Tip: n is turns per meter, not the total
+number of turns.
+
+184
+00:11:53,192 --> 00:11:57,964
+Your turn. The solenoid's current is
+doubled to four amperes. Find the new
+
+185
+00:11:57,964 --> 00:11:58,803
+field inside.
+
+186
+00:11:59,253 --> 00:12:00,447
+Pause the video now.
+
+187
+00:12:00,897 --> 00:12:05,036
+The field is proportional to the current,
+so it doubles: ten milliteslas.
+
+188
+00:12:05,486 --> 00:12:06,830
+Next, magnetic flux.
+
+189
+00:12:07,980 --> 00:12:12,680
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+190
+00:12:12,680 --> 00:12:14,039
+don't miss the next one.
+
