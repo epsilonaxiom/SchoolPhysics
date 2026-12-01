@@ -1,0 +1,1599 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,801
+This is AP Physics C: Electricity and
+Magnetism, Unit 8, Electric Charges,
+
+3
+00:00:07,801 --> 00:00:13,653
+Fields and Gauss's Law. In this video,
+we'll cover six topics, each with a worked
+
+4
+00:00:13,653 --> 00:00:14,231
+example.
+
+5
+00:00:14,681 --> 00:00:16,473
+Coulomb's Law and Superposition.
+
+6
+00:00:16,923 --> 00:00:20,187
+Electric Fields of Continuous Charge
+Distributions.
+
+7
+00:00:20,637 --> 00:00:22,323
+Field of a Line, Ring and Disk.
+
+8
+00:00:22,773 --> 00:00:23,882
+Electric Flux.
+
+9
+00:00:24,332 --> 00:00:25,249
+Gauss's Law.
+
+10
+00:00:25,699 --> 00:00:29,155
+Gauss's Law with Spherical, Cylindrical
+and Planar Symmetry.
+
+11
+00:00:29,605 --> 00:00:33,360
+And at the end, one bigger problem that
+puts the whole unit together.
+
+12
+00:00:33,810 --> 00:00:34,898
+Let's get started.
+
+13
+00:00:36,533 --> 00:00:39,114
+Rub a balloon on your hair, and it sticks
+to the wall.
+
+14
+00:00:39,564 --> 00:00:44,172
+The force that holds it there is the same
+force that holds every atom together.
+
+15
+00:00:45,322 --> 00:00:48,693
+Coulomb's law gives the force between two
+point charges.
+
+16
+00:00:49,143 --> 00:00:55,334
+F equals k, times q one q two, over r
+squared. Like charges repel, and opposite
+
+17
+00:00:55,334 --> 00:00:56,588
+charges attract.
+
+18
+00:00:57,738 --> 00:01:02,026
+The constant k is about nine times ten to
+the nine, in S I units.
+
+19
+00:01:02,476 --> 00:01:08,007
+It's often written as one over four pi
+epsilon zero, where epsilon zero is the
+
+20
+00:01:08,007 --> 00:01:09,922
+permittivity of free space.
+
+21
+00:01:11,072 --> 00:01:15,082
+Force is a vector. It acts along the line
+joining the two charges.
+
+22
+00:01:15,532 --> 00:01:20,606
+So with several charges, we add the forces
+as vectors. This is the principle of
+
+23
+00:01:20,606 --> 00:01:21,506
+superposition.
+
+24
+00:01:22,656 --> 00:01:27,328
+The electric field is the force per unit
+charge: E equals F over q.
+
+25
+00:01:27,778 --> 00:01:33,337
+For a point charge, E equals k q over r
+squared, pointing away from a positive
+
+26
+00:01:33,337 --> 00:01:33,836
+charge.
+
+27
+00:01:34,986 --> 00:01:36,906
+Fields obey superposition too.
+
+28
+00:01:37,356 --> 00:01:41,836
+The total field at a point is the vector
+sum of the fields from every charge.
+
+29
+00:01:42,986 --> 00:01:44,352
+Now try one yourself.
+
+30
+00:01:44,802 --> 00:01:50,575
+Two charges, each of two microcoulombs,
+are three meters apart. Use k equals nine
+
+31
+00:01:50,575 --> 00:01:54,210
+times ten to the nine. Find the force
+between them.
+
+32
+00:01:54,660 --> 00:01:55,854
+Pause the video now.
+
+33
+00:01:56,304 --> 00:02:01,427
+Nine times ten to the nine, times four
+times ten to the negative twelve, over
+
+34
+00:02:01,427 --> 00:02:05,286
+nine. That's four times ten to the
+negative three newtons.
+
+35
+00:02:05,586 --> 00:02:08,743
+Now let's work through a complete example,
+step by step.
+
+36
+00:02:09,893 --> 00:02:14,843
+A charge of plus three microcoulombs sits
+three meters to the left of a point P.
+
+37
+00:02:15,293 --> 00:02:21,087
+A charge of minus four microcoulombs sits
+three meters directly above P. Use k
+
+38
+00:02:21,087 --> 00:02:23,613
+equals nine times ten to the nine.
+
+39
+00:02:24,063 --> 00:02:29,183
+Find the electric field at P, and the
+force on a charge of plus two nanocoulombs
+
+40
+00:02:29,183 --> 00:02:30,015
+placed there.
+
+41
+00:02:31,165 --> 00:02:34,557
+Each charge makes a field of k q over r
+squared.
+
+42
+00:02:35,007 --> 00:02:39,231
+The field points away from a positive
+charge, and toward a negative one.
+
+43
+00:02:39,681 --> 00:02:44,631
+The two fields are perpendicular, so
+combine them with Pythagoras. Then F
+
+44
+00:02:44,631 --> 00:02:45,377
+equals q E.
+
+45
+00:02:46,527 --> 00:02:51,980
+From q one: nine times ten to the nine,
+times three times ten to the negative six,
+
+46
+00:02:51,980 --> 00:02:57,300
+over nine. That's three thousand, pointing
+right, away from the positive charge.
+
+47
+00:02:57,750 --> 00:03:02,571
+From q two: four thousand newtons per
+coulomb, pointing up, toward the negative
+
+48
+00:03:02,571 --> 00:03:02,998
+charge.
+
+49
+00:03:03,448 --> 00:03:08,229
+A three four five triangle. The total
+field is five thousand newtons per
+
+50
+00:03:08,229 --> 00:03:08,760
+coulomb.
+
+51
+00:03:09,210 --> 00:03:13,837
+Its angle above the horizontal has a
+tangent of four thirds: fifty three
+
+52
+00:03:13,837 --> 00:03:14,351
+degrees.
+
+53
+00:03:14,801 --> 00:03:19,888
+The force is two times ten to the negative
+nine, times five thousand: ten to the
+
+54
+00:03:19,888 --> 00:03:21,287
+negative five newtons.
+
+55
+00:03:22,437 --> 00:03:27,674
+The field at P is five thousand newtons
+per coulomb, at fifty three degrees above
+
+56
+00:03:27,674 --> 00:03:32,717
+the horizontal. The force on the two
+nanocoulomb charge is ten to the negative
+
+57
+00:03:32,717 --> 00:03:35,045
+five newtons, in the same direction.
+
+58
+00:03:35,495 --> 00:03:39,207
+The force is along the field, because the
+test charge is positive.
+
+59
+00:03:39,657 --> 00:03:44,264
+Tip: find each field's size from the
+magnitude of the charge. Then set its
+
+60
+00:03:44,264 --> 00:03:45,758
+direction from the sign.
+
+61
+00:03:46,208 --> 00:03:50,816
+Tip: never add field magnitudes directly,
+unless the fields are parallel.
+
+62
+00:03:51,966 --> 00:03:57,051
+Your turn. With the same field at P, find
+the force on a charge of minus one
+
+63
+00:03:57,051 --> 00:03:57,854
+nanocoulomb.
+
+64
+00:03:58,304 --> 00:03:59,499
+Pause the video now.
+
+65
+00:03:59,949 --> 00:04:05,118
+Ten to the negative nine times five
+thousand is five times ten to the negative
+
+66
+00:04:05,118 --> 00:04:08,034
+six newtons, directed opposite to the
+field.
+
+67
+00:04:08,334 --> 00:04:13,837
+Real objects don't carry one or two point
+charges. They carry billions, spread over
+
+68
+00:04:13,837 --> 00:04:15,694
+a wire, a sheet, or a solid.
+
+69
+00:04:16,144 --> 00:04:19,365
+To find their field, we add up the pieces,
+with an integral.
+
+70
+00:04:20,515 --> 00:04:24,462
+Slice the object into tiny pieces, each
+with charge d q.
+
+71
+00:04:24,912 --> 00:04:30,921
+Each piece acts like a point charge, and
+makes a tiny field: d E equals k d q over
+
+72
+00:04:30,921 --> 00:04:31,653
+r squared.
+
+73
+00:04:32,803 --> 00:04:35,427
+To write d q, we use a charge density.
+
+74
+00:04:35,877 --> 00:04:41,870
+Along a line, d q is lambda d x. On a
+surface, it's sigma d A. In a volume, it's
+
+75
+00:04:41,870 --> 00:04:42,469
+rho d V.
+
+76
+00:04:43,619 --> 00:04:47,779
+The total field is the integral of d E.
+But d E is a vector.
+
+77
+00:04:48,229 --> 00:04:50,555
+So we integrate each component separately.
+
+78
+00:04:51,705 --> 00:04:53,475
+Symmetry is your best friend here.
+
+79
+00:04:53,925 --> 00:04:58,744
+If the pieces come in matching pairs, some
+components cancel, and you only need to
+
+80
+00:04:58,744 --> 00:05:00,624
+integrate the one that survives.
+
+81
+00:05:01,774 --> 00:05:03,609
+The recipe is always the same.
+
+82
+00:05:04,059 --> 00:05:08,197
+Choose a piece, write d q, write d E, use
+symmetry, then integrate.
+
+83
+00:05:09,347 --> 00:05:10,713
+Now try one yourself.
+
+84
+00:05:11,163 --> 00:05:16,454
+A rod, two meters long, carries a total
+charge of six microcoulombs, spread
+
+85
+00:05:16,454 --> 00:05:19,205
+evenly. Find its linear charge density.
+
+86
+00:05:19,655 --> 00:05:20,850
+Pause the video now.
+
+87
+00:05:21,300 --> 00:05:26,223
+Lambda is charge over length: six over
+two, which is three microcoulombs per
+
+88
+00:05:26,223 --> 00:05:26,612
+meter.
+
+89
+00:05:26,912 --> 00:05:30,069
+Now let's work through a complete example,
+step by step.
+
+90
+00:05:31,219 --> 00:05:36,467
+A thin rod, two meters long, carries four
+microcoulombs of charge, spread evenly.
+
+91
+00:05:36,917 --> 00:05:41,099
+Point P lies on the line of the rod, one
+meter beyond its near end.
+
+92
+00:05:41,549 --> 00:05:46,455
+Find the electric field at P. Use k equals
+nine times ten to the nine.
+
+93
+00:05:47,605 --> 00:05:52,384
+Measure x from P. The rod runs from x
+equals one, to x equals three.
+
+94
+00:05:52,834 --> 00:05:55,863
+A piece of length d x has charge lambda d
+x.
+
+95
+00:05:56,313 --> 00:06:00,431
+Every piece's field at P points the same
+way, so we can just add them.
+
+96
+00:06:01,581 --> 00:06:04,951
+Lambda is four over two: two microcoulombs
+per meter.
+
+97
+00:06:05,401 --> 00:06:09,433
+The integral of one over x squared is
+negative one over x.
+
+98
+00:06:09,883 --> 00:06:12,166
+That's one, minus one third: two thirds.
+
+99
+00:06:12,616 --> 00:06:17,924
+Two thirds, times nine times ten to the
+nine, times two times ten to the negative
+
+100
+00:06:17,924 --> 00:06:20,808
+six, is twelve thousand newtons per
+coulomb.
+
+101
+00:06:21,958 --> 00:06:26,929
+The field at P is twelve thousand newtons
+per coulomb, pointing away from the rod.
+
+102
+00:06:27,379 --> 00:06:32,537
+If all the charge sat at the rod's center,
+two meters away, the field would be only
+
+103
+00:06:32,537 --> 00:06:35,272
+nine thousand. The near end counts for
+more.
+
+104
+00:06:35,722 --> 00:06:40,117
+Tip: set up the coordinate so the distance
+to P is simple. Here it's just x.
+
+105
+00:06:40,567 --> 00:06:45,303
+Tip: here no components cancel, because
+every piece pushes along the same line.
+
+106
+00:06:46,453 --> 00:06:50,954
+Your turn. For the same rod, find the
+charge on a piece one centimeter long.
+
+107
+00:06:51,404 --> 00:06:52,599
+Pause the video now.
+
+108
+00:06:53,049 --> 00:06:59,437
+Two microcoulombs per meter, times zero
+point zero one meters, is zero point zero
+
+109
+00:06:59,437 --> 00:07:00,857
+two microcoulombs.
+
+110
+00:07:01,156 --> 00:07:04,783
+Three shapes turn up again and again: a
+line, a ring, and a disk.
+
+111
+00:07:05,233 --> 00:07:06,918
+Each one builds on the one before.
+
+112
+00:07:08,068 --> 00:07:13,388
+Start with a ring of charge Q and radius
+R. We want the field on its axis, a
+
+113
+00:07:13,388 --> 00:07:15,279
+distance x from the center.
+
+114
+00:07:15,729 --> 00:07:20,253
+Every piece of the ring is the same
+distance from that point, and the sideways
+
+115
+00:07:20,253 --> 00:07:21,297
+components cancel.
+
+116
+00:07:22,447 --> 00:07:24,964
+Only the component along the axis
+survives.
+
+117
+00:07:25,414 --> 00:07:30,481
+The result is: E equals k Q x, over x
+squared plus R squared, to the three
+
+118
+00:07:30,481 --> 00:07:30,961
+halves.
+
+119
+00:07:32,111 --> 00:07:35,588
+A disk is a stack of rings, from radius
+zero out to R.
+
+120
+00:07:36,038 --> 00:07:40,648
+Integrating the ring result gives the
+field of a disk, with surface charge
+
+121
+00:07:40,648 --> 00:07:41,521
+density sigma.
+
+122
+00:07:42,671 --> 00:07:46,255
+Let the disk grow without limit, and it
+becomes an infinite sheet.
+
+123
+00:07:46,705 --> 00:07:51,845
+The field is sigma over two epsilon zero.
+It's uniform, and doesn't depend on
+
+124
+00:07:51,845 --> 00:07:52,913
+distance at all.
+
+125
+00:07:54,063 --> 00:07:58,630
+For a long straight line of charge, with
+density lambda, the field points straight
+
+126
+00:07:58,630 --> 00:07:59,076
+outward.
+
+127
+00:07:59,526 --> 00:08:05,649
+It equals two k lambda over r. It falls
+off as one over r, not one over r squared.
+
+128
+00:08:06,799 --> 00:08:08,164
+Now try one yourself.
+
+129
+00:08:08,614 --> 00:08:13,794
+A ring carries a charge Q. What is the
+electric field at the exact center of the
+
+130
+00:08:13,794 --> 00:08:14,118
+ring?
+
+131
+00:08:14,568 --> 00:08:15,763
+Pause the video now.
+
+132
+00:08:16,213 --> 00:08:21,564
+At the center, x is zero. Every piece is
+cancelled by the piece opposite. The field
+
+133
+00:08:21,564 --> 00:08:22,079
+is zero.
+
+134
+00:08:22,380 --> 00:08:25,537
+Now let's work through a complete example,
+step by step.
+
+135
+00:08:26,687 --> 00:08:32,213
+A ring, of radius zero point three meters,
+carries five microcoulombs of charge.
+
+136
+00:08:32,663 --> 00:08:36,759
+Point P is on the axis, zero point four
+meters from the center.
+
+137
+00:08:37,209 --> 00:08:41,689
+Find the field at P. Then compare it with
+a point charge at the same distance.
+
+138
+00:08:42,839 --> 00:08:48,124
+On the axis of a ring, the field is k Q x,
+over x squared plus R squared, to the
+
+139
+00:08:48,124 --> 00:08:48,983
+three halves.
+
+140
+00:08:49,433 --> 00:08:54,531
+X squared plus R squared is the squared
+distance from P to any piece of the ring.
+
+141
+00:08:54,981 --> 00:08:57,819
+A point charge would give k Q over x
+squared.
+
+142
+00:08:58,969 --> 00:09:05,267
+Zero point one six, plus zero point zero
+nine, is zero point two five. So every
+
+143
+00:09:05,267 --> 00:09:08,377
+piece is zero point five meters from P.
+
+144
+00:09:08,827 --> 00:09:12,325
+Zero point five cubed is zero point one
+two five.
+
+145
+00:09:12,775 --> 00:09:18,318
+The top is nine times ten to the nine,
+times five times ten to the negative six,
+
+146
+00:09:18,318 --> 00:09:21,159
+times zero point four: eighteen thousand.
+
+147
+00:09:21,609 --> 00:09:26,281
+Divide, to get one point four four times
+ten to the five newtons per coulomb.
+
+148
+00:09:26,731 --> 00:09:31,745
+A point charge would give forty five
+thousand over zero point one six: two
+
+149
+00:09:31,745 --> 00:09:34,049
+point eight times ten to the five.
+
+150
+00:09:35,199 --> 00:09:40,212
+The ring's field at P is one point four
+four times ten to the five newtons per
+
+151
+00:09:40,212 --> 00:09:45,161
+coulomb, along the axis. That's about half
+of what a point charge would give.
+
+152
+00:09:45,611 --> 00:09:50,305
+The ring's charge is farther from P, and
+part of each piece's field cancels.
+
+153
+00:09:50,755 --> 00:09:56,187
+Tip: far from the ring, x is much bigger
+than R, and the formula turns into k Q
+
+154
+00:09:56,187 --> 00:09:57,219
+over x squared.
+
+155
+00:09:57,669 --> 00:10:02,482
+Tip: the power is three halves. Two of the
+halves come from one over s squared, and
+
+156
+00:10:02,482 --> 00:10:03,642
+one from the cosine.
+
+157
+00:10:04,792 --> 00:10:10,090
+Your turn. For an infinite sheet with
+sigma equal to one point seven seven times
+
+158
+00:10:10,090 --> 00:10:15,455
+ten to the negative eight coulombs per
+square meter, find the field. Epsilon zero
+
+159
+00:10:15,455 --> 00:10:19,363
+is eight point eight five times ten to the
+negative twelve.
+
+160
+00:10:19,813 --> 00:10:21,007
+Pause the video now.
+
+161
+00:10:21,457 --> 00:10:26,926
+Sigma over two epsilon zero is one point
+seven seven times ten to the negative
+
+162
+00:10:26,926 --> 00:10:32,535
+eight, over one point seven seven times
+ten to the negative eleven: one thousand
+
+163
+00:10:32,535 --> 00:10:33,937
+newtons per coulomb.
+
+164
+00:10:34,237 --> 00:10:38,832
+Hold a net in a stream. How much water
+flows through depends on the current, the
+
+165
+00:10:38,832 --> 00:10:40,957
+size of the net, and how you tilt it.
+
+166
+00:10:41,407 --> 00:10:44,906
+Electric flux measures the same thing, for
+an electric field.
+
+167
+00:10:46,056 --> 00:10:51,079
+For a uniform field through a flat
+surface, the flux is E times A, times
+
+168
+00:10:51,079 --> 00:10:51,986
+cosine theta.
+
+169
+00:10:52,436 --> 00:10:56,212
+Theta is the angle between the field and
+the normal to the surface.
+
+170
+00:10:57,362 --> 00:10:59,922
+We can write that as a dot product: E dot
+A.
+
+171
+00:11:00,372 --> 00:11:04,298
+The area vector A points along the normal,
+and its length is the area.
+
+172
+00:11:05,448 --> 00:11:10,041
+If the field changes, or the surface
+curves, we split the surface into small
+
+173
+00:11:10,041 --> 00:11:10,525
+patches.
+
+174
+00:11:10,975 --> 00:11:13,684
+The flux is then the integral of E dot d
+A.
+
+175
+00:11:14,834 --> 00:11:17,842
+For a closed surface, the area vectors
+point outward.
+
+176
+00:11:18,292 --> 00:11:23,283
+Field leaving the surface counts as
+positive flux. Field entering counts as
+
+177
+00:11:23,283 --> 00:11:23,882
+negative.
+
+178
+00:11:25,032 --> 00:11:29,896
+If the same field lines enter and leave a
+closed surface, the net flux is zero.
+
+179
+00:11:30,346 --> 00:11:34,847
+The net flux is only non-zero if field
+lines start or end inside.
+
+180
+00:11:35,997 --> 00:11:37,362
+Now try one yourself.
+
+181
+00:11:37,812 --> 00:11:43,323
+A uniform field of two hundred newtons per
+coulomb passes straight through a flat
+
+182
+00:11:43,323 --> 00:11:47,540
+surface, of area zero point five square
+meters. Find the flux.
+
+183
+00:11:47,990 --> 00:11:49,185
+Pause the video now.
+
+184
+00:11:49,635 --> 00:11:55,013
+The field is along the normal, so the flux
+is E times A: two hundred times zero point
+
+185
+00:11:55,013 --> 00:11:58,872
+five, which is one hundred newton meters
+squared per coulomb.
+
+186
+00:11:59,172 --> 00:12:02,329
+Now let's work through a complete example,
+step by step.
+
+187
+00:12:03,479 --> 00:12:08,494
+A uniform field of five hundred newtons
+per coulomb points in the positive x
+
+188
+00:12:08,494 --> 00:12:09,154
+direction.
+
+189
+00:12:09,604 --> 00:12:14,871
+A flat square, zero point two meters on a
+side, has its normal at sixty degrees to
+
+190
+00:12:14,871 --> 00:12:15,513
+the field.
+
+191
+00:12:15,963 --> 00:12:20,845
+Find the flux through the square. Then
+find the net flux through a closed cube of
+
+192
+00:12:20,845 --> 00:12:23,195
+the same side, lined up with the field.
+
+193
+00:12:24,345 --> 00:12:28,996
+For a flat surface in a uniform field, the
+flux is E A cosine theta.
+
+194
+00:12:29,446 --> 00:12:33,414
+For a closed surface, use outward normals
+on every face, and add.
+
+195
+00:12:34,564 --> 00:12:37,657
+The area is zero point zero four square
+meters.
+
+196
+00:12:38,107 --> 00:12:42,630
+Five hundred, times zero point zero four,
+times one half, is ten.
+
+197
+00:12:43,080 --> 00:12:47,091
+For the cube: on the face where the field
+leaves, the flux is plus twenty.
+
+198
+00:12:47,541 --> 00:12:52,628
+On the face where it enters, the outward
+normal is opposite to the field. The flux
+
+199
+00:12:52,628 --> 00:12:53,621
+is minus twenty.
+
+200
+00:12:54,071 --> 00:12:59,524
+The other four faces are parallel to the
+field, so their flux is zero. The total is
+
+201
+00:12:59,524 --> 00:12:59,852
+zero.
+
+202
+00:13:01,002 --> 00:13:06,111
+The flux through the tilted square is ten
+newton meters squared per coulomb. The net
+
+203
+00:13:06,111 --> 00:13:08,362
+flux through the closed cube is zero.
+
+204
+00:13:08,812 --> 00:13:11,905
+Every field line that enters the cube also
+leaves it.
+
+205
+00:13:12,355 --> 00:13:16,259
+Tip: theta is measured from the normal,
+not from the surface itself.
+
+206
+00:13:16,709 --> 00:13:21,953
+Tip: on a closed surface, normals always
+point outward. That's what gives the entry
+
+207
+00:13:21,953 --> 00:13:23,216
+face its minus sign.
+
+208
+00:13:24,366 --> 00:13:29,017
+Your turn. The square is turned so its
+normal is along the field. Find the flux.
+
+209
+00:13:29,467 --> 00:13:30,661
+Pause the video now.
+
+210
+00:13:31,111 --> 00:13:36,658
+Five hundred times zero point zero four is
+twenty newton meters squared per coulomb.
+
+211
+00:13:36,958 --> 00:13:40,030
+Imagine wrapping a charge in a closed bag
+of any shape.
+
+212
+00:13:40,480 --> 00:13:45,045
+The total flux through the bag depends on
+one thing only: the charge inside.
+
+213
+00:13:46,195 --> 00:13:51,460
+Gauss's law says: the net flux through any
+closed surface, equals the enclosed
+
+214
+00:13:51,460 --> 00:13:53,619
+charge, divided by epsilon zero.
+
+215
+00:13:54,069 --> 00:13:58,778
+The closed surface is called a Gaussian
+surface. It's imaginary, and we get to
+
+216
+00:13:58,778 --> 00:13:59,381
+choose it.
+
+217
+00:14:00,531 --> 00:14:03,646
+Let's check it, with a point charge at the
+center of a sphere.
+
+218
+00:14:04,096 --> 00:14:10,443
+The field is k q over r squared, and the
+area is four pi r squared. Their product
+
+219
+00:14:10,443 --> 00:14:12,245
+is q over epsilon zero.
+
+220
+00:14:13,395 --> 00:14:17,129
+The r squared cancels. So the size of the
+sphere doesn't matter.
+
+221
+00:14:17,579 --> 00:14:19,541
+In fact, the shape doesn't matter either.
+
+222
+00:14:20,691 --> 00:14:23,529
+Charges outside the surface make no net
+flux.
+
+223
+00:14:23,979 --> 00:14:27,136
+Their field lines go in one side, and come
+out the other.
+
+224
+00:14:28,286 --> 00:14:33,294
+Gauss's law is always true. But it's only
+useful for finding the field when there's
+
+225
+00:14:33,294 --> 00:14:34,259
+enough symmetry.
+
+226
+00:14:34,709 --> 00:14:38,229
+Then E is constant on the surface, and
+comes out of the integral.
+
+227
+00:14:39,379 --> 00:14:40,745
+Now try one yourself.
+
+228
+00:14:41,195 --> 00:14:47,185
+A closed surface encloses a charge of plus
+three microcoulombs, and a charge of minus
+
+229
+00:14:47,185 --> 00:14:50,709
+one microcoulomb. What is the net enclosed
+charge?
+
+230
+00:14:51,159 --> 00:14:52,354
+Pause the video now.
+
+231
+00:14:52,804 --> 00:14:58,301
+Add them with their signs: three minus one
+is plus two microcoulombs. The flux is
+
+232
+00:14:58,301 --> 00:14:59,929
+that, over epsilon zero.
+
+233
+00:15:00,230 --> 00:15:03,387
+Now let's work through a complete example,
+step by step.
+
+234
+00:15:04,537 --> 00:15:09,774
+A closed surface contains two charges:
+plus six nanocoulombs, and minus two
+
+235
+00:15:09,774 --> 00:15:10,681
+nanocoulombs.
+
+236
+00:15:11,131 --> 00:15:15,142
+A third charge, of plus five nanocoulombs,
+sits just outside.
+
+237
+00:15:15,592 --> 00:15:20,744
+Find the net flux through the surface.
+Epsilon zero is eight point eight five
+
+238
+00:15:20,744 --> 00:15:22,952
+times ten to the negative twelve.
+
+239
+00:15:24,102 --> 00:15:28,923
+Gauss's law: the net flux equals the
+enclosed charge over epsilon zero.
+
+240
+00:15:29,373 --> 00:15:32,680
+Only charges inside count. Add them with
+their signs.
+
+241
+00:15:33,830 --> 00:15:37,243
+Six minus two is plus four nanocoulombs
+enclosed.
+
+242
+00:15:37,693 --> 00:15:41,107
+The outside charge is ignored. It adds no
+net flux.
+
+243
+00:15:41,557 --> 00:15:46,769
+Four times ten to the negative nine, over
+eight point eight five times ten to the
+
+244
+00:15:46,769 --> 00:15:49,535
+negative twelve, is four hundred fifty
+two.
+
+245
+00:15:50,685 --> 00:15:55,165
+The net flux is four hundred fifty two
+newton meters squared per coulomb,
+
+246
+00:15:55,165 --> 00:15:55,656
+outward.
+
+247
+00:15:56,106 --> 00:16:00,458
+We never needed the shape of the surface,
+or where the charges sit inside it.
+
+248
+00:16:00,908 --> 00:16:05,836
+Tip: the outside charge does change the
+field on the surface. It just doesn't
+
+249
+00:16:05,836 --> 00:16:07,116
+change the net flux.
+
+250
+00:16:07,566 --> 00:16:11,406
+Tip: a positive flux means more field
+lines leave than enter.
+
+251
+00:16:12,556 --> 00:16:17,149
+Your turn. A single charge sits at the
+center of a cube, and the total flux
+
+252
+00:16:17,149 --> 00:16:21,068
+through the cube is six hundred. Find the
+flux through one face.
+
+253
+00:16:21,518 --> 00:16:22,713
+Pause the video now.
+
+254
+00:16:23,163 --> 00:16:28,348
+By symmetry, the six faces share the flux
+equally. Six hundred over six is one
+
+255
+00:16:28,348 --> 00:16:28,880
+hundred.
+
+256
+00:16:29,180 --> 00:16:34,471
+With the right symmetry, Gauss's law turns
+a hard integral into one line of algebra.
+
+257
+00:16:34,921 --> 00:16:36,542
+There are three symmetries to know.
+
+258
+00:16:37,692 --> 00:16:40,999
+Spherical symmetry. Use a sphere as the
+Gaussian surface.
+
+259
+00:16:41,449 --> 00:16:46,842
+Outside a charged sphere, the field is k Q
+over r squared, exactly as if all the
+
+260
+00:16:46,842 --> 00:16:48,595
+charge were at the center.
+
+261
+00:16:49,745 --> 00:16:55,548
+Inside a uniformly charged solid sphere,
+only the charge within radius r counts.
+
+262
+00:16:55,998 --> 00:16:59,049
+The field grows in proportion to r, up to
+the surface.
+
+263
+00:17:00,199 --> 00:17:04,124
+Cylindrical symmetry. For a long line of
+charge, use a cylinder.
+
+264
+00:17:04,574 --> 00:17:11,918
+E times two pi r L equals lambda L over
+epsilon zero. So E is lambda, over two pi
+
+265
+00:17:11,918 --> 00:17:13,278
+epsilon zero r.
+
+266
+00:17:14,428 --> 00:17:19,335
+Planar symmetry. For a large sheet, use a
+small box that pokes through both sides.
+
+267
+00:17:19,785 --> 00:17:26,505
+E times two A equals sigma A over epsilon
+zero. So E is sigma over two epsilon zero.
+
+268
+00:17:27,655 --> 00:17:29,660
+In every case, the steps are the same.
+
+269
+00:17:30,110 --> 00:17:35,753
+Pick a surface that matches the symmetry,
+write the flux as E times an area, and set
+
+270
+00:17:35,753 --> 00:17:39,113
+it equal to the enclosed charge over
+epsilon zero.
+
+271
+00:17:40,263 --> 00:17:41,628
+Now try one yourself.
+
+272
+00:17:42,078 --> 00:17:47,738
+A thin spherical shell carries a charge Q,
+spread evenly. What is the electric field
+
+273
+00:17:47,738 --> 00:17:48,883
+inside the shell?
+
+274
+00:17:49,333 --> 00:17:50,528
+Pause the video now.
+
+275
+00:17:50,978 --> 00:17:56,186
+A Gaussian sphere inside the shell
+encloses no charge. So the field inside is
+
+276
+00:17:56,186 --> 00:17:56,525
+zero.
+
+277
+00:17:56,824 --> 00:17:59,981
+Now let's work through a complete example,
+step by step.
+
+278
+00:18:01,131 --> 00:18:06,193
+A solid insulating sphere, of radius zero
+point one meters, carries eight
+
+279
+00:18:06,193 --> 00:18:09,451
+nanocoulombs, spread evenly through its
+volume.
+
+280
+00:18:09,901 --> 00:18:12,483
+Use k equals nine times ten to the nine.
+
+281
+00:18:12,933 --> 00:18:18,115
+Find the field at zero point two meters
+from the center, at the surface, and at
+
+282
+00:18:18,115 --> 00:18:19,951
+zero point zero five meters.
+
+283
+00:18:21,101 --> 00:18:26,136
+Use a Gaussian sphere of radius r. By
+symmetry, E is the same all over it.
+
+284
+00:18:26,586 --> 00:18:28,997
+Outside, the enclosed charge is all of Q.
+
+285
+00:18:29,447 --> 00:18:32,156
+Inside, it's the fraction of the volume
+within r.
+
+286
+00:18:33,306 --> 00:18:39,210
+At zero point two meters: nine times eight
+is seventy two, over zero point zero four.
+
+287
+00:18:39,210 --> 00:18:42,266
+That's eighteen hundred newtons per
+coulomb.
+
+288
+00:18:42,716 --> 00:18:47,664
+At the surface: seventy two over zero
+point zero one is seven thousand two
+
+289
+00:18:47,664 --> 00:18:48,199
+hundred.
+
+290
+00:18:48,649 --> 00:18:53,662
+At half the radius, the enclosed charge is
+one eighth of Q: one nanocoulomb.
+
+291
+00:18:54,112 --> 00:18:59,125
+Nine over zero point zero zero two five is
+three thousand six hundred.
+
+292
+00:19:00,275 --> 00:19:05,287
+The field is eighteen hundred newtons per
+coulomb at zero point two meters, seven
+
+293
+00:19:05,287 --> 00:19:10,174
+thousand two hundred at the surface, and
+three thousand six hundred halfway in.
+
+294
+00:19:10,624 --> 00:19:15,829
+Halfway in, the field is half its surface
+value. Inside, E is proportional to r.
+
+295
+00:19:16,279 --> 00:19:19,989
+Tip: the Gaussian surface is a sphere
+through the point where you want the
+
+296
+00:19:19,989 --> 00:19:20,290
+field.
+
+297
+00:19:20,740 --> 00:19:25,838
+Tip: this only works for an insulator. In
+a conductor, the charge would move to the
+
+298
+00:19:25,838 --> 00:19:26,329
+surface.
+
+299
+00:19:27,479 --> 00:19:31,063
+Your turn. For the same sphere, find the
+field at the very center.
+
+300
+00:19:31,513 --> 00:19:32,708
+Pause the video now.
+
+301
+00:19:33,158 --> 00:19:38,299
+A Gaussian sphere of zero radius encloses
+no charge. The field is zero.
+
+302
+00:19:38,600 --> 00:19:43,497
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+303
+00:19:43,497 --> 00:19:43,869
+ideas.
+
+304
+00:19:45,019 --> 00:19:50,345
+A solid insulating sphere, of radius zero
+point one meters, carries plus four
+
+305
+00:19:50,345 --> 00:19:53,595
+nanocoulombs, spread evenly through its
+volume.
+
+306
+00:19:54,045 --> 00:19:59,505
+It sits at the center of a thin spherical
+shell, of radius zero point three meters,
+
+307
+00:19:59,505 --> 00:20:01,939
+which carries minus six nanocoulombs.
+
+308
+00:20:02,389 --> 00:20:08,107
+Find the field at zero point zero five,
+zero point two, and zero point six meters
+
+309
+00:20:08,107 --> 00:20:13,543
+from the center. Then find the flux
+through a sphere of radius zero point six
+
+310
+00:20:13,543 --> 00:20:14,037
+meters.
+
+311
+00:20:15,187 --> 00:20:20,755
+Everything has spherical symmetry. So for
+any radius, E is k times the enclosed
+
+312
+00:20:20,755 --> 00:20:22,376
+charge, over r squared.
+
+313
+00:20:22,826 --> 00:20:27,029
+Inside the solid sphere, the enclosed
+charge is a fraction of Q one.
+
+314
+00:20:27,479 --> 00:20:29,591
+The flux comes straight from Gauss's law.
+
+315
+00:20:30,741 --> 00:20:31,466
+Part a.
+
+316
+00:20:31,916 --> 00:20:36,733
+At half the radius, one eighth of the
+charge is enclosed: zero point five
+
+317
+00:20:36,733 --> 00:20:37,591
+nanocoulombs.
+
+318
+00:20:38,041 --> 00:20:43,641
+Nine times zero point five, over zero
+point zero zero two five, is eighteen
+
+319
+00:20:43,641 --> 00:20:46,403
+hundred newtons per coulomb, outward.
+
+320
+00:20:46,853 --> 00:20:47,685
+Part b.
+
+321
+00:20:48,135 --> 00:20:53,630
+Only the inner sphere is enclosed. Thirty
+six over zero point zero four is nine
+
+322
+00:20:53,630 --> 00:20:54,813
+hundred, outward.
+
+323
+00:20:55,263 --> 00:20:56,073
+Part c.
+
+324
+00:20:56,523 --> 00:21:01,110
+Now both are enclosed. Four minus six is
+negative two nanocoulombs.
+
+325
+00:21:01,560 --> 00:21:06,368
+Eighteen over zero point three six is
+fifty newtons per coulomb, pointing
+
+326
+00:21:06,368 --> 00:21:06,829
+inward.
+
+327
+00:21:07,279 --> 00:21:08,111
+Part d.
+
+328
+00:21:08,561 --> 00:21:13,565
+Negative two times ten to the negative
+nine, over eight point eight five times
+
+329
+00:21:13,565 --> 00:21:17,607
+ten to the negative twelve, is negative
+two hundred twenty six.
+
+330
+00:21:18,757 --> 00:21:23,505
+The field is eighteen hundred outward
+inside the sphere, nine hundred outward in
+
+331
+00:21:23,505 --> 00:21:28,135
+the gap, and fifty inward outside the
+shell. The flux through the outer sphere
+
+332
+00:21:28,135 --> 00:21:30,213
+is negative two hundred twenty six.
+
+333
+00:21:30,663 --> 00:21:35,438
+The field flips direction at the shell,
+because the net enclosed charge changes
+
+334
+00:21:35,438 --> 00:21:35,740
+sign.
+
+335
+00:21:36,190 --> 00:21:41,395
+Tip: the shell has no effect on the field
+inside it. Only enclosed charge matters.
+
+336
+00:21:41,845 --> 00:21:46,804
+Tip: work one region at a time, and ask
+each time: what charge is inside my
+
+337
+00:21:46,804 --> 00:21:47,861
+Gaussian sphere?
+
+338
+00:21:49,011 --> 00:21:52,233
+Your turn. Find the field at the surface
+of the inner sphere.
+
+339
+00:21:52,683 --> 00:21:53,877
+Pause the video now.
+
+340
+00:21:54,327 --> 00:21:59,507
+Thirty six over zero point zero one is
+three thousand six hundred newtons per
+
+341
+00:21:59,507 --> 00:22:00,045
+coulomb.
+
+342
+00:22:00,495 --> 00:22:03,524
+That completes Unit 8. Next, electric
+potential.
+
+343
+00:22:04,674 --> 00:22:09,374
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+344
+00:22:09,374 --> 00:22:10,733
+don't miss the next one.
+
