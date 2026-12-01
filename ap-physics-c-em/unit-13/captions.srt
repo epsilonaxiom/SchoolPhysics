@@ -1,0 +1,1589 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:07,854
+This is AP Physics C: Electricity and
+Magnetism, Unit 13, Electromagnetic
+
+3
+00:00:07,854 --> 00:00:13,549
+Induction. In this video, we'll cover six
+topics, each with a worked example.
+
+4
+00:00:13,999 --> 00:00:15,641
+Faraday's Law with Calculus.
+
+5
+00:00:16,091 --> 00:00:18,481
+Lenz's Law and Induced Electric Fields.
+
+6
+00:00:18,931 --> 00:00:20,723
+Inductance and Self Inductance.
+
+7
+00:00:21,173 --> 00:00:22,303
+RL Circuits.
+
+8
+00:00:22,753 --> 00:00:24,673
+LC Circuits and Oscillations.
+
+9
+00:00:25,123 --> 00:00:27,385
+Maxwell's Equations: The Big Picture.
+
+10
+00:00:27,835 --> 00:00:31,589
+And at the end, one bigger problem that
+puts the whole unit together.
+
+11
+00:00:32,039 --> 00:00:33,127
+Let's get started.
+
+12
+00:00:34,766 --> 00:00:39,459
+Push a magnet into a coil of wire, and a
+current flows. No battery needed.
+
+13
+00:00:39,909 --> 00:00:45,136
+A changing magnetic field makes an e m f.
+Faraday's law tells us how much.
+
+14
+00:00:46,286 --> 00:00:50,979
+Start with magnetic flux. It measures how
+much field passes through a surface.
+
+15
+00:00:51,429 --> 00:00:57,467
+Flux is the integral of B dot d A. For a
+uniform field, that's B A cosine theta.
+
+16
+00:00:58,617 --> 00:01:03,371
+Faraday's law says: the e m f around a
+loop equals minus the rate of change of
+
+17
+00:01:03,371 --> 00:01:04,590
+the flux through it.
+
+18
+00:01:05,040 --> 00:01:07,515
+For a coil of N turns, multiply by N.
+
+19
+00:01:08,665 --> 00:01:13,394
+There are three ways to change the flux.
+Change the field, change the area, or
+
+20
+00:01:13,394 --> 00:01:14,425
+change the angle.
+
+21
+00:01:14,875 --> 00:01:17,115
+Any one of them induces an e m f.
+
+22
+00:01:18,265 --> 00:01:23,742
+Here's a classic case. A rod of length L
+slides at speed v along rails, in a field
+
+23
+00:01:23,742 --> 00:01:23,875
+B.
+
+24
+00:01:24,325 --> 00:01:28,421
+The area grows at a rate L v, so the e m f
+is B L v.
+
+25
+00:01:29,571 --> 00:01:33,753
+Now spin a loop in a field. The flux is B
+A cosine omega t.
+
+26
+00:01:34,203 --> 00:01:40,091
+Differentiate, and the e m f is B A omega,
+sine omega t. That's a generator.
+
+27
+00:01:41,241 --> 00:01:42,606
+Now try one yourself.
+
+28
+00:01:43,056 --> 00:01:48,756
+The flux through a loop, in webers, is
+three t squared. Find the size of the e m
+
+29
+00:01:48,756 --> 00:01:50,608
+f at t equals two seconds.
+
+30
+00:01:51,058 --> 00:01:52,253
+Pause the video now.
+
+31
+00:01:52,703 --> 00:01:57,225
+The derivative is six t. At two seconds,
+the e m f is twelve volts.
+
+32
+00:01:57,526 --> 00:02:00,683
+Now let's work through a complete example,
+step by step.
+
+33
+00:02:01,833 --> 00:02:07,296
+A circular coil has fifty turns, and a
+radius of zero point one meters. Its
+
+34
+00:02:07,296 --> 00:02:09,044
+resistance is five ohms.
+
+35
+00:02:09,494 --> 00:02:15,205
+A magnetic field, perpendicular to the
+coil, grows with time: B equals zero point
+
+36
+00:02:15,205 --> 00:02:16,897
+two t squared, in tesla.
+
+37
+00:02:17,347 --> 00:02:21,101
+Find the e m f, and the current, at t
+equals three seconds.
+
+38
+00:02:22,251 --> 00:02:24,918
+The flux through one turn is B times the
+area.
+
+39
+00:02:25,368 --> 00:02:27,053
+Faraday's law, for N turns.
+
+40
+00:02:27,503 --> 00:02:29,125
+Then Ohm's law gives the current.
+
+41
+00:02:30,275 --> 00:02:35,920
+The area is pi times zero point one
+squared: zero point zero three one four
+
+42
+00:02:35,920 --> 00:02:36,973
+square meters.
+
+43
+00:02:37,423 --> 00:02:43,508
+Differentiate the field: d B d t is zero
+point four t. At three seconds, that's one
+
+44
+00:02:43,508 --> 00:02:45,487
+point two tesla per second.
+
+45
+00:02:45,937 --> 00:02:51,546
+Fifty, times zero point zero three one
+four, times one point two, is one point
+
+46
+00:02:51,546 --> 00:02:52,337
+nine volts.
+
+47
+00:02:52,787 --> 00:02:56,094
+Divide by five ohms: zero point three
+eight amperes.
+
+48
+00:02:57,244 --> 00:03:02,664
+At three seconds, the e m f is one point
+nine volts, and the current is zero point
+
+49
+00:03:02,664 --> 00:03:03,985
+three eight amperes.
+
+50
+00:03:04,435 --> 00:03:09,491
+The e m f depends on how fast the field is
+changing, not on how big it is.
+
+51
+00:03:09,941 --> 00:03:14,229
+Tip: don't forget the number of turns.
+Each turn adds its own e m f.
+
+52
+00:03:14,679 --> 00:03:17,239
+Tip: differentiate first, then put in the
+time.
+
+53
+00:03:18,389 --> 00:03:21,035
+Your turn. Find the e m f at six seconds.
+
+54
+00:03:21,485 --> 00:03:22,679
+Pause the video now.
+
+55
+00:03:23,129 --> 00:03:27,588
+The rate of change doubles, so the e m f
+doubles: three point eight volts.
+
+56
+00:03:27,888 --> 00:03:32,027
+Drop a strong magnet down a copper pipe,
+and it falls in slow motion.
+
+57
+00:03:32,477 --> 00:03:35,335
+The pipe isn't magnetic. Something is
+pushing back.
+
+58
+00:03:36,485 --> 00:03:41,199
+That's Lenz's law. An induced current
+flows in the direction that opposes the
+
+59
+00:03:41,199 --> 00:03:42,117
+change in flux.
+
+60
+00:03:42,567 --> 00:03:45,362
+It's the meaning of the minus sign in
+Faraday's law.
+
+61
+00:03:46,512 --> 00:03:51,292
+If the flux through a loop is increasing,
+the induced current makes a field in the
+
+62
+00:03:51,292 --> 00:03:52,400
+opposite direction.
+
+63
+00:03:52,850 --> 00:03:57,607
+If the flux is decreasing, the induced
+field points the same way, to prop it up.
+
+64
+00:03:58,757 --> 00:04:01,573
+Lenz's law is really conservation of
+energy.
+
+65
+00:04:02,023 --> 00:04:06,547
+If the induced current helped the change,
+it would grow without limit, and give
+
+66
+00:04:06,547 --> 00:04:07,463
+energy for free.
+
+67
+00:04:08,613 --> 00:04:14,382
+Here's a deeper idea. A changing magnetic
+field creates an electric field, even in
+
+68
+00:04:14,382 --> 00:04:15,227
+empty space.
+
+69
+00:04:15,677 --> 00:04:20,370
+The e m f is the integral of that field
+around the loop: E dot d l.
+
+70
+00:04:21,520 --> 00:04:25,872
+This induced electric field forms closed
+loops. It isn't conservative.
+
+71
+00:04:26,322 --> 00:04:32,447
+So Faraday's law becomes: the loop
+integral of E dot d l equals minus d flux,
+
+72
+00:04:32,447 --> 00:04:32,765
+d t.
+
+73
+00:04:33,915 --> 00:04:35,280
+Now try one yourself.
+
+74
+00:04:35,730 --> 00:04:40,541
+The north pole of a magnet moves toward a
+loop. Seen from the magnet, does the
+
+75
+00:04:40,541 --> 00:04:43,687
+induced current flow clockwise or
+counterclockwise?
+
+76
+00:04:44,137 --> 00:04:45,332
+Pause the video now.
+
+77
+00:04:45,782 --> 00:04:50,277
+The loop must make a north pole facing the
+magnet, to repel it. That needs a
+
+78
+00:04:50,277 --> 00:04:51,755
+counterclockwise current.
+
+79
+00:04:52,055 --> 00:04:55,212
+Now let's work through a complete example,
+step by step.
+
+80
+00:04:56,362 --> 00:05:01,696
+A metal rod, zero point five meters long,
+slides to the right at four meters per
+
+81
+00:05:01,696 --> 00:05:03,296
+second, along two rails.
+
+82
+00:05:03,746 --> 00:05:09,185
+The rails are joined at the left by a
+three ohm resistor. A field of zero point
+
+83
+00:05:09,185 --> 00:05:11,319
+six tesla points into the page.
+
+84
+00:05:11,769 --> 00:05:16,483
+Find the current and its direction, the
+magnetic force on the rod, and the power
+
+85
+00:05:16,483 --> 00:05:17,956
+needed to keep it moving.
+
+86
+00:05:19,106 --> 00:05:21,324
+The motional e m f is B L v.
+
+87
+00:05:21,774 --> 00:05:26,586
+Lenz's law gives the direction. The
+induced current opposes the change in
+
+88
+00:05:26,586 --> 00:05:26,916
+flux.
+
+89
+00:05:27,366 --> 00:05:29,243
+The force on the rod is I L B.
+
+90
+00:05:30,393 --> 00:05:35,684
+Zero point six, times zero point five,
+times four, is one point two volts.
+
+91
+00:05:36,134 --> 00:05:39,142
+Divide by three ohms: zero point four
+amperes.
+
+92
+00:05:39,592 --> 00:05:44,708
+The loop is growing, so the flux into the
+page is increasing. The induced field must
+
+93
+00:05:44,708 --> 00:05:48,424
+point out of the page. That needs a
+counterclockwise current.
+
+94
+00:05:48,874 --> 00:05:54,546
+Zero point four, times zero point five,
+times zero point six, is zero point one
+
+95
+00:05:54,546 --> 00:05:58,495
+two newtons. It points to the left,
+against the motion.
+
+96
+00:05:58,945 --> 00:06:03,212
+Zero point one two, times four, is zero
+point four eight watts.
+
+97
+00:06:04,362 --> 00:06:09,929
+The current is zero point four amperes,
+counterclockwise. The rod feels a drag of
+
+98
+00:06:09,929 --> 00:06:15,358
+zero point one two newtons, and it takes
+zero point four eight watts to keep it
+
+99
+00:06:15,358 --> 00:06:15,839
+moving.
+
+100
+00:06:16,289 --> 00:06:21,795
+Check it. I squared R is zero point one
+six, times three: zero point four eight
+
+101
+00:06:21,795 --> 00:06:25,420
+watts. The work you do becomes heat in the
+resistor.
+
+102
+00:06:25,870 --> 00:06:31,203
+Tip: the magnetic force on the rod always
+opposes its motion. That's Lenz's law
+
+103
+00:06:31,203 --> 00:06:31,608
+again.
+
+104
+00:06:32,058 --> 00:06:36,282
+Tip: decide the direction from the flux,
+before you use any right hand rule.
+
+105
+00:06:37,432 --> 00:06:41,443
+Your turn. The rod's speed is doubled.
+Find the new force on the rod.
+
+106
+00:06:41,893 --> 00:06:43,088
+Pause the video now.
+
+107
+00:06:43,538 --> 00:06:48,783
+The e m f doubles, so the current doubles,
+and the force doubles: zero point two four
+
+108
+00:06:48,783 --> 00:06:49,276
+newtons.
+
+109
+00:06:49,576 --> 00:06:53,757
+Switch off a big electromagnet, and a
+spark can jump across the switch.
+
+110
+00:06:54,207 --> 00:06:56,639
+The coil is fighting to keep its current
+flowing.
+
+111
+00:06:57,789 --> 00:07:00,797
+A coil's own current makes flux through
+the coil itself.
+
+112
+00:07:01,247 --> 00:07:07,280
+That flux is proportional to the current.
+The constant is the inductance, L: N times
+
+113
+00:07:07,280 --> 00:07:08,501
+flux, equals L I.
+
+114
+00:07:09,651 --> 00:07:15,987
+If the current changes, the flux changes,
+and an e m f appears: minus L, d I, d t.
+
+115
+00:07:16,437 --> 00:07:20,618
+It opposes the change in current.
+Inductance is measured in henries.
+
+116
+00:07:21,768 --> 00:07:27,262
+For a long solenoid, the inductance is mu
+zero, n squared, times the area, times the
+
+117
+00:07:27,262 --> 00:07:27,720
+length.
+
+118
+00:07:28,170 --> 00:07:31,178
+Like capacitance, it depends only on the
+geometry.
+
+119
+00:07:32,328 --> 00:07:35,400
+Building up a current takes work against
+that e m f.
+
+120
+00:07:35,850 --> 00:07:38,367
+The energy stored is one half L I squared.
+
+121
+00:07:39,517 --> 00:07:41,587
+That energy lives in the magnetic field.
+
+122
+00:07:42,037 --> 00:07:46,005
+The energy per unit volume is B squared,
+over two mu zero.
+
+123
+00:07:47,155 --> 00:07:48,520
+Now try one yourself.
+
+124
+00:07:48,970 --> 00:07:54,488
+The current in a zero point two henry
+inductor rises at fifty amperes per
+
+125
+00:07:54,488 --> 00:07:57,738
+second. Find the size of the induced e m
+f.
+
+126
+00:07:58,188 --> 00:07:59,383
+Pause the video now.
+
+127
+00:07:59,833 --> 00:08:04,526
+L times d I, d t, is zero point two times
+fifty: ten volts.
+
+128
+00:08:04,826 --> 00:08:07,983
+Now let's work through a complete example,
+step by step.
+
+129
+00:08:09,133 --> 00:08:14,156
+A solenoid has one thousand turns, a
+length of zero point five meters, and a
+
+130
+00:08:14,156 --> 00:08:18,584
+cross section of four times ten to the
+negative four square meters.
+
+131
+00:08:19,034 --> 00:08:24,348
+It carries five amperes. Then the current
+is cut to zero, in zero point zero one
+
+132
+00:08:24,348 --> 00:08:24,879
+seconds.
+
+133
+00:08:25,329 --> 00:08:30,108
+Find the inductance, the stored energy,
+and the average e m f while the current
+
+134
+00:08:30,108 --> 00:08:30,471
+falls.
+
+135
+00:08:31,621 --> 00:08:35,738
+For a solenoid, L is mu zero, n squared,
+A, times the length.
+
+136
+00:08:36,188 --> 00:08:38,257
+The energy is one half L I squared.
+
+137
+00:08:38,707 --> 00:08:41,950
+The e m f is L times the rate of change of
+current.
+
+138
+00:08:43,100 --> 00:08:48,804
+One thousand turns over zero point five
+meters is two thousand per meter. Squared,
+
+139
+00:08:48,804 --> 00:08:51,100
+that's four times ten to the six.
+
+140
+00:08:51,550 --> 00:08:57,127
+N squared, times A, times the length, is
+eight hundred. Times mu zero, that's one
+
+141
+00:08:57,127 --> 00:09:00,638
+point zero times ten to the negative three
+henries.
+
+142
+00:09:01,088 --> 00:09:06,815
+One half, times ten to the negative three,
+times twenty five, is zero point zero one
+
+143
+00:09:06,815 --> 00:09:07,701
+three joules.
+
+144
+00:09:08,151 --> 00:09:13,394
+Five amperes in zero point zero one
+seconds is five hundred amperes per
+
+145
+00:09:13,394 --> 00:09:16,791
+second. Times L, that's zero point five
+volts.
+
+146
+00:09:17,941 --> 00:09:23,145
+The inductance is one millihenry. It
+stores zero point zero one three joules,
+
+147
+00:09:23,145 --> 00:09:26,795
+and gives an e m f of half a volt as the
+current dies.
+
+148
+00:09:27,245 --> 00:09:31,764
+Cut the current off a thousand times
+faster, and the e m f would be five
+
+149
+00:09:31,764 --> 00:09:34,839
+hundred volts. That's where the spark
+comes from.
+
+150
+00:09:35,289 --> 00:09:38,724
+Tip: inductance depends on the coil, not
+on the current through it.
+
+151
+00:09:39,174 --> 00:09:43,163
+Tip: the e m f acts to keep the current
+flowing in the same direction.
+
+152
+00:09:44,313 --> 00:09:48,569
+Your turn. The number of turns is doubled,
+with the same length. Find the new
+
+153
+00:09:48,569 --> 00:09:49,177
+inductance.
+
+154
+00:09:49,627 --> 00:09:50,822
+Pause the video now.
+
+155
+00:09:51,272 --> 00:09:56,285
+Inductance goes as n squared. It becomes
+four times as big: four millihenries.
+
+156
+00:09:56,586 --> 00:10:01,045
+Connect a coil to a battery, and the
+current doesn't jump to its final value.
+
+157
+00:10:01,495 --> 00:10:04,481
+It climbs gradually. The inductor slows it
+down.
+
+158
+00:10:05,631 --> 00:10:10,239
+Put a battery, a resistor and an inductor
+in one loop, and apply the loop rule.
+
+159
+00:10:10,689 --> 00:10:15,148
+The e m f, minus I R, minus L d I d t,
+equals zero.
+
+160
+00:10:16,298 --> 00:10:20,607
+That's a differential equation, just like
+the one for a charging capacitor.
+
+161
+00:10:21,057 --> 00:10:27,461
+Its solution is: I equals the e m f over
+R, times one minus e to the minus t over
+
+162
+00:10:27,461 --> 00:10:27,777
+tau.
+
+163
+00:10:28,927 --> 00:10:31,295
+The time constant, tau, is L over R.
+
+164
+00:10:31,745 --> 00:10:36,631
+After one time constant, the current has
+reached sixty three percent of its final
+
+165
+00:10:36,631 --> 00:10:36,993
+value.
+
+166
+00:10:38,143 --> 00:10:42,922
+At the first instant, the inductor acts
+like a break in the circuit. No current
+
+167
+00:10:42,922 --> 00:10:43,285
+flows.
+
+168
+00:10:43,735 --> 00:10:49,111
+After a long time, it acts like a plain
+wire. The current is the e m f over R.
+
+169
+00:10:50,261 --> 00:10:55,301
+Remove the battery, and the current
+decays: I zero, times e to the minus t
+
+170
+00:10:55,301 --> 00:10:55,914
+over tau.
+
+171
+00:10:56,364 --> 00:11:00,225
+The inductor's stored energy is turned
+into heat in the resistor.
+
+172
+00:11:01,375 --> 00:11:02,741
+Now try one yourself.
+
+173
+00:11:03,191 --> 00:11:08,528
+An R L circuit has an inductance of two
+henries, and a resistance of four ohms.
+
+174
+00:11:08,528 --> 00:11:10,081
+Find the time constant.
+
+175
+00:11:10,531 --> 00:11:11,726
+Pause the video now.
+
+176
+00:11:12,176 --> 00:11:16,549
+Tau is L over R: two over four, which is
+zero point five seconds.
+
+177
+00:11:16,849 --> 00:11:20,006
+Now let's work through a complete example,
+step by step.
+
+178
+00:11:21,156 --> 00:11:25,856
+A twelve volt battery is connected,
+through a switch, to a six ohm resistor
+
+179
+00:11:25,856 --> 00:11:28,175
+and a three henry inductor in series.
+
+180
+00:11:28,625 --> 00:11:30,844
+The switch is closed at t equals zero.
+
+181
+00:11:31,294 --> 00:11:36,584
+Find the time constant, the final current,
+the current at zero point five seconds,
+
+182
+00:11:36,584 --> 00:11:39,294
+and the inductor's voltage at that moment.
+
+183
+00:11:40,444 --> 00:11:42,428
+The time constant is L over R.
+
+184
+00:11:42,878 --> 00:11:45,587
+The current grows toward the e m f over R.
+
+185
+00:11:46,037 --> 00:11:48,277
+The voltage across the inductor decays.
+
+186
+00:11:49,427 --> 00:11:52,072
+Three over six is zero point five seconds.
+
+187
+00:11:52,522 --> 00:11:54,464
+Twelve over six is two amperes.
+
+188
+00:11:54,914 --> 00:12:01,039
+At zero point five seconds, t over tau is
+one. One minus e to the minus one is zero
+
+189
+00:12:01,039 --> 00:12:05,836
+point six three two. So the current is one
+point two six amperes.
+
+190
+00:12:06,286 --> 00:12:11,598
+The inductor's voltage is twelve, times e
+to the minus one: four point four volts.
+
+191
+00:12:12,748 --> 00:12:17,884
+The time constant is half a second, and
+the final current is two amperes. At half
+
+192
+00:12:17,884 --> 00:12:23,273
+a second, the current is one point two six
+amperes, with four point four volts across
+
+193
+00:12:23,273 --> 00:12:24,098
+the inductor.
+
+194
+00:12:24,548 --> 00:12:29,753
+Check the loop rule. I R is seven point
+six volts. Add four point four, and you
+
+195
+00:12:29,753 --> 00:12:30,478
+get twelve.
+
+196
+00:12:30,928 --> 00:12:35,664
+Tip: at t equals zero, all of the
+battery's voltage is across the inductor.
+
+197
+00:12:36,114 --> 00:12:40,637
+Tip: after about five time constants,
+treat the inductor as a plain wire.
+
+198
+00:12:41,787 --> 00:12:44,070
+Your turn. Find the current at one second.
+
+199
+00:12:44,520 --> 00:12:45,714
+Pause the video now.
+
+200
+00:12:46,164 --> 00:12:51,860
+Two, times one minus zero point one three
+five, is one point seven three amperes.
+
+201
+00:12:52,160 --> 00:12:56,320
+Connect a charged capacitor to a coil, and
+something surprising happens.
+
+202
+00:12:56,770 --> 00:13:00,013
+The charge sloshes back and forth, like a
+mass on a spring.
+
+203
+00:13:01,163 --> 00:13:05,829
+The capacitor discharges through the
+inductor. The current builds, and so does
+
+204
+00:13:05,829 --> 00:13:06,965
+the magnetic field.
+
+205
+00:13:07,415 --> 00:13:12,108
+When the capacitor is empty, the inductor
+keeps the current going, and charges it
+
+206
+00:13:12,108 --> 00:13:12,919
+the other way.
+
+207
+00:13:14,069 --> 00:13:19,683
+The loop rule gives: L times the second
+derivative of q, plus q over C, equals
+
+208
+00:13:19,683 --> 00:13:20,043
+zero.
+
+209
+00:13:20,493 --> 00:13:23,138
+That's the equation of simple harmonic
+motion.
+
+210
+00:13:24,288 --> 00:13:28,320
+So the charge oscillates: q equals Q
+cosine omega t.
+
+211
+00:13:28,770 --> 00:13:32,439
+The angular frequency is one over the
+square root of L C.
+
+212
+00:13:33,589 --> 00:13:38,571
+Energy moves back and forth, between the
+electric field of the capacitor and the
+
+213
+00:13:38,571 --> 00:13:40,501
+magnetic field of the inductor.
+
+214
+00:13:40,951 --> 00:13:45,965
+The total, q squared over two C, plus one
+half L I squared, stays constant.
+
+215
+00:13:47,115 --> 00:13:51,826
+The match with a spring is exact.
+Inductance plays the role of mass, and one
+
+216
+00:13:51,826 --> 00:13:53,685
+over C is the spring constant.
+
+217
+00:13:54,135 --> 00:13:56,973
+Charge is position, and current is
+velocity.
+
+218
+00:13:58,123 --> 00:13:59,488
+Now try one yourself.
+
+219
+00:13:59,938 --> 00:14:05,828
+An L C circuit has an inductance of zero
+point zero one henries, and a capacitance
+
+220
+00:14:05,828 --> 00:14:09,133
+of one microfarad. Find the angular
+frequency.
+
+221
+00:14:09,583 --> 00:14:10,777
+Pause the video now.
+
+222
+00:14:11,227 --> 00:14:16,601
+L C is ten to the negative eight. Its
+square root is ten to the negative four.
+
+223
+00:14:16,601 --> 00:14:19,633
+So omega is ten thousand radians per
+second.
+
+224
+00:14:19,933 --> 00:14:23,090
+Now let's work through a complete example,
+step by step.
+
+225
+00:14:24,240 --> 00:14:30,225
+A four microfarad capacitor is charged to
+fifty volts, then connected across a zero
+
+226
+00:14:30,225 --> 00:14:32,027
+point one henry inductor.
+
+227
+00:14:32,477 --> 00:14:34,290
+There's no resistance in the circuit.
+
+228
+00:14:34,740 --> 00:14:38,474
+Find the angular frequency, the period,
+and the maximum current.
+
+229
+00:14:39,624 --> 00:14:42,632
+The angular frequency is one over root L
+C.
+
+230
+00:14:43,082 --> 00:14:47,604
+Energy is conserved. All of the
+capacitor's energy becomes the inductor's.
+
+231
+00:14:48,754 --> 00:14:54,298
+L C is four times ten to the negative
+seven. Its square root is six point three
+
+232
+00:14:54,298 --> 00:14:56,754
+two times ten to the negative four.
+
+233
+00:14:57,204 --> 00:15:01,258
+One over that is one thousand five hundred
+eighty radians per second.
+
+234
+00:15:01,708 --> 00:15:06,956
+Two pi over omega is four point zero times
+ten to the negative three seconds.
+
+235
+00:15:07,406 --> 00:15:12,925
+The capacitor's energy is one half, times
+four times ten to the negative six, times
+
+236
+00:15:12,925 --> 00:15:17,646
+two thousand five hundred: five times ten
+to the negative three joules.
+
+237
+00:15:18,096 --> 00:15:24,099
+Set that equal to one half L I squared. I
+squared is zero point one, so the maximum
+
+238
+00:15:24,099 --> 00:15:26,992
+current is zero point three two amperes.
+
+239
+00:15:28,142 --> 00:15:33,164
+The circuit oscillates at one thousand
+five hundred eighty radians per second,
+
+240
+00:15:33,164 --> 00:15:38,123
+with a period of four milliseconds. The
+current peaks at zero point three two
+
+241
+00:15:38,123 --> 00:15:38,638
+amperes.
+
+242
+00:15:39,088 --> 00:15:43,034
+You get the same peak current from omega
+times the maximum charge.
+
+243
+00:15:43,484 --> 00:15:47,111
+Tip: the current is biggest at the moment
+the capacitor is empty.
+
+244
+00:15:47,561 --> 00:15:51,678
+Tip: convert microfarads to farads before
+you take the square root.
+
+245
+00:15:52,828 --> 00:15:57,489
+Your turn. The capacitance is made four
+times bigger. Find the new angular
+
+246
+00:15:57,489 --> 00:15:58,119
+frequency.
+
+247
+00:15:58,569 --> 00:15:59,764
+Pause the video now.
+
+248
+00:16:00,214 --> 00:16:04,765
+The square root of four is two, so the
+frequency halves: seven hundred ninety
+
+249
+00:16:04,765 --> 00:16:05,888
+radians per second.
+
+250
+00:16:06,188 --> 00:16:08,983
+Everything in this course fits into four
+equations.
+
+251
+00:16:09,433 --> 00:16:13,422
+They were put together by James Clerk
+Maxwell, in the eighteen sixties.
+
+252
+00:16:14,572 --> 00:16:20,284
+First, Gauss's law. Electric flux through
+a closed surface is the charge inside,
+
+253
+00:16:20,284 --> 00:16:21,569
+over epsilon zero.
+
+254
+00:16:22,019 --> 00:16:24,515
+Charges are the sources of electric field.
+
+255
+00:16:25,665 --> 00:16:31,012
+Second, Gauss's law for magnetism. The
+magnetic flux through any closed surface
+
+256
+00:16:31,012 --> 00:16:31,553
+is zero.
+
+257
+00:16:32,003 --> 00:16:36,483
+There are no magnetic charges. Field lines
+always close on themselves.
+
+258
+00:16:37,633 --> 00:16:43,372
+Third, Faraday's law. A changing magnetic
+flux makes a circulating electric field.
+
+259
+00:16:43,822 --> 00:16:47,961
+Fourth, Ampere's law. A current makes a
+circulating magnetic field.
+
+260
+00:16:49,111 --> 00:16:54,871
+Maxwell added one more term. A changing
+electric flux also makes a magnetic field.
+
+261
+00:16:55,321 --> 00:16:57,241
+He called it the displacement current.
+
+262
+00:16:58,391 --> 00:17:03,351
+With that term, changing electric and
+magnetic fields can create each other, and
+
+263
+00:17:03,351 --> 00:17:05,025
+travel through empty space.
+
+264
+00:17:05,475 --> 00:17:10,716
+The speed of that wave is one over the
+square root of mu zero epsilon zero. It's
+
+265
+00:17:10,716 --> 00:17:11,961
+the speed of light.
+
+266
+00:17:13,111 --> 00:17:14,476
+Now try one yourself.
+
+267
+00:17:14,926 --> 00:17:20,110
+Which of Maxwell's equations says that
+magnetic field lines never begin or end?
+
+268
+00:17:20,560 --> 00:17:21,755
+Pause the video now.
+
+269
+00:17:22,205 --> 00:17:27,453
+Gauss's law for magnetism. The magnetic
+flux through any closed surface is zero.
+
+270
+00:17:27,753 --> 00:17:30,910
+Now let's work through a complete example,
+step by step.
+
+271
+00:17:32,060 --> 00:17:37,879
+A capacitor with plates of area zero point
+zero one square meters is being charged by
+
+272
+00:17:37,879 --> 00:17:39,591
+a current of two amperes.
+
+273
+00:17:40,041 --> 00:17:46,007
+Epsilon zero is eight point eight five
+times ten to the negative twelve. Mu zero
+
+274
+00:17:46,007 --> 00:17:49,214
+is four pi times ten to the negative
+seven.
+
+275
+00:17:49,664 --> 00:17:54,586
+Find the displacement current between the
+plates, how fast the electric field is
+
+276
+00:17:54,586 --> 00:17:57,600
+changing, and the speed of electromagnetic
+waves.
+
+277
+00:17:58,750 --> 00:18:04,425
+The displacement current is epsilon zero,
+times the rate of change of electric flux.
+
+278
+00:18:04,875 --> 00:18:07,904
+Between the plates, it must equal the
+current in the wires.
+
+279
+00:18:08,354 --> 00:18:12,045
+The wave speed is one over root mu zero
+epsilon zero.
+
+280
+00:18:13,195 --> 00:18:17,879
+No charge crosses the gap, but the
+displacement current carries on where the
+
+281
+00:18:17,879 --> 00:18:19,851
+real current stops: two amperes.
+
+282
+00:18:20,301 --> 00:18:26,269
+Divide by epsilon zero times the area. The
+field is changing at two point three times
+
+283
+00:18:26,269 --> 00:18:29,709
+ten to the thirteen volts per meter, each
+second.
+
+284
+00:18:30,159 --> 00:18:35,825
+Mu zero times epsilon zero is one point
+one one times ten to the negative
+
+285
+00:18:35,825 --> 00:18:36,602
+seventeen.
+
+286
+00:18:37,052 --> 00:18:42,364
+Its square root is three point three three
+times ten to the negative nine. One over
+
+287
+00:18:42,364 --> 00:18:45,884
+that is three times ten to the eight
+meters per second.
+
+288
+00:18:47,034 --> 00:18:52,141
+The displacement current is two amperes,
+the field changes at two point three times
+
+289
+00:18:52,141 --> 00:18:57,125
+ten to the thirteen volts per meter per
+second, and the wave speed is three times
+
+290
+00:18:57,125 --> 00:18:59,279
+ten to the eight meters per second.
+
+291
+00:18:59,729 --> 00:19:04,749
+Two constants, measured with capacitors
+and coils on a bench, give the speed of
+
+292
+00:19:04,749 --> 00:19:08,753
+light. That told Maxwell that light is an
+electromagnetic wave.
+
+293
+00:19:09,203 --> 00:19:14,430
+Tip: the displacement current isn't a flow
+of charge. It's a changing electric field.
+
+294
+00:19:14,880 --> 00:19:19,829
+Tip: it makes a magnetic field between the
+plates, exactly as a real current would.
+
+295
+00:19:20,979 --> 00:19:25,794
+Your turn. The charging current drops to
+one ampere. Find the displacement current
+
+296
+00:19:25,794 --> 00:19:26,910
+between the plates.
+
+297
+00:19:27,360 --> 00:19:28,554
+Pause the video now.
+
+298
+00:19:29,004 --> 00:19:32,311
+It always matches the current in the
+wires: one ampere.
+
+299
+00:19:32,611 --> 00:19:37,508
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+300
+00:19:37,508 --> 00:19:37,880
+ideas.
+
+301
+00:19:39,030 --> 00:19:44,519
+An electromagnet is a solenoid with five
+hundred turns, a length of zero point two
+
+302
+00:19:44,519 --> 00:19:49,740
+five meters, and a cross section of two
+times ten to the negative three square
+
+303
+00:19:49,740 --> 00:19:50,209
+meters.
+
+304
+00:19:50,659 --> 00:19:56,478
+Its wire has a resistance of four ohms. At
+t equals zero, it's connected to a twelve
+
+305
+00:19:56,478 --> 00:19:57,379
+volt battery.
+
+306
+00:19:57,829 --> 00:20:03,342
+Find its inductance, the time constant and
+final current, the final field and stored
+
+307
+00:20:03,342 --> 00:20:07,280
+energy, and how fast the current rises at
+the first instant.
+
+308
+00:20:08,430 --> 00:20:10,094
+The inductance of a solenoid.
+
+309
+00:20:10,544 --> 00:20:12,762
+The time constant and the final current.
+
+310
+00:20:13,212 --> 00:20:14,898
+The field and the stored energy.
+
+311
+00:20:15,348 --> 00:20:20,233
+At the first instant, no current flows, so
+the inductor takes the whole e m f.
+
+312
+00:20:21,383 --> 00:20:22,108
+Part a.
+
+313
+00:20:22,558 --> 00:20:27,978
+Five hundred turns over zero point two
+five meters is two thousand per meter. N
+
+314
+00:20:27,978 --> 00:20:31,134
+squared, A, times the length, is two
+thousand.
+
+315
+00:20:31,584 --> 00:20:36,022
+Times mu zero: two point five times ten to
+the negative three henries.
+
+316
+00:20:36,472 --> 00:20:37,304
+Part b.
+
+317
+00:20:37,754 --> 00:20:43,352
+L over R is six point three times ten to
+the negative four seconds. And twelve over
+
+318
+00:20:43,352 --> 00:20:44,836
+four is three amperes.
+
+319
+00:20:45,286 --> 00:20:46,097
+Part c.
+
+320
+00:20:46,547 --> 00:20:51,942
+Mu zero, times two thousand, times three,
+is seven point five times ten to the
+
+321
+00:20:51,942 --> 00:20:53,395
+negative three tesla.
+
+322
+00:20:53,845 --> 00:20:59,839
+One half, times two point five times ten
+to the negative three, times nine, is zero
+
+323
+00:20:59,839 --> 00:21:01,717
+point zero one one joules.
+
+324
+00:21:02,167 --> 00:21:02,999
+Part d.
+
+325
+00:21:03,449 --> 00:21:08,570
+Twelve volts, over two point five times
+ten to the negative three henries, is four
+
+326
+00:21:08,570 --> 00:21:11,193
+thousand eight hundred amperes per second.
+
+327
+00:21:12,343 --> 00:21:17,281
+The inductance is two point five
+millihenries. The current climbs to three
+
+328
+00:21:17,281 --> 00:21:22,619
+amperes, with a time constant of zero
+point six three milliseconds, giving seven
+
+329
+00:21:22,619 --> 00:21:26,423
+point five millitesla and zero point zero
+one one joules.
+
+330
+00:21:26,873 --> 00:21:32,486
+Check the energy another way. B squared
+over two mu zero, times the volume of the
+
+331
+00:21:32,486 --> 00:21:36,089
+solenoid, also gives zero point zero one
+one joules.
+
+332
+00:21:36,539 --> 00:21:41,126
+Tip: the initial slope, times the time
+constant, equals the final current.
+
+333
+00:21:41,576 --> 00:21:46,419
+Tip: the same coil is a field source, an
+inductor, and an energy store. Pick the
+
+334
+00:21:46,419 --> 00:21:48,296
+formula for the question asked.
+
+335
+00:21:49,446 --> 00:21:54,406
+Your turn. The wire's resistance is
+doubled, to eight ohms. Find the new final
+
+336
+00:21:54,406 --> 00:21:56,059
+current and time constant.
+
+337
+00:21:56,509 --> 00:21:57,704
+Pause the video now.
+
+338
+00:21:58,154 --> 00:22:03,234
+The final current halves, to one point
+five amperes. The time constant halves
+
+339
+00:22:03,234 --> 00:22:06,004
+too, to zero point three one milliseconds.
+
+340
+00:22:06,454 --> 00:22:12,067
+That completes Unit 13, and the whole AP
+Physics C: Electricity and Magnetism
+
+341
+00:22:12,067 --> 00:22:12,577
+course.
+
+342
+00:22:13,727 --> 00:22:18,427
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+343
+00:22:18,427 --> 00:22:19,786
+don't miss the next one.
+
