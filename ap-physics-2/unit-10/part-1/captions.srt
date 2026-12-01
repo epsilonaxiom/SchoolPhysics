@@ -1,0 +1,1113 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,150
+This is AP Physics 2, Unit 10, Electric
+Force, Field and Potential, Part 1. In
+
+3
+00:00:08,150 --> 00:00:12,823
+this video, we'll cover five topics, each
+with a worked example.
+
+4
+00:00:13,273 --> 00:00:15,919
+Electric Charge and Charge Conservation.
+
+5
+00:00:16,369 --> 00:00:19,099
+Charging by Friction, Conduction and
+Induction.
+
+6
+00:00:19,549 --> 00:00:20,488
+Coulomb's Law.
+
+7
+00:00:20,938 --> 00:00:22,943
+Electric Fields of Point Charges.
+
+8
+00:00:23,393 --> 00:00:25,399
+Fields of Charged Plates and Spheres.
+
+9
+00:00:25,849 --> 00:00:26,937
+Let's get started.
+
+10
+00:00:28,583 --> 00:00:31,164
+Rub a balloon on your hair, and it sticks
+to the wall.
+
+11
+00:00:31,614 --> 00:00:33,342
+The cause is electric charge.
+
+12
+00:00:34,492 --> 00:00:37,543
+There are two kinds of charge: positive
+and negative.
+
+13
+00:00:37,993 --> 00:00:41,108
+Like charges repel, and opposite charges
+attract.
+
+14
+00:00:42,258 --> 00:00:44,903
+Charge comes from the particles inside
+atoms.
+
+15
+00:00:45,353 --> 00:00:50,782
+Protons carry positive charge, electrons
+carry negative charge, and neutrons carry
+
+16
+00:00:50,782 --> 00:00:51,113
+none.
+
+17
+00:00:52,263 --> 00:00:54,034
+Charge is measured in coulombs.
+
+18
+00:00:54,484 --> 00:00:59,874
+The smallest unit is the elementary
+charge, e: one point six times ten to the
+
+19
+00:00:59,874 --> 00:01:01,694
+minus nineteenth coulombs.
+
+20
+00:01:02,144 --> 00:01:04,790
+Every charge is a whole number multiple of
+e.
+
+21
+00:01:05,940 --> 00:01:10,484
+An object is neutral when it has equal
+numbers of protons and electrons.
+
+22
+00:01:10,934 --> 00:01:15,734
+It becomes charged by gaining or losing
+electrons. The protons stay put.
+
+23
+00:01:16,884 --> 00:01:21,129
+Charge is conserved: it can be moved, but
+never created or destroyed.
+
+24
+00:01:21,579 --> 00:01:25,142
+The total charge of an isolated system
+stays constant.
+
+25
+00:01:26,292 --> 00:01:27,657
+Now try one yourself.
+
+26
+00:01:28,107 --> 00:01:32,935
+An object gains five times ten to the
+twelfth extra electrons. What's its
+
+27
+00:01:32,935 --> 00:01:33,398
+charge?
+
+28
+00:01:33,848 --> 00:01:35,042
+Pause the video now.
+
+29
+00:01:35,492 --> 00:01:40,975
+Five times ten to the twelfth, times minus
+one point six times ten to the minus
+
+30
+00:01:40,975 --> 00:01:45,626
+nineteenth, is minus eight times ten to
+the minus seventh coulombs.
+
+31
+00:01:45,926 --> 00:01:49,083
+Now let's work through a complete example,
+step by step.
+
+32
+00:01:50,233 --> 00:01:53,519
+A neutral glass rod is rubbed with a
+neutral piece of silk.
+
+33
+00:01:53,969 --> 00:01:57,894
+Two times ten to the tenth electrons move
+from the rod to the silk.
+
+34
+00:01:58,344 --> 00:02:03,295
+Find the charge on each object. Then find
+how many electrons make up one
+
+35
+00:02:03,295 --> 00:02:04,189
+microcoulomb.
+
+36
+00:02:05,339 --> 00:02:07,878
+Charge is the number of electrons, times
+e.
+
+37
+00:02:08,328 --> 00:02:11,101
+Charge is conserved, so the total stays
+zero.
+
+38
+00:02:12,251 --> 00:02:17,064
+Two times ten to the tenth, times one
+point six times ten to the minus
+
+39
+00:02:17,064 --> 00:02:21,809
+nineteenth, is three point two times ten
+to the minus ninth coulombs.
+
+40
+00:02:22,259 --> 00:02:27,165
+The rod lost electrons, so it's positive:
+plus three point two nanocoulombs.
+
+41
+00:02:27,615 --> 00:02:32,031
+The silk gained them, so it's negative:
+minus three point two nanocoulombs.
+
+42
+00:02:32,481 --> 00:02:38,407
+For one microcoulomb, divide ten to the
+minus sixth by e: six point two five times
+
+43
+00:02:38,407 --> 00:02:40,503
+ten to the twelfth electrons.
+
+44
+00:02:41,653 --> 00:02:46,694
+The rod has plus three point two
+nanocoulombs, and the silk has minus three
+
+45
+00:02:46,694 --> 00:02:50,997
+point two. One microcoulomb is more than
+six trillion electrons.
+
+46
+00:02:51,447 --> 00:02:55,799
+The total charge is still zero, exactly as
+conservation requires.
+
+47
+00:02:56,249 --> 00:02:59,790
+Tip: the object that loses electrons
+becomes positive.
+
+48
+00:03:00,240 --> 00:03:03,739
+Tip: only electrons move. Protons stay in
+the nucleus.
+
+49
+00:03:04,889 --> 00:03:10,331
+Your turn. A small sphere has a charge of
+minus four point eight times ten to the
+
+50
+00:03:10,331 --> 00:03:14,766
+minus nineteenth coulombs. How many extra
+electrons does it carry?
+
+51
+00:03:15,216 --> 00:03:16,411
+Pause the video now.
+
+52
+00:03:16,861 --> 00:03:22,254
+Divide by e: four point eight over one
+point six is three. It carries three extra
+
+53
+00:03:22,254 --> 00:03:22,919
+electrons.
+
+54
+00:03:23,219 --> 00:03:26,568
+Shuffle across a carpet, touch a doorknob,
+and you get a shock.
+
+55
+00:03:27,018 --> 00:03:29,429
+You've just moved charge in two different
+ways.
+
+56
+00:03:30,579 --> 00:03:35,134
+Charging by friction: rubbing two
+materials transfers electrons from one to
+
+57
+00:03:35,134 --> 00:03:35,742
+the other.
+
+58
+00:03:36,192 --> 00:03:39,349
+One ends up negative, and the other
+equally positive.
+
+59
+00:03:40,499 --> 00:03:43,400
+Conductors, like metals, let charge move
+freely.
+
+60
+00:03:43,850 --> 00:03:47,136
+Insulators, like rubber and glass, hold
+charge in place.
+
+61
+00:03:48,286 --> 00:03:53,190
+Charging by conduction: touch a charged
+object to a neutral conductor, and the
+
+62
+00:03:53,190 --> 00:03:54,259
+charge is shared.
+
+63
+00:03:54,709 --> 00:03:57,802
+Two identical spheres end up with equal
+charges.
+
+64
+00:03:58,952 --> 00:04:04,366
+A nearby charge can also separate the
+charges inside a neutral conductor. That's
+
+65
+00:04:04,366 --> 00:04:05,246
+polarization.
+
+66
+00:04:05,696 --> 00:04:09,920
+The near side becomes oppositely charged,
+so the object is attracted.
+
+67
+00:04:11,070 --> 00:04:14,931
+Charging by induction uses that
+separation, without touching.
+
+68
+00:04:15,381 --> 00:04:20,140
+Bring a charged rod near, connect the
+conductor to ground, remove the ground,
+
+69
+00:04:20,140 --> 00:04:21,376
+then remove the rod.
+
+70
+00:04:21,826 --> 00:04:24,407
+The conductor is left with the opposite
+charge.
+
+71
+00:04:25,557 --> 00:04:26,922
+Now try one yourself.
+
+72
+00:04:27,372 --> 00:04:32,257
+Two identical metal spheres carry plus
+eight microcoulombs, and minus two
+
+73
+00:04:32,257 --> 00:04:36,674
+microcoulombs. They touch, then separate.
+Find the charge on each.
+
+74
+00:04:37,124 --> 00:04:38,318
+Pause the video now.
+
+75
+00:04:38,768 --> 00:04:43,977
+The total is plus six microcoulombs,
+shared equally: plus three microcoulombs
+
+76
+00:04:43,977 --> 00:04:44,315
+each.
+
+77
+00:04:44,615 --> 00:04:47,772
+Now let's work through a complete example,
+step by step.
+
+78
+00:04:48,922 --> 00:04:54,375
+Three identical metal spheres sit on
+insulating stands. Sphere A carries plus
+
+79
+00:04:54,375 --> 00:04:57,349
+twelve microcoulombs. B and C are neutral.
+
+80
+00:04:57,799 --> 00:05:02,428
+A touches B, and they're separated. Then B
+touches C, and they're separated.
+
+81
+00:05:02,878 --> 00:05:04,990
+Find the final charge on each sphere.
+
+82
+00:05:06,140 --> 00:05:10,258
+When identical conductors touch, they
+share the total charge equally.
+
+83
+00:05:10,708 --> 00:05:12,649
+The total charge never changes.
+
+84
+00:05:13,799 --> 00:05:16,594
+A and B share twelve microcoulombs: six
+each.
+
+85
+00:05:17,044 --> 00:05:20,158
+Then B and C share six microcoulombs:
+three each.
+
+86
+00:05:20,608 --> 00:05:23,787
+Check the total: six, plus three, plus
+three, is twelve.
+
+87
+00:05:24,937 --> 00:05:29,225
+A ends with plus six microcoulombs, and B
+and C with plus three each.
+
+88
+00:05:29,675 --> 00:05:33,558
+Electrons actually flowed toward the
+positive sphere each time.
+
+89
+00:05:34,008 --> 00:05:37,336
+Tip: equal sharing only works for
+identical spheres.
+
+90
+00:05:37,786 --> 00:05:40,986
+Tip: always check that the total charge is
+unchanged.
+
+91
+00:05:42,136 --> 00:05:47,062
+Your turn. A negatively charged rod is
+held near a metal sphere. The sphere is
+
+92
+00:05:47,062 --> 00:05:52,368
+grounded, the ground is removed, and then
+the rod is removed. What's the sign of the
+
+93
+00:05:52,368 --> 00:05:53,378
+sphere's charge?
+
+94
+00:05:53,828 --> 00:05:55,023
+Pause the video now.
+
+95
+00:05:55,473 --> 00:06:00,337
+The rod pushes electrons off the sphere,
+into the ground. So the sphere is left
+
+96
+00:06:00,337 --> 00:06:00,892
+positive.
+
+97
+00:06:01,192 --> 00:06:03,880
+How strong is the force between two
+charges?
+
+98
+00:06:04,330 --> 00:06:05,887
+Coulomb's law gives the answer.
+
+99
+00:06:07,037 --> 00:06:11,738
+The force is proportional to the product
+of the charges, and inversely proportional
+
+100
+00:06:11,738 --> 00:06:13,437
+to the square of the distance.
+
+101
+00:06:13,887 --> 00:06:17,471
+F equals k, times q one q two, over r
+squared.
+
+102
+00:06:18,621 --> 00:06:23,861
+k is Coulomb's constant: nine times ten to
+the ninth newton meters squared per
+
+103
+00:06:23,861 --> 00:06:24,936
+coulomb squared.
+
+104
+00:06:25,386 --> 00:06:28,501
+The force acts along the line joining the
+two charges.
+
+105
+00:06:29,651 --> 00:06:32,616
+Double the distance, and the force drops
+to one quarter.
+
+106
+00:06:33,066 --> 00:06:35,306
+Double one charge, and the force doubles.
+
+107
+00:06:36,456 --> 00:06:41,496
+By Newton's third law, the two charges
+feel forces of equal size, in opposite
+
+108
+00:06:41,496 --> 00:06:42,216
+directions.
+
+109
+00:06:42,666 --> 00:06:45,141
+That's true even when the charges are
+different.
+
+110
+00:06:46,291 --> 00:06:51,173
+Example: two charges of plus two
+microcoulombs each, zero point three
+
+111
+00:06:51,173 --> 00:06:52,093
+meters apart.
+
+112
+00:06:52,543 --> 00:06:58,558
+The force is nine times ten to the ninth,
+times four times ten to the minus twelfth,
+
+113
+00:06:58,558 --> 00:07:02,997
+over zero point zero nine: zero point four
+newtons, repulsive.
+
+114
+00:07:04,147 --> 00:07:05,512
+Now try one yourself.
+
+115
+00:07:05,962 --> 00:07:10,827
+Two charges repel with a force of eight
+newtons. The distance between them is
+
+116
+00:07:10,827 --> 00:07:12,597
+doubled. Find the new force.
+
+117
+00:07:13,047 --> 00:07:14,241
+Pause the video now.
+
+118
+00:07:14,691 --> 00:07:17,614
+The force falls by a factor of four: two
+newtons.
+
+119
+00:07:17,914 --> 00:07:21,071
+Now let's work through a complete example,
+step by step.
+
+120
+00:07:22,221 --> 00:07:28,214
+Three charges sit on a line. Plus four
+microcoulombs at x equals zero. Minus two
+
+121
+00:07:28,214 --> 00:07:34,357
+microcoulombs at zero point two meters.
+And plus three microcoulombs at zero point
+
+122
+00:07:34,357 --> 00:07:35,256
+five meters.
+
+123
+00:07:35,706 --> 00:07:37,754
+Find the net force on the middle charge.
+
+124
+00:07:38,904 --> 00:07:42,232
+Use Coulomb's law for each pair, with
+magnitudes only.
+
+125
+00:07:42,682 --> 00:07:45,839
+Then set each direction from attract or
+repel, and add.
+
+126
+00:07:46,989 --> 00:07:52,562
+The left pair is zero point two meters
+apart. Nine times ten to the ninth, times
+
+127
+00:07:52,562 --> 00:07:58,135
+eight times ten to the minus twelfth, over
+zero point zero four: one point eight
+
+128
+00:07:58,135 --> 00:07:59,597
+newtons, to the left.
+
+129
+00:08:00,047 --> 00:08:05,378
+The right pair is zero point three meters
+apart. That gives zero point six newtons,
+
+130
+00:08:05,378 --> 00:08:06,213
+to the right.
+
+131
+00:08:06,663 --> 00:08:09,223
+Subtract: one point two newtons, to the
+left.
+
+132
+00:08:10,373 --> 00:08:15,420
+The net force on the middle charge is one
+point two newtons, toward the plus four
+
+133
+00:08:15,420 --> 00:08:16,666
+microcoulomb charge.
+
+134
+00:08:17,116 --> 00:08:19,079
+The closer, larger charge wins.
+
+135
+00:08:19,529 --> 00:08:22,473
+Tip: find magnitudes first, and directions
+second.
+
+136
+00:08:22,923 --> 00:08:26,677
+Tip: convert microcoulombs to coulombs
+before you calculate.
+
+137
+00:08:27,827 --> 00:08:32,623
+Your turn. Two charges of plus one
+microcoulomb each are one meter apart.
+
+138
+00:08:32,623 --> 00:08:34,462
+Find the force between them.
+
+139
+00:08:34,912 --> 00:08:36,107
+Pause the video now.
+
+140
+00:08:36,557 --> 00:08:42,036
+Nine times ten to the ninth, times ten to
+the minus twelfth, over one: nine times
+
+141
+00:08:42,036 --> 00:08:44,877
+ten to the minus third newtons, repulsive.
+
+142
+00:08:45,176 --> 00:08:48,312
+How does one charge push another, across
+empty space?
+
+143
+00:08:48,762 --> 00:08:50,405
+It creates an electric field.
+
+144
+00:08:51,555 --> 00:08:56,788
+The electric field at a point is the force
+per unit charge on a small positive test
+
+145
+00:08:56,788 --> 00:08:57,229
+charge.
+
+146
+00:08:57,679 --> 00:09:00,517
+E equals F over q, in newtons per coulomb.
+
+147
+00:09:01,667 --> 00:09:04,995
+So the force on any charge in a field is q
+times E.
+
+148
+00:09:05,445 --> 00:09:10,482
+A positive charge is pushed along the
+field. A negative charge is pushed against
+
+149
+00:09:10,482 --> 00:09:10,671
+it.
+
+150
+00:09:11,821 --> 00:09:15,789
+For a point charge, the field strength is
+k q over r squared.
+
+151
+00:09:16,239 --> 00:09:19,994
+It points away from a positive charge, and
+toward a negative one.
+
+152
+00:09:21,144 --> 00:09:23,384
+Field lines show the direction of the
+field.
+
+153
+00:09:23,834 --> 00:09:26,821
+Where the lines are closer together, the
+field is stronger.
+
+154
+00:09:27,971 --> 00:09:31,235
+When there are several charges, the fields
+add as vectors.
+
+155
+00:09:31,685 --> 00:09:35,461
+Find the field from each charge, then add
+them, with their directions.
+
+156
+00:09:36,611 --> 00:09:37,976
+Now try one yourself.
+
+157
+00:09:38,426 --> 00:09:42,944
+Find the field strength zero point two
+meters from a charge of plus four
+
+158
+00:09:42,944 --> 00:09:43,759
+nanocoulombs.
+
+159
+00:09:44,209 --> 00:09:45,404
+Pause the video now.
+
+160
+00:09:45,854 --> 00:09:51,334
+Nine times ten to the ninth, times four
+times ten to the minus ninth, is thirty
+
+161
+00:09:51,334 --> 00:09:57,160
+six. Divide by zero point zero four: nine
+hundred newtons per coulomb, pointing away
+
+162
+00:09:57,160 --> 00:09:58,270
+from the charge.
+
+163
+00:09:58,570 --> 00:10:01,727
+Now let's work through a complete example,
+step by step.
+
+164
+00:10:02,877 --> 00:10:08,822
+A charge of plus eight nanocoulombs is at
+x equals zero, and a charge of minus eight
+
+165
+00:10:08,822 --> 00:10:11,795
+nanocoulombs is at zero point four meters.
+
+166
+00:10:12,245 --> 00:10:17,274
+Find the electric field at the midpoint.
+Then find the force on an electron placed
+
+167
+00:10:17,274 --> 00:10:17,642
+there.
+
+168
+00:10:18,792 --> 00:10:21,779
+Each charge's field is k q over r squared.
+
+169
+00:10:22,229 --> 00:10:27,083
+The field points away from the positive
+charge, and toward the negative one. At
+
+170
+00:10:27,083 --> 00:10:29,418
+the midpoint, both point the same way.
+
+171
+00:10:29,868 --> 00:10:31,681
+The force on a charge is q E.
+
+172
+00:10:32,831 --> 00:10:38,518
+The midpoint is zero point two meters from
+each. Nine times ten to the ninth, times
+
+173
+00:10:38,518 --> 00:10:43,794
+eight times ten to the minus ninth, is
+seventy two. Divide by zero point zero
+
+174
+00:10:43,794 --> 00:10:46,741
+four: eighteen hundred newtons per
+coulomb.
+
+175
+00:10:47,191 --> 00:10:51,543
+They point the same way, so they add:
+thirty six hundred newtons per coulomb.
+
+176
+00:10:51,993 --> 00:10:57,643
+For the electron: one point six times ten
+to the minus nineteenth, times thirty six
+
+177
+00:10:57,643 --> 00:11:02,681
+hundred, is five point seven six times ten
+to the minus sixteenth newtons.
+
+178
+00:11:03,831 --> 00:11:09,096
+The field is thirty six hundred newtons
+per coulomb, toward the negative charge.
+
+179
+00:11:09,096 --> 00:11:14,427
+The electron feels five point seven six
+times ten to the minus sixteenth newtons,
+
+180
+00:11:14,427 --> 00:11:16,204
+toward the positive charge.
+
+181
+00:11:16,654 --> 00:11:20,537
+The electron is negative, so its force is
+opposite to the field.
+
+182
+00:11:20,987 --> 00:11:23,056
+Tip: draw each field arrow before you add.
+
+183
+00:11:23,506 --> 00:11:27,005
+Tip: the field exists whether or not a
+charge is placed there.
+
+184
+00:11:28,155 --> 00:11:33,558
+Your turn. A field of two thousand newtons
+per coulomb points to the right. Find the
+
+185
+00:11:33,558 --> 00:11:36,517
+force on a charge of plus three
+microcoulombs.
+
+186
+00:11:36,967 --> 00:11:38,162
+Pause the video now.
+
+187
+00:11:38,612 --> 00:11:43,623
+Three times ten to the minus sixth, times
+two thousand, is six times ten to the
+
+188
+00:11:43,623 --> 00:11:45,780
+minus third newtons, to the right.
+
+189
+00:11:46,080 --> 00:11:48,640
+A point charge's field weakens with
+distance.
+
+190
+00:11:49,090 --> 00:11:52,290
+But some arrangements give a field that's
+the same everywhere.
+
+191
+00:11:53,440 --> 00:11:58,762
+Two large parallel plates, with equal and
+opposite charges, create a uniform field
+
+192
+00:11:58,762 --> 00:11:59,605
+between them.
+
+193
+00:12:00,055 --> 00:12:03,042
+It points from the positive plate to the
+negative plate.
+
+194
+00:12:04,192 --> 00:12:08,480
+In a uniform field, the strength and
+direction are the same at every point.
+
+195
+00:12:08,930 --> 00:12:11,597
+The field lines are parallel, and evenly
+spaced.
+
+196
+00:12:12,747 --> 00:12:16,096
+The field between the plates is Q over
+epsilon naught A.
+
+197
+00:12:16,546 --> 00:12:21,711
+Epsilon naught is eight point eight five
+times ten to the minus twelfth. More
+
+198
+00:12:21,711 --> 00:12:24,930
+charge on a smaller area means a stronger
+field.
+
+199
+00:12:26,080 --> 00:12:30,952
+Outside a uniformly charged sphere, the
+field is the same as if all the charge
+
+200
+00:12:30,952 --> 00:12:32,139
+were at the center.
+
+201
+00:12:32,589 --> 00:12:36,770
+E equals k Q over r squared, with r
+measured from the center.
+
+202
+00:12:37,920 --> 00:12:41,141
+Inside a charged conducting sphere, the
+field is zero.
+
+203
+00:12:41,591 --> 00:12:43,895
+All of the excess charge sits on the
+surface.
+
+204
+00:12:45,045 --> 00:12:46,411
+Now try one yourself.
+
+205
+00:12:46,861 --> 00:12:52,665
+A metal sphere of radius zero point one
+meters carries plus two nanocoulombs. Find
+
+206
+00:12:52,665 --> 00:12:56,205
+the field zero point three meters from its
+center.
+
+207
+00:12:56,655 --> 00:12:57,849
+Pause the video now.
+
+208
+00:12:58,299 --> 00:13:04,075
+Treat it as a point charge. Nine times ten
+to the ninth, times two times ten to the
+
+209
+00:13:04,075 --> 00:13:09,711
+minus ninth, is eighteen. Divide by zero
+point zero nine: two hundred newtons per
+
+210
+00:13:09,711 --> 00:13:10,267
+coulomb.
+
+211
+00:13:10,568 --> 00:13:13,725
+Now let's work through a complete example,
+step by step.
+
+212
+00:13:14,875 --> 00:13:20,028
+Two square plates, zero point two meters
+on a side, face each other. They carry
+
+213
+00:13:20,028 --> 00:13:24,006
+charges of plus and minus three point five
+four nanocoulombs.
+
+214
+00:13:24,456 --> 00:13:29,537
+A dust particle with a charge of plus two
+times ten to the minus twelfth coulombs
+
+215
+00:13:29,537 --> 00:13:30,792
+floats between them.
+
+216
+00:13:31,242 --> 00:13:34,954
+Find the field between the plates, and the
+force on the dust particle.
+
+217
+00:13:36,104 --> 00:13:40,029
+The field between parallel plates is Q
+over epsilon naught A.
+
+218
+00:13:40,479 --> 00:13:44,669
+The force is q E, and the field is
+uniform, so the force is the same
+
+219
+00:13:44,669 --> 00:13:46,517
+everywhere between the plates.
+
+220
+00:13:47,667 --> 00:13:52,701
+The area is zero point two squared: zero
+point zero four square meters.
+
+221
+00:13:53,151 --> 00:13:58,965
+Epsilon naught times A is three point five
+four times ten to the minus thirteenth. So
+
+222
+00:13:58,965 --> 00:14:02,111
+the field is ten thousand newtons per
+coulomb.
+
+223
+00:14:02,561 --> 00:14:07,954
+Two times ten to the minus twelfth, times
+ten to the fourth, is two times ten to the
+
+224
+00:14:07,954 --> 00:14:09,303
+minus eighth newtons.
+
+225
+00:14:10,453 --> 00:14:15,345
+The field is ten thousand newtons per
+coulomb, and the force on the dust is two
+
+226
+00:14:15,345 --> 00:14:19,370
+times ten to the minus eighth newtons,
+toward the negative plate.
+
+227
+00:14:19,820 --> 00:14:23,468
+Doubling the charge on the plates would
+double the field, and the force.
+
+228
+00:14:23,918 --> 00:14:27,907
+Tip: the field between the plates doesn't
+depend on where the particle is.
+
+229
+00:14:28,357 --> 00:14:31,152
+Tip: use the area of one plate, in square
+meters.
+
+230
+00:14:32,302 --> 00:14:38,275
+Your turn. A metal sphere of radius zero
+point zero five meters carries plus five
+
+231
+00:14:38,275 --> 00:14:43,289
+nanocoulombs. Find the field zero point
+five meters from its center.
+
+232
+00:14:43,739 --> 00:14:44,933
+Pause the video now.
+
+233
+00:14:45,383 --> 00:14:51,096
+Treat it as a point charge. Nine times ten
+to the ninth, times five times ten to the
+
+234
+00:14:51,096 --> 00:14:56,877
+minus ninth, is forty five. Divide by zero
+point two five: one hundred eighty newtons
+
+235
+00:14:56,877 --> 00:14:57,693
+per coulomb.
+
+236
+00:14:58,143 --> 00:14:59,913
+Next, electric potential energy.
+
+237
+00:15:01,063 --> 00:15:05,763
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+238
+00:15:05,763 --> 00:15:07,122
+don't miss the next one.
+
