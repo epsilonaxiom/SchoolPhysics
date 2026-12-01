@@ -1,0 +1,1115 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,370
+This is AP Physics 2, Unit 12, Magnetism
+and Electromagnetism, Part 2. In this
+
+3
+00:00:08,370 --> 00:00:12,845
+video, we'll cover four topics, each with
+a worked example.
+
+4
+00:00:13,295 --> 00:00:14,361
+Magnetic Flux.
+
+5
+00:00:14,811 --> 00:00:16,518
+Faraday's Law and Lenz's Law.
+
+6
+00:00:16,968 --> 00:00:18,973
+Motional EMF and Generators.
+
+7
+00:00:19,423 --> 00:00:21,258
+Transformers and AC Basics.
+
+8
+00:00:21,708 --> 00:00:25,463
+And at the end, one bigger problem that
+puts the whole unit together.
+
+9
+00:00:25,913 --> 00:00:27,001
+Let's get started.
+
+10
+00:00:28,650 --> 00:00:33,173
+Hold a hoop in the rain. How much rain
+passes through depends on how you tilt it.
+
+11
+00:00:33,623 --> 00:00:35,543
+Magnetic flux works the same way.
+
+12
+00:00:36,693 --> 00:00:40,234
+Magnetic flux measures how much field
+passes through a surface.
+
+13
+00:00:40,684 --> 00:00:44,567
+Flux equals B, times the area, times the
+cosine of theta.
+
+14
+00:00:45,717 --> 00:00:50,389
+Theta is the angle between the field and
+the line perpendicular to the surface.
+
+15
+00:00:50,839 --> 00:00:55,523
+When the field goes straight through,
+theta is zero, and the flux is as large as
+
+16
+00:00:55,523 --> 00:00:56,108
+it can be.
+
+17
+00:00:57,258 --> 00:01:00,842
+When the field runs along the surface,
+theta is ninety degrees.
+
+18
+00:01:01,292 --> 00:01:04,108
+No field lines pass through, so the flux
+is zero.
+
+19
+00:01:05,258 --> 00:01:10,293
+Flux is measured in webers. One weber is
+one tesla times one square meter.
+
+20
+00:01:10,743 --> 00:01:15,574
+For a coil with N turns, the total flux
+linked is N times the flux through one
+
+21
+00:01:15,574 --> 00:01:15,884
+loop.
+
+22
+00:01:17,034 --> 00:01:18,997
+There are three ways to change the flux.
+
+23
+00:01:19,447 --> 00:01:23,745
+Change the field strength, change the
+area, or change the angle. Each one
+
+24
+00:01:23,745 --> 00:01:25,335
+matters in the next lesson.
+
+25
+00:01:26,485 --> 00:01:27,850
+Now try one yourself.
+
+26
+00:01:28,300 --> 00:01:33,840
+A field of zero point four teslas passes
+straight through a loop with an area of
+
+27
+00:01:33,840 --> 00:01:37,303
+zero point zero five square meters. Find
+the flux.
+
+28
+00:01:37,753 --> 00:01:38,947
+Pause the video now.
+
+29
+00:01:39,397 --> 00:01:45,157
+Zero point four times zero point zero five
+is zero point zero two webers.
+
+30
+00:01:45,457 --> 00:01:48,614
+Now let's work through a complete example,
+step by step.
+
+31
+00:01:49,764 --> 00:01:55,415
+A square loop, zero point two meters on
+each side, sits in a uniform field of zero
+
+32
+00:01:55,415 --> 00:01:56,655
+point five teslas.
+
+33
+00:01:57,105 --> 00:02:02,257
+Find the flux when the angle between the
+field and the loop's normal is zero, sixty
+
+34
+00:02:02,257 --> 00:02:03,996
+degrees, and ninety degrees.
+
+35
+00:02:04,446 --> 00:02:09,387
+Then find the total flux through a fifty
+turn coil of the same size, at zero
+
+36
+00:02:09,387 --> 00:02:09,907
+degrees.
+
+37
+00:02:11,057 --> 00:02:14,214
+Flux is B, times A, times the cosine of
+theta.
+
+38
+00:02:14,664 --> 00:02:16,798
+The area of a square is the side squared.
+
+39
+00:02:17,948 --> 00:02:22,150
+Zero point two squared is zero point zero
+four square meters.
+
+40
+00:02:22,600 --> 00:02:28,906
+At zero degrees, the cosine is one. The
+flux is zero point five times zero point
+
+41
+00:02:28,906 --> 00:02:31,902
+zero four: zero point zero two webers.
+
+42
+00:02:32,352 --> 00:02:37,984
+At sixty degrees, the cosine is one half,
+so the flux is zero point zero one webers.
+
+43
+00:02:38,434 --> 00:02:42,039
+At ninety degrees, the cosine is zero, and
+so is the flux.
+
+44
+00:02:42,489 --> 00:02:46,990
+For fifty turns, multiply the single-loop
+flux by fifty: one weber.
+
+45
+00:02:48,140 --> 00:02:53,604
+The flux is zero point zero two webers
+straight on, half that at sixty degrees,
+
+46
+00:02:53,604 --> 00:02:56,716
+and zero at ninety. The coil links one
+weber.
+
+47
+00:02:57,166 --> 00:03:01,284
+Tilting the loop changes the flux, even
+though the field never changed.
+
+48
+00:03:01,734 --> 00:03:05,019
+Tip: theta is measured from the normal,
+not from the surface.
+
+49
+00:03:05,469 --> 00:03:10,525
+Tip: check the extremes. Field straight
+through is the maximum. Field along the
+
+50
+00:03:10,525 --> 00:03:11,549
+surface is zero.
+
+51
+00:03:12,699 --> 00:03:18,420
+Your turn. A circular loop of radius zero
+point one meters faces a field of zero
+
+52
+00:03:18,420 --> 00:03:21,638
+point two teslas, straight on. Find the
+flux.
+
+53
+00:03:22,088 --> 00:03:23,282
+Pause the video now.
+
+54
+00:03:23,732 --> 00:03:29,418
+The area is pi times zero point one
+squared: zero point zero three one four.
+
+55
+00:03:29,418 --> 00:03:35,103
+Times zero point two is six point three
+times ten to the minus third webers.
+
+56
+00:03:35,403 --> 00:03:40,246
+Push a magnet into a coil of wire, and a
+current flows, with no battery anywhere.
+
+57
+00:03:40,696 --> 00:03:42,680
+This is electromagnetic induction.
+
+58
+00:03:43,830 --> 00:03:47,776
+Faraday's law says a changing magnetic
+flux induces an emf.
+
+59
+00:03:48,226 --> 00:03:52,881
+The size of the emf equals the number of
+turns, times the rate of change of the
+
+60
+00:03:52,881 --> 00:03:53,176
+flux.
+
+61
+00:03:54,326 --> 00:03:55,627
+Only a change matters.
+
+62
+00:03:56,077 --> 00:04:01,319
+A strong magnet sitting still inside a
+coil induces nothing. Move it faster, and
+
+63
+00:04:01,319 --> 00:04:02,498
+the emf is larger.
+
+64
+00:04:03,648 --> 00:04:05,355
+Lenz's law gives the direction.
+
+65
+00:04:05,805 --> 00:04:10,605
+The induced current creates a magnetic
+field that opposes the change in flux.
+
+66
+00:04:11,755 --> 00:04:15,403
+Push a north pole toward a loop, and the
+flux through it increases.
+
+67
+00:04:15,853 --> 00:04:20,205
+The induced current makes a field that
+points back at the magnet, and repels it.
+
+68
+00:04:21,355 --> 00:04:24,171
+Lenz's law is really conservation of
+energy.
+
+69
+00:04:24,621 --> 00:04:28,956
+You must do work to push the magnet in,
+and that work becomes the electrical
+
+70
+00:04:28,956 --> 00:04:30,040
+energy in the loop.
+
+71
+00:04:31,190 --> 00:04:32,555
+Now try one yourself.
+
+72
+00:04:33,005 --> 00:04:38,826
+The flux through a single loop rises from
+zero point one to zero point five webers
+
+73
+00:04:38,826 --> 00:04:41,453
+in two seconds. Find the induced emf.
+
+74
+00:04:41,903 --> 00:04:43,098
+Pause the video now.
+
+75
+00:04:43,548 --> 00:04:49,115
+The change is zero point four webers.
+Divided by two seconds, that's zero point
+
+76
+00:04:49,115 --> 00:04:49,820
+two volts.
+
+77
+00:04:50,120 --> 00:04:53,277
+Now let's work through a complete example,
+step by step.
+
+78
+00:04:54,427 --> 00:05:00,328
+A coil has two hundred turns, each with an
+area of zero point zero one square meters,
+
+79
+00:05:00,328 --> 00:05:02,897
+and a total resistance of eight ohms.
+
+80
+00:05:03,347 --> 00:05:08,869
+A field points into the page, straight
+through the coil. It increases from zero
+
+81
+00:05:08,869 --> 00:05:13,203
+point one to zero point five teslas in
+zero point two seconds.
+
+82
+00:05:13,653 --> 00:05:17,813
+Find the induced emf, the induced current,
+and the direction of that current.
+
+83
+00:05:18,963 --> 00:05:20,605
+Faraday's law gives the size.
+
+84
+00:05:21,055 --> 00:05:24,042
+Lenz's law gives the direction: oppose the
+change.
+
+85
+00:05:25,192 --> 00:05:30,258
+The field changes by zero point four
+teslas. Times the area, that's a flux
+
+86
+00:05:30,258 --> 00:05:34,365
+change of four times ten to the minus
+third webers per turn.
+
+87
+00:05:34,815 --> 00:05:40,282
+Two hundred, times four times ten to the
+minus third, over zero point two, is four
+
+88
+00:05:40,282 --> 00:05:40,682
+volts.
+
+89
+00:05:41,132 --> 00:05:44,673
+Four volts over eight ohms is zero point
+five amperes.
+
+90
+00:05:45,123 --> 00:05:50,160
+The flux into the page is increasing. So
+the induced field points out of the page,
+
+91
+00:05:50,160 --> 00:05:53,785
+and by the right hand rule the current is
+counterclockwise.
+
+92
+00:05:54,935 --> 00:05:59,013
+The coil produces four volts, and a
+counterclockwise current of half an
+
+93
+00:05:59,013 --> 00:05:59,415
+ampere.
+
+94
+00:05:59,865 --> 00:06:04,590
+Once the field stops changing, the emf
+drops to zero, however strong the field
+
+95
+00:06:04,590 --> 00:06:04,771
+is.
+
+96
+00:06:05,221 --> 00:06:09,680
+Tip: the induced field opposes the change
+in flux, not the flux itself.
+
+97
+00:06:10,130 --> 00:06:12,029
+Tip: don't forget the number of turns.
+
+98
+00:06:13,179 --> 00:06:18,796
+Your turn. The same change in field takes
+zero point four seconds instead. Find the
+
+99
+00:06:18,796 --> 00:06:19,067
+emf.
+
+100
+00:06:19,517 --> 00:06:20,711
+Pause the video now.
+
+101
+00:06:21,161 --> 00:06:25,343
+Twice the time means half the rate of
+change, so the emf is two volts.
+
+102
+00:06:25,642 --> 00:06:29,077
+Almost all of the world's electricity is
+made the same way.
+
+103
+00:06:29,527 --> 00:06:32,876
+Something spins a coil of wire inside a
+magnetic field.
+
+104
+00:06:34,026 --> 00:06:37,631
+Slide a metal rod along two rails, through
+a magnetic field.
+
+105
+00:06:38,081 --> 00:06:42,327
+The area of the loop changes, so the flux
+changes, and an emf appears.
+
+106
+00:06:43,477 --> 00:06:45,034
+This is called motional emf.
+
+107
+00:06:45,484 --> 00:06:48,812
+It equals B, times the length of the rod,
+times its speed.
+
+108
+00:06:49,962 --> 00:06:53,909
+The induced current feels a magnetic force
+that opposes the motion.
+
+109
+00:06:54,359 --> 00:06:59,057
+To keep the rod moving, you have to keep
+pushing. Your work becomes electrical
+
+110
+00:06:59,057 --> 00:06:59,479
+energy.
+
+111
+00:07:00,629 --> 00:07:02,741
+A generator spins a coil in a field.
+
+112
+00:07:03,191 --> 00:07:07,994
+The angle keeps changing, so the flux
+rises and falls, and the emf swings back
+
+113
+00:07:07,994 --> 00:07:08,609
+and forth.
+
+114
+00:07:09,759 --> 00:07:11,189
+That's alternating current.
+
+115
+00:07:11,639 --> 00:07:17,431
+A generator is a motor run in reverse: it
+turns mechanical energy into electrical
+
+116
+00:07:17,431 --> 00:07:17,932
+energy.
+
+117
+00:07:19,082 --> 00:07:20,447
+Now try one yourself.
+
+118
+00:07:20,897 --> 00:07:27,038
+A rod zero point five meters long moves at
+four meters per second, perpendicular to a
+
+119
+00:07:27,038 --> 00:07:30,433
+field of zero point three teslas. Find the
+emf.
+
+120
+00:07:30,883 --> 00:07:32,078
+Pause the video now.
+
+121
+00:07:32,528 --> 00:07:38,117
+Zero point three, times zero point five,
+times four, is zero point six volts.
+
+122
+00:07:38,418 --> 00:07:41,575
+Now let's work through a complete example,
+step by step.
+
+123
+00:07:42,725 --> 00:07:48,072
+A metal rod slides at five meters per
+second along two rails that are zero point
+
+124
+00:07:48,072 --> 00:07:49,275
+four meters apart.
+
+125
+00:07:49,725 --> 00:07:55,211
+A field of zero point six teslas is
+perpendicular to the rails. The rails are
+
+126
+00:07:55,211 --> 00:07:57,277
+joined by a two ohm resistor.
+
+127
+00:07:57,727 --> 00:08:02,072
+Find the emf, the current, the force
+needed to keep the rod moving, and the
+
+128
+00:08:02,072 --> 00:08:02,420
+power.
+
+129
+00:08:03,570 --> 00:08:04,551
+Motional emf.
+
+130
+00:08:05,001 --> 00:08:08,692
+Ohm's law for the current, and the force
+on a current-carrying rod.
+
+131
+00:08:09,142 --> 00:08:12,363
+At constant speed, the push equals the
+magnetic force.
+
+132
+00:08:13,513 --> 00:08:18,761
+Zero point six, times zero point four,
+times five, is one point two volts.
+
+133
+00:08:19,211 --> 00:08:23,371
+One point two volts over two ohms is zero
+point six amperes.
+
+134
+00:08:23,821 --> 00:08:29,697
+Zero point six, times zero point four,
+times zero point six, is zero point one
+
+135
+00:08:29,697 --> 00:08:31,053
+four four newtons.
+
+136
+00:08:31,503 --> 00:08:35,322
+Times five meters per second: zero point
+seven two watts.
+
+137
+00:08:35,772 --> 00:08:41,919
+The resistor dissipates I squared R: zero
+point three six times two, also zero point
+
+138
+00:08:41,919 --> 00:08:43,089
+seven two watts.
+
+139
+00:08:44,239 --> 00:08:49,585
+The emf is one point two volts, the
+current is zero point six amperes, and a
+
+140
+00:08:49,585 --> 00:08:54,650
+push of zero point one four newtons
+delivers zero point seven two watts.
+
+141
+00:08:55,100 --> 00:09:00,135
+The mechanical power in equals the
+electrical power out. Energy is conserved.
+
+142
+00:09:00,585 --> 00:09:05,897
+Tip: the magnetic force on the rod always
+opposes its motion. That's Lenz's law.
+
+143
+00:09:06,347 --> 00:09:10,400
+Tip: L is the distance between the rails,
+not the full length of the rod.
+
+144
+00:09:11,550 --> 00:09:16,435
+Your turn. The rod's speed is doubled to
+ten meters per second. Find the new emf.
+
+145
+00:09:16,885 --> 00:09:18,080
+Pause the video now.
+
+146
+00:09:18,530 --> 00:09:22,903
+The emf is proportional to the speed, so
+it doubles: two point four volts.
+
+147
+00:09:23,203 --> 00:09:28,099
+Power lines carry hundreds of thousands of
+volts, but your outlet supplies just one
+
+148
+00:09:28,099 --> 00:09:28,984
+hundred twenty.
+
+149
+00:09:29,434 --> 00:09:31,589
+The device in between is a transformer.
+
+150
+00:09:32,739 --> 00:09:37,766
+In alternating current, the voltage and
+current reverse direction many times each
+
+151
+00:09:37,766 --> 00:09:38,200
+second.
+
+152
+00:09:38,650 --> 00:09:41,424
+In North America, the frequency is sixty
+hertz.
+
+153
+00:09:42,574 --> 00:09:45,859
+A transformer has two coils wound on one
+iron core.
+
+154
+00:09:46,309 --> 00:09:51,444
+Alternating current in the primary coil
+makes a changing flux, and that induces an
+
+155
+00:09:51,444 --> 00:09:53,072
+emf in the secondary coil.
+
+156
+00:09:54,222 --> 00:09:55,950
+The voltages follow the turns.
+
+157
+00:09:56,400 --> 00:10:01,270
+The secondary voltage over the primary
+voltage equals the secondary turns over
+
+158
+00:10:01,270 --> 00:10:02,394
+the primary turns.
+
+159
+00:10:03,544 --> 00:10:08,323
+More turns on the secondary steps the
+voltage up. Fewer turns steps it down.
+
+160
+00:10:08,773 --> 00:10:13,884
+An ideal transformer conserves power, so
+when the voltage goes up, the current goes
+
+161
+00:10:13,884 --> 00:10:14,192
+down.
+
+162
+00:10:15,342 --> 00:10:17,624
+That's why power is sent at high voltage.
+
+163
+00:10:18,074 --> 00:10:23,576
+A small current wastes far less energy as
+heat in the lines, because the loss is I
+
+164
+00:10:23,576 --> 00:10:27,802
+squared R. And transformers only work with
+alternating current.
+
+165
+00:10:28,952 --> 00:10:30,318
+Now try one yourself.
+
+166
+00:10:30,768 --> 00:10:35,975
+A transformer has five hundred turns on
+the primary, and fifty on the secondary.
+
+167
+00:10:35,975 --> 00:10:40,922
+The primary voltage is one hundred twenty
+volts. Find the secondary voltage.
+
+168
+00:10:41,372 --> 00:10:42,567
+Pause the video now.
+
+169
+00:10:43,017 --> 00:10:47,561
+The turns ratio is one tenth, so the
+secondary voltage is twelve volts.
+
+170
+00:10:47,861 --> 00:10:51,018
+Now let's work through a complete example,
+step by step.
+
+171
+00:10:52,168 --> 00:10:56,639
+A neighborhood transformer steps seven
+thousand two hundred volts down to two
+
+172
+00:10:56,639 --> 00:10:57,800
+hundred forty volts.
+
+173
+00:10:58,250 --> 00:11:03,280
+Its secondary coil has one hundred turns.
+A house draws fifty amperes from the
+
+174
+00:11:03,280 --> 00:11:03,925
+secondary.
+
+175
+00:11:04,375 --> 00:11:09,186
+Find the number of primary turns, the
+power delivered, and the primary current.
+
+176
+00:11:09,186 --> 00:11:11,074
+Treat the transformer as ideal.
+
+177
+00:11:12,224 --> 00:11:13,845
+Voltages follow the turns.
+
+178
+00:11:14,295 --> 00:11:16,556
+An ideal transformer conserves power.
+
+179
+00:11:17,706 --> 00:11:22,890
+The voltage ratio is seven thousand two
+hundred over two hundred forty: thirty.
+
+180
+00:11:23,340 --> 00:11:27,223
+So the primary needs thirty times as many
+turns: three thousand.
+
+181
+00:11:27,673 --> 00:11:32,266
+The power is fifty amperes times two
+hundred forty volts: twelve thousand
+
+182
+00:11:32,266 --> 00:11:32,644
+watts.
+
+183
+00:11:33,094 --> 00:11:38,246
+On the primary side, twelve thousand watts
+over seven thousand two hundred volts is
+
+184
+00:11:38,246 --> 00:11:39,984
+one point six seven amperes.
+
+185
+00:11:41,134 --> 00:11:46,404
+The primary has three thousand turns. The
+transformer delivers twelve kilowatts,
+
+186
+00:11:46,404 --> 00:11:50,884
+drawing only one point six seven amperes
+from the high voltage line.
+
+187
+00:11:51,334 --> 00:11:54,662
+Thirty times the voltage means one
+thirtieth of the current.
+
+188
+00:11:55,112 --> 00:11:59,272
+Tip: the side with more turns has the
+higher voltage and the lower current.
+
+189
+00:11:59,722 --> 00:12:04,436
+Tip: a transformer changes voltage and
+current, but never increases power.
+
+190
+00:12:05,586 --> 00:12:10,827
+Your turn. A step-up transformer raises
+one hundred twenty volts to six hundred
+
+191
+00:12:10,827 --> 00:12:15,272
+volts. Its primary has two hundred turns.
+Find the secondary turns.
+
+192
+00:12:15,722 --> 00:12:16,916
+Pause the video now.
+
+193
+00:12:17,366 --> 00:12:22,422
+The voltage goes up by a factor of five,
+so the secondary needs one thousand turns.
+
+194
+00:12:22,722 --> 00:12:27,459
+Now let's put the whole unit together,
+with one bigger problem that uses every
+
+195
+00:12:27,459 --> 00:12:28,674
+idea from this unit.
+
+196
+00:12:29,824 --> 00:12:35,193
+A solenoid has one thousand turns along a
+length of zero point five meters, and
+
+197
+00:12:35,193 --> 00:12:37,504
+carries a current of four amperes.
+
+198
+00:12:37,954 --> 00:12:42,688
+An electron inside moves at two times ten
+to the sixth meters per second,
+
+199
+00:12:42,688 --> 00:12:44,439
+perpendicular to the field.
+
+200
+00:12:44,889 --> 00:12:50,362
+A small coil also sits inside, facing the
+field: twenty turns, each of area four
+
+201
+00:12:50,362 --> 00:12:55,492
+times ten to the minus fourth square
+meters, with a resistance of two ohms.
+
+202
+00:12:55,942 --> 00:13:01,557
+Then the solenoid is switched off, and its
+field falls to zero in zero point zero one
+
+203
+00:13:01,557 --> 00:13:02,086
+seconds.
+
+204
+00:13:02,536 --> 00:13:07,572
+Find the field, the force on the electron
+and its radius, the flux through one turn,
+
+205
+00:13:07,572 --> 00:13:09,491
+and the induced emf and current.
+
+206
+00:13:10,641 --> 00:13:12,347
+The field inside a solenoid.
+
+207
+00:13:12,797 --> 00:13:15,976
+The force on the electron, and the radius
+of its circle.
+
+208
+00:13:16,426 --> 00:13:18,645
+The flux through one turn of the small
+coil.
+
+209
+00:13:19,095 --> 00:13:20,759
+Faraday's law, then Ohm's law.
+
+210
+00:13:21,909 --> 00:13:22,634
+Part a.
+
+211
+00:13:23,084 --> 00:13:28,592
+One thousand turns over half a meter is
+two thousand turns per meter. Four pi
+
+212
+00:13:28,592 --> 00:13:34,457
+times ten to the minus seventh, times two
+thousand, times four, is zero point zero
+
+213
+00:13:34,457 --> 00:13:35,244
+one teslas.
+
+214
+00:13:35,694 --> 00:13:36,526
+Part b.
+
+215
+00:13:36,976 --> 00:13:42,319
+One point six times ten to the minus
+nineteenth, times two times ten to the
+
+216
+00:13:42,319 --> 00:13:48,374
+sixth, times zero point zero one, is three
+point two times ten to the minus fifteenth
+
+217
+00:13:48,374 --> 00:13:48,944
+newtons.
+
+218
+00:13:49,394 --> 00:13:55,421
+m v over q B is one point one times ten to
+the minus third meters. The electron
+
+219
+00:13:55,421 --> 00:13:58,930
+circles with a radius of about one
+millimeter.
+
+220
+00:13:59,380 --> 00:14:00,191
+Part c.
+
+221
+00:14:00,641 --> 00:14:06,121
+Zero point zero one teslas, times four
+times ten to the minus fourth, is four
+
+222
+00:14:06,121 --> 00:14:08,683
+times ten to the minus sixth webers.
+
+223
+00:14:09,133 --> 00:14:09,965
+Part d.
+
+224
+00:14:10,415 --> 00:14:15,830
+Twenty turns, times four times ten to the
+minus sixth, over zero point zero one
+
+225
+00:14:15,830 --> 00:14:17,818
+seconds, is eight millivolts.
+
+226
+00:14:18,268 --> 00:14:21,276
+Eight millivolts over two ohms is four
+milliamperes.
+
+227
+00:14:22,426 --> 00:14:27,665
+The field is ten milliteslas. The electron
+feels three point two times ten to the
+
+228
+00:14:27,665 --> 00:14:32,775
+minus fifteenth newtons and circles at one
+point one millimeters. Switching off
+
+229
+00:14:32,775 --> 00:14:36,591
+induces eight millivolts and four
+milliamperes in the coil.
+
+230
+00:14:37,041 --> 00:14:41,656
+By Lenz's law, the induced current makes a
+field in the same direction as the
+
+231
+00:14:41,656 --> 00:14:44,593
+solenoid's, trying to keep the flux from
+falling.
+
+232
+00:14:45,043 --> 00:14:50,003
+Tip: a steady field induces nothing. The
+emf appears only while the field is
+
+233
+00:14:50,003 --> 00:14:50,590
+changing.
+
+234
+00:14:51,040 --> 00:14:54,240
+Tip: switch the field off faster, and the
+emf is larger.
+
+235
+00:14:55,390 --> 00:15:00,671
+Your turn. The small coil is replaced by
+one with forty turns. Find the induced emf
+
+236
+00:15:00,671 --> 00:15:02,643
+when the field is switched off.
+
+237
+00:15:03,093 --> 00:15:04,288
+Pause the video now.
+
+238
+00:15:04,738 --> 00:15:08,002
+Twice the turns gives twice the emf:
+sixteen millivolts.
+
+239
+00:15:08,452 --> 00:15:11,929
+That completes Unit 12. Next, geometric
+optics.
+
+240
+00:15:13,079 --> 00:15:17,779
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+241
+00:15:17,779 --> 00:15:19,138
+don't miss the next one.
+
