@@ -1,0 +1,1221 @@
+1
+00:00:00,000 --> 00:00:02,005
+Welcome to School Physics, Explained.
+
+2
+00:00:02,455 --> 00:00:08,078
+This is AP Physics C: Mechanics, Unit 4,
+Linear Momentum. In this video, we'll
+
+3
+00:00:08,078 --> 00:00:11,394
+cover four topics, each with a worked
+example.
+
+4
+00:00:11,844 --> 00:00:13,679
+Impulse as an Integral of Force.
+
+5
+00:00:14,129 --> 00:00:16,859
+Systems of Particles and Center of Mass
+Motion.
+
+6
+00:00:17,309 --> 00:00:18,888
+Collisions and Explosions.
+
+7
+00:00:19,338 --> 00:00:21,343
+Variable Mass Systems: Rockets.
+
+8
+00:00:21,793 --> 00:00:25,548
+And at the end, one bigger problem that
+puts the whole unit together.
+
+9
+00:00:25,998 --> 00:00:27,086
+Let's get started.
+
+10
+00:00:28,733 --> 00:00:33,520
+When a bat hits a ball, the force shoots
+up to thousands of newtons, then drops
+
+11
+00:00:33,520 --> 00:00:35,944
+back to zero, all in a few milliseconds.
+
+12
+00:00:36,394 --> 00:00:40,748
+We can't follow that force moment by
+moment. But we can measure its total
+
+13
+00:00:40,748 --> 00:00:41,940
+effect: the impulse.
+
+14
+00:00:43,090 --> 00:00:48,393
+Momentum is mass times velocity. It's a
+vector, pointing the same way as the
+
+15
+00:00:48,393 --> 00:00:49,021
+velocity.
+
+16
+00:00:49,471 --> 00:00:54,122
+Newton's second law says the net force is
+the rate of change of momentum.
+
+17
+00:00:55,272 --> 00:00:57,597
+Rearrange that, and integrate over time.
+
+18
+00:00:58,047 --> 00:01:03,314
+The impulse, J, is the integral of force
+over time, and it equals the change in
+
+19
+00:01:03,314 --> 00:01:03,914
+momentum.
+
+20
+00:01:05,064 --> 00:01:08,562
+On a force-time graph, the impulse is the
+area under the curve.
+
+21
+00:01:09,012 --> 00:01:13,755
+A tall, narrow spike, and a low, wide
+bump, can deliver exactly the same
+
+22
+00:01:13,755 --> 00:01:14,282
+impulse.
+
+23
+00:01:15,432 --> 00:01:19,995
+The average force is the constant force
+that would give the same impulse in the
+
+24
+00:01:19,995 --> 00:01:20,573
+same time.
+
+25
+00:01:21,023 --> 00:01:23,988
+It equals the impulse divided by the time
+interval.
+
+26
+00:01:25,138 --> 00:01:29,913
+That's why airbags work. The change in
+momentum is fixed, so stretching out the
+
+27
+00:01:29,913 --> 00:01:31,304
+time shrinks the force.
+
+28
+00:01:31,754 --> 00:01:34,122
+Same impulse, longer time, smaller force.
+
+29
+00:01:35,272 --> 00:01:36,637
+Now try one yourself.
+
+30
+00:01:37,087 --> 00:01:42,271
+A force of six t, in newtons, acts on a
+two kilogram cart, at rest, for two
+
+31
+00:01:42,271 --> 00:01:45,727
+seconds. Find the impulse, and the final
+velocity.
+
+32
+00:01:46,177 --> 00:01:47,372
+Pause the video now.
+
+33
+00:01:47,822 --> 00:01:53,195
+The integral of six t is three t squared:
+twelve newton seconds. Divide by two
+
+34
+00:01:53,195 --> 00:01:56,846
+kilograms, and the velocity is six meters
+per second.
+
+35
+00:01:57,146 --> 00:02:00,303
+Now let's work through a complete example,
+step by step.
+
+36
+00:02:01,453 --> 00:02:07,239
+A hockey stick strikes a puck of mass zero
+point two kilograms, which starts at rest.
+
+37
+00:02:07,239 --> 00:02:10,371
+They're in contact for zero point two
+seconds.
+
+38
+00:02:10,821 --> 00:02:16,249
+During the contact, the force on the puck,
+in newtons, is six hundred t, minus three
+
+39
+00:02:16,249 --> 00:02:17,477
+thousand t squared.
+
+40
+00:02:17,927 --> 00:02:21,447
+Find the impulse, the puck's final speed,
+and the average force.
+
+41
+00:02:22,597 --> 00:02:25,114
+Impulse is the integral of force over
+time.
+
+42
+00:02:25,564 --> 00:02:27,783
+Impulse equals the change in momentum.
+
+43
+00:02:28,233 --> 00:02:30,793
+The average force is the impulse over the
+time.
+
+44
+00:02:31,943 --> 00:02:35,996
+Integrate: three hundred t squared, minus
+one thousand t cubed.
+
+45
+00:02:36,446 --> 00:02:40,926
+At zero point two seconds, that's twelve
+minus eight: four newton seconds.
+
+46
+00:02:41,376 --> 00:02:46,219
+Divide by the mass. Four over zero point
+two is twenty meters per second.
+
+47
+00:02:46,669 --> 00:02:50,679
+The average force is four over zero point
+two: twenty newtons.
+
+48
+00:02:51,829 --> 00:02:56,568
+The stick delivers an impulse of four
+newton seconds. The puck leaves at twenty
+
+49
+00:02:56,568 --> 00:03:00,107
+meters per second, and the average force
+is twenty newtons.
+
+50
+00:03:00,557 --> 00:03:05,386
+The peak force, at zero point one seconds,
+is thirty newtons: higher than the
+
+51
+00:03:05,386 --> 00:03:06,829
+average, as it must be.
+
+52
+00:03:07,279 --> 00:03:11,332
+Tip: impulse is a vector. In one
+dimension, keep track of its sign.
+
+53
+00:03:11,782 --> 00:03:16,134
+Tip: a newton second and a kilogram meter
+per second are the same unit.
+
+54
+00:03:17,284 --> 00:03:23,049
+Your turn. The same impulse of four newton
+seconds is given to a zero point five
+
+55
+00:03:23,049 --> 00:03:25,860
+kilogram puck, at rest. Find its speed.
+
+56
+00:03:26,310 --> 00:03:27,505
+Pause the video now.
+
+57
+00:03:27,955 --> 00:03:31,965
+Four divided by zero point five is eight
+meters per second.
+
+58
+00:03:32,265 --> 00:03:36,894
+A firework shell explodes in mid-air, and
+fragments fly in every direction.
+
+59
+00:03:37,344 --> 00:03:42,600
+Yet the center of mass of all those pieces
+carries on along the same smooth parabola,
+
+60
+00:03:42,600 --> 00:03:44,022
+as if nothing happened.
+
+61
+00:03:45,172 --> 00:03:49,545
+The total momentum of a system is the sum
+of the momenta of its parts.
+
+62
+00:03:49,995 --> 00:03:54,176
+It equals the total mass, times the
+velocity of the center of mass.
+
+63
+00:03:55,326 --> 00:04:00,606
+Forces between the parts of a system are
+internal. By Newton's third law, they come
+
+64
+00:04:00,606 --> 00:04:02,388
+in equal and opposite pairs.
+
+65
+00:04:02,838 --> 00:04:05,846
+So they cancel, and can't change the total
+momentum.
+
+66
+00:04:06,996 --> 00:04:12,024
+Only external forces matter. The net
+external force equals the total mass,
+
+67
+00:04:12,024 --> 00:04:15,081
+times the acceleration of the center of
+mass.
+
+68
+00:04:15,531 --> 00:04:20,336
+The center of mass moves as if it were a
+single particle, with all the mass,
+
+69
+00:04:20,336 --> 00:04:22,422
+feeling only the external forces.
+
+70
+00:04:23,572 --> 00:04:27,988
+If the net external force is zero, the
+total momentum is conserved.
+
+71
+00:04:28,438 --> 00:04:33,430
+The velocity of the center of mass stays
+constant, whatever happens inside the
+
+72
+00:04:33,430 --> 00:04:33,878
+system.
+
+73
+00:04:35,028 --> 00:04:40,013
+Picture a person walking along a boat
+that's free to drift. There's no external
+
+74
+00:04:40,013 --> 00:04:41,086
+horizontal force.
+
+75
+00:04:41,536 --> 00:04:46,700
+So the center of mass stays put. As the
+person walks one way, the boat slides the
+
+76
+00:04:46,700 --> 00:04:47,083
+other.
+
+77
+00:04:48,233 --> 00:04:49,598
+Now try one yourself.
+
+78
+00:04:50,048 --> 00:04:55,440
+A two kilogram cart moves at three meters
+per second, toward a one kilogram cart at
+
+79
+00:04:55,440 --> 00:04:58,752
+rest. What is the velocity of their center
+of mass?
+
+80
+00:04:59,202 --> 00:05:00,397
+Pause the video now.
+
+81
+00:05:00,847 --> 00:05:06,175
+The total momentum is six, and the total
+mass is three. So the center of mass moves
+
+82
+00:05:06,175 --> 00:05:07,780
+at two meters per second.
+
+83
+00:05:08,080 --> 00:05:11,237
+Now let's work through a complete example,
+step by step.
+
+84
+00:05:12,387 --> 00:05:17,405
+A sixty kilogram person stands at one end
+of a boat. The boat has a mass of one
+
+85
+00:05:17,405 --> 00:05:20,771
+hundred and twenty kilograms, and is six
+meters long.
+
+86
+00:05:21,221 --> 00:05:26,231
+The boat is at rest, on still water, with
+no friction. The person walks to the other
+
+87
+00:05:26,231 --> 00:05:26,469
+end.
+
+88
+00:05:26,919 --> 00:05:31,432
+How far does the boat move, and how far
+does the person move, relative to the
+
+89
+00:05:31,432 --> 00:05:31,783
+water?
+
+90
+00:05:32,933 --> 00:05:38,096
+There's no external horizontal force, and
+the system starts at rest. So the center
+
+91
+00:05:38,096 --> 00:05:39,419
+of mass doesn't move.
+
+92
+00:05:39,869 --> 00:05:42,706
+The person moves six meters relative to
+the boat.
+
+93
+00:05:43,856 --> 00:05:48,129
+From the second equation, the person's
+displacement is six, plus the boat's
+
+94
+00:05:48,129 --> 00:05:48,869
+displacement.
+
+95
+00:05:49,319 --> 00:05:54,441
+Substitute: sixty, times six plus the
+boat's displacement, plus one hundred and
+
+96
+00:05:54,441 --> 00:05:57,682
+twenty times the boat's displacement,
+equals zero.
+
+97
+00:05:58,132 --> 00:06:03,250
+That's three sixty, plus one eighty times
+the boat's displacement. So the boat moves
+
+98
+00:06:03,250 --> 00:06:04,468
+negative two meters.
+
+99
+00:06:04,918 --> 00:06:07,649
+The person moves six minus two: four
+meters.
+
+100
+00:06:08,799 --> 00:06:13,534
+The boat slides two meters backward, while
+the person moves four meters forward,
+
+101
+00:06:13,534 --> 00:06:14,836
+relative to the water.
+
+102
+00:06:15,286 --> 00:06:20,683
+The lighter object moves farther. Sixty
+times four, equals one twenty times two.
+
+103
+00:06:21,133 --> 00:06:25,677
+Tip: it doesn't matter how fast the person
+walks, or whether they stop along the way.
+
+104
+00:06:26,127 --> 00:06:29,925
+Tip: measure every displacement relative
+to the water, not the boat.
+
+105
+00:06:31,075 --> 00:06:35,960
+Your turn. Suppose the boat's mass were
+also sixty kilograms. How far would the
+
+106
+00:06:35,960 --> 00:06:36,579
+boat move?
+
+107
+00:06:37,029 --> 00:06:38,223
+Pause the video now.
+
+108
+00:06:38,673 --> 00:06:43,076
+With equal masses, they share the six
+meters equally. The boat moves three
+
+109
+00:06:43,076 --> 00:06:44,028
+meters backward.
+
+110
+00:06:44,328 --> 00:06:49,081
+Two billiard balls click together, and
+bounce apart. Two lumps of clay collide,
+
+111
+00:06:49,081 --> 00:06:49,683
+and stick.
+
+112
+00:06:50,133 --> 00:06:54,271
+Both obey the same law of momentum. What
+differs is the energy.
+
+113
+00:06:55,421 --> 00:06:59,795
+During a collision, the forces between the
+objects are huge, but internal.
+
+114
+00:07:00,245 --> 00:07:05,173
+So the total momentum just before, equals
+the total momentum just after.
+
+115
+00:07:06,323 --> 00:07:10,013
+In an elastic collision, kinetic energy is
+conserved as well.
+
+116
+00:07:10,463 --> 00:07:14,893
+For a head-on elastic collision, the
+relative speed of approach equals the
+
+117
+00:07:14,893 --> 00:07:16,629
+relative speed of separation.
+
+118
+00:07:17,779 --> 00:07:23,007
+In a perfectly inelastic collision, the
+objects stick together and share one final
+
+119
+00:07:23,007 --> 00:07:23,581
+velocity.
+
+120
+00:07:24,031 --> 00:07:28,746
+Momentum is conserved, but as much kinetic
+energy as possible is lost.
+
+121
+00:07:29,896 --> 00:07:35,016
+An explosion is a collision run backward.
+The pieces start together, and fly apart.
+
+122
+00:07:35,466 --> 00:07:40,849
+If they start at rest, the total momentum
+stays zero, so the pieces carry equal and
+
+123
+00:07:40,849 --> 00:07:41,951
+opposite momenta.
+
+124
+00:07:43,101 --> 00:07:47,368
+In two dimensions, momentum is conserved
+along each axis separately.
+
+125
+00:07:47,818 --> 00:07:50,314
+Write one equation for x, and one for y.
+
+126
+00:07:51,464 --> 00:07:52,829
+Now try one yourself.
+
+127
+00:07:53,279 --> 00:07:58,120
+A three kilogram cart, moving at four
+meters per second, hits a one kilogram
+
+128
+00:07:58,120 --> 00:08:02,069
+cart at rest, and they stick together.
+Find their final speed.
+
+129
+00:08:02,519 --> 00:08:03,713
+Pause the video now.
+
+130
+00:08:04,163 --> 00:08:09,358
+The momentum is twelve. Divide by the
+total mass of four kilograms: three meters
+
+131
+00:08:09,358 --> 00:08:10,073
+per second.
+
+132
+00:08:10,373 --> 00:08:13,530
+Now let's work through a complete example,
+step by step.
+
+133
+00:08:14,680 --> 00:08:19,937
+A two kilogram cart, moving at six meters
+per second, hits a one kilogram cart at
+
+134
+00:08:19,937 --> 00:08:20,846
+rest, head-on.
+
+135
+00:08:21,296 --> 00:08:25,861
+First, suppose the collision is elastic.
+Find both final velocities.
+
+136
+00:08:26,311 --> 00:08:31,316
+Then suppose the carts stick together
+instead. Find the final velocity, and the
+
+137
+00:08:31,316 --> 00:08:32,583
+kinetic energy lost.
+
+138
+00:08:33,733 --> 00:08:36,037
+Momentum is conserved in both cases.
+
+139
+00:08:36,487 --> 00:08:40,135
+For a head-on elastic collision, the
+relative speed reverses.
+
+140
+00:08:40,585 --> 00:08:42,676
+If they stick, they share one velocity.
+
+141
+00:08:43,826 --> 00:08:47,922
+Momentum: twelve equals two v one prime,
+plus v two prime.
+
+142
+00:08:48,372 --> 00:08:52,660
+Relative speed: six equals v two prime,
+minus v one prime.
+
+143
+00:08:53,110 --> 00:08:59,313
+Substitute v two prime equals six plus v
+one prime. Then three v one prime is six:
+
+144
+00:08:59,313 --> 00:09:02,944
+two meters per second. And v two prime is
+eight.
+
+145
+00:09:03,394 --> 00:09:08,166
+Now the sticky case. Twelve, over the
+total mass of three, is four meters per
+
+146
+00:09:08,166 --> 00:09:08,600
+second.
+
+147
+00:09:09,050 --> 00:09:14,479
+The kinetic energy before is thirty six
+joules. After, it's one half, times three,
+
+148
+00:09:14,479 --> 00:09:16,730
+times sixteen: twenty four joules.
+
+149
+00:09:17,880 --> 00:09:22,573
+In the elastic collision, the carts leave
+at two and eight meters per second. If
+
+150
+00:09:22,573 --> 00:09:27,032
+they stick, they move at four meters per
+second, and twelve joules are lost.
+
+151
+00:09:27,482 --> 00:09:32,905
+Check the elastic case: four plus thirty
+two is thirty six joules. Kinetic energy
+
+152
+00:09:32,905 --> 00:09:33,775
+is conserved.
+
+153
+00:09:34,225 --> 00:09:39,169
+Tip: the relative speed rule replaces the
+messy energy equation, but only for
+
+154
+00:09:39,169 --> 00:09:40,902
+head-on elastic collisions.
+
+155
+00:09:41,352 --> 00:09:46,281
+Tip: the lost energy isn't destroyed. It
+becomes thermal energy, sound, and
+
+156
+00:09:46,281 --> 00:09:47,070
+deformation.
+
+157
+00:09:48,220 --> 00:09:53,921
+Your turn. A three kilogram object at rest
+explodes into two pieces. A one kilogram
+
+158
+00:09:53,921 --> 00:09:59,142
+piece flies off at six meters per second.
+Find the speed of the other piece.
+
+159
+00:09:59,592 --> 00:10:00,787
+Pause the video now.
+
+160
+00:10:01,237 --> 00:10:06,725
+The total momentum stays zero. Six equals
+two times v, so the other piece moves at
+
+161
+00:10:06,725 --> 00:10:09,536
+three meters per second, the opposite way.
+
+162
+00:10:09,836 --> 00:10:12,247
+In empty space, there's nothing to push
+against.
+
+163
+00:10:12,697 --> 00:10:16,473
+So how does a rocket speed up? It throws
+part of itself backward.
+
+164
+00:10:17,623 --> 00:10:22,866
+Take the rocket and its fuel as one
+system. With no external force, the total
+
+165
+00:10:22,866 --> 00:10:24,364
+momentum is conserved.
+
+166
+00:10:24,814 --> 00:10:29,102
+When exhaust is thrown backward, the
+rocket must gain forward momentum.
+
+167
+00:10:30,252 --> 00:10:32,471
+The force on the rocket is called the
+thrust.
+
+168
+00:10:32,921 --> 00:10:37,801
+It equals the exhaust speed, relative to
+the rocket, times the rate at which mass
+
+169
+00:10:37,801 --> 00:10:38,403
+is burned.
+
+170
+00:10:39,553 --> 00:10:44,434
+As fuel burns, the rocket gets lighter, so
+the same thrust produces a bigger and
+
+171
+00:10:44,434 --> 00:10:45,655
+bigger acceleration.
+
+172
+00:10:46,105 --> 00:10:52,028
+Newton's second law becomes: m, d v d t,
+equals the exhaust speed times the burn
+
+173
+00:10:52,028 --> 00:10:52,398
+rate.
+
+174
+00:10:53,548 --> 00:10:57,903
+Because the mass keeps changing, we
+integrate. The result is the rocket
+
+175
+00:10:57,903 --> 00:10:58,455
+equation.
+
+176
+00:10:58,905 --> 00:11:03,967
+The change in velocity equals the exhaust
+speed, times the natural log of the
+
+177
+00:11:03,967 --> 00:11:06,137
+initial mass over the final mass.
+
+178
+00:11:07,287 --> 00:11:12,160
+So the final speed depends on just two
+things: the exhaust speed, and the mass
+
+179
+00:11:12,160 --> 00:11:12,535
+ratio.
+
+180
+00:11:12,985 --> 00:11:17,251
+That's why rockets are mostly fuel, and
+why they drop empty stages.
+
+181
+00:11:18,401 --> 00:11:19,767
+Now try one yourself.
+
+182
+00:11:20,217 --> 00:11:24,871
+A rocket engine burns fuel at five
+kilograms per second, with an exhaust
+
+183
+00:11:24,871 --> 00:11:28,750
+speed of two thousand meters per second.
+What is the thrust?
+
+184
+00:11:29,200 --> 00:11:30,395
+Pause the video now.
+
+185
+00:11:30,845 --> 00:11:35,837
+Thrust is exhaust speed times burn rate:
+two thousand times five, which is ten
+
+186
+00:11:35,837 --> 00:11:36,925
+thousand newtons.
+
+187
+00:11:37,224 --> 00:11:40,381
+Now let's work through a complete example,
+step by step.
+
+188
+00:11:41,531 --> 00:11:46,828
+A rocket in deep space has a total mass of
+one thousand kilograms, of which six
+
+189
+00:11:46,828 --> 00:11:48,571
+hundred kilograms is fuel.
+
+190
+00:11:49,021 --> 00:11:54,019
+It burns fuel at ten kilograms per second,
+with an exhaust speed of two thousand
+
+191
+00:11:54,019 --> 00:11:55,144
+meters per second.
+
+192
+00:11:55,594 --> 00:12:00,401
+Find the thrust, the acceleration at the
+start and at the end of the burn, and the
+
+193
+00:12:00,401 --> 00:12:01,866
+total change in velocity.
+
+194
+00:12:03,016 --> 00:12:05,683
+Thrust is the exhaust speed times the burn
+rate.
+
+195
+00:12:06,133 --> 00:12:09,589
+The acceleration is the thrust over the
+mass at that moment.
+
+196
+00:12:10,039 --> 00:12:12,940
+The rocket equation gives the change in
+velocity.
+
+197
+00:12:14,090 --> 00:12:17,119
+Two thousand times ten is twenty thousand
+newtons.
+
+198
+00:12:17,569 --> 00:12:22,139
+At the start, divide by one thousand
+kilograms: twenty meters per second
+
+199
+00:12:22,139 --> 00:12:22,647
+squared.
+
+200
+00:12:23,097 --> 00:12:27,753
+At the end, the mass is four hundred
+kilograms. The acceleration is fifty
+
+201
+00:12:27,753 --> 00:12:29,411
+meters per second squared.
+
+202
+00:12:29,861 --> 00:12:35,749
+The mass ratio is one thousand over four
+hundred: two point five. Its natural log
+
+203
+00:12:35,749 --> 00:12:37,712
+is zero point nine one six.
+
+204
+00:12:38,162 --> 00:12:43,133
+Multiply by two thousand: about eighteen
+hundred and thirty meters per second.
+
+205
+00:12:44,283 --> 00:12:49,463
+The thrust is twenty thousand newtons. The
+acceleration rises from twenty to fifty
+
+206
+00:12:49,463 --> 00:12:54,580
+meters per second squared, and the rocket
+gains about eighteen hundred and thirty
+
+207
+00:12:54,580 --> 00:12:55,717
+meters per second.
+
+208
+00:12:56,167 --> 00:13:00,363
+The thrust stayed constant, but the
+acceleration more than doubled, because
+
+209
+00:13:00,363 --> 00:13:01,650
+the rocket got lighter.
+
+210
+00:13:02,100 --> 00:13:07,233
+Tip: you can't use constant-acceleration
+equations here. The acceleration changes
+
+211
+00:13:07,233 --> 00:13:08,500
+throughout the burn.
+
+212
+00:13:08,950 --> 00:13:13,875
+Tip: the change in velocity doesn't depend
+on the burn rate, only on the exhaust
+
+213
+00:13:13,875 --> 00:13:15,414
+speed and the mass ratio.
+
+214
+00:13:16,564 --> 00:13:21,854
+Your turn. For the same rocket, find the
+change in velocity after it has burned
+
+215
+00:13:21,854 --> 00:13:27,212
+only three hundred kilograms of fuel. The
+natural log of one point four three is
+
+216
+00:13:27,212 --> 00:13:29,087
+zero point three five seven.
+
+217
+00:13:29,537 --> 00:13:30,731
+Pause the video now.
+
+218
+00:13:31,181 --> 00:13:36,587
+Two thousand times zero point three five
+seven is about seven hundred and fourteen
+
+219
+00:13:36,587 --> 00:13:37,773
+meters per second.
+
+220
+00:13:38,074 --> 00:13:42,971
+Now let's put the unit together, with one
+bigger problem that combines its main
+
+221
+00:13:42,971 --> 00:13:43,343
+ideas.
+
+222
+00:13:44,493 --> 00:13:49,734
+A two kilogram cart starts at rest on a
+frictionless track. For two seconds, it's
+
+223
+00:13:49,734 --> 00:13:52,451
+pushed by a force of twelve t, in newtons.
+
+224
+00:13:52,901 --> 00:13:57,167
+It then collides with a four kilogram cart
+at rest, and they stick together.
+
+225
+00:13:57,617 --> 00:14:02,630
+Finally, the joined carts hit a bumper,
+and rebound at two meters per second,
+
+226
+00:14:02,630 --> 00:14:05,233
+after zero point one seconds of contact.
+
+227
+00:14:05,683 --> 00:14:10,259
+Find the speed after the push, the speed
+after the collision, the kinetic energy
+
+228
+00:14:10,259 --> 00:14:13,747
+lost in the collision, and the average
+force from the bumper.
+
+229
+00:14:14,897 --> 00:14:17,969
+The push delivers an impulse: the integral
+of the force.
+
+230
+00:14:18,419 --> 00:14:20,318
+The collision conserves momentum.
+
+231
+00:14:20,768 --> 00:14:25,141
+At the bumper, the average force is the
+change in momentum over the time.
+
+232
+00:14:26,291 --> 00:14:27,017
+Part a.
+
+233
+00:14:27,467 --> 00:14:32,923
+Integrate twelve t to get six t squared.
+At two seconds, the impulse is twenty four
+
+234
+00:14:32,923 --> 00:14:33,909
+newton seconds.
+
+235
+00:14:34,359 --> 00:14:37,495
+Divide by two kilograms: twelve meters per
+second.
+
+236
+00:14:37,945 --> 00:14:38,777
+Part b.
+
+237
+00:14:39,227 --> 00:14:44,598
+The momentum is still twenty four. Divide
+by the total mass of six kilograms: four
+
+238
+00:14:44,598 --> 00:14:45,777
+meters per second.
+
+239
+00:14:46,227 --> 00:14:50,998
+That's also the velocity of the center of
+mass before the collision. The collision
+
+240
+00:14:50,998 --> 00:14:51,987
+didn't change it.
+
+241
+00:14:52,437 --> 00:14:53,247
+Part c.
+
+242
+00:14:53,697 --> 00:14:59,018
+Before: one half, times two, times one
+forty four, is one hundred and forty four
+
+243
+00:14:59,018 --> 00:15:03,873
+joules. After: one half, times six, times
+sixteen, is forty eight joules.
+
+244
+00:15:04,323 --> 00:15:06,030
+So ninety six joules are lost.
+
+245
+00:15:06,480 --> 00:15:07,312
+Part d.
+
+246
+00:15:07,762 --> 00:15:13,486
+Take the original direction as positive.
+The velocity goes from plus four, to minus
+
+247
+00:15:13,486 --> 00:15:18,727
+two. The change in momentum is six, times
+negative six: negative thirty six.
+
+248
+00:15:19,177 --> 00:15:24,201
+Divide by zero point one seconds. The
+average force is three hundred and sixty
+
+249
+00:15:24,201 --> 00:15:25,940
+newtons, pointing backward.
+
+250
+00:15:27,090 --> 00:15:32,134
+The cart reaches twelve meters per second.
+After sticking, the pair moves at four
+
+251
+00:15:32,134 --> 00:15:37,116
+meters per second, having lost ninety six
+joules. The bumper pushes back with an
+
+252
+00:15:37,116 --> 00:15:40,167
+average force of three hundred and sixty
+newtons.
+
+253
+00:15:40,617 --> 00:15:45,528
+Two thirds of the kinetic energy vanished
+in the collision, yet the momentum didn't
+
+254
+00:15:45,528 --> 00:15:46,356
+change at all.
+
+255
+00:15:46,806 --> 00:15:51,708
+Tip: in a rebound, the change in velocity
+is bigger than either speed, because the
+
+256
+00:15:51,708 --> 00:15:52,843
+direction reverses.
+
+257
+00:15:53,293 --> 00:15:57,923
+Tip: the bumper is an external force, so
+it does change the system's momentum.
+
+258
+00:15:59,073 --> 00:16:03,041
+Your turn. What is the momentum of the
+joined carts after the rebound?
+
+259
+00:16:03,491 --> 00:16:04,685
+Pause the video now.
+
+260
+00:16:05,135 --> 00:16:10,517
+Six kilograms, times negative two meters
+per second, is negative twelve kilogram
+
+261
+00:16:10,517 --> 00:16:11,727
+meters per second.
+
+262
+00:16:12,177 --> 00:16:15,697
+That completes Unit 4. Next, rotation,
+with calculus.
+
+263
+00:16:16,847 --> 00:16:21,547
+If this lesson helped, subscribe to School
+STEM, Explained, and tap the bell so you
+
+264
+00:16:21,547 --> 00:16:22,906
+don't miss the next one.
+
