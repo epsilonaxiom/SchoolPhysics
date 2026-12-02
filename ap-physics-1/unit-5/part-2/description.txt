@@ -4,47 +4,47 @@ Course: AP Physics 1 · Unit 5: Torque and Rotational Dynamics · Part 2 of 2
 Previous: Rotational Kinematics, Torque and Rotational Inertia (Unit 5, Part 1)
 Next: Rotational Energy, Torque and Work, Angular Momentum (Unit 6, Part 1)
 
-0:00 Introduction
-0:28 Rotational Equilibrium and Static Problems
-0:39 The two conditions
-0:52 Choosing a pivot
-1:08 Example: a seesaw
-1:27 Weight acts at the center of mass
-1:40 Finding the pivot force
-1:53 Your turn
-2:21 Worked example: A Sign Hanging from a Beam
-2:46 The plan
-2:58 Work table
-3:38 Result and tips
-4:02 Your turn
-4:26 Newton's Second Law for Rotation
-4:40 τ = Iα
-4:53 Example: a string on a disk
-5:22 Disk versus hoop
-5:33 The method
-5:45 Back to kinematics
-5:55 Your turn
-6:18 Worked example: Pushing a Merry-Go-Round
-6:44 The plan
-6:55 Work table
-7:21 Result and tips
-7:44 Your turn
-8:03 Rolling Objects and Combined Systems
-8:14 Combining force and torque
-8:30 Example: a bucket on a pulley
-9:00 Tension with a massive pulley
-9:19 Rolling without slipping
-9:33 Rolling down a ramp
-9:54 Your turn
-10:11 Worked example: An Atwood Machine with a Heavy Pulley
-10:43 Work table
-11:13 Result and tips
-11:41 Your turn
-11:56 Putting it together: A Falling Barrier Arm
-12:29 The plan
-12:45 Work table
-13:26 Result and tips
-14:00 Your turn
+0:00 Can you solve this?
+0:32 Rotational Equilibrium and Static Problems
+0:43 The two conditions
+0:56 Choosing a pivot
+1:12 Example: a seesaw
+1:31 Weight acts at the center of mass
+1:44 Finding the pivot force
+1:57 Your turn
+2:25 Worked example: A Sign Hanging from a Beam
+2:50 The plan
+3:02 Work table
+3:42 Result and tips
+4:06 Your turn
+4:30 Newton's Second Law for Rotation
+4:44 τ = Iα
+4:57 Example: a string on a disk
+5:26 Disk versus hoop
+5:37 The method
+5:49 Back to kinematics
+5:59 Your turn
+6:22 Worked example: Pushing a Merry-Go-Round
+6:48 The plan
+6:59 Work table
+7:25 Result and tips
+7:48 Your turn
+8:07 Rolling Objects and Combined Systems
+8:18 Combining force and torque
+8:34 Example: a bucket on a pulley
+9:04 Tension with a massive pulley
+9:23 Rolling without slipping
+9:37 Rolling down a ramp
+9:58 Your turn
+10:15 Worked example: An Atwood Machine with a Heavy Pulley
+10:47 Work table
+11:17 Result and tips
+11:45 Your turn
+12:00 Putting it together: A Falling Barrier Arm
+12:33 The plan
+12:49 Work table
+13:30 Result and tips
+14:04 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics

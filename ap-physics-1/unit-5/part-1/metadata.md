@@ -17,51 +17,51 @@ Course: AP Physics 1 · Unit 5: Torque and Rotational Dynamics · Part 1 of 2
 Previous: Conservation of Momentum and Collisions (Unit 4, Part 2)
 Next: Rotational Equilibrium, Rotational Dynamics and Rolling (Unit 5, Part 2)
 
-0:00 Introduction
-0:23 Rotational Kinematics
-0:34 Angles in radians
-0:47 Angular velocity and acceleration
-1:06 The rotational equations
-1:34 Example: a fan speeding up
-2:03 Your turn
-2:26 Worked example: A Washing Machine Spin Cycle
-2:50 The plan
-3:02 Work table
-3:23 Result and tips
-3:50 Your turn
-4:14 Connecting Linear and Rotational Motion
-4:25 Arc length and tangential speed
-4:35 Speed depends on radius
-4:47 Tangential and centripetal acceleration
-5:10 Example: a spinning disk
-5:29 Strings and pulleys
-5:40 Your turn
-6:00 Worked example: A Point on a Grinding Wheel
-6:25 The plan
-6:37 Work table
-7:03 Result and tips
-7:32 Your turn
-7:56 Torque
-8:08 τ = rF sin θ
-8:21 The perpendicular component
-8:36 The lever arm
-8:56 Example: a wrench
-9:13 Your turn
-9:30 Worked example: Four Forces on a Rod
-10:07 Work table
-10:35 Result and tips
-10:56 Your turn
-11:13 Rotational Inertia
-11:27 I = mr²
-11:52 Common shapes
-12:10 The parallel axis theorem
-12:26 Example: two masses on a rod
-12:49 Your turn
-13:09 Worked example: A Twirling Baton
-13:30 The plan
-13:40 Work table
-14:17 Result and tips
-14:44 Your turn
+0:00 Can you solve this?
+0:26 Rotational Kinematics
+0:37 Angles in radians
+0:50 Angular velocity and acceleration
+1:09 The rotational equations
+1:37 Example: a fan speeding up
+2:06 Your turn
+2:29 Worked example: A Washing Machine Spin Cycle
+2:53 The plan
+3:05 Work table
+3:26 Result and tips
+3:53 Your turn
+4:17 Connecting Linear and Rotational Motion
+4:28 Arc length and tangential speed
+4:38 Speed depends on radius
+4:50 Tangential and centripetal acceleration
+5:13 Example: a spinning disk
+5:32 Strings and pulleys
+5:43 Your turn
+6:03 Worked example: A Point on a Grinding Wheel
+6:28 The plan
+6:40 Work table
+7:06 Result and tips
+7:35 Your turn
+7:59 Torque
+8:11 τ = rF sin θ
+8:24 The perpendicular component
+8:39 The lever arm
+8:59 Example: a wrench
+9:16 Your turn
+9:33 Worked example: Four Forces on a Rod
+10:10 Work table
+10:38 Result and tips
+10:59 Your turn
+11:16 Rotational Inertia
+11:30 I = mr²
+11:55 Common shapes
+12:13 The parallel axis theorem
+12:29 Example: two masses on a rod
+12:52 Your turn
+13:12 Worked example: A Twirling Baton
+13:33 The plan
+13:43 Work table
+14:20 Result and tips
+14:47 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics

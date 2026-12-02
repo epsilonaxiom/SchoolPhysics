@@ -17,35 +17,35 @@ Course: AP Physics 1 · Unit 6: Energy and Momentum of Rotating Systems · Part 
 Previous: Rotational Equilibrium, Rotational Dynamics and Rolling (Unit 5, Part 2)
 Next: Conservation of Angular Momentum, Rolling and Orbits (Unit 6, Part 2)
 
-0:00 Introduction
-0:23 Rotational Kinetic Energy
-0:48 K = ½Iω²
-1:04 Example: a spinning disk
-1:28 Spin rate and shape
-1:41 Moving and spinning together
-1:55 Your turn
-2:13 Worked example: A Flywheel Energy Store
-2:48 Work table
-3:18 Result and tips
-3:39 Your turn
-3:58 Torque and Work
-4:32 Example: spinning up a wheel
-5:00 Torque-angle graphs
-5:12 Your turn
-5:37 Worked example: Starting a Pottery Wheel
-6:12 Work table
-6:38 Result and tips
-6:57 Your turn
-7:15 Angular Momentum and Angular Impulse
-7:38 Angular momentum of a particle
-7:56 Angular impulse
-8:07 Example: a torque on a disk
-8:30 Graphs
-8:41 Your turn
-9:06 Worked example: Spinning Up a Bike Wheel
-9:46 Work table
-10:12 Result and tips
-10:37 Your turn
+0:00 Can you solve this?
+0:29 Rotational Kinetic Energy
+0:54 K = ½Iω²
+1:10 Example: a spinning disk
+1:34 Spin rate and shape
+1:47 Moving and spinning together
+2:01 Your turn
+2:19 Worked example: A Flywheel Energy Store
+2:54 Work table
+3:24 Result and tips
+3:45 Your turn
+4:04 Torque and Work
+4:38 Example: spinning up a wheel
+5:06 Torque-angle graphs
+5:18 Your turn
+5:43 Worked example: Starting a Pottery Wheel
+6:18 Work table
+6:44 Result and tips
+7:03 Your turn
+7:21 Angular Momentum and Angular Impulse
+7:44 Angular momentum of a particle
+8:02 Angular impulse
+8:13 Example: a torque on a disk
+8:36 Graphs
+8:47 Your turn
+9:12 Worked example: Spinning Up a Bike Wheel
+9:52 Work table
+10:18 Result and tips
+10:43 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics
