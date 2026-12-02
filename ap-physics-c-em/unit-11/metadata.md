@@ -17,51 +17,51 @@ Course: AP Physics C: Electricity and Magnetism · Unit 11: Electric Circuits
 Previous: AP Physics C: Electricity and Magnetism, Unit 10: Conductors and Capacitors
 Next: AP Physics C: Electricity and Magnetism, Unit 12: Magnetic Fields and Electromagnetism
 
-0:00 Introduction
-0:31 Current Density and Drift Velocity
-0:41 Electric current
-0:51 Drift velocity
-1:04 Counting the charge
-1:16 Current density
-1:28 Why the light comes on at once
-1:41 Your turn
-2:03 Worked example: How Fast Do Electrons Drift?
-2:41 Work table
-3:12 Result and tips
-3:41 Your turn
-3:54 Resistivity and Resistance
-4:05 E = rho J
-4:15 Resistivity
-4:27 A wire
-4:58 Your turn
-5:21 Worked example: A Heater Wire
-5:58 Work table
-6:26 Result and tips
-6:56 Your turn
-7:14 Kirchhoff's Rules for Multi-Loop Circuits
-7:39 Sign conventions
-7:51 The method
-8:11 Your turn
-8:27 Worked example: Two Batteries, Three Branches
-8:54 The plan
-9:05 Work table
-9:34 Result and tips
-10:07 Your turn
-10:18 RC Circuits with Differential Equations
-10:28 The loop equation
-10:48 The charging solution
-11:00 The time constant
-11:15 Discharging
-11:26 Your turn
-11:43 Worked example: Charging a Capacitor
-12:18 Work table
-12:54 Result and tips
-13:27 Your turn
-13:38 Putting it together: A Capacitor Across a Resistor
-14:13 The plan
-14:30 Work table
-15:20 Result and tips
-15:54 Your turn
+0:00 Can you solve this?
+0:26 Current Density and Drift Velocity
+0:36 Electric current
+0:46 Drift velocity
+1:00 Counting the charge
+1:12 Current density
+1:24 Why the light comes on at once
+1:36 Your turn
+1:58 Worked example: How Fast Do Electrons Drift?
+2:36 Work table
+3:08 Result and tips
+3:36 Your turn
+3:50 Resistivity and Resistance
+4:00 E = rho J
+4:10 Resistivity
+4:22 A wire
+4:54 Your turn
+5:16 Worked example: A Heater Wire
+5:54 Work table
+6:22 Result and tips
+6:52 Your turn
+7:10 Kirchhoff's Rules for Multi-Loop Circuits
+7:34 Sign conventions
+7:46 The method
+8:06 Your turn
+8:22 Worked example: Two Batteries, Three Branches
+8:50 The plan
+9:00 Work table
+9:30 Result and tips
+10:02 Your turn
+10:14 RC Circuits with Differential Equations
+10:24 The loop equation
+10:44 The charging solution
+10:56 The time constant
+11:10 Discharging
+11:22 Your turn
+11:38 Worked example: Charging a Capacitor
+12:14 Work table
+12:50 Result and tips
+13:22 Your turn
+13:34 Putting it together: A Capacitor Across a Resistor
+14:08 The plan
+14:26 Work table
+15:16 Result and tips
+15:50 Your turn
 
 AP Physics C: Electricity and Magnetism, the complete course (6 units, full syllabus):
 • Unit 8: Electric Charges, Fields and Gauss's Law

@@ -17,60 +17,60 @@ Course: AP Physics C: Electricity and Magnetism · Unit 10: Conductors and Capac
 Previous: AP Physics C: Electricity and Magnetism, Unit 9: Electric Potential
 Next: AP Physics C: Electricity and Magnetism, Unit 11: Electric Circuits
 
-0:00 Introduction
-0:33 Conductors in Electrostatic Equilibrium
-0:55 Charge on the surface
-1:18 Shielding
-1:29 A charge in a cavity
-1:42 Your turn
-2:05 Worked example: A Charge Inside a Conducting Shell
-2:36 The plan
-2:50 Work table
-3:12 Result and tips
-3:41 Your turn
-3:59 Capacitance and Parallel-Plate Capacitors
-4:36 Parallel plates
-4:50 The result
-5:04 Your turn
-5:19 Worked example: Building a Parallel-Plate Capacitor
-5:45 The plan
-5:55 Work table
-6:21 Result and tips
-6:48 Your turn
-7:03 Spherical and Cylindrical Capacitors
-7:23 Its capacitance
-7:37 An isolated sphere
-7:49 A cylindrical capacitor
-8:01 Capacitance per length
-8:15 Your turn
-8:39 Worked example: The Capacitance of a Coaxial Cable
-9:07 The plan
-9:22 Work table
-9:46 Result and tips
-10:09 Your turn
-10:25 Dielectrics
-10:45 A weaker field
-11:05 Isolated or connected
-11:17 Practical uses
-11:27 Your turn
-11:43 Worked example: Sliding In a Dielectric
-12:04 The plan
-12:15 Work table
-12:40 Result and tips
-13:09 Your turn
-13:26 Energy Stored in Capacitors and Fields
-13:47 Stored energy
-14:26 Your turn
-14:43 Worked example: Energy in the Gap
-15:11 The plan
-15:22 Work table
-16:01 Result and tips
-16:29 Your turn
-16:44 Putting it together: Charge, Isolate, Fill, Reconnect
-17:17 The plan
-17:30 Work table
-18:24 Result and tips
-18:58 Your turn
+0:00 Can you solve this?
+0:26 Conductors in Electrostatic Equilibrium
+0:48 Charge on the surface
+1:11 Shielding
+1:22 A charge in a cavity
+1:35 Your turn
+1:58 Worked example: A Charge Inside a Conducting Shell
+2:29 The plan
+2:43 Work table
+3:05 Result and tips
+3:34 Your turn
+3:52 Capacitance and Parallel-Plate Capacitors
+4:29 Parallel plates
+4:43 The result
+4:57 Your turn
+5:12 Worked example: Building a Parallel-Plate Capacitor
+5:38 The plan
+5:48 Work table
+6:14 Result and tips
+6:41 Your turn
+6:56 Spherical and Cylindrical Capacitors
+7:16 Its capacitance
+7:30 An isolated sphere
+7:42 A cylindrical capacitor
+7:54 Capacitance per length
+8:08 Your turn
+8:32 Worked example: The Capacitance of a Coaxial Cable
+9:00 The plan
+9:15 Work table
+9:39 Result and tips
+10:02 Your turn
+10:18 Dielectrics
+10:38 A weaker field
+10:58 Isolated or connected
+11:10 Practical uses
+11:20 Your turn
+11:36 Worked example: Sliding In a Dielectric
+11:57 The plan
+12:08 Work table
+12:33 Result and tips
+13:02 Your turn
+13:19 Energy Stored in Capacitors and Fields
+13:40 Stored energy
+14:19 Your turn
+14:36 Worked example: Energy in the Gap
+15:04 The plan
+15:15 Work table
+15:54 Result and tips
+16:22 Your turn
+16:37 Putting it together: Charge, Isolate, Fill, Reconnect
+17:10 The plan
+17:23 Work table
+18:17 Result and tips
+18:51 Your turn
 
 AP Physics C: Electricity and Magnetism, the complete course (6 units, full syllabus):
 • Unit 8: Electric Charges, Fields and Gauss's Law

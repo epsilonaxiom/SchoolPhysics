@@ -1,1359 +1,1349 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:02,837
+A loop of current sits beside a long
+straight wire.
 
 2
-00:00:02,455 --> 00:00:08,098
-This is AP Physics C: Electricity and
-Magnetism, Unit 12, Magnetic Fields and
+00:00:03,287 --> 00:00:05,549
+Is it pulled toward the wire, or pushed
+away?
 
 3
-00:00:08,098 --> 00:00:13,666
-Electromagnetism. In this video, we'll
-cover five topics, each with a worked
+00:00:05,999 --> 00:00:10,916
+It is pulled toward the wire, with five
+point three times ten to the negative five
 
 4
-00:00:13,666 --> 00:00:14,253
-example.
+00:00:10,916 --> 00:00:11,396
+newtons.
 
 5
-00:00:14,703 --> 00:00:17,049
-Magnetic Force on Charges and Currents.
+00:00:11,846 --> 00:00:15,366
+By the end of this video, you'll solve it
+yourself, step by step.
 
 6
-00:00:17,499 --> 00:00:18,843
-The Biot Savart Law.
+00:00:16,516 --> 00:00:18,372
+This is School Physics, Explained.
 
 7
-00:00:19,293 --> 00:00:20,232
-Ampère's Law.
+00:00:18,822 --> 00:00:24,385
+AP Physics C: Electricity and Magnetism,
+Unit 12: Magnetic Fields and
 
 8
-00:00:20,682 --> 00:00:22,645
-Fields of Solenoids and Toroids.
+00:00:24,385 --> 00:00:25,755
+Electromagnetism.
 
 9
-00:00:23,095 --> 00:00:24,460
-Forces Between Currents.
-
-10
-00:00:24,910 --> 00:00:28,665
-And at the end, one bigger problem that
-puts the whole unit together.
-
-11
-00:00:29,115 --> 00:00:30,203
-Let's get started.
-
-12
-00:00:31,850 --> 00:00:35,285
+00:00:27,783 --> 00:00:31,218
 Near the poles, the night sky sometimes
 glows green and red.
 
-13
-00:00:35,735 --> 00:00:40,449
+10
+00:00:31,668 --> 00:00:36,382
 The aurora is made by charged particles,
 steered by Earth's magnetic field.
 
-14
-00:00:41,599 --> 00:00:46,975
+11
+00:00:37,532 --> 00:00:42,908
 A magnetic field pushes on a moving
 charge. The force is q, times v cross B.
 
-15
-00:00:47,425 --> 00:00:52,491
+12
+00:00:43,358 --> 00:00:48,424
 It's perpendicular to both the velocity
 and the field. Use the right hand rule for
 
-16
-00:00:52,491 --> 00:00:53,356
+13
+00:00:48,424 --> 00:00:49,289
 the direction.
 
-17
-00:00:54,506 --> 00:01:00,415
+14
+00:00:50,439 --> 00:00:56,348
 Its size is q v B sine theta. A charge
 moving along the field feels no force at
 
-18
-00:01:00,415 --> 00:01:00,714
+15
+00:00:56,348 --> 00:00:56,647
 all.
 
-19
-00:01:01,164 --> 00:01:05,976
+16
+00:00:57,097 --> 00:01:01,909
 And because the force is always
 perpendicular to the velocity, it does no
 
-20
-00:01:05,976 --> 00:01:08,481
+17
+00:01:01,909 --> 00:01:04,414
 work. It changes direction, not speed.
 
-21
-00:01:09,631 --> 00:01:14,005
+18
+00:01:05,564 --> 00:01:09,938
 A charge moving perpendicular to a uniform
 field goes in a circle.
 
-22
-00:01:14,455 --> 00:01:20,812
+19
+00:01:10,388 --> 00:01:16,745
 Setting q v B equal to m v squared over r,
 gives the radius: m v over q B.
 
-23
-00:01:21,962 --> 00:01:27,039
+20
+00:01:17,895 --> 00:01:22,972
 A current is a stream of moving charges,
 so a wire in a field feels a force too.
 
-24
-00:01:27,489 --> 00:01:30,881
+21
+00:01:23,422 --> 00:01:26,814
 For a straight wire, F equals I, times L
 cross B.
 
-25
-00:01:32,031 --> 00:01:35,743
+22
+00:01:27,964 --> 00:01:31,676
 For a wire that curves, or a field that
 varies, add up the pieces.
 
-26
-00:01:36,193 --> 00:01:40,439
+23
+00:01:32,126 --> 00:01:36,372
 Each piece feels a force I, times d l
 cross B. Then integrate.
 
-27
-00:01:41,589 --> 00:01:42,954
+24
+00:01:37,522 --> 00:01:38,887
 Now try one yourself.
 
-28
-00:01:43,404 --> 00:01:48,413
+25
+00:01:39,337 --> 00:01:44,346
 A charge of two microcoulombs moves at
 three thousand meters per second,
 
-29
-00:01:48,413 --> 00:01:53,004
+26
+00:01:44,346 --> 00:01:48,937
 perpendicular to a field of zero point
 five tesla. Find the force.
 
-30
-00:01:53,454 --> 00:01:54,649
+27
+00:01:49,387 --> 00:01:50,582
 Pause the video now.
 
-31
-00:01:55,099 --> 00:02:00,568
+28
+00:01:51,032 --> 00:01:56,501
 Q v B is two times ten to the negative
 six, times three thousand, times zero
 
-32
-00:02:00,568 --> 00:02:04,741
+29
+00:01:56,501 --> 00:02:00,674
 point five: three times ten to the
 negative three newtons.
 
-33
-00:02:05,041 --> 00:02:08,198
+30
+00:02:00,974 --> 00:02:04,131
 Now let's work through a complete example,
 step by step.
 
-34
-00:02:09,348 --> 00:02:15,157
+31
+00:02:05,281 --> 00:02:11,090
 A proton moves at two times ten to the six
 meters per second, perpendicular to a
 
-35
-00:02:15,157 --> 00:02:17,988
+32
+00:02:11,090 --> 00:02:13,921
 uniform field of zero point five tesla.
 
-36
-00:02:18,438 --> 00:02:23,942
+33
+00:02:14,371 --> 00:02:19,875
 Its mass is one point six seven times ten
 to the negative twenty seven kilograms,
 
-37
-00:02:23,942 --> 00:02:29,105
+34
+00:02:19,875 --> 00:02:25,038
 and its charge is one point six times ten
 to the negative nineteen coulombs.
 
-38
-00:02:29,555 --> 00:02:34,334
+35
+00:02:25,488 --> 00:02:30,267
 Find the force on the proton, the radius
 of its path, and the time for one orbit.
 
-39
-00:02:35,484 --> 00:02:39,942
+36
+00:02:31,417 --> 00:02:35,875
 The velocity is perpendicular to the
 field, so the force is q v B.
 
-40
-00:02:40,392 --> 00:02:42,462
+37
+00:02:36,325 --> 00:02:38,395
 That force is the centripetal force.
 
-41
-00:02:42,912 --> 00:02:45,322
+38
+00:02:38,845 --> 00:02:41,255
 The period is the circumference over the
 speed.
 
-42
-00:02:46,472 --> 00:02:52,197
+39
+00:02:42,405 --> 00:02:48,130
 One point six times ten to the negative
 nineteen, times two times ten to the six,
 
-43
-00:02:52,197 --> 00:02:57,427
+40
+00:02:48,130 --> 00:02:53,360
 times zero point five, is one point six
 times ten to the negative thirteen
 
-44
-00:02:57,427 --> 00:02:57,992
+41
+00:02:53,360 --> 00:02:53,925
 newtons.
 
-45
-00:02:58,442 --> 00:03:04,227
+42
+00:02:54,375 --> 00:03:00,160
 M v is three point three four times ten to
 the negative twenty one. Q B is eight
 
-46
-00:03:04,227 --> 00:03:06,613
+43
+00:03:00,160 --> 00:03:02,546
 times ten to the negative twenty.
 
-47
-00:03:07,063 --> 00:03:12,588
+44
+00:03:02,996 --> 00:03:08,521
 Divide: the radius is zero point zero four
 two meters, about four centimeters.
 
-48
-00:03:13,038 --> 00:03:18,585
+45
+00:03:08,971 --> 00:03:14,518
 Two pi m over q B is one point three times
 ten to the negative seven seconds.
 
-49
-00:03:19,735 --> 00:03:25,247
+46
+00:03:15,668 --> 00:03:21,180
 The force is one point six times ten to
 the negative thirteen newtons. The proton
 
-50
-00:03:25,247 --> 00:03:30,624
+47
+00:03:21,180 --> 00:03:26,557
 circles with a radius of four point two
 centimeters, once every one point three
 
-51
-00:03:30,624 --> 00:03:33,346
+48
+00:03:26,557 --> 00:03:29,279
 times ten to the negative seven seconds.
 
-52
-00:03:33,796 --> 00:03:38,815
+49
+00:03:29,729 --> 00:03:34,748
 The period doesn't contain the speed. A
 faster proton makes a bigger circle, in
 
-53
-00:03:38,815 --> 00:03:39,705
+50
+00:03:34,748 --> 00:03:35,638
 the same time.
 
-54
-00:03:40,155 --> 00:03:44,784
+51
+00:03:36,088 --> 00:03:40,717
 Tip: the magnetic force does no work, so
 the proton's speed never changes.
 
-55
-00:03:45,234 --> 00:03:49,969
+52
+00:03:41,167 --> 00:03:45,902
 Tip: for an electron, the circle would go
 the opposite way around, and be far
 
-56
-00:03:49,969 --> 00:03:50,461
+53
+00:03:45,902 --> 00:03:46,394
 smaller.
 
-57
-00:03:51,611 --> 00:03:55,792
+54
+00:03:47,544 --> 00:03:51,725
 Your turn. The field is doubled, to one
 tesla. Find the new radius.
 
-58
-00:03:56,242 --> 00:03:57,437
+55
+00:03:52,175 --> 00:03:53,370
 Pause the video now.
 
-59
-00:03:57,887 --> 00:04:02,934
+56
+00:03:53,820 --> 00:03:58,867
 The radius is inversely proportional to
 the field. It halves, to two point one
 
-60
-00:04:02,934 --> 00:04:03,711
+57
+00:03:58,867 --> 00:03:59,644
 centimeters.
 
-61
-00:04:04,011 --> 00:04:08,210
+58
+00:03:59,944 --> 00:04:04,143
 In eighteen twenty, a compass needle
 twitched next to a wire carrying a
 
-62
-00:04:08,210 --> 00:04:08,683
+59
+00:04:04,143 --> 00:04:04,616
 current.
 
-63
-00:04:09,133 --> 00:04:14,146
+60
+00:04:05,066 --> 00:04:10,079
 Electric currents make magnetic fields.
 The Biot-Savart law tells us how much.
 
-64
-00:04:15,296 --> 00:04:21,484
+61
+00:04:11,229 --> 00:04:17,417
 Take a tiny piece of wire, d l, carrying
 current I. It makes a tiny field, d B, at
 
-65
-00:04:21,484 --> 00:04:23,446
+62
+00:04:17,417 --> 00:04:19,379
 a point a distance r away.
 
-66
-00:04:23,896 --> 00:04:30,125
+63
+00:04:19,829 --> 00:04:26,058
 D B equals mu zero over four pi, times I,
 d l cross r hat, over r squared.
 
-67
-00:04:31,275 --> 00:04:37,196
+64
+00:04:27,208 --> 00:04:33,129
 Mu zero is the permeability of free space:
 four pi times ten to the negative seven,
 
-68
-00:04:37,196 --> 00:04:38,123
+65
+00:04:33,129 --> 00:04:34,056
 in S I units.
 
-69
-00:04:38,573 --> 00:04:43,407
+66
+00:04:34,506 --> 00:04:39,340
 The cross product makes d B perpendicular
 to both the wire and the line to the
 
-70
-00:04:43,407 --> 00:04:43,778
+67
+00:04:39,340 --> 00:04:39,711
 point.
 
-71
-00:04:44,928 --> 00:04:48,342
+68
+00:04:40,861 --> 00:04:44,275
 To find the total field, integrate along
 the whole wire.
 
-72
-00:04:48,792 --> 00:04:52,738
+69
+00:04:44,725 --> 00:04:48,671
 As with electric fields, symmetry tells
 you which components survive.
 
-73
-00:04:53,888 --> 00:04:59,264
+70
+00:04:49,821 --> 00:04:55,197
 For a long straight wire, the result is: B
 equals mu zero I, over two pi r.
 
-74
-00:04:59,714 --> 00:05:04,095
+71
+00:04:55,647 --> 00:05:00,028
 The field lines are circles around the
 wire. Point your right thumb along the
 
-75
-00:05:04,095 --> 00:05:06,712
+72
+00:05:00,028 --> 00:05:02,645
 current, and your fingers curl with the
 field.
 
-76
-00:05:07,862 --> 00:05:12,951
+73
+00:05:03,795 --> 00:05:08,884
 At the center of a circular loop of radius
 R, every piece contributes in the same
 
-77
-00:05:12,951 --> 00:05:13,579
+74
+00:05:08,884 --> 00:05:09,512
 direction.
 
-78
-00:05:14,029 --> 00:05:16,717
+75
+00:05:09,962 --> 00:05:12,650
 The field there is mu zero I, over two R.
 
-79
-00:05:17,867 --> 00:05:19,232
+76
+00:05:13,800 --> 00:05:15,165
 Now try one yourself.
 
-80
-00:05:19,682 --> 00:05:25,379
+77
+00:05:15,615 --> 00:05:21,312
 A long straight wire carries ten amperes.
 Find the magnetic field two centimeters
 
-81
-00:05:25,379 --> 00:05:30,584
+78
+00:05:21,312 --> 00:05:26,517
 from the wire. Mu zero over two pi is two
 times ten to the negative seven.
 
-82
-00:05:31,034 --> 00:05:32,228
+79
+00:05:26,967 --> 00:05:28,161
 Pause the video now.
 
-83
-00:05:32,678 --> 00:05:38,484
+80
+00:05:28,611 --> 00:05:34,417
 Two times ten to the negative seven, times
 ten, over zero point zero two, is one
 
-84
-00:05:38,484 --> 00:05:41,169
+81
+00:05:34,417 --> 00:05:37,102
 times ten to the negative four tesla.
 
-85
-00:05:41,469 --> 00:05:44,626
+82
+00:05:37,402 --> 00:05:40,559
 Now let's work through a complete example,
 step by step.
 
-86
-00:05:45,776 --> 00:05:51,210
+83
+00:05:41,709 --> 00:05:47,143
 A wire carries five amperes. It runs
 straight in toward a point P, bends into a
 
-87
-00:05:51,210 --> 00:05:56,713
+84
+00:05:47,143 --> 00:05:52,646
 semicircle of radius zero point one meters
 centered on P, then runs straight out
 
-88
-00:05:56,713 --> 00:05:57,126
+85
+00:05:52,646 --> 00:05:53,059
 again.
 
-89
-00:05:57,576 --> 00:06:00,690
+86
+00:05:53,509 --> 00:05:56,623
 The straight sections lie along lines that
 pass through P.
 
-90
-00:06:01,140 --> 00:06:06,879
+87
+00:05:57,073 --> 00:06:02,812
 Find the magnetic field at P. Mu zero is
 four pi times ten to the negative seven.
 
-91
-00:06:08,029 --> 00:06:11,442
+88
+00:06:03,962 --> 00:06:07,375
 Biot-Savart: d B depends on d l cross r
 hat.
 
-92
-00:06:11,892 --> 00:06:16,970
+89
+00:06:07,825 --> 00:06:12,903
 On the straight sections, d l is parallel
 to r hat. The cross product is zero.
 
-93
-00:06:17,420 --> 00:06:21,900
+90
+00:06:13,353 --> 00:06:17,833
 On the arc, d l is perpendicular to r hat,
 and r is always R.
 
-94
-00:06:23,050 --> 00:06:26,996
+91
+00:06:18,983 --> 00:06:22,929
 Add up d l along the semicircle. The total
 length is pi R.
 
-95
-00:06:27,446 --> 00:06:33,533
+92
+00:06:23,379 --> 00:06:29,466
 So B is mu zero over four pi, times I,
 times pi R, over R squared. That
 
-96
-00:06:33,533 --> 00:06:36,620
+93
+00:06:29,466 --> 00:06:32,553
 simplifies to mu zero I over four R.
 
-97
-00:06:37,070 --> 00:06:43,050
+94
+00:06:33,003 --> 00:06:38,983
 Four pi times ten to the negative seven,
 times five, over zero point four, is one
 
-98
-00:06:43,050 --> 00:06:46,520
+95
+00:06:38,983 --> 00:06:42,453
 point six times ten to the negative five
 tesla.
 
-99
-00:06:47,670 --> 00:06:53,195
+96
+00:06:43,603 --> 00:06:49,128
 The field at P is one point six times ten
 to the negative five tesla, perpendicular
 
-100
-00:06:53,195 --> 00:06:54,860
+97
+00:06:49,128 --> 00:06:50,793
 to the plane of the wire.
 
-101
-00:06:55,310 --> 00:06:59,534
+98
+00:06:51,243 --> 00:06:55,467
 That's exactly half the field at the
 center of a full loop, as you'd expect.
 
-102
-00:06:59,984 --> 00:07:03,930
+99
+00:06:55,917 --> 00:06:59,863
 Tip: any straight wire that points right
 at the field point adds nothing.
 
-103
-00:07:04,380 --> 00:07:09,042
+100
+00:07:00,313 --> 00:07:04,975
 Tip: for the direction, curl the fingers
 of your right hand along the current in
 
-104
-00:07:09,042 --> 00:07:10,674
+101
+00:07:04,975 --> 00:07:06,607
 the arc. Your thumb gives B.
 
-105
-00:07:11,824 --> 00:07:17,252
+102
+00:07:07,757 --> 00:07:13,185
 Your turn. The semicircle is replaced by a
 quarter circle of the same radius. Find
 
-106
-00:07:17,252 --> 00:07:18,245
+103
+00:07:13,185 --> 00:07:14,178
 the field at P.
 
-107
-00:07:18,695 --> 00:07:19,890
+104
+00:07:14,628 --> 00:07:15,823
 Pause the video now.
 
-108
-00:07:20,340 --> 00:07:25,754
+105
+00:07:16,273 --> 00:07:21,687
 A quarter circle is half the arc, so half
 the field: eight times ten to the negative
 
-109
-00:07:25,754 --> 00:07:26,398
+106
+00:07:21,687 --> 00:07:22,331
 six tesla.
 
-110
-00:07:26,698 --> 00:07:30,751
+107
+00:07:22,631 --> 00:07:26,684
 Gauss's law made electric fields easy,
 when there was enough symmetry.
 
-111
-00:07:31,201 --> 00:07:34,935
+108
+00:07:27,134 --> 00:07:30,868
 Magnetic fields have their own version.
 It's called Ampere's law.
 
-112
-00:07:36,085 --> 00:07:39,946
+109
+00:07:32,018 --> 00:07:35,879
 Pick any closed path. Add up B dot d l all
 the way around it.
 
-113
-00:07:40,396 --> 00:07:44,300
+110
+00:07:36,329 --> 00:07:40,233
 The result equals mu zero, times the
 current passing through the loop.
 
-114
-00:07:45,450 --> 00:07:49,893
+111
+00:07:41,383 --> 00:07:45,826
 The closed path is called an Amperian
 loop. Like a Gaussian surface, it's
 
-115
-00:07:49,893 --> 00:07:51,658
+112
+00:07:45,826 --> 00:07:47,591
 imaginary, and you choose it.
 
-116
-00:07:52,108 --> 00:07:54,647
+113
+00:07:48,041 --> 00:07:50,580
 Only the current that threads through the
 loop counts.
 
-117
-00:07:55,797 --> 00:08:00,942
+114
+00:07:51,730 --> 00:07:56,875
 Let's use it on a long straight wire.
 Choose a circle of radius r, centered on
 
-118
-00:08:00,942 --> 00:08:01,535
+115
+00:07:56,875 --> 00:07:57,468
 the wire.
 
-119
-00:08:01,985 --> 00:08:08,904
+116
+00:07:57,918 --> 00:08:04,837
 B is constant around it, so B times two pi
 r equals mu zero I. That gives mu zero I
 
-120
-00:08:08,904 --> 00:08:10,071
+117
+00:08:04,837 --> 00:08:06,004
 over two pi r.
 
-121
-00:08:11,221 --> 00:08:15,807
+118
+00:08:07,154 --> 00:08:11,740
 Now look inside a thick wire, of radius R,
 with the current spread evenly.
 
-122
-00:08:16,257 --> 00:08:21,816
+119
+00:08:12,190 --> 00:08:17,749
 A loop of radius r encloses only a
 fraction of the current: r squared over R
 
-123
-00:08:21,816 --> 00:08:22,401
+120
+00:08:17,749 --> 00:08:18,334
 squared.
 
-124
-00:08:23,551 --> 00:08:26,922
+121
+00:08:19,484 --> 00:08:22,855
 So inside the wire, the field grows in
 proportion to r.
 
-125
-00:08:27,372 --> 00:08:32,428
+122
+00:08:23,305 --> 00:08:28,361
 Outside, it falls off as one over r. The
 field is strongest right at the surface.
 
-126
-00:08:33,578 --> 00:08:34,943
+123
+00:08:29,511 --> 00:08:30,876
 Now try one yourself.
 
-127
-00:08:35,393 --> 00:08:40,648
+124
+00:08:31,326 --> 00:08:36,581
 An Amperian loop encloses two wires. One
 carries five amperes into the page, and
 
-128
-00:08:40,648 --> 00:08:45,377
+125
+00:08:36,581 --> 00:08:41,310
 the other two amperes out of the page.
 What is the net enclosed current?
 
-129
-00:08:45,827 --> 00:08:47,022
+126
+00:08:41,760 --> 00:08:42,955
 Pause the video now.
 
-130
-00:08:47,472 --> 00:08:52,357
+127
+00:08:43,405 --> 00:08:48,290
 The currents are in opposite directions,
 so subtract: three amperes, into the page.
 
-131
-00:08:52,658 --> 00:08:55,815
+128
+00:08:48,591 --> 00:08:51,748
 Now let's work through a complete example,
 step by step.
 
-132
-00:08:56,965 --> 00:09:01,559
+129
+00:08:52,898 --> 00:08:57,492
 A long straight wire, of radius two
 millimeters, carries twenty amperes,
 
-133
-00:09:01,559 --> 00:09:03,920
+130
+00:08:57,492 --> 00:08:59,853
 spread evenly over its cross section.
 
-134
-00:09:04,370 --> 00:09:08,423
+131
+00:09:00,303 --> 00:09:04,356
 Mu zero over two pi is two times ten to
 the negative seven.
 
-135
-00:09:08,873 --> 00:09:13,103
+132
+00:09:04,806 --> 00:09:09,036
 Find the field at one millimeter from the
 axis, at the surface, and at four
 
-136
-00:09:13,103 --> 00:09:13,780
+133
+00:09:09,036 --> 00:09:09,713
 millimeters.
 
-137
-00:09:14,930 --> 00:09:19,666
+134
+00:09:10,863 --> 00:09:15,599
 Use a circular Amperian loop of radius r.
 B is constant around it.
 
-138
-00:09:20,116 --> 00:09:22,441
+135
+00:09:16,049 --> 00:09:18,374
 Outside, the loop encloses all the
 current.
 
-139
-00:09:22,891 --> 00:09:26,902
+136
+00:09:18,824 --> 00:09:22,835
 Inside, it encloses a fraction, set by the
 ratio of the areas.
 
-140
-00:09:28,052 --> 00:09:32,404
+137
+00:09:23,985 --> 00:09:28,337
 At one millimeter, the loop holds one
 quarter of the current: five amperes.
 
-141
-00:09:32,854 --> 00:09:38,336
+138
+00:09:28,787 --> 00:09:34,269
 Two times ten to the negative seven, times
 five, over ten to the negative three, is
 
-142
-00:09:38,336 --> 00:09:41,110
+139
+00:09:34,269 --> 00:09:37,043
 one times ten to the negative three tesla.
 
-143
-00:09:41,560 --> 00:09:46,329
+140
+00:09:37,493 --> 00:09:42,262
 At the surface: two times ten to the
 negative seven, times twenty, over two
 
-144
-00:09:46,329 --> 00:09:51,288
+141
+00:09:42,262 --> 00:09:47,221
 times ten to the negative three, is two
 times ten to the negative three tesla.
 
-145
-00:09:51,738 --> 00:09:56,440
+142
+00:09:47,671 --> 00:09:52,373
 At four millimeters, the distance has
 doubled, so the field halves: one times
 
-146
-00:09:56,440 --> 00:09:58,394
+143
+00:09:52,373 --> 00:09:54,327
 ten to the negative three tesla.
 
-147
-00:09:59,544 --> 00:10:04,676
+144
+00:09:55,477 --> 00:10:00,609
 The field is one millitesla halfway out,
 two millitesla at the surface, and back to
 
-148
-00:10:04,676 --> 00:10:06,840
+145
+00:10:00,609 --> 00:10:02,773
 one millitesla at twice the radius.
 
-149
-00:10:07,290 --> 00:10:12,859
+146
+00:10:03,223 --> 00:10:08,792
 The field rises in a straight line inside
 the wire, peaks at the surface, then falls
 
-150
-00:10:12,859 --> 00:10:14,053
+147
+00:10:08,792 --> 00:10:09,986
 off as one over r.
 
-151
-00:10:14,503 --> 00:10:19,509
+148
+00:10:10,436 --> 00:10:15,442
 Tip: this is the magnetic twin of the
 uniformly charged sphere, from Gauss's
 
-152
-00:10:19,509 --> 00:10:19,772
+149
+00:10:15,442 --> 00:10:15,705
 law.
 
-153
-00:10:20,222 --> 00:10:25,299
+150
+00:10:16,155 --> 00:10:21,232
 Tip: inside, the enclosed current goes as
 the area, so use r squared, not r.
 
-154
-00:10:26,449 --> 00:10:30,097
+151
+00:10:22,382 --> 00:10:26,030
 Your turn. For the same wire, find the
 field at the very center.
 
-155
-00:10:30,547 --> 00:10:31,742
+152
+00:10:26,480 --> 00:10:27,675
 Pause the video now.
 
-156
-00:10:32,192 --> 00:10:36,501
+153
+00:10:28,125 --> 00:10:32,434
 A loop of zero radius encloses no current.
 The field is zero.
 
-157
-00:10:36,801 --> 00:10:42,625
+154
+00:10:32,734 --> 00:10:38,558
 An M R I scanner needs a strong, uniform
 magnetic field, big enough for a person to
 
-158
-00:10:42,625 --> 00:10:43,116
+155
+00:10:38,558 --> 00:10:39,049
 lie in.
 
-159
-00:10:43,566 --> 00:10:46,339
+156
+00:10:39,499 --> 00:10:42,272
 It gets it from a coil of wire, called a
 solenoid.
 
-160
-00:10:47,489 --> 00:10:52,982
+157
+00:10:43,422 --> 00:10:48,915
 A solenoid is a long, tightly wound coil.
 Inside, the fields of all the turns add
 
-161
-00:10:52,982 --> 00:10:53,185
+158
+00:10:48,915 --> 00:10:49,118
 up.
 
-162
-00:10:53,635 --> 00:10:59,103
+159
+00:10:49,568 --> 00:10:55,036
 Outside, they nearly cancel. So the field
 is strong and uniform inside, and close to
 
-163
-00:10:59,103 --> 00:10:59,950
+160
+00:10:55,036 --> 00:10:55,883
 zero outside.
 
-164
-00:11:01,100 --> 00:11:06,369
+161
+00:10:57,033 --> 00:11:02,302
 Use a rectangular Amperian loop, with one
 side inside the solenoid, of length L.
 
-165
-00:11:06,819 --> 00:11:12,240
+162
+00:11:02,752 --> 00:11:08,173
 Only that side contributes. So B times L
 equals mu zero, times the current
 
-166
-00:11:12,240 --> 00:11:12,899
+163
+00:11:08,173 --> 00:11:08,832
 enclosed.
 
-167
-00:11:14,049 --> 00:11:19,212
+164
+00:11:09,982 --> 00:11:15,145
 If there are n turns per meter, the loop
 encloses n L turns, each carrying I.
 
-168
-00:11:19,662 --> 00:11:25,649
+165
+00:11:15,595 --> 00:11:21,582
 So B equals mu zero n I. It doesn't depend
 on the radius of the coil, or on where you
 
-169
-00:11:25,649 --> 00:11:26,424
+166
+00:11:21,582 --> 00:11:22,357
 are inside.
 
-170
-00:11:27,574 --> 00:11:32,603
+167
+00:11:23,507 --> 00:11:28,536
 A toroid is a solenoid bent into a
 doughnut. Use a circular loop inside the
 
-171
-00:11:32,603 --> 00:11:33,206
+168
+00:11:28,536 --> 00:11:29,139
 windings.
 
-172
-00:11:33,656 --> 00:11:40,718
+169
+00:11:29,589 --> 00:11:36,651
 B times two pi r equals mu zero N I. So B
 is mu zero N I, over two pi r.
 
-173
-00:11:41,868 --> 00:11:45,452
+170
+00:11:37,801 --> 00:11:41,385
 In a toroid, the field is trapped entirely
 inside the windings.
 
-174
-00:11:45,902 --> 00:11:49,464
+171
+00:11:41,835 --> 00:11:45,397
 It's not quite uniform. It's a little
 stronger near the inner edge.
 
-175
-00:11:50,614 --> 00:11:51,980
+172
+00:11:46,547 --> 00:11:47,913
 Now try one yourself.
 
-176
-00:11:52,430 --> 00:11:57,980
+173
+00:11:48,363 --> 00:11:53,913
 A solenoid has one thousand turns per
 meter, and carries two amperes. Find the
 
-177
-00:11:57,980 --> 00:12:02,606
+174
+00:11:53,913 --> 00:11:58,539
 field inside. Mu zero is four pi times ten
 to the negative seven.
 
-178
-00:12:03,056 --> 00:12:04,250
+175
+00:11:58,989 --> 00:12:00,183
 Pause the video now.
 
-179
-00:12:04,700 --> 00:12:10,710
+176
+00:12:00,633 --> 00:12:06,643
 Mu zero n I is four pi times ten to the
 negative seven, times two thousand: about
 
-180
-00:12:10,710 --> 00:12:14,642
+177
+00:12:06,643 --> 00:12:10,575
 two point five times ten to the negative
 three tesla.
 
-181
-00:12:14,942 --> 00:12:18,099
+178
+00:12:10,875 --> 00:12:14,032
 Now let's work through a complete example,
 step by step.
 
-182
-00:12:19,249 --> 00:12:24,601
+179
+00:12:15,182 --> 00:12:20,534
 A solenoid has five hundred turns, wound
 along a length of zero point two five
 
-183
-00:12:24,601 --> 00:12:26,865
+180
+00:12:20,534 --> 00:12:22,798
 meters. It carries three amperes.
 
-184
-00:12:27,315 --> 00:12:32,782
+181
+00:12:23,248 --> 00:12:28,715
 The same wire is then wound into a toroid,
 with five hundred turns and a radius of
 
-185
-00:12:32,782 --> 00:12:34,249
+182
+00:12:28,715 --> 00:12:30,182
 zero point one meters.
 
-186
-00:12:34,699 --> 00:12:40,331
+183
+00:12:30,632 --> 00:12:36,264
 Find the field inside each. Mu zero is
 four pi times ten to the negative seven.
 
-187
-00:12:41,481 --> 00:12:45,683
+184
+00:12:37,414 --> 00:12:41,616
 For the solenoid, B is mu zero n I, with n
 the turns per meter.
 
-188
-00:12:46,133 --> 00:12:49,611
+185
+00:12:42,066 --> 00:12:45,544
 For the toroid, B is mu zero N I, over two
 pi r.
 
-189
-00:12:50,761 --> 00:12:55,961
+186
+00:12:46,694 --> 00:12:51,894
 Five hundred turns over zero point two
 five meters is two thousand turns per
 
-190
-00:12:55,961 --> 00:12:56,371
+187
+00:12:51,894 --> 00:12:52,304
 meter.
 
-191
-00:12:56,821 --> 00:13:02,577
+188
+00:12:52,754 --> 00:12:58,510
 Four pi times ten to the negative seven,
 times two thousand, times three, is seven
 
-192
-00:13:02,577 --> 00:13:06,016
+189
+00:12:58,510 --> 00:13:01,949
 point five times ten to the negative three
 tesla.
 
-193
-00:13:06,466 --> 00:13:12,473
+190
+00:13:02,399 --> 00:13:08,406
 For the toroid, use mu zero over two pi:
 two times ten to the negative seven. Times
 
-194
-00:13:12,473 --> 00:13:15,874
+191
+00:13:08,406 --> 00:13:11,807
 five hundred, times three, over zero point
 one.
 
-195
-00:13:16,324 --> 00:13:19,161
+192
+00:13:12,257 --> 00:13:15,094
 That's three times ten to the negative
 three tesla.
 
-196
-00:13:20,311 --> 00:13:25,783
+193
+00:13:16,244 --> 00:13:21,716
 The solenoid's field is seven point five
 millitesla. The toroid's field, at a
 
-197
-00:13:25,783 --> 00:13:29,549
+194
+00:13:21,716 --> 00:13:25,482
 radius of zero point one meters, is three
 millitesla.
 
-198
-00:13:29,999 --> 00:13:34,538
+195
+00:13:25,932 --> 00:13:30,471
 The toroid's turns are spread around a
 circumference of zero point six three
 
-199
-00:13:34,538 --> 00:13:36,868
+196
+00:13:30,471 --> 00:13:32,801
 meters, so they're less tightly packed.
 
-200
-00:13:37,318 --> 00:13:42,523
+197
+00:13:33,251 --> 00:13:38,456
 Tip: in the solenoid formula, n is turns
 per meter, not the total number of turns.
 
-201
-00:13:42,973 --> 00:13:48,285
+198
+00:13:38,906 --> 00:13:44,218
 Tip: a toroid's formula is the solenoid's,
 with the length replaced by two pi r.
 
-202
-00:13:49,435 --> 00:13:54,385
+199
+00:13:45,368 --> 00:13:50,318
 Your turn. The solenoid's current is
 raised to six amperes. Find the new field.
 
-203
-00:13:54,835 --> 00:13:56,029
+200
+00:13:50,768 --> 00:13:51,962
 Pause the video now.
 
-204
-00:13:56,479 --> 00:14:00,853
+201
+00:13:52,412 --> 00:13:56,786
 The field is proportional to the current.
 It doubles, to fifteen millitesla.
 
-205
-00:14:01,152 --> 00:14:05,760
+202
+00:13:57,085 --> 00:14:01,693
 Two wires, side by side, each carrying a
 current. No magnets anywhere.
 
-206
-00:14:06,210 --> 00:14:08,087
+203
+00:14:02,143 --> 00:14:04,020
 And yet, they push or pull on each other.
 
-207
-00:14:09,237 --> 00:14:12,992
+204
+00:14:05,170 --> 00:14:08,925
 Wire one makes a magnetic field at the
 position of wire two.
 
-208
-00:14:13,442 --> 00:14:19,309
+205
+00:14:09,375 --> 00:14:15,242
 Its size is mu zero I one, over two pi d,
 where d is the distance between the wires.
 
-209
-00:14:20,459 --> 00:14:25,067
+206
+00:14:16,392 --> 00:14:21,000
 Wire two carries a current in that field,
 so it feels a force: I two L B.
 
-210
-00:14:25,517 --> 00:14:29,997
+207
+00:14:21,450 --> 00:14:25,930
 The force per unit length is mu zero I one
 I two, over two pi d.
 
-211
-00:14:31,147 --> 00:14:34,155
+208
+00:14:27,080 --> 00:14:30,088
 Use the right hand rule twice, to find the
 direction.
 
-212
-00:14:34,605 --> 00:14:39,341
+209
+00:14:30,538 --> 00:14:35,274
 Currents in the same direction attract.
 Currents in opposite directions repel.
 
-213
-00:14:40,491 --> 00:14:45,803
+210
+00:14:36,424 --> 00:14:41,736
 By Newton's third law, wire two pulls on
 wire one with an equal and opposite force.
 
-214
-00:14:46,253 --> 00:14:48,791
+211
+00:14:42,186 --> 00:14:44,724
 It doesn't matter which wire carries more
 current.
 
-215
-00:14:49,941 --> 00:14:53,141
+212
+00:14:45,874 --> 00:14:49,074
 For many years, this force was used to
 define the ampere.
 
-216
-00:14:53,591 --> 00:14:57,815
+213
+00:14:49,524 --> 00:14:53,748
 And it's why the turns of a coil squeeze
 together, when a large current flows.
 
-217
-00:14:58,965 --> 00:15:00,331
+214
+00:14:54,898 --> 00:14:56,264
 Now try one yourself.
 
-218
-00:15:00,781 --> 00:15:06,446
+215
+00:14:56,714 --> 00:15:02,379
 Two long parallel wires, zero point one
 meters apart, each carry five amperes.
 
-219
-00:15:06,446 --> 00:15:12,621
+216
+00:15:02,379 --> 00:15:08,554
 Find the force per meter. Mu zero over two
 pi is two times ten to the negative seven.
 
-220
-00:15:13,071 --> 00:15:14,265
+217
+00:15:09,004 --> 00:15:10,198
 Pause the video now.
 
-221
-00:15:14,715 --> 00:15:20,455
+218
+00:15:10,648 --> 00:15:16,388
 Two times ten to the negative seven, times
 twenty five, over zero point one, is five
 
-222
-00:15:20,455 --> 00:15:23,803
+219
+00:15:16,388 --> 00:15:19,736
 times ten to the negative five newtons per
 meter.
 
-223
-00:15:24,104 --> 00:15:27,261
+220
+00:15:20,037 --> 00:15:23,194
 Now let's work through a complete example,
 step by step.
 
-224
-00:15:28,411 --> 00:15:33,161
+221
+00:15:24,344 --> 00:15:29,094
 Two long parallel wires are five
 centimeters apart. They carry ten amperes
 
-225
-00:15:33,161 --> 00:15:35,857
+222
+00:15:29,094 --> 00:15:31,790
 and twenty amperes, in the same direction.
 
-226
-00:15:36,307 --> 00:15:40,360
+223
+00:15:32,240 --> 00:15:36,293
 Mu zero over two pi is two times ten to
 the negative seven.
 
-227
-00:15:40,810 --> 00:15:45,038
+224
+00:15:36,743 --> 00:15:40,971
 Find the force per meter between the
 wires, and the magnetic field halfway
 
-228
-00:15:45,038 --> 00:15:45,781
+225
+00:15:40,971 --> 00:15:41,714
 between them.
 
-229
-00:15:46,931 --> 00:15:51,411
+226
+00:15:42,864 --> 00:15:47,344
 The force per unit length is mu zero I one
 I two, over two pi d.
 
-230
-00:15:51,861 --> 00:15:55,167
+227
+00:15:47,794 --> 00:15:51,100
 Each wire's field is mu zero I over two pi
 r.
 
-231
-00:15:55,617 --> 00:15:59,778
+228
+00:15:51,550 --> 00:15:55,711
 Between two currents in the same
 direction, their fields point in opposite
 
-232
-00:15:59,778 --> 00:16:00,396
+229
+00:15:55,711 --> 00:15:56,329
 directions.
 
-233
-00:16:01,546 --> 00:16:07,323
+230
+00:15:57,479 --> 00:16:03,256
 Two times ten to the negative seven, times
 two hundred, over zero point zero five, is
 
-234
-00:16:07,323 --> 00:16:11,061
+231
+00:16:03,256 --> 00:16:06,994
 eight times ten to the negative four
 newtons per meter.
 
-235
-00:16:11,511 --> 00:16:16,726
+232
+00:16:07,444 --> 00:16:12,659
 At the midpoint, each wire is two point
 five centimeters away. Wire one gives
 
-236
-00:16:16,726 --> 00:16:19,639
+233
+00:16:12,659 --> 00:16:15,572
 eight times ten to the negative five
 tesla.
 
-237
-00:16:20,089 --> 00:16:25,273
+234
+00:16:16,022 --> 00:16:21,206
 Wire two gives twice that: one point six
 times ten to the negative four tesla.
 
-238
-00:16:25,723 --> 00:16:30,633
+235
+00:16:21,656 --> 00:16:26,566
 They oppose, so subtract: eight times ten
 to the negative five tesla, in the
 
-239
-00:16:30,633 --> 00:16:32,571
+236
+00:16:26,566 --> 00:16:28,504
 direction of wire two's field.
 
-240
-00:16:33,721 --> 00:16:38,959
+237
+00:16:29,654 --> 00:16:34,892
 The wires attract, with eight times ten to
 the negative four newtons on every meter.
 
-241
-00:16:38,959 --> 00:16:43,449
+238
+00:16:34,892 --> 00:16:39,382
 The field at the midpoint is eight times
 ten to the negative five tesla.
 
-242
-00:16:43,899 --> 00:16:48,208
+239
+00:16:39,832 --> 00:16:44,141
 Both wires feel the same size of force,
 even though their currents differ.
 
-243
-00:16:48,658 --> 00:16:52,647
+240
+00:16:44,591 --> 00:16:48,580
 Tip: same direction, attract. It's the
 opposite of what charges do.
 
-244
-00:16:53,097 --> 00:16:58,185
+241
+00:16:49,030 --> 00:16:54,118
 Tip: draw the circular field lines of each
 wire before deciding whether to add or
 
-245
-00:16:58,185 --> 00:16:58,751
+242
+00:16:54,118 --> 00:16:54,684
 subtract.
 
-246
-00:16:59,901 --> 00:17:04,373
+243
+00:16:55,834 --> 00:17:00,306
 Your turn. The current in wire two is
 reversed. What happens to the force per
 
-247
-00:17:04,373 --> 00:17:04,722
+244
+00:17:00,306 --> 00:17:00,655
 meter?
 
-248
-00:17:05,172 --> 00:17:06,367
+245
+00:17:01,105 --> 00:17:02,300
 Pause the video now.
 
-249
-00:17:06,817 --> 00:17:12,182
+246
+00:17:02,750 --> 00:17:08,115
 The size is unchanged, at eight times ten
 to the negative four newtons per meter.
 
-250
-00:17:12,182 --> 00:17:13,771
+247
+00:17:08,115 --> 00:17:09,704
 But now the wires repel.
 
-251
-00:17:14,071 --> 00:17:18,968
+248
+00:17:10,004 --> 00:17:14,901
 Now let's put the unit together, with one
 bigger problem that combines its main
 
-252
-00:17:18,968 --> 00:17:19,340
+249
+00:17:14,901 --> 00:17:15,273
 ideas.
 
-253
-00:17:20,490 --> 00:17:25,446
+250
+00:17:16,423 --> 00:17:21,379
 A long straight wire carries twenty
 amperes. Beside it, in the same plane, is
 
-254
-00:17:25,446 --> 00:17:28,085
+251
+00:17:21,379 --> 00:17:24,018
 a rectangular loop carrying five amperes.
 
-255
-00:17:28,535 --> 00:17:33,783
+252
+00:17:24,468 --> 00:17:29,716
 The loop's near side is zero point one
 meters from the wire, and its far side is
 
-256
-00:17:33,783 --> 00:17:38,768
+253
+00:17:29,716 --> 00:17:34,701
 zero point three meters away. Both of
 those sides are zero point four meters
 
-257
-00:17:38,768 --> 00:17:40,802
+254
+00:17:34,701 --> 00:17:36,735
 long, and parallel to the wire.
 
-258
-00:17:41,252 --> 00:17:45,922
+255
+00:17:37,185 --> 00:17:41,855
 In the near side, the current runs the
 same way as in the wire. Find the wire's
 
-259
-00:17:45,922 --> 00:17:50,297
+256
+00:17:41,855 --> 00:17:46,230
 field at each side, the force on each
 side, and the net force on the loop.
 
-260
-00:17:51,447 --> 00:17:54,498
+257
+00:17:47,380 --> 00:17:50,431
 The wire's field is mu zero I over two pi
 r.
 
-261
-00:17:54,948 --> 00:17:57,209
+258
+00:17:50,881 --> 00:17:53,142
 The force on a straight side is I L B.
 
-262
-00:17:57,659 --> 00:18:00,774
+259
+00:17:53,592 --> 00:17:56,707
 Parallel currents attract, and opposite
 currents repel.
 
-263
-00:18:01,924 --> 00:18:02,649
+260
+00:17:57,857 --> 00:17:58,582
 Part a.
 
-264
-00:18:03,099 --> 00:18:08,733
+261
+00:17:59,032 --> 00:18:04,666
 Near side: two times ten to the negative
 seven, times twenty, over zero point one,
 
-265
-00:18:08,733 --> 00:18:11,824
+262
+00:18:04,666 --> 00:18:07,757
 is four times ten to the negative five
 tesla.
 
-266
-00:18:12,274 --> 00:18:17,946
+263
+00:18:08,207 --> 00:18:13,879
 Far side: three times the distance, so one
 third of the field. One point three times
 
-267
-00:18:17,946 --> 00:18:20,040
+264
+00:18:13,879 --> 00:18:15,973
 ten to the negative five tesla.
 
-268
-00:18:20,490 --> 00:18:21,322
+265
+00:18:16,423 --> 00:18:17,255
 Part b.
 
-269
-00:18:21,772 --> 00:18:27,151
+266
+00:18:17,705 --> 00:18:23,084
 Near side: five, times zero point four,
 times four times ten to the negative five,
 
-270
-00:18:27,151 --> 00:18:31,414
+267
+00:18:23,084 --> 00:18:27,347
 is eight times ten to the negative five
 newtons, toward the wire.
 
-271
-00:18:31,864 --> 00:18:36,726
+268
+00:18:27,797 --> 00:18:32,659
 Far side: one third of that, two point
 seven times ten to the negative five
 
-272
-00:18:36,726 --> 00:18:38,542
+269
+00:18:32,659 --> 00:18:34,475
 newtons, away from the wire.
 
-273
-00:18:38,992 --> 00:18:39,802
+270
+00:18:34,925 --> 00:18:35,735
 Part c.
 
-274
-00:18:40,252 --> 00:18:44,774
+271
+00:18:36,185 --> 00:18:40,707
 The other two sides carry opposite
 currents through the same field, so their
 
-275
-00:18:44,774 --> 00:18:45,607
+272
+00:18:40,707 --> 00:18:41,540
 forces cancel.
 
-276
-00:18:46,057 --> 00:18:51,403
+273
+00:18:41,990 --> 00:18:47,336
 Eight minus two point seven leaves five
 point three times ten to the negative five
 
-277
-00:18:51,403 --> 00:18:53,033
+274
+00:18:47,336 --> 00:18:48,966
 newtons, toward the wire.
 
-278
-00:18:54,183 --> 00:18:59,378
+275
+00:18:50,116 --> 00:18:55,311
 The loop is pulled toward the wire, with a
 net force of five point three times ten to
 
-279
-00:18:59,378 --> 00:19:00,967
+276
+00:18:55,311 --> 00:18:56,900
 the negative five newtons.
 
-280
-00:19:01,417 --> 00:19:06,679
+277
+00:18:57,350 --> 00:19:02,612
 The loop feels a net force only because
 the wire's field is not uniform. The near
 
-281
-00:19:06,679 --> 00:19:08,628
+278
+00:19:02,612 --> 00:19:04,561
 side sits in a stronger field.
 
-282
-00:19:09,078 --> 00:19:13,728
+279
+00:19:05,011 --> 00:19:09,661
 Tip: in a uniform field, the net force on
 any closed current loop is zero.
 
-283
-00:19:14,178 --> 00:19:18,701
+280
+00:19:10,111 --> 00:19:14,634
 Tip: treat each side separately, and use
 the field at that side's own distance.
 
-284
-00:19:19,851 --> 00:19:23,819
+281
+00:19:15,784 --> 00:19:19,752
 Your turn. The current in the loop is
 reversed. Find the net force now.
 
-285
-00:19:24,269 --> 00:19:25,464
+282
+00:19:20,202 --> 00:19:21,397
 Pause the video now.
 
-286
-00:19:25,914 --> 00:19:31,501
+283
+00:19:21,847 --> 00:19:27,434
 Every force flips direction. The net force
 is still five point three times ten to the
 
-287
-00:19:31,501 --> 00:19:34,788
+284
+00:19:27,434 --> 00:19:30,721
 negative five newtons, but now away from
 the wire.
 
-288
-00:19:35,238 --> 00:19:39,057
+285
+00:19:31,171 --> 00:19:34,990
 That completes Unit 12. Next,
 electromagnetic induction.
 
-289
-00:19:40,207 --> 00:19:44,907
+286
+00:19:36,140 --> 00:19:40,840
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-290
-00:19:44,907 --> 00:19:46,266
+287
+00:19:40,840 --> 00:19:42,199
 don't miss the next one.
 
