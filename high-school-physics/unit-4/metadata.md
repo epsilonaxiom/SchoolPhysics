@@ -1,6 +1,6 @@
 # Upload details: hs_u4
 
-Title: Circular Motion, Gravitation and Orbits + Worked Examples | High School Physics Unit 4
+Title: Circular Motion and Gravity Explained: Centripetal Force and Orbits | High School Physics Unit 4
 Playlists: High School Physics (Full Course); High School Physics, Unit 4: Circular Motion and Gravity
 Visibility: Public
 Audience: Not made for kids

@@ -1,6 +1,6 @@
 # Upload details: apcm_u3
 
-Title: Work Integrals, Potential Energy, Energy Diagrams, Power | AP Physics C: Mechanics Unit 3
+Title: Work and Energy with Calculus Explained: Integrals, Energy Diagrams | AP Physics C: Mechanics Unit 3
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 3: Work, Energy and Power
 Visibility: Public
 Audience: Not made for kids

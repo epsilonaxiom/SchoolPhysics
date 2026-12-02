@@ -1,6 +1,6 @@
 # Upload details: apcm_u5
 
-Title: Moment of Inertia, Parallel Axis Theorem, Torque, Rotation | AP Physics C: Mechanics Unit 5
+Title: Torque and Moment of Inertia Explained: Parallel Axis Theorem | AP Physics C: Mechanics Unit 5
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 5: Torque and Rotational Dynamics
 Visibility: Public
 Audience: Not made for kids

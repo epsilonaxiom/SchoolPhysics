@@ -1,6 +1,6 @@
 # Upload details: hs_u7
 
-Title: Oscillations, Waves, Interference and Sound + Worked Examples | High School Physics Unit 7
+Title: Waves and Sound Explained for Beginners: Oscillations, Interference | High School Physics Unit 7
 Playlists: High School Physics (Full Course); High School Physics, Unit 7: Waves and Sound
 Visibility: Public
 Audience: Not made for kids

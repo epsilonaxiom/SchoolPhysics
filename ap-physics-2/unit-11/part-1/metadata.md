@@ -1,6 +1,6 @@
 # Upload details: ap2_u11_p1
 
-Title: Current, Ohm's Law, Power, Series & Parallel + Worked Examples | AP Physics 2 Unit 11, Part 1
+Title: Circuits Explained: Current, Ohm's Law, Power, Series and Parallel | AP Physics 2 Unit 11, Part 1
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 11: Electric Circuits
 Visibility: Public
 Audience: Not made for kids

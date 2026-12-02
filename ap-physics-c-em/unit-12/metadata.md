@@ -1,6 +1,6 @@
 # Upload details: apcem_u12
 
-Title: Magnetic Force, Biot-Savart Law, Ampère's Law, Solenoids | AP Physics C: E&M Unit 12
+Title: Ampère's Law and Biot-Savart Law Explained: Magnetic Force, Solenoids | AP Physics C: E&M Unit 12
 Playlists: AP Physics C: Electricity and Magnetism (Full Course); AP Physics C: Electricity and Magnetism, Unit 12: Magnetic Fields and Electromagnetism
 Visibility: Public
 Audience: Not made for kids

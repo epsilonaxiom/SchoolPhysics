@@ -1,6 +1,6 @@
 # Upload details: ap1_u8
 
-Title: Density, Pressure, Buoyancy, Continuity, Bernoulli + Worked Examples | AP Physics 1 Unit 8
+Title: Fluids Explained: Density, Pressure, Buoyancy, Continuity, Bernoulli | AP Physics 1 Unit 8
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 8: Fluids
 Visibility: Public
 Audience: Not made for kids

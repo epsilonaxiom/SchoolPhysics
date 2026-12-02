@@ -1,6 +1,6 @@
 # Upload details: ap2_u14_p1
 
-Title: Waves, Intensity, Interference, Standing Waves + Worked Examples | AP Physics 2 Unit 14, Part 1
+Title: Waves Explained: Intensity, Interference, Beats, Standing Waves | AP Physics 2 Unit 14, Part 1
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 14: Waves, Sound and Physical Optics
 Visibility: Public
 Audience: Not made for kids

@@ -1,6 +1,6 @@
 # Upload details: hs_u10
 
-Title: Magnetic Fields, Magnetic Force and Induction + Worked Examples | High School Physics Unit 10
+Title: Magnetism Explained for Beginners: Magnetic Force and Induction | High School Physics Unit 10
 Playlists: High School Physics (Full Course); High School Physics, Unit 10: Magnetism
 Visibility: Public
 Audience: Not made for kids

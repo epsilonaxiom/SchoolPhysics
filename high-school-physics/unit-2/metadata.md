@@ -1,6 +1,6 @@
 # Upload details: hs_u2
 
-Title: Vectors, Relative Velocity and Projectile Motion + Worked Examples | High School Physics Unit 2
+Title: Projectile Motion Explained for Beginners: Vectors and 2D Motion | High School Physics Unit 2
 Playlists: High School Physics (Full Course); High School Physics, Unit 2: Vectors and 2D Motion
 Visibility: Public
 Audience: Not made for kids

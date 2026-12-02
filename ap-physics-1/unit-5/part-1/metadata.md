@@ -1,6 +1,6 @@
 # Upload details: ap1_u5_p1
 
-Title: Rotational Kinematics, Torque, Rotational Inertia + Worked Examples | AP Physics 1 Unit 5, Part 1
+Title: Torque Explained: Rotational Kinematics and Rotational Inertia | AP Physics 1 Unit 5, Part 1
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 5: Torque and Rotational Dynamics
 Visibility: Public
 Audience: Not made for kids

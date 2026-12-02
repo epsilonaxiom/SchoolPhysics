@@ -1,6 +1,6 @@
 # Upload details: hs_u1_p2
 
-Title: Acceleration, Graphs, Kinematics and Free Fall + Worked Examples | High School Physics Unit 1 Part 2
+Title: Acceleration and Free Fall Explained: Motion Graphs, Kinematics | High School Physics Unit 1 Part 2
 Playlists: High School Physics (Full Course); High School Physics, Unit 1: Measurement and Motion Basics
 Visibility: Public
 Audience: Not made for kids

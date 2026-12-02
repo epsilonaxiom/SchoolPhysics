@@ -1,6 +1,6 @@
 # Upload details: ap1_u5_p2
 
-Title: Rotational Equilibrium, Torque = Iα, Rolling Motion + Worked Examples | AP Physics 1 Unit 5, Part 2
+Title: Rotational Dynamics Explained: Equilibrium, Torque = Iα, Rolling | AP Physics 1 Unit 5, Part 2
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 5: Torque and Rotational Dynamics
 Visibility: Public
 Audience: Not made for kids

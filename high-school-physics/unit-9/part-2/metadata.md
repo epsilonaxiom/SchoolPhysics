@@ -1,6 +1,6 @@
 # Upload details: hs_u9_p2
 
-Title: Ohm's Law, Circuits and Electric Power + Worked Examples | High School Physics Unit 9, Part 2
+Title: Ohm's Law and Circuits Explained for Beginners: Electric Power | High School Physics Unit 9, Part 2
 Playlists: High School Physics (Full Course); High School Physics, Unit 9: Electricity
 Visibility: Public
 Audience: Not made for kids

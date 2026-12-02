@@ -1,6 +1,6 @@
 # Upload details: hs_u9_p1
 
-Title: Charge, Coulomb's Law, Fields and Voltage + Worked Examples | High School Physics Unit 9, Part 1
+Title: Electric Charge and Fields Explained: Coulomb's Law and Voltage | High School Physics Unit 9, Part 1
 Playlists: High School Physics (Full Course); High School Physics, Unit 9: Electricity
 Visibility: Public
 Audience: Not made for kids

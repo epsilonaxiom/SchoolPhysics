@@ -1,6 +1,6 @@
 # Upload details: ap1_u4_p2
 
-Title: Conservation of Momentum, Collisions in 1D and 2D + Worked Examples | AP Physics 1 Unit 4, Part 2
+Title: Collisions Explained: Conservation of Momentum in 1D and 2D | AP Physics 1 Unit 4, Part 2
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 4: Linear Momentum
 Visibility: Public
 Audience: Not made for kids

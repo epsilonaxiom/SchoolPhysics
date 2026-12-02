@@ -1,6 +1,6 @@
 # Upload details: apcem_u8
 
-Title: Coulomb's Law, Electric Fields, Electric Flux, Gauss's Law | AP Physics C: E&M Unit 8
+Title: Gauss's Law Explained: Coulomb's Law, Electric Fields, Electric Flux | AP Physics C: E&M Unit 8
 Playlists: AP Physics C: Electricity and Magnetism (Full Course); AP Physics C: Electricity and Magnetism, Unit 8: Electric Charges, Fields and Gauss's Law
 Visibility: Public
 Audience: Not made for kids

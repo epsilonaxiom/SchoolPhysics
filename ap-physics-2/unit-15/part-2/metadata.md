@@ -1,6 +1,6 @@
 # Upload details: ap2_u15_p2
 
-Title: de Broglie, Binding Energy, Half-Life, E = mc² + Worked Examples | AP Physics 2 Unit 15, Part 2
+Title: Nuclear Physics Explained: de Broglie, Binding Energy, Half-Life | AP Physics 2 Unit 15, Part 2
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 15: Modern Physics
 Visibility: Public
 Audience: Not made for kids

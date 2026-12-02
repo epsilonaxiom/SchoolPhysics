@@ -1,6 +1,6 @@
 # Upload details: hs_u11
 
-Title: Heat, Photons, Radioactivity and E = mc² + Worked Examples | High School Physics Unit 11
+Title: Modern Physics Explained: Heat, Photons, Radioactivity and E = mc² | High School Physics Unit 11
 Playlists: High School Physics (Full Course); High School Physics, Unit 11: Thermal and Modern Physics
 Visibility: Public
 Audience: Not made for kids

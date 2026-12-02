@@ -1,6 +1,6 @@
 # Upload details: ap1_u3_p1
 
-Title: Kinetic Energy, Work, Potential Energy + Worked Examples | AP Physics 1 Unit 3, Part 1
+Title: Work and Energy Explained: Kinetic Energy, Work, Potential Energy | AP Physics 1 Unit 3, Part 1
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 3: Work, Energy and Power
 Visibility: Public
 Audience: Not made for kids

@@ -1,6 +1,6 @@
 # Upload details: apcem_u11
 
-Title: Current Density, Resistivity, Kirchhoff's Rules, RC Circuits | AP Physics C: E&M Unit 11
+Title: Circuits Explained: Resistivity, Kirchhoff's Rules, RC Circuits | AP Physics C: E&M Unit 11
 Playlists: AP Physics C: Electricity and Magnetism (Full Course); AP Physics C: Electricity and Magnetism, Unit 11: Electric Circuits
 Visibility: Public
 Audience: Not made for kids

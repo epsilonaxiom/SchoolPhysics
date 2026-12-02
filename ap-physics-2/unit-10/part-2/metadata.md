@@ -1,6 +1,6 @@
 # Upload details: ap2_u10_p2
 
-Title: Electric Potential Energy, Potential, Conductors + Worked Examples | AP Physics 2 Unit 10, Part 2
+Title: Electric Potential Explained: Potential Energy, Voltage, Conductors | AP Physics 2 Unit 10, Part 2
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 10: Electric Force, Field and Potential
 Visibility: Public
 Audience: Not made for kids

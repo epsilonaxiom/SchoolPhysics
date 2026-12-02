@@ -1,6 +1,6 @@
 # Upload details: ap1_u2_p3
 
-Title: Circular Motion, Banked Curves, Atwood Machines + Worked Examples | AP Physics 1 Unit 2, Part 3
+Title: Circular Motion Explained: Banked Curves and Atwood Machines | AP Physics 1 Unit 2, Part 3
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 2: Force and Translational Dynamics
 Visibility: Public
 Audience: Not made for kids

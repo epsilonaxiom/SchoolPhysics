@@ -1,6 +1,6 @@
 # Upload details: ap1_u4_p1
 
-Title: Momentum, Impulse, Force-Time Graphs + Worked Examples | AP Physics 1 Unit 4, Part 1
+Title: Momentum and Impulse Explained: Force-Time Graphs | AP Physics 1 Unit 4, Part 1
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 4: Linear Momentum
 Visibility: Public
 Audience: Not made for kids

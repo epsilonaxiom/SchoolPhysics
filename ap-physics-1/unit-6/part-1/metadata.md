@@ -1,6 +1,6 @@
 # Upload details: ap1_u6_p1
 
-Title: Rotational Energy, Torque and Work, Angular Momentum + Worked Examples | AP Physics 1 Unit 6, Part 1
+Title: Angular Momentum Explained: Rotational Energy, Torque and Work | AP Physics 1 Unit 6, Part 1
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 6: Energy and Momentum of Rotating Systems
 Visibility: Public
 Audience: Not made for kids

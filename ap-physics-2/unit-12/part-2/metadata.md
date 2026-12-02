@@ -1,6 +1,6 @@
 # Upload details: ap2_u12_p2
 
-Title: Faraday's Law, Lenz's Law, Generators, Transformers + Worked Examples | AP Physics 2 Unit 12, Part 2
+Title: Faraday's Law and Lenz's Law Explained: Generators, Transformers | AP Physics 2 Unit 12, Part 2
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 12: Magnetism and Electromagnetism
 Visibility: Public
 Audience: Not made for kids

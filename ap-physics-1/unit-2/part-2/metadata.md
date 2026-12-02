@@ -1,6 +1,6 @@
 # Upload details: ap1_u2_p2
 
-Title: Newton's Second Law, Gravity, Friction, Hooke's Law + Worked Examples | AP Physics 1 Unit 2, Part 2
+Title: Newton's Second Law Explained: Gravity, Friction and Hooke's Law | AP Physics 1 Unit 2, Part 2
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 2: Force and Translational Dynamics
 Visibility: Public
 Audience: Not made for kids

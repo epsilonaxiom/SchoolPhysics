@@ -1,6 +1,6 @@
 # Upload details: apcm_u6
 
-Title: Rotational Energy, Rolling, Angular Momentum, Kepler's Laws | AP Physics C: Mechanics Unit 6
+Title: Angular Momentum Explained: Rolling and Kepler's Laws | AP Physics C: Mechanics Unit 6
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 6: Energy and Momentum of Rotating Systems
 Visibility: Public
 Audience: Not made for kids

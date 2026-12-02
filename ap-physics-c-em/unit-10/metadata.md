@@ -1,6 +1,6 @@
 # Upload details: apcem_u10
 
-Title: Conductors, Capacitance, Dielectrics, Capacitor Energy | AP Physics C: E&M Unit 10
+Title: Capacitors Explained: Conductors, Capacitance, Dielectrics, Energy | AP Physics C: E&M Unit 10
 Playlists: AP Physics C: Electricity and Magnetism (Full Course); AP Physics C: Electricity and Magnetism, Unit 10: Conductors and Capacitors
 Visibility: Public
 Audience: Not made for kids

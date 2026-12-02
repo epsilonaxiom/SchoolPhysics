@@ -1,6 +1,6 @@
 # Upload details: hs_u1_p1
 
-Title: Units, Sig Figs, Displacement and Velocity + Worked Examples | High School Physics Unit 1 Part 1
+Title: Physics for Beginners: Units, Displacement, Velocity Explained | High School Physics Unit 1 Part 1
 Playlists: High School Physics (Full Course); High School Physics, Unit 1: Measurement and Motion Basics
 Visibility: Public
 Audience: Not made for kids

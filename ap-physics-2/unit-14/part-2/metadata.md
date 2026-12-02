@@ -1,6 +1,6 @@
 # Upload details: ap2_u14_p2
 
-Title: Doppler, Diffraction, Double Slit, Thin Films + Worked Examples | AP Physics 2 Unit 14, Part 2
+Title: Doppler Effect and Diffraction Explained: Double Slit, Thin Films | AP Physics 2 Unit 14, Part 2
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 14: Waves, Sound and Physical Optics
 Visibility: Public
 Audience: Not made for kids

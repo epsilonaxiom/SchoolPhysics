@@ -1,6 +1,6 @@
 # Upload details: hs_u6
 
-Title: Momentum, Impulse and Collisions + Worked Examples | High School Physics Unit 6
+Title: Momentum and Collisions Explained: Impulse and Conservation | High School Physics Unit 6
 Playlists: High School Physics (Full Course); High School Physics, Unit 6: Momentum
 Visibility: Public
 Audience: Not made for kids

@@ -1,6 +1,6 @@
 # Upload details: apcm_u7
 
-Title: Simple Harmonic Motion, SHM Energy, Pendulums, Damping | AP Physics C: Mechanics Unit 7
+Title: Simple Harmonic Motion Explained: SHM Energy, Pendulums, Damping | AP Physics C: Mechanics Unit 7
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 7: Oscillations
 Visibility: Public
 Audience: Not made for kids

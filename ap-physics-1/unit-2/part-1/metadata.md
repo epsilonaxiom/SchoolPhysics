@@ -1,6 +1,6 @@
 # Upload details: ap1_u2_p1
 
-Title: Center of Mass, Free-Body Diagrams, Newton's Laws + Worked Examples | AP Physics 1 Unit 2, Part 1
+Title: Free-Body Diagrams and Newton's Laws Explained: Center of Mass | AP Physics 1 Unit 2, Part 1
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 2: Force and Translational Dynamics
 Visibility: Public
 Audience: Not made for kids

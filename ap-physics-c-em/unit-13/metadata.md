@@ -1,6 +1,6 @@
 # Upload details: apcem_u13
 
-Title: Faraday's Law, Lenz's Law, Inductance, RL & LC Circuits, Maxwell | AP Physics C: E&M Unit 13
+Title: Faraday's Law Explained: Lenz's Law, Inductance, RL and LC Circuits | AP Physics C: E&M Unit 13
 Playlists: AP Physics C: Electricity and Magnetism (Full Course); AP Physics C: Electricity and Magnetism, Unit 13: Electromagnetic Induction
 Visibility: Public
 Audience: Not made for kids

@@ -1,6 +1,6 @@
 # Upload details: hs_u3_p1
 
-Title: Forces and Newton's Three Laws + Worked Examples | High School Physics Unit 3, Part 1
+Title: Newton's Laws of Motion Explained for Beginners: Force, F = ma | High School Physics Unit 3, Part 1
 Playlists: High School Physics (Full Course); High School Physics, Unit 3: Forces and Newton's Laws
 Visibility: Public
 Audience: Not made for kids

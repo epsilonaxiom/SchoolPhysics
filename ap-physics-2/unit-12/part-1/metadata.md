@@ -1,6 +1,6 @@
 # Upload details: ap2_u12_p1
 
-Title: Magnetic Fields, Magnetic Force, Wires, Solenoids + Worked Examples | AP Physics 2 Unit 12, Part 1
+Title: Magnetic Fields Explained: Magnetic Force, Wires and Solenoids | AP Physics 2 Unit 12, Part 1
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 12: Magnetism and Electromagnetism
 Visibility: Public
 Audience: Not made for kids

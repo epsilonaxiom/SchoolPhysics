@@ -1,6 +1,6 @@
 # Upload details: apcm_u1
 
-Title: Kinematics with Calculus, Vectors, Projectiles + Worked Examples | AP Physics C: Mechanics Unit 1
+Title: Kinematics with Calculus Explained: Vectors and Projectiles | AP Physics C: Mechanics Unit 1
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 1: Kinematics with Calculus
 Visibility: Public
 Audience: Not made for kids

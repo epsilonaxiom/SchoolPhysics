@@ -1,6 +1,6 @@
 # Upload details: ap1_u3_p2
 
-Title: Energy Conservation, Friction, Energy Graphs, Power + Worked Examples | AP Physics 1 Unit 3, Part 2
+Title: Conservation of Energy Explained: Friction, Energy Graphs and Power | AP Physics 1 Unit 3, Part 2
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 3: Work, Energy and Power
 Visibility: Public
 Audience: Not made for kids

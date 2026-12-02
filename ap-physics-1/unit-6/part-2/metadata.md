@@ -1,6 +1,6 @@
 # Upload details: ap1_u6_p2
 
-Title: Conservation of Angular Momentum, Rolling, Orbits + Worked Examples | AP Physics 1 Unit 6, Part 2
+Title: Conservation of Angular Momentum Explained: Rolling and Orbits | AP Physics 1 Unit 6, Part 2
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 6: Energy and Momentum of Rotating Systems
 Visibility: Public
 Audience: Not made for kids

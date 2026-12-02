@@ -1,6 +1,6 @@
 # Upload details: apcm_u4
 
-Title: Impulse, Center of Mass, Collisions, Rocket Equation | AP Physics C: Mechanics Unit 4
+Title: Momentum Explained: Impulse, Center of Mass, Collisions, Rockets | AP Physics C: Mechanics Unit 4
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 4: Linear Momentum
 Visibility: Public
 Audience: Not made for kids

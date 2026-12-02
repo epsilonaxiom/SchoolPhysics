@@ -1,6 +1,6 @@
 # Upload details: ap2_u11_p2
 
-Title: Kirchhoff's Rules, Capacitors, RC Circuits, Meters + Worked Examples | AP Physics 2 Unit 11, Part 2
+Title: Kirchhoff's Rules Explained: Capacitors, RC Circuits and Meters | AP Physics 2 Unit 11, Part 2
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 11: Electric Circuits
 Visibility: Public
 Audience: Not made for kids

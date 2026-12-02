@@ -1,6 +1,6 @@
 # Upload details: hs_u3_p2
 
-Title: FBDs, Friction, Inclines and Tension + Worked Examples | High School Physics Unit 3, Part 2
+Title: Free-Body Diagrams Explained: Friction, Inclines and Tension | High School Physics Unit 3, Part 2
 Playlists: High School Physics (Full Course); High School Physics, Unit 3: Forces and Newton's Laws
 Visibility: Public
 Audience: Not made for kids

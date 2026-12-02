@@ -1,6 +1,6 @@
 # Upload details: hs_u5
 
-Title: Work, Energy, Conservation and Power + Worked Examples | High School Physics Unit 5
+Title: Work, Energy and Power Explained: Conservation of Energy | High School Physics Unit 5
 Playlists: High School Physics (Full Course); High School Physics, Unit 5: Energy, Work and Power
 Visibility: Public
 Audience: Not made for kids

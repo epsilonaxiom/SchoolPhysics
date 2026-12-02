@@ -1,6 +1,6 @@
 # Upload details: ap1_u1_p2
 
-Title: Free Fall, Vectors, Projectiles and Relative Motion + Worked Examples | AP Physics 1 Unit 1, Part 2
+Title: Projectile Motion Explained: Free Fall, Vectors and Relative Motion | AP Physics 1 Unit 1, Part 2
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 1: Kinematics
 Visibility: Public
 Audience: Not made for kids

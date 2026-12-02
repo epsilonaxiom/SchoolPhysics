@@ -1,6 +1,6 @@
 # Upload details: ap1_u1_p1
 
-Title: 1D Kinematics and Motion Graphs + Worked Examples | AP Physics 1 Unit 1, Part 1
+Title: Kinematics Explained: Position, Velocity, Acceleration, Motion Graphs | AP Physics 1 Unit 1, Part 1
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 1: Kinematics
 Visibility: Public
 Audience: Not made for kids

@@ -1,6 +1,6 @@
 # Upload details: apcem_u9
 
-Title: Electric Potential, V from E, E from V, Equipotentials | AP Physics C: E&M Unit 9
+Title: Electric Potential Explained: V from E, E from V, Equipotentials | AP Physics C: E&M Unit 9
 Playlists: AP Physics C: Electricity and Magnetism (Full Course); AP Physics C: Electricity and Magnetism, Unit 9: Electric Potential
 Visibility: Public
 Audience: Not made for kids

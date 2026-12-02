@@ -1,6 +1,6 @@
 # Upload details: ap1_u7
 
-Title: Simple Harmonic Motion, Period, Pendulums, Graphs, Energy + Worked Examples | AP Physics 1 Unit 7
+Title: Simple Harmonic Motion Explained: Springs, Pendulums, Period, Energy | AP Physics 1 Unit 7
 Playlists: AP Physics 1 (Full Course); AP Physics 1, Unit 7: Oscillations
 Visibility: Public
 Audience: Not made for kids

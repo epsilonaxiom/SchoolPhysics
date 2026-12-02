@@ -1,6 +1,6 @@
 # Upload details: hs_u8
 
-Title: Light, Mirrors, Refraction and Lenses + Worked Examples | High School Physics Unit 8
+Title: Light and Optics Explained: Mirrors, Refraction and Lenses | High School Physics Unit 8
 Playlists: High School Physics (Full Course); High School Physics, Unit 8: Light and Optics
 Visibility: Public
 Audience: Not made for kids

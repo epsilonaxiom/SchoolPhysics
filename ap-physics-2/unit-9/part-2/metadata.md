@@ -1,6 +1,6 @@
 # Upload details: ap2_u9_p2
 
-Title: PV Diagrams, Heat Engines, Conduction, Entropy + Worked Examples | AP Physics 2 Unit 9, Part 2
+Title: Heat Engines and Entropy Explained: PV Diagrams and Conduction | AP Physics 2 Unit 9, Part 2
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 9: Thermodynamics
 Visibility: Public
 Audience: Not made for kids

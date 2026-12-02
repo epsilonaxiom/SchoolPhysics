@@ -1,6 +1,6 @@
 # Upload details: ap2_u9_p1
 
-Title: Kinetic Theory, Ideal Gas Law, Heat, First Law + Worked Examples | AP Physics 2 Unit 9, Part 1
+Title: Thermodynamics Explained: Ideal Gas Law, Heat and the First Law | AP Physics 2 Unit 9, Part 1
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 9: Thermodynamics
 Visibility: Public
 Audience: Not made for kids

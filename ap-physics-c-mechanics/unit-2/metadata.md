@@ -1,6 +1,6 @@
 # Upload details: apcm_u2
 
-Title: Newton's Laws with Calculus, Drag, Circular Motion, Gravitation | AP Physics C: Mechanics Unit 2
+Title: Newton's Laws with Calculus Explained: Drag and Circular Motion | AP Physics C: Mechanics Unit 2
 Playlists: AP Physics C: Mechanics (Full Course); AP Physics C: Mechanics, Unit 2: Force and Translational Dynamics
 Visibility: Public
 Audience: Not made for kids

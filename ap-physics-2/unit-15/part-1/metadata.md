@@ -1,6 +1,6 @@
 # Upload details: ap2_u15_p1
 
-Title: Photons, Spectra, Photoelectric Effect, Compton + Worked Examples | AP Physics 2 Unit 15, Part 1
+Title: Photoelectric Effect Explained: Photons, Spectra and Compton | AP Physics 2 Unit 15, Part 1
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 15: Modern Physics
 Visibility: Public
 Audience: Not made for kids

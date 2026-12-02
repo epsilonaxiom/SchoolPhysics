@@ -1,6 +1,6 @@
 # Upload details: ap2_u13
 
-Title: Reflection, Mirrors, Refraction, Lenses, Thin Lens Equation + Worked Examples | AP Physics 2 Unit 13
+Title: Geometric Optics Explained: Mirrors, Refraction, Thin Lens Equation | AP Physics 2 Unit 13
 Playlists: AP Physics 2 (Full Course); AP Physics 2, Unit 13: Geometric Optics
 Visibility: Public
 Audience: Not made for kids
