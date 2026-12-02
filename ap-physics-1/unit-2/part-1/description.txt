@@ -4,7 +4,7 @@ Course: AP Physics 1 · Unit 2: Force and Translational Dynamics · Part 1 of 3
 Previous: AP Physics 1, Unit 1: Kinematics
 Next: Newton's Second Law, Gravity, Friction and Springs (Unit 2, Part 2)
 
-0:00 Introduction
+0:00 Can you solve this?
 0:25 Systems and Center of Mass
 0:38 Systems and objects
 1:00 Center of mass
