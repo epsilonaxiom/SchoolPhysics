@@ -4,7 +4,7 @@ Course: AP Physics 2 · Unit 10: Electric Force, Field and Potential · Part 1 o
 Previous: PV Diagrams, Heat Engines, Conduction and Entropy (Unit 9, Part 2)
 Next: Electric Potential Energy, Potential and Conductors (Unit 10, Part 2)
 
-0:00 Introduction
+0:00 Can you solve this?
 0:29 Electric Charge and Charge Conservation
 0:42 Where charge comes from
 0:52 The coulomb and the elementary charge

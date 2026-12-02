@@ -4,61 +4,61 @@ Course: AP Physics C: Mechanics · Unit 3: Work, Energy and Power
 Previous: AP Physics C: Mechanics, Unit 2: Force and Translational Dynamics
 Next: AP Physics C: Mechanics, Unit 4: Linear Momentum
 
-0:00 Introduction
-0:31 Work as a Line Integral
-0:41 Work by a constant force
-0:53 Work by a varying force
-1:33 Your turn
-1:50 Worked example: Work Done by a Changing Force
-2:20 Work table
-2:44 Result and tips
-3:05 Your turn
-3:20 Potential Energy and Force
-3:31 Conservative forces
-3:44 Potential energy from force
-3:56 Force from potential energy
-4:08 Force as a slope
-4:19 Hooke's law from U
-4:29 Your turn
-4:47 Worked example: From Potential Energy to Force
-5:10 The plan
-5:22 Work table
-5:43 Result and tips
-6:10 Your turn
-6:21 Energy Diagrams and Equilibrium
-6:32 Reading an energy diagram
-6:43 Turning points
-6:56 Equilibrium
-7:07 Stable equilibrium
-7:18 Unstable equilibrium
-7:28 Your turn
-7:49 Worked example: Reading an Energy Curve
-8:12 The plan
-8:24 Work table
-9:07 Result and tips
-9:37 Your turn
-9:53 Conservation of Energy with Variable Forces
-10:04 Mechanical energy
-10:23 Several potential energies
-10:33 Non-conservative forces
-10:55 Your turn
-11:18 Worked example: A Block Dropped onto a Spring
-11:37 The plan
-11:54 Work table
-12:19 Result and tips
-12:44 Your turn
-13:00 Power as a Derivative
-13:26 P = F dot v
-13:53 Your turn
-14:11 Worked example: The Power of a Constant Push
-14:43 Work table
-15:15 Result and tips
-15:43 Your turn
-15:53 Putting it together: A Particle in a Double Well
-16:24 The plan
-16:44 Work table
-17:45 Result and tips
-18:17 Your turn
+0:00 Can you solve this?
+0:29 Work as a Line Integral
+0:39 Work by a constant force
+0:51 Work by a varying force
+1:31 Your turn
+1:48 Worked example: Work Done by a Changing Force
+2:18 Work table
+2:42 Result and tips
+3:03 Your turn
+3:18 Potential Energy and Force
+3:29 Conservative forces
+3:42 Potential energy from force
+3:54 Force from potential energy
+4:06 Force as a slope
+4:17 Hooke's law from U
+4:27 Your turn
+4:45 Worked example: From Potential Energy to Force
+5:08 The plan
+5:20 Work table
+5:41 Result and tips
+6:08 Your turn
+6:19 Energy Diagrams and Equilibrium
+6:30 Reading an energy diagram
+6:41 Turning points
+6:54 Equilibrium
+7:05 Stable equilibrium
+7:16 Unstable equilibrium
+7:26 Your turn
+7:47 Worked example: Reading an Energy Curve
+8:10 The plan
+8:22 Work table
+9:05 Result and tips
+9:35 Your turn
+9:51 Conservation of Energy with Variable Forces
+10:02 Mechanical energy
+10:21 Several potential energies
+10:31 Non-conservative forces
+10:53 Your turn
+11:16 Worked example: A Block Dropped onto a Spring
+11:35 The plan
+11:52 Work table
+12:17 Result and tips
+12:42 Your turn
+12:58 Power as a Derivative
+13:24 P = F dot v
+13:51 Your turn
+14:09 Worked example: The Power of a Constant Push
+14:41 Work table
+15:13 Result and tips
+15:41 Your turn
+15:51 Putting it together: A Particle in a Double Well
+16:22 The plan
+16:42 Work table
+17:43 Result and tips
+18:15 Your turn
 
 AP Physics C: Mechanics, the complete course (7 units, full syllabus):
 • Unit 1: Kinematics with Calculus

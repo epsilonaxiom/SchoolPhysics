@@ -1,1065 +1,1062 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:05,299
+A hydrogen atom emits a photon, and that
+photon knocks an electron out of a zinc
 
 2
-00:00:02,455 --> 00:00:07,903
-This is AP Physics 2, Unit 15, Modern
-Physics, Part 2. In this video, we'll
+00:00:05,299 --> 00:00:05,696
+plate.
 
 3
-00:00:07,903 --> 00:00:11,245
-cover four topics, each with a worked
-example.
+00:00:06,146 --> 00:00:08,301
+How fast is the freed electron moving?
 
 4
-00:00:11,695 --> 00:00:13,081
-The de Broglie Wavelength.
+00:00:08,751 --> 00:00:13,932
+The photon carries ten point two electron
+volts, and the electron leaves at one
 
 5
-00:00:13,531 --> 00:00:15,707
-Nuclear Structure and Binding Energy.
+00:00:13,932 --> 00:00:16,687
+point four four million meters per second.
 
 6
-00:00:16,157 --> 00:00:18,163
-Radioactive Decay and Half Life.
+00:00:17,137 --> 00:00:20,657
+By the end of this video, you'll solve it
+yourself, step by step.
 
 7
-00:00:18,613 --> 00:00:20,021
-Mass Energy Equivalence.
+00:00:21,807 --> 00:00:23,663
+This is School Physics, Explained.
 
 8
-00:00:20,471 --> 00:00:24,225
-And at the end, one bigger problem that
-puts the whole unit together.
+00:00:24,113 --> 00:00:30,662
+AP Physics 2, Unit 15, Part 2: Matter
+Waves, Nuclear Physics and E = mc².
 
 9
-00:00:24,675 --> 00:00:25,763
-Let's get started.
-
-10
-00:00:27,400 --> 00:00:31,517
+00:00:32,516 --> 00:00:36,633
 If light waves can act like particles, can
 particles act like waves?
 
-11
-00:00:31,967 --> 00:00:35,850
+10
+00:00:37,083 --> 00:00:40,966
 In nineteen twenty four, Louis de Broglie
 proposed exactly that.
 
-12
-00:00:37,000 --> 00:00:40,371
+11
+00:00:42,116 --> 00:00:45,487
 A photon's wavelength is h divided by its
 momentum.
 
-13
-00:00:40,821 --> 00:00:46,709
+12
+00:00:45,937 --> 00:00:51,825
 De Broglie suggested the same relation
 holds for matter: lambda equals h over m
 
-14
-00:00:46,709 --> 00:00:46,858
+13
+00:00:51,825 --> 00:00:51,974
 v.
 
-15
-00:00:48,008 --> 00:00:51,187
+14
+00:00:53,124 --> 00:00:56,303
 For everyday objects, the wavelength is
 absurdly small.
 
-16
-00:00:51,637 --> 00:00:57,151
+15
+00:00:56,753 --> 00:01:02,267
 A thrown baseball has a wavelength around
 ten to the minus thirty fourth meters, far
 
-17
-00:00:57,151 --> 00:00:58,463
+16
+00:01:02,267 --> 00:01:03,579
 too small to detect.
 
-18
-00:00:59,613 --> 00:01:04,740
+17
+00:01:04,729 --> 00:01:09,856
 An electron is different. Its mass is so
 small that its wavelength is about the
 
-19
-00:01:04,740 --> 00:01:05,779
+18
+00:01:09,856 --> 00:01:10,895
 size of an atom.
 
-20
-00:01:06,229 --> 00:01:07,637
+19
+00:01:11,345 --> 00:01:12,753
 That's big enough to measure.
 
-21
-00:01:08,787 --> 00:01:13,480
+20
+00:01:13,903 --> 00:01:18,596
 Fire electrons at a crystal, or through
 two slits, and they make an interference
 
-22
-00:01:13,480 --> 00:01:13,949
+21
+00:01:18,596 --> 00:01:19,065
 pattern.
 
-23
-00:01:14,399 --> 00:01:18,864
+22
+00:01:19,515 --> 00:01:23,980
 Each electron arrives at a single point,
 but the pattern they build is a wave
 
-24
-00:01:18,864 --> 00:01:19,327
+23
+00:01:23,980 --> 00:01:24,443
 pattern.
 
-25
-00:01:20,477 --> 00:01:22,355
+24
+00:01:25,593 --> 00:01:27,471
 Electron microscopes use this.
 
-26
-00:01:22,805 --> 00:01:28,023
+25
+00:01:27,921 --> 00:01:33,139
 Electron wavelengths are far shorter than
 visible light, so they can show much finer
 
-27
-00:01:28,023 --> 00:01:28,458
+26
+00:01:33,139 --> 00:01:33,574
 detail.
 
-28
-00:01:29,608 --> 00:01:30,973
+27
+00:01:34,724 --> 00:01:36,089
 Now try one yourself.
 
-29
-00:01:31,423 --> 00:01:35,605
+28
+00:01:36,539 --> 00:01:40,721
 An electron's speed doubles. What happens
 to its de Broglie wavelength?
 
-30
-00:01:36,055 --> 00:01:37,249
+29
+00:01:41,171 --> 00:01:42,365
 Pause the video now.
 
-31
-00:01:37,699 --> 00:01:40,814
+30
+00:01:42,815 --> 00:01:45,930
 The wavelength is h over m v, so it's cut
 in half.
 
-32
-00:01:41,114 --> 00:01:44,271
+31
+00:01:46,230 --> 00:01:49,387
 Now let's work through a complete example,
 step by step.
 
-33
-00:01:45,421 --> 00:01:50,948
+32
+00:01:50,537 --> 00:01:56,064
 An electron, with a mass of nine point one
 one times ten to the minus thirty first
 
-34
-00:01:50,948 --> 00:01:54,317
+33
+00:01:56,064 --> 00:01:59,433
 kilograms, moves at two million meters per
 second.
 
-35
-00:01:54,767 --> 00:02:00,483
+34
+00:01:59,883 --> 00:02:05,599
 A baseball, with a mass of zero point one
 four five kilograms, moves at forty meters
 
-36
-00:02:00,483 --> 00:02:01,231
+35
+00:02:05,599 --> 00:02:06,347
 per second.
 
-37
-00:02:01,681 --> 00:02:03,708
+36
+00:02:06,797 --> 00:02:08,824
 Find the de Broglie wavelength of each.
 
-38
-00:02:04,858 --> 00:02:06,245
+37
+00:02:09,974 --> 00:02:11,361
 The de Broglie wavelength.
 
-39
-00:02:06,695 --> 00:02:07,804
+38
+00:02:11,811 --> 00:02:12,920
 Planck's constant.
 
-40
-00:02:08,954 --> 00:02:14,700
+39
+00:02:14,070 --> 00:02:19,816
 The electron's momentum is nine point one
 one times ten to the minus thirty first,
 
-41
-00:02:14,700 --> 00:02:20,026
+40
+00:02:19,816 --> 00:02:25,142
 times two times ten to the sixth: one
 point eight two times ten to the minus
 
-42
-00:02:20,026 --> 00:02:21,007
+41
+00:02:25,142 --> 00:02:26,123
 twenty fourth.
 
-43
-00:02:21,457 --> 00:02:27,172
+42
+00:02:26,573 --> 00:02:32,288
 h over that is three point six four times
 ten to the minus tenth meters, or zero
 
-44
-00:02:27,172 --> 00:02:29,457
+43
+00:02:32,288 --> 00:02:34,573
 point three six four nanometers.
 
-45
-00:02:29,907 --> 00:02:35,454
+44
+00:02:35,023 --> 00:02:40,570
 The baseball's momentum is zero point one
 four five times forty: five point eight.
 
-46
-00:02:35,904 --> 00:02:41,109
+45
+00:02:41,020 --> 00:02:46,225
 h over that is one point one four times
 ten to the minus thirty fourth meters.
 
-47
-00:02:42,259 --> 00:02:47,902
+46
+00:02:47,375 --> 00:02:53,018
 The electron's wavelength is zero point
 three six four nanometers. The baseball's
 
-48
-00:02:47,902 --> 00:02:52,499
+47
+00:02:53,018 --> 00:02:57,615
 is one point one four times ten to the
 minus thirty fourth meters.
 
-49
-00:02:52,949 --> 00:02:57,689
+48
+00:02:58,065 --> 00:03:02,805
 The electron's wavelength is about the
 spacing of atoms in a crystal, so it
 
-50
-00:02:57,689 --> 00:03:01,355
+49
+00:03:02,805 --> 00:03:06,471
 diffracts. The baseball's is far too small
 to ever notice.
 
-51
-00:03:01,805 --> 00:03:04,258
+50
+00:03:06,921 --> 00:03:09,374
 Tip: more momentum means a shorter
 wavelength.
 
-52
-00:03:04,708 --> 00:03:07,183
+51
+00:03:09,824 --> 00:03:12,299
 Tip: use kilograms and meters per second.
 
-53
-00:03:08,333 --> 00:03:13,276
+52
+00:03:13,449 --> 00:03:18,392
 Your turn. A proton and an electron move
 at the same speed. Which one has the
 
-54
-00:03:13,276 --> 00:03:15,138
+53
+00:03:18,392 --> 00:03:20,254
 longer de Broglie wavelength?
 
-55
-00:03:15,588 --> 00:03:16,783
+54
+00:03:20,704 --> 00:03:21,899
 Pause the video now.
 
-56
-00:03:17,233 --> 00:03:20,497
+55
+00:03:22,349 --> 00:03:25,613
 The electron. It has much less mass, so
 less momentum.
 
-57
-00:03:20,796 --> 00:03:25,511
+56
+00:03:25,912 --> 00:03:30,627
 The nucleus is packed with positive
 protons, which repel each other fiercely.
 
-58
-00:03:25,961 --> 00:03:27,262
+57
+00:03:31,077 --> 00:03:32,378
 So what holds it together?
 
-59
-00:03:28,412 --> 00:03:32,721
+58
+00:03:33,528 --> 00:03:37,837
 A nucleus is made of protons and neutrons,
 together called nucleons.
 
-60
-00:03:33,171 --> 00:03:38,188
+59
+00:03:38,287 --> 00:03:43,304
 The atomic number, Z, counts the protons.
 The mass number, A, counts all the
 
-61
-00:03:38,188 --> 00:03:38,782
+60
+00:03:43,304 --> 00:03:43,898
 nucleons.
 
-62
-00:03:39,932 --> 00:03:44,263
+61
+00:03:45,048 --> 00:03:49,379
 Isotopes are atoms of the same element
 with different numbers of neutrons.
 
-63
-00:03:44,713 --> 00:03:49,696
+62
+00:03:49,829 --> 00:03:54,812
 Carbon twelve and carbon fourteen both
 have six protons, but six and eight
 
-64
-00:03:49,696 --> 00:03:50,302
+63
+00:03:54,812 --> 00:03:55,418
 neutrons.
 
-65
-00:03:51,452 --> 00:03:54,524
+64
+00:03:56,568 --> 00:03:59,640
 Nucleons are held together by the strong
 nuclear force.
 
-66
-00:03:54,974 --> 00:03:59,682
+65
+00:04:00,090 --> 00:04:04,798
 It's far stronger than the electric
 repulsion, but it only acts over a very
 
-67
-00:03:59,682 --> 00:04:00,435
+66
+00:04:04,798 --> 00:04:05,551
 short range.
 
-68
-00:04:01,585 --> 00:04:06,428
+67
+00:04:06,701 --> 00:04:11,544
 Here's a surprise. A nucleus has less mass
 than its separate protons and neutrons.
 
-69
-00:04:06,878 --> 00:04:09,075
+68
+00:04:11,994 --> 00:04:14,191
 The missing mass is called the mass
 defect.
 
-70
-00:04:10,225 --> 00:04:15,367
+69
+00:04:15,341 --> 00:04:20,483
 That mass became the binding energy: the
 energy needed to pull the nucleus apart.
 
-71
-00:04:15,817 --> 00:04:19,187
+70
+00:04:20,933 --> 00:04:24,303
 It equals the mass defect, times the speed
 of light squared.
 
-72
-00:04:20,337 --> 00:04:21,703
+71
+00:04:25,453 --> 00:04:26,819
 Now try one yourself.
 
-73
-00:04:22,153 --> 00:04:27,899
+72
+00:04:27,269 --> 00:04:33,015
 A nucleus of uranium two thirty eight has
 ninety two protons. How many neutrons does
 
-74
-00:04:27,899 --> 00:04:28,446
+73
+00:04:33,015 --> 00:04:33,562
 it have?
 
-75
-00:04:28,896 --> 00:04:30,091
+74
+00:04:34,012 --> 00:04:35,207
 Pause the video now.
 
-76
-00:04:30,541 --> 00:04:35,042
+75
+00:04:35,657 --> 00:04:40,158
 Two hundred thirty eight minus ninety two
 is one hundred forty six neutrons.
 
-77
-00:04:35,342 --> 00:04:38,499
+76
+00:04:40,458 --> 00:04:43,615
 Now let's work through a complete example,
 step by step.
 
-78
-00:04:39,649 --> 00:04:46,107
+77
+00:04:44,765 --> 00:04:51,223
 A helium four nucleus has two protons and
 two neutrons. Its mass is four point zero
 
-79
-00:04:46,107 --> 00:04:48,908
+78
+00:04:51,223 --> 00:04:54,024
 zero one five one atomic mass units.
 
-80
-00:04:49,358 --> 00:04:55,615
+79
+00:04:54,474 --> 00:05:00,731
 A proton has a mass of one point zero zero
 seven two eight units, and a neutron, one
 
-81
-00:04:55,615 --> 00:04:58,297
+80
+00:05:00,731 --> 00:05:03,413
 point zero zero eight six six units.
 
-82
-00:04:58,747 --> 00:05:03,269
+81
+00:05:03,863 --> 00:05:08,385
 Find the mass defect, the binding energy,
 and the binding energy per nucleon.
 
-83
-00:05:04,419 --> 00:05:08,835
+82
+00:05:09,535 --> 00:05:13,951
 The mass defect is the mass of the
 separate parts, minus the mass of the
 
-84
-00:05:08,835 --> 00:05:09,326
+83
+00:05:13,951 --> 00:05:14,442
 nucleus.
 
-85
-00:05:09,776 --> 00:05:15,623
+84
+00:05:14,892 --> 00:05:20,739
 Convert it to energy. One atomic mass unit
 corresponds to nine hundred thirty one
 
-86
-00:05:15,623 --> 00:05:17,861
+85
+00:05:20,739 --> 00:05:22,977
 point five mega electron volts.
 
-87
-00:05:19,011 --> 00:05:24,132
+86
+00:05:24,127 --> 00:05:29,248
 Two protons and two neutrons add up to
 four point zero three one eight eight
 
-88
-00:05:24,132 --> 00:05:24,537
+87
+00:05:29,248 --> 00:05:29,653
 units.
 
-89
-00:05:24,987 --> 00:05:29,637
+88
+00:05:30,103 --> 00:05:34,753
 Subtract the nucleus: zero point zero
 three zero three seven units.
 
-90
-00:05:30,087 --> 00:05:35,366
+89
+00:05:35,203 --> 00:05:40,482
 Times nine hundred thirty one point five:
 twenty eight point three mega electron
 
-91
-00:05:35,366 --> 00:05:35,762
+90
+00:05:40,482 --> 00:05:40,878
 volts.
 
-92
-00:05:36,212 --> 00:05:40,820
+91
+00:05:41,328 --> 00:05:45,936
 Divide by four nucleons: seven point one
 mega electron volts each.
 
-93
-00:05:41,970 --> 00:05:48,112
+92
+00:05:47,086 --> 00:05:53,228
 The mass defect is zero point zero three
 zero three seven units. The binding energy
 
-94
-00:05:48,112 --> 00:05:53,810
+93
+00:05:53,228 --> 00:05:58,926
 is twenty eight point three mega electron
 volts: seven point one per nucleon.
 
-95
-00:05:54,260 --> 00:05:59,655
+94
+00:05:59,376 --> 00:06:04,771
 Compare that with the two electron volts
 of a visible photon. Nuclear energies are
 
-96
-00:05:59,655 --> 00:06:01,300
+95
+00:06:04,771 --> 00:06:06,416
 millions of times larger.
 
-97
-00:06:01,750 --> 00:06:06,807
+96
+00:06:06,866 --> 00:06:11,923
 Tip: keep all five decimal places. The
 defect is a small difference of large
 
-98
-00:06:06,807 --> 00:06:07,339
+97
+00:06:11,923 --> 00:06:12,455
 numbers.
 
-99
-00:06:07,789 --> 00:06:11,736
+98
+00:06:12,905 --> 00:06:16,852
 Tip: binding energy per nucleon measures
 how stable a nucleus is.
 
-100
-00:06:12,886 --> 00:06:19,131
+99
+00:06:18,002 --> 00:06:24,247
 Your turn. A nucleus has a mass defect of
 zero point one atomic mass units. Find its
 
-101
-00:06:19,131 --> 00:06:20,246
+100
+00:06:24,247 --> 00:06:25,362
 binding energy.
 
-102
-00:06:20,696 --> 00:06:21,891
+101
+00:06:25,812 --> 00:06:27,007
 Pause the video now.
 
-103
-00:06:22,341 --> 00:06:27,614
+102
+00:06:27,457 --> 00:06:32,730
 Zero point one times nine hundred thirty
 one point five is ninety three mega
 
-104
-00:06:27,614 --> 00:06:28,655
+103
+00:06:32,730 --> 00:06:33,771
 electron volts.
 
-105
-00:06:28,956 --> 00:06:34,295
+104
+00:06:34,072 --> 00:06:39,411
 Some nuclei are unstable. Sooner or later,
 they change into something else, and give
 
-106
-00:06:34,295 --> 00:06:35,185
+105
+00:06:39,411 --> 00:06:40,301
 off radiation.
 
-107
-00:06:35,635 --> 00:06:40,609
+106
+00:06:40,751 --> 00:06:45,725
 No one can say when a particular nucleus
 will decay, but a large group is very
 
-108
-00:06:40,609 --> 00:06:41,374
+107
+00:06:45,725 --> 00:06:46,490
 predictable.
 
-109
-00:06:42,524 --> 00:06:47,789
+108
+00:06:47,640 --> 00:06:52,905
 In alpha decay, the nucleus throws out a
 helium nucleus: two protons and two
 
-110
-00:06:47,789 --> 00:06:48,412
+109
+00:06:52,905 --> 00:06:53,528
 neutrons.
 
-111
-00:06:48,862 --> 00:06:52,766
+110
+00:06:53,978 --> 00:06:57,882
 The mass number drops by four, and the
 atomic number drops by two.
 
-112
-00:06:53,916 --> 00:06:58,759
+111
+00:06:59,032 --> 00:07:03,875
 In beta decay, a neutron turns into a
 proton, and an electron shoots out.
 
-113
-00:06:59,209 --> 00:07:03,198
+112
+00:07:04,325 --> 00:07:08,314
 The mass number stays the same, and the
 atomic number goes up by one.
 
-114
-00:07:04,348 --> 00:07:08,828
+113
+00:07:09,464 --> 00:07:13,944
 In gamma decay, an excited nucleus
 releases a high-energy photon.
 
-115
-00:07:09,278 --> 00:07:10,665
+114
+00:07:14,394 --> 00:07:15,781
 Neither number changes.
 
-116
-00:07:11,815 --> 00:07:16,636
+115
+00:07:16,931 --> 00:07:21,752
 In every decay, the total charge and the
 total number of nucleons are conserved.
 
-117
-00:07:17,086 --> 00:07:19,070
+116
+00:07:22,202 --> 00:07:24,186
 That lets you work out the missing
 product.
 
-118
-00:07:20,220 --> 00:07:24,508
+117
+00:07:25,336 --> 00:07:29,624
 The half-life is the time for half of the
 nuclei in a sample to decay.
 
-119
-00:07:24,958 --> 00:07:29,950
+118
+00:07:30,074 --> 00:07:35,066
 After one half-life, half remain. After
 two, one quarter. After three, one eighth.
 
-120
-00:07:31,100 --> 00:07:32,465
+119
+00:07:36,216 --> 00:07:37,581
 Now try one yourself.
 
-121
-00:07:32,915 --> 00:07:37,865
+120
+00:07:38,031 --> 00:07:42,981
 A sample has a half-life of ten days. What
 fraction remains after thirty days?
 
-122
-00:07:38,315 --> 00:07:39,509
+121
+00:07:43,431 --> 00:07:44,625
 Pause the video now.
 
-123
-00:07:39,959 --> 00:07:43,181
+122
+00:07:45,075 --> 00:07:48,297
 Thirty days is three half-lives, so one
 eighth remains.
 
-124
-00:07:43,480 --> 00:07:46,637
+123
+00:07:48,596 --> 00:07:51,753
 Now let's work through a complete example,
 step by step.
 
-125
-00:07:47,787 --> 00:07:52,673
+124
+00:07:52,903 --> 00:07:57,789
 Uranium two thirty eight, with ninety two
 protons, undergoes alpha decay.
 
-126
-00:07:53,123 --> 00:07:57,091
+125
+00:07:58,239 --> 00:08:02,207
 Carbon fourteen, with six protons,
 undergoes beta decay.
 
-127
-00:07:57,541 --> 00:07:59,311
+126
+00:08:02,657 --> 00:08:04,427
 Find the product of each decay.
 
-128
-00:07:59,761 --> 00:08:04,467
+127
+00:08:04,877 --> 00:08:09,583
 Then, iodine one thirty one has a
 half-life of eight days. A hospital
 
-129
-00:08:04,467 --> 00:08:09,105
+128
+00:08:09,583 --> 00:08:14,221
 receives eighty milligrams. How much is
 left after twenty four days?
 
-130
-00:08:10,255 --> 00:08:13,882
+129
+00:08:15,371 --> 00:08:18,998
 In any decay, the mass numbers balance,
 and the charges balance.
 
-131
-00:08:14,332 --> 00:08:16,380
+130
+00:08:19,448 --> 00:08:21,496
 Each half-life cuts the amount in half.
 
-132
-00:08:17,530 --> 00:08:22,889
+131
+00:08:22,646 --> 00:08:28,005
 An alpha particle carries away four
 nucleons and two protons. That leaves mass
 
-133
-00:08:22,889 --> 00:08:26,874
+132
+00:08:28,005 --> 00:08:31,990
 number two thirty four, and atomic number
 ninety: thorium.
 
-134
-00:08:27,324 --> 00:08:32,800
+133
+00:08:32,440 --> 00:08:37,916
 In beta decay, the mass number stays at
 fourteen, and the atomic number rises to
 
-135
-00:08:32,800 --> 00:08:33,895
+134
+00:08:37,916 --> 00:08:39,011
 seven: nitrogen.
 
-136
-00:08:34,345 --> 00:08:38,121
+135
+00:08:39,461 --> 00:08:43,237
 Twenty four days, divided by eight days,
 is three half-lives.
 
-137
-00:08:38,571 --> 00:08:41,259
+136
+00:08:43,687 --> 00:08:46,375
 Eighty, to forty, to twenty, to ten
 milligrams.
 
-138
-00:08:42,409 --> 00:08:48,234
+137
+00:08:47,525 --> 00:08:53,350
 Uranium two thirty eight becomes thorium
 two thirty four. Carbon fourteen becomes
 
-139
-00:08:48,234 --> 00:08:52,478
+138
+00:08:53,350 --> 00:08:57,594
 nitrogen fourteen. And ten milligrams of
 the iodine remain.
 
-140
-00:08:52,928 --> 00:08:57,773
+139
+00:08:58,044 --> 00:09:02,889
 That short half-life is why hospitals
 order medical isotopes just before they're
 
-141
-00:08:57,773 --> 00:08:58,197
+140
+00:09:02,889 --> 00:09:03,313
 needed.
 
-142
-00:08:58,647 --> 00:09:02,637
+141
+00:09:03,763 --> 00:09:07,753
 Tip: check that the top numbers add up,
 and that the bottom numbers add up.
 
-143
-00:09:03,087 --> 00:09:06,031
+142
+00:09:08,203 --> 00:09:11,147
 Tip: count half-lives first, then halve
 that many times.
 
-144
-00:09:07,181 --> 00:09:12,468
+143
+00:09:12,297 --> 00:09:17,584
 Your turn. Polonium two ten, with eighty
 four protons, undergoes alpha decay. What
 
-145
-00:09:12,468 --> 00:09:15,885
+144
+00:09:17,584 --> 00:09:21,001
 are the mass number and atomic number of
 the product?
 
-146
-00:09:16,335 --> 00:09:17,529
+145
+00:09:21,451 --> 00:09:22,645
 Pause the video now.
 
-147
-00:09:17,979 --> 00:09:23,386
+146
+00:09:23,095 --> 00:09:28,502
 Two hundred ten minus four is two hundred
 six, and eighty four minus two is eighty
 
-148
-00:09:23,386 --> 00:09:25,233
+147
+00:09:28,502 --> 00:09:30,349
 two. That's lead two oh six.
 
-149
-00:09:25,533 --> 00:09:29,330
+148
+00:09:30,649 --> 00:09:34,446
 The Sun loses about four million tons of
 mass every second.
 
-150
-00:09:29,780 --> 00:09:32,319
+149
+00:09:34,896 --> 00:09:37,435
 That mass isn't lost. It's become the
 sunlight.
 
-151
-00:09:33,469 --> 00:09:35,965
+150
+00:09:38,585 --> 00:09:41,081
 Einstein showed that mass is a form of
 energy.
 
-152
-00:09:36,415 --> 00:09:39,786
+151
+00:09:41,531 --> 00:09:44,902
 The energy equals the mass, times the
 speed of light squared.
 
-153
-00:09:40,936 --> 00:09:45,544
+152
+00:09:46,052 --> 00:09:50,660
 The speed of light squared is a huge
 number: nine times ten to the sixteenth.
 
-154
-00:09:45,994 --> 00:09:50,324
+153
+00:09:51,110 --> 00:09:55,440
 So a tiny amount of mass corresponds to an
 enormous amount of energy.
 
-155
-00:09:51,474 --> 00:09:56,082
+154
+00:09:56,590 --> 00:10:01,198
 In fission, a heavy nucleus such as
 uranium splits into two smaller ones.
 
-156
-00:09:56,532 --> 00:10:00,735
+155
+00:10:01,648 --> 00:10:05,851
 The products have slightly less mass, and
 the difference is released as energy.
 
-157
-00:10:01,885 --> 00:10:06,280
+156
+00:10:07,001 --> 00:10:11,396
 In fusion, light nuclei such as hydrogen
 join to make a heavier one.
 
-158
-00:10:06,730 --> 00:10:10,015
+157
+00:10:11,846 --> 00:10:15,131
 Again the products have less mass. That's
 what powers the Sun.
 
-159
-00:10:11,165 --> 00:10:14,194
+158
+00:10:16,281 --> 00:10:19,310
 When a particle meets its antiparticle,
 they annihilate.
 
-160
-00:10:14,644 --> 00:10:17,354
+159
+00:10:19,760 --> 00:10:22,470
 All of their mass becomes the energy of
 photons.
 
-161
-00:10:18,504 --> 00:10:19,869
+160
+00:10:23,620 --> 00:10:24,985
 Now try one yourself.
 
-162
-00:10:20,319 --> 00:10:25,439
+161
+00:10:25,435 --> 00:10:30,555
 A reaction converts one gram of mass into
 energy. How much energy is released?
 
-163
-00:10:25,889 --> 00:10:27,084
+162
+00:10:31,005 --> 00:10:32,200
 Pause the video now.
 
-164
-00:10:27,534 --> 00:10:33,425
+163
+00:10:32,650 --> 00:10:38,541
 Zero point zero zero one kilograms, times
 nine times ten to the sixteenth, is nine
 
-165
-00:10:33,425 --> 00:10:35,939
+164
+00:10:38,541 --> 00:10:41,055
 times ten to the thirteenth joules.
 
-166
-00:10:36,239 --> 00:10:39,396
+165
+00:10:41,355 --> 00:10:44,512
 Now let's work through a complete example,
 step by step.
 
-167
-00:10:40,546 --> 00:10:45,923
+166
+00:10:45,662 --> 00:10:51,039
 In a fusion reactor, a deuterium nucleus
 and a tritium nucleus fuse into helium
 
-168
-00:10:45,923 --> 00:10:47,352
+167
+00:10:51,039 --> 00:10:52,468
 four, plus a neutron.
 
-169
-00:10:47,802 --> 00:10:53,929
+168
+00:10:52,918 --> 00:10:59,045
 The masses are two point zero one four one
 zero, and three point zero one six zero
 
-170
-00:10:53,929 --> 00:10:59,832
+169
+00:10:59,045 --> 00:11:04,948
 five, before. After: four point zero zero
 two six zero, and one point zero zero
 
-171
-00:10:59,832 --> 00:11:02,223
+170
+00:11:04,948 --> 00:11:07,339
 eight six six atomic mass units.
 
-172
-00:11:02,673 --> 00:11:04,977
+171
+00:11:07,789 --> 00:11:10,093
 Find the energy released in one reaction.
 
-173
-00:11:06,127 --> 00:11:07,684
+172
+00:11:11,243 --> 00:11:12,800
 Find the mass that disappears.
 
-174
-00:11:08,134 --> 00:11:09,606
+173
+00:11:13,250 --> 00:11:14,722
 Then convert it to energy.
 
-175
-00:11:10,756 --> 00:11:15,066
+174
+00:11:15,872 --> 00:11:20,182
 Before, the total is five point zero three
 zero one five units.
 
-176
-00:11:15,516 --> 00:11:18,865
+175
+00:11:20,632 --> 00:11:23,981
 After, it's five point zero one one two
 six units.
 
-177
-00:11:19,315 --> 00:11:22,856
+176
+00:11:24,431 --> 00:11:27,972
 The difference is zero point zero one
 eight eight nine units.
 
-178
-00:11:23,306 --> 00:11:29,088
+177
+00:11:28,422 --> 00:11:34,204
 Times nine hundred thirty one point five:
 seventeen point six mega electron volts.
 
-179
-00:11:30,238 --> 00:11:34,888
+178
+00:11:35,354 --> 00:11:40,004
 Each fusion reaction releases seventeen
 point six mega electron volts.
 
-180
-00:11:35,338 --> 00:11:40,824
+179
+00:11:40,454 --> 00:11:45,940
 Burning one molecule of fuel releases a
 few electron volts. One fusion releases
 
-181
-00:11:40,824 --> 00:11:42,421
+180
+00:11:45,940 --> 00:11:47,537
 millions of times more.
 
-182
-00:11:42,871 --> 00:11:47,159
+181
+00:11:47,987 --> 00:11:52,275
 Tip: less than half a percent of the mass
 disappears, so keep all the decimals.
 
-183
-00:11:47,609 --> 00:11:50,724
+182
+00:11:52,725 --> 00:11:55,840
 Tip: if the products have less mass,
 energy is released.
 
-184
-00:11:51,874 --> 00:11:57,556
+183
+00:11:56,990 --> 00:12:02,672
 Your turn. An electron and a positron,
 each with a rest energy of zero point five
 
-185
-00:11:57,556 --> 00:12:03,168
+184
+00:12:02,672 --> 00:12:08,284
 one one mega electron volts, annihilate.
 What is the total energy of the photons
 
-186
-00:12:03,168 --> 00:12:03,799
+185
+00:12:08,284 --> 00:12:08,915
 produced?
 
-187
-00:12:04,249 --> 00:12:05,444
+186
+00:12:09,365 --> 00:12:10,560
 Pause the video now.
 
-188
-00:12:05,894 --> 00:12:11,056
+187
+00:12:11,010 --> 00:12:16,172
 All the mass becomes energy: one point
 zero two two mega electron volts.
 
-189
-00:12:11,356 --> 00:12:16,093
+188
+00:12:16,472 --> 00:12:21,209
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-190
-00:12:16,093 --> 00:12:17,308
+189
+00:12:21,209 --> 00:12:22,424
 idea from this unit.
 
-191
-00:12:18,458 --> 00:12:23,411
+190
+00:12:23,574 --> 00:12:28,527
 An electron in a hydrogen atom drops from
 the second energy level to the ground
 
-192
-00:12:23,411 --> 00:12:25,605
+191
+00:12:28,527 --> 00:12:30,721
 state, and the atom emits a photon.
 
-193
-00:12:26,055 --> 00:12:31,303
+192
+00:12:31,171 --> 00:12:36,419
 That photon strikes a zinc plate, with a
 work function of four point three electron
 
-194
-00:12:31,303 --> 00:12:33,137
+193
+00:12:36,419 --> 00:12:38,253
 volts, and frees an electron.
 
-195
-00:12:33,587 --> 00:12:38,528
+194
+00:12:38,703 --> 00:12:43,644
 Find the photon's energy and wavelength,
 the freed electron's maximum kinetic
 
-196
-00:12:38,528 --> 00:12:41,673
+195
+00:12:43,644 --> 00:12:46,789
 energy, its speed, and its de Broglie
 wavelength.
 
-197
-00:12:42,823 --> 00:12:45,361
+196
+00:12:47,939 --> 00:12:50,477
 Hydrogen's levels, and the photon energy.
 
-198
-00:12:45,811 --> 00:12:47,582
+197
+00:12:50,927 --> 00:12:52,698
 Wavelength from the photon energy.
 
-199
-00:12:48,032 --> 00:12:49,611
+198
+00:12:53,148 --> 00:12:54,727
 The photoelectric equation.
 
-200
-00:12:50,061 --> 00:12:52,749
+199
+00:12:55,177 --> 00:12:57,865
 Kinetic energy, and the de Broglie
 wavelength.
 
-201
-00:12:53,899 --> 00:12:54,624
+200
+00:12:59,015 --> 00:12:59,740
 Part a.
 
-202
-00:12:55,074 --> 00:13:00,917
+201
+00:13:00,190 --> 00:13:06,033
 Level two is at negative three point four
 electron volts, and level one at negative
 
-203
-00:13:00,917 --> 00:13:05,634
+202
+00:13:06,033 --> 00:13:10,750
 thirteen point six. The difference is ten
 point two electron volts.
 
-204
-00:13:06,084 --> 00:13:11,665
+203
+00:13:11,200 --> 00:13:16,781
 Twelve hundred forty over ten point two is
 one hundred twenty two nanometers. That's
 
-205
-00:13:11,665 --> 00:13:12,463
+204
+00:13:16,781 --> 00:13:17,579
 ultraviolet.
 
-206
-00:13:12,913 --> 00:13:13,745
+205
+00:13:18,029 --> 00:13:18,861
 Part b.
 
-207
-00:13:14,195 --> 00:13:19,037
+206
+00:13:19,311 --> 00:13:24,153
 Ten point two, minus four point three, is
 five point nine electron volts.
 
-208
-00:13:19,487 --> 00:13:20,298
+207
+00:13:24,603 --> 00:13:25,414
 Part c.
 
-209
-00:13:20,748 --> 00:13:26,121
+208
+00:13:25,864 --> 00:13:31,237
 In joules, that's five point nine, times
 one point six times ten to the minus
 
-210
-00:13:26,121 --> 00:13:30,796
+209
+00:13:31,237 --> 00:13:35,912
 nineteenth: nine point four four times ten
 to the minus nineteenth.
 
-211
-00:13:31,246 --> 00:13:36,940
+210
+00:13:36,362 --> 00:13:42,056
 The speed is the square root of two K over
 m: one point four four times ten to the
 
-212
-00:13:36,940 --> 00:13:38,606
+211
+00:13:42,056 --> 00:13:43,722
 sixth meters per second.
 
-213
-00:13:39,056 --> 00:13:39,888
+212
+00:13:44,172 --> 00:13:45,004
 Part d.
 
-214
-00:13:40,338 --> 00:13:46,703
+213
+00:13:45,454 --> 00:13:51,819
 h over m v is five point zero five times
 ten to the minus tenth meters: about half
 
-215
-00:13:46,703 --> 00:13:47,634
+214
+00:13:51,819 --> 00:13:52,750
 a nanometer.
 
-216
-00:13:48,784 --> 00:13:53,420
+215
+00:13:53,900 --> 00:13:58,536
 The photon carries ten point two electron
 volts, at one hundred twenty two
 
-217
-00:13:53,420 --> 00:13:58,494
+216
+00:13:58,536 --> 00:14:03,610
 nanometers. The electron leaves with five
 point nine electron volts, at one point
 
-218
-00:13:58,494 --> 00:14:03,568
+217
+00:14:03,610 --> 00:14:08,684
 four four million meters per second, with
 a wavelength of about half a nanometer.
 
-219
-00:14:04,018 --> 00:14:09,083
+218
+00:14:09,134 --> 00:14:14,199
 One chain of events: an atom acts in
 quantum steps, light acts as a particle,
 
-220
-00:14:09,083 --> 00:14:11,122
+219
+00:14:14,199 --> 00:14:16,238
 and an electron acts as a wave.
 
-221
-00:14:11,572 --> 00:14:16,560
+220
+00:14:16,688 --> 00:14:21,676
 Tip: stay in electron volts for the energy
 steps, and switch to joules only when you
 
-222
-00:14:16,560 --> 00:14:17,332
+221
+00:14:21,676 --> 00:14:22,448
 need a speed.
 
-223
-00:14:17,782 --> 00:14:22,859
+222
+00:14:22,898 --> 00:14:27,975
 Tip: twelve hundred forty electron volt
 nanometers saves a lot of arithmetic.
 
-224
-00:14:24,009 --> 00:14:28,974
+223
+00:14:29,125 --> 00:14:34,090
 Your turn. The photon instead strikes a
 metal with a work function of twelve
 
-225
-00:14:28,974 --> 00:14:31,391
+224
+00:14:34,090 --> 00:14:36,507
 electron volts. Is an electron freed?
 
-226
-00:14:31,841 --> 00:14:33,035
+225
+00:14:36,957 --> 00:14:38,151
 Pause the video now.
 
-227
-00:14:33,485 --> 00:14:37,411
+226
+00:14:38,601 --> 00:14:42,527
 No. Ten point two electron volts is less
 than the work function.
 
-228
-00:14:37,861 --> 00:14:40,869
+227
+00:14:42,977 --> 00:14:45,985
 That completes Unit 15, and AP Physics 2.
 
-229
-00:14:42,019 --> 00:14:46,718
+228
+00:14:47,135 --> 00:14:51,834
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-230
-00:14:46,718 --> 00:14:48,077
+229
+00:14:51,834 --> 00:14:53,193
 don't miss the next one.
 

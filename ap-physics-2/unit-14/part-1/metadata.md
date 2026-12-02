@@ -17,7 +17,7 @@ Course: AP Physics 2 · Unit 14: Waves, Sound and Physical Optics · Part 1 of 2
 Previous: AP Physics 2, Unit 13: Geometric Optics
 Next: Doppler Effect, Diffraction, Double Slits and Thin Films (Unit 14, Part 2)
 
-0:00 Introduction
+0:00 Can you solve this?
 0:25 Mechanical Waves and Wave Equations
 0:44 Transverse and longitudinal
 1:00 Wavelength, period and frequency

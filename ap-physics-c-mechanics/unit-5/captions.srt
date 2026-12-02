@@ -1,1325 +1,1311 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:02,880
+A rod is hinged at one end, held level,
+and released.
 
 2
-00:00:02,455 --> 00:00:08,287
-This is AP Physics C: Mechanics, Unit 5,
-Torque and Rotational Dynamics. In this
+00:00:03,330 --> 00:00:05,954
+Does its free end fall with acceleration
+g?
 
 3
-00:00:08,287 --> 00:00:12,589
-video, we'll cover five topics, each with
-a worked example.
+00:00:06,404 --> 00:00:10,820
+No. It starts at fifteen meters per second
+squared, one and a half times g.
 
 4
-00:00:13,039 --> 00:00:15,215
-Rotational Kinematics with Calculus.
+00:00:11,270 --> 00:00:14,790
+By the end of this video, you'll solve it
+yourself, step by step.
 
 5
-00:00:15,665 --> 00:00:17,627
-Moment of Inertia by Integration.
+00:00:15,940 --> 00:00:17,796
+This is School Physics, Explained.
 
 6
-00:00:18,077 --> 00:00:19,571
-The Parallel Axis Theorem.
+00:00:18,246 --> 00:00:22,961
+AP Physics C: Mechanics, Unit 5: Torque
+and Rotational Dynamics.
 
 7
-00:00:20,021 --> 00:00:21,471
-Torque as a Cross Product.
-
-8
-00:00:21,921 --> 00:00:23,863
-Newton's Second Law for Rotation.
-
-9
-00:00:24,313 --> 00:00:28,067
-And at the end, one bigger problem that
-puts the whole unit together.
-
-10
-00:00:28,517 --> 00:00:29,605
-Let's get started.
-
-11
-00:00:31,250 --> 00:00:36,352
+00:00:24,816 --> 00:00:29,918
 A spinning fan blade has no single speed.
 The tip moves fast, and the hub barely
 
-12
-00:00:36,352 --> 00:00:37,181
+8
+00:00:29,918 --> 00:00:30,747
 moves at all.
 
-13
-00:00:37,631 --> 00:00:42,194
+9
+00:00:31,197 --> 00:00:35,760
 But every point turns through the same
 angle. So for rotation, we track the
 
-14
-00:00:42,194 --> 00:00:42,559
+10
+00:00:35,760 --> 00:00:36,125
 angle.
 
-15
-00:00:43,709 --> 00:00:46,674
+11
+00:00:37,275 --> 00:00:40,240
 Angular position, theta, is measured in
 radians.
 
-16
-00:00:47,124 --> 00:00:51,412
+12
+00:00:40,690 --> 00:00:44,978
 Angular velocity, omega, is its
 derivative: d theta d t.
 
-17
-00:00:52,562 --> 00:00:57,149
+13
+00:00:46,128 --> 00:00:50,715
 Angular acceleration, alpha, is the
 derivative of angular velocity.
 
-18
-00:00:57,599 --> 00:01:01,972
+14
+00:00:51,165 --> 00:00:55,538
 That's the same chain we used for
 position, velocity and acceleration.
 
-19
-00:01:03,122 --> 00:01:07,197
+15
+00:00:56,688 --> 00:01:00,763
 It runs backward, too. Integrate alpha to
 get the change in omega.
 
-20
-00:01:07,647 --> 00:01:10,228
+16
+00:01:01,213 --> 00:01:03,794
 Integrate omega to get the change in
 angle.
 
-21
-00:01:11,378 --> 00:01:15,325
+17
+00:01:04,944 --> 00:01:08,891
 A point at distance r from the axis has a
 speed of r omega.
 
-22
-00:01:15,775 --> 00:01:18,292
+18
+00:01:09,341 --> 00:01:11,858
 Its tangential acceleration is r alpha.
 
-23
-00:01:19,442 --> 00:01:23,026
+19
+00:01:13,008 --> 00:01:16,592
 It also has a centripetal acceleration,
 toward the axis.
 
-24
-00:01:23,476 --> 00:01:25,247
+20
+00:01:17,042 --> 00:01:18,813
 That equals r omega squared.
 
-25
-00:01:26,397 --> 00:01:27,762
+21
+00:01:19,963 --> 00:01:21,328
 Now try one yourself.
 
-26
-00:01:28,212 --> 00:01:33,789
+22
+00:01:21,778 --> 00:01:27,355
 A wheel's angle, in radians, is theta
 equals two t cubed. Find its angular
 
-27
-00:01:33,789 --> 00:01:36,276
+23
+00:01:27,355 --> 00:01:29,842
 velocity at t equals two seconds.
 
-28
-00:01:36,726 --> 00:01:37,921
+24
+00:01:30,292 --> 00:01:31,487
 Pause the video now.
 
-29
-00:01:38,371 --> 00:01:43,540
+25
+00:01:31,937 --> 00:01:37,106
 Differentiate to get six t squared. At two
 seconds, that's twenty four radians per
 
-30
-00:01:43,540 --> 00:01:43,981
+26
+00:01:37,106 --> 00:01:37,547
 second.
 
-31
-00:01:44,281 --> 00:01:47,438
+27
+00:01:37,847 --> 00:01:41,004
 Now let's work through a complete example,
 step by step.
 
-32
-00:01:48,588 --> 00:01:54,690
+28
+00:01:42,154 --> 00:01:48,256
 A wheel's angular position, in radians, is
 t cubed, minus six t squared, plus nine t.
 
-33
-00:01:55,140 --> 00:02:00,175
+29
+00:01:48,706 --> 00:01:53,741
 Find its angular velocity and angular
 acceleration, and the times when it's
 
-34
-00:02:00,175 --> 00:02:01,518
+30
+00:01:53,741 --> 00:01:55,084
 momentarily at rest.
 
-35
-00:02:01,968 --> 00:02:07,341
+31
+00:01:55,534 --> 00:02:00,907
 Then, at t equals four seconds, find the
 speed and the acceleration components of a
 
-36
-00:02:07,341 --> 00:02:09,478
+32
+00:02:00,907 --> 00:02:03,044
 point half a meter from the axis.
 
-37
-00:02:10,628 --> 00:02:14,340
+33
+00:02:04,194 --> 00:02:07,906
 Differentiate the angle to get omega, and
 again to get alpha.
 
-38
-00:02:14,790 --> 00:02:17,179
+34
+00:02:08,356 --> 00:02:10,745
 Link to the motion of a point with its
 radius.
 
-39
-00:02:18,329 --> 00:02:22,062
+35
+00:02:11,895 --> 00:02:15,628
 Differentiate: three t squared, minus
 twelve t, plus nine.
 
-40
-00:02:22,512 --> 00:02:25,115
+36
+00:02:16,078 --> 00:02:18,681
 Differentiate again: six t minus twelve.
 
-41
-00:02:25,565 --> 00:02:31,672
+37
+00:02:19,131 --> 00:02:25,238
 Omega factors as three, times t minus one,
 times t minus three. The wheel stops at
 
-42
-00:02:31,672 --> 00:02:34,056
+38
+00:02:25,238 --> 00:02:27,622
 one second and at three seconds.
 
-43
-00:02:34,506 --> 00:02:40,149
+39
+00:02:28,072 --> 00:02:33,715
 At four seconds, omega is forty eight,
 minus forty eight, plus nine: nine radians
 
-44
-00:02:40,149 --> 00:02:42,100
+40
+00:02:33,715 --> 00:02:35,666
 per second. Alpha is twelve.
 
-45
-00:02:42,550 --> 00:02:47,521
+41
+00:02:36,116 --> 00:02:41,087
 The speed is zero point five times nine:
 four point five meters per second.
 
-46
-00:02:47,971 --> 00:02:53,458
+42
+00:02:41,537 --> 00:02:47,024
 The tangential acceleration is six, and
 the centripetal is zero point five times
 
-47
-00:02:53,458 --> 00:02:57,230
+43
+00:02:47,024 --> 00:02:50,796
 eighty one: forty point five meters per
 second squared.
 
-48
-00:02:58,380 --> 00:03:03,655
+44
+00:02:51,946 --> 00:02:57,221
 The wheel stops at one and three seconds.
 At four seconds, the point moves at four
 
-49
-00:03:03,655 --> 00:03:08,481
+45
+00:02:57,221 --> 00:03:02,047
 point five meters per second, with
 accelerations of six along the path, and
 
-50
-00:03:08,481 --> 00:03:10,604
+46
+00:03:02,047 --> 00:03:04,170
 forty point five toward the axis.
 
-51
-00:03:11,054 --> 00:03:15,854
+47
+00:03:04,620 --> 00:03:09,420
 Between one and three seconds, omega is
 negative. The wheel is turning backward.
 
-52
-00:03:16,304 --> 00:03:19,440
+48
+00:03:09,870 --> 00:03:13,006
 Tip: these formulas need radians. Degrees
 won't work.
 
-53
-00:03:19,890 --> 00:03:24,924
+49
+00:03:13,456 --> 00:03:18,490
 Tip: the centripetal acceleration depends
 on omega squared, so it grows quickly.
 
-54
-00:03:26,074 --> 00:03:30,996
+50
+00:03:19,640 --> 00:03:24,562
 Your turn. For the same wheel, find the
 angular acceleration at t equals two
 
-55
-00:03:30,996 --> 00:03:31,514
+51
+00:03:24,562 --> 00:03:25,080
 seconds.
 
-56
-00:03:31,964 --> 00:03:33,159
+52
+00:03:25,530 --> 00:03:26,725
 Pause the video now.
 
-57
-00:03:33,609 --> 00:03:38,708
+53
+00:03:27,175 --> 00:03:32,274
 Twelve minus twelve is zero. At two
 seconds, the angular acceleration is zero.
 
-58
-00:03:39,008 --> 00:03:42,848
+54
+00:03:32,574 --> 00:03:36,414
 A figure skater pulls in both arms, and
 suddenly spins faster.
 
-59
-00:03:43,298 --> 00:03:48,354
+55
+00:03:36,864 --> 00:03:41,920
 The mass hasn't changed. What changed is
 how that mass is spread around the axis.
 
-60
-00:03:49,504 --> 00:03:54,005
+56
+00:03:43,070 --> 00:03:47,571
 Moment of inertia measures how hard it is
 to change an object's rotation.
 
-61
-00:03:54,455 --> 00:03:59,106
+57
+00:03:48,021 --> 00:03:52,672
 For a single particle, it's the mass times
 the square of its distance from the axis.
 
-62
-00:04:00,256 --> 00:04:03,755
+58
+00:03:53,822 --> 00:03:57,321
 For several particles, add them up: the
 sum of m r squared.
 
-63
-00:04:04,205 --> 00:04:07,831
+59
+00:03:57,771 --> 00:04:01,397
 Mass far from the axis counts for much
 more than mass close to it.
 
-64
-00:04:08,981 --> 00:04:11,733
+60
+00:04:02,547 --> 00:04:05,299
 For a solid object, the sum becomes an
 integral.
 
-65
-00:04:12,183 --> 00:04:15,703
+61
+00:04:05,749 --> 00:04:09,269
 The moment of inertia is the integral of r
 squared d m.
 
-66
-00:04:16,853 --> 00:04:23,182
+62
+00:04:10,419 --> 00:04:16,748
 Take a thin rod of mass M and length L,
 rotating about its center. A small piece
 
-67
-00:04:23,182 --> 00:04:26,347
+63
+00:04:16,748 --> 00:04:19,913
 has mass d m equals M over L, times d x.
 
-68
-00:04:26,797 --> 00:04:32,805
+64
+00:04:20,363 --> 00:04:26,371
 Integrating x squared from minus L over
 two to plus L over two gives one twelfth M
 
-69
-00:04:32,805 --> 00:04:33,538
+65
+00:04:26,371 --> 00:04:27,104
 L squared.
 
-70
-00:04:34,688 --> 00:04:39,584
+66
+00:04:28,254 --> 00:04:33,150
 The shape matters. For a hoop, all the
 mass is at radius R, so I equals M R
 
-71
-00:04:39,584 --> 00:04:40,107
+67
+00:04:33,150 --> 00:04:33,673
 squared.
 
-72
-00:04:40,557 --> 00:04:45,335
+68
+00:04:34,123 --> 00:04:38,901
 For a solid disk, the mass is spread
 inward, and I is one half M R squared.
 
-73
-00:04:46,485 --> 00:04:47,851
+69
+00:04:40,051 --> 00:04:41,417
 Now try one yourself.
 
-74
-00:04:48,301 --> 00:04:53,669
+70
+00:04:41,867 --> 00:04:47,235
 Two small masses, of one kilogram each,
 sit at the ends of a light rod two meters
 
-75
-00:04:53,669 --> 00:04:56,983
+71
+00:04:47,235 --> 00:04:50,549
 long. Find the moment of inertia about its
 center.
 
-76
-00:04:57,433 --> 00:04:58,628
+72
+00:04:50,999 --> 00:04:52,194
 Pause the video now.
 
-77
-00:04:59,078 --> 00:05:04,753
+73
+00:04:52,644 --> 00:04:58,319
 Each mass is one meter from the axis. One
 plus one is two kilogram meters squared.
 
-78
-00:05:05,052 --> 00:05:08,209
+74
+00:04:58,618 --> 00:05:01,775
 Now let's work through a complete example,
 step by step.
 
-79
-00:05:09,359 --> 00:05:14,138
+75
+00:05:02,925 --> 00:05:07,704
 A uniform thin rod has a mass of three
 kilograms, and a length of two meters.
 
-80
-00:05:14,588 --> 00:05:18,599
+76
+00:05:08,154 --> 00:05:12,165
 It rotates about an axis through one end,
 perpendicular to the rod.
 
-81
-00:05:19,049 --> 00:05:21,566
+77
+00:05:12,615 --> 00:05:15,132
 Find its moment of inertia by integration.
 
-82
-00:05:22,716 --> 00:05:26,236
+78
+00:05:16,282 --> 00:05:19,802
 The moment of inertia is the integral of r
 squared d m.
 
-83
-00:05:26,686 --> 00:05:32,489
+79
+00:05:20,252 --> 00:05:26,055
 For a uniform rod, the mass per length is
 M over L. Put the axis at x equals zero.
 
-84
-00:05:33,639 --> 00:05:36,945
+80
+00:05:27,205 --> 00:05:30,511
 M over L is one point five kilograms per
 meter.
 
-85
-00:05:37,395 --> 00:05:41,961
+81
+00:05:30,961 --> 00:05:35,527
 The integral runs from the axis, at zero,
 to the far end, at two meters.
 
-86
-00:05:42,411 --> 00:05:45,525
+82
+00:05:35,977 --> 00:05:39,091
 The antiderivative is zero point five x
 cubed.
 
-87
-00:05:45,975 --> 00:05:49,666
+83
+00:05:39,541 --> 00:05:43,232
 Zero point five times eight is four
 kilogram meters squared.
 
-88
-00:05:50,116 --> 00:05:55,416
+84
+00:05:43,682 --> 00:05:48,982
 Check against the formula: one third M L
 squared, is one third, times three, times
 
-89
-00:05:55,416 --> 00:05:56,580
+85
+00:05:48,982 --> 00:05:50,146
 four. That's four.
 
-90
-00:05:57,730 --> 00:06:02,530
+86
+00:05:51,296 --> 00:05:56,096
 The moment of inertia of the rod about its
 end is four kilogram meters squared.
 
-91
-00:06:02,980 --> 00:06:08,117
+87
+00:05:56,546 --> 00:06:01,683
 In general, the same integral gives one
 third M L squared, for any uniform rod
 
-92
-00:06:08,117 --> 00:06:09,039
+88
+00:06:01,683 --> 00:06:02,605
 about its end.
 
-93
-00:06:09,489 --> 00:06:13,307
+89
+00:06:03,055 --> 00:06:06,873
 Tip: measure r from the axis, not from the
 center of the object.
 
-94
-00:06:13,757 --> 00:06:17,704
+90
+00:06:07,323 --> 00:06:11,270
 Tip: choose the limits to cover the whole
 object. Here, zero to L.
 
-95
-00:06:18,854 --> 00:06:23,926
+91
+00:06:12,420 --> 00:06:17,492
 Your turn. For the same rod, find the
 moment of inertia about its center, using
 
-96
-00:06:23,926 --> 00:06:25,467
+92
+00:06:17,492 --> 00:06:19,033
 one twelfth M L squared.
 
-97
-00:06:25,917 --> 00:06:27,112
+93
+00:06:19,483 --> 00:06:20,678
 Pause the video now.
 
-98
-00:06:27,562 --> 00:06:31,807
+94
+00:06:21,128 --> 00:06:25,373
 One twelfth, times three, times four, is
 one kilogram meter squared.
 
-99
-00:06:32,108 --> 00:06:36,977
+95
+00:06:25,674 --> 00:06:30,543
 Swing a baseball bat from the handle, and
 it's hard to get moving. Spin it about its
 
-100
-00:06:36,977 --> 00:06:38,252
+96
+00:06:30,543 --> 00:06:31,818
 middle, and it's easy.
 
-101
-00:06:38,702 --> 00:06:41,710
+97
+00:06:32,268 --> 00:06:35,276
 Same bat, different axis, different moment
 of inertia.
 
-102
-00:06:42,860 --> 00:06:46,231
+98
+00:06:36,426 --> 00:06:39,797
 Moment of inertia always depends on the
 axis you choose.
 
-103
-00:06:46,681 --> 00:06:49,305
+99
+00:06:40,247 --> 00:06:42,871
 It's smallest for an axis through the
 center of mass.
 
-104
-00:06:50,455 --> 00:06:52,780
+100
+00:06:44,021 --> 00:06:46,346
 The parallel axis theorem connects the
 two.
 
-105
-00:06:53,230 --> 00:06:58,008
+101
+00:06:46,796 --> 00:06:51,574
 The moment of inertia about any axis
 equals the moment of inertia about a
 
-106
-00:06:58,008 --> 00:07:01,870
+102
+00:06:51,574 --> 00:06:55,436
 parallel axis through the center of mass,
 plus M d squared.
 
-107
-00:07:03,020 --> 00:07:05,580
+103
+00:06:56,586 --> 00:06:59,146
 Here, d is the distance between the two
 axes.
 
-108
-00:07:06,030 --> 00:07:10,425
+104
+00:06:59,596 --> 00:07:03,991
 The axes must be parallel, and one of them
 must pass through the center of mass.
 
-109
-00:07:11,575 --> 00:07:17,189
+105
+00:07:05,141 --> 00:07:10,755
 Take a rod. About its center, I is one
 twelfth M L squared. Now move the axis to
 
-110
-00:07:17,189 --> 00:07:19,575
+106
+00:07:10,755 --> 00:07:13,141
 one end, a distance of L over two.
 
-111
-00:07:20,025 --> 00:07:24,910
+107
+00:07:13,591 --> 00:07:18,476
 Add M times L over two, squared. The
 result is one third M L squared.
 
-112
-00:07:26,060 --> 00:07:28,321
+108
+00:07:19,626 --> 00:07:21,887
 The extra term is always positive.
 
-113
-00:07:28,771 --> 00:07:33,795
+109
+00:07:22,337 --> 00:07:27,361
 So moving the axis away from the center of
 mass always makes the object harder to
 
-114
-00:07:33,795 --> 00:07:34,105
+110
+00:07:27,361 --> 00:07:27,671
 turn.
 
-115
-00:07:35,255 --> 00:07:36,620
+111
+00:07:28,821 --> 00:07:30,186
 Now try one yourself.
 
-116
-00:07:37,070 --> 00:07:42,547
+112
+00:07:30,636 --> 00:07:36,113
 A solid disk has a moment of inertia of
 one half M R squared, about its center.
 
-117
-00:07:42,547 --> 00:07:47,054
+113
+00:07:36,113 --> 00:07:40,620
 Find its moment of inertia about a
 parallel axis through its rim.
 
-118
-00:07:47,504 --> 00:07:48,699
+114
+00:07:41,070 --> 00:07:42,265
 Pause the video now.
 
-119
-00:07:49,149 --> 00:07:54,760
+115
+00:07:42,715 --> 00:07:48,326
 The distance is R. One half M R squared,
 plus M R squared, is three halves M R
 
-120
-00:07:54,760 --> 00:07:55,335
+116
+00:07:48,326 --> 00:07:48,901
 squared.
 
-121
-00:07:55,635 --> 00:07:58,792
+117
+00:07:49,201 --> 00:07:52,358
 Now let's work through a complete example,
 step by step.
 
-122
-00:07:59,942 --> 00:08:05,660
+118
+00:07:53,508 --> 00:07:59,226
 A solid disk has a mass of four kilograms,
 and a radius of zero point five meters.
 
-123
-00:08:06,110 --> 00:08:10,992
+119
+00:07:59,676 --> 00:08:04,558
 Find its moment of inertia about an axis
 through its center, perpendicular to the
 
-124
-00:08:10,992 --> 00:08:11,294
+120
+00:08:04,558 --> 00:08:04,860
 disk.
 
-125
-00:08:11,744 --> 00:08:16,373
+121
+00:08:05,310 --> 00:08:09,939
 Then find it about parallel axes through
 the rim, and through a point halfway out.
 
-126
-00:08:17,523 --> 00:08:21,534
+122
+00:08:11,089 --> 00:08:15,100
 For a solid disk about its center, I is
 one half M R squared.
 
-127
-00:08:21,984 --> 00:08:25,696
+123
+00:08:15,550 --> 00:08:19,262
 For a parallel axis a distance d away, add
 M d squared.
 
-128
-00:08:26,846 --> 00:08:32,800
+124
+00:08:20,412 --> 00:08:26,366
 One half, times four, times zero point two
 five, is zero point five kilogram meters
 
-129
-00:08:32,800 --> 00:08:33,374
+125
+00:08:26,366 --> 00:08:26,940
 squared.
 
-130
-00:08:33,824 --> 00:08:39,050
+126
+00:08:27,390 --> 00:08:32,616
 At the rim, d equals R. Add four times
 zero point two five, which is one.
 
-131
-00:08:39,500 --> 00:08:45,610
+127
+00:08:33,066 --> 00:08:39,176
 Halfway out, d is zero point two five
 meters. Add four times zero point zero six
 
-132
-00:08:45,610 --> 00:08:48,588
+128
+00:08:39,176 --> 00:08:42,154
 two five, which is zero point two five.
 
-133
-00:08:49,738 --> 00:08:55,076
+129
+00:08:43,304 --> 00:08:48,642
 The moment of inertia is zero point five
 about the center, zero point seven five
 
-134
-00:08:55,076 --> 00:09:00,746
+130
+00:08:48,642 --> 00:08:54,312
 about the halfway axis, and one point five
 about the rim, in kilogram meters squared.
 
-135
-00:09:01,196 --> 00:09:04,418
+131
+00:08:54,762 --> 00:08:57,984
 Moving the axis to the rim tripled the
 moment of inertia.
 
-136
-00:09:04,868 --> 00:09:10,131
+132
+00:08:58,434 --> 00:09:03,697
 Tip: the theorem only works starting from
 the center-of-mass axis. You can't hop
 
-137
-00:09:10,131 --> 00:09:11,908
+133
+00:09:03,697 --> 00:09:05,474
 between two arbitrary axes.
 
-138
-00:09:12,358 --> 00:09:16,582
+134
+00:09:05,924 --> 00:09:10,148
 Tip: d is the distance between the axes,
 not the size of the object.
 
-139
-00:09:17,732 --> 00:09:23,087
+135
+00:09:11,298 --> 00:09:16,653
 Your turn. A hoop has a mass of two
 kilograms and a radius of zero point five
 
-140
-00:09:23,087 --> 00:09:28,581
+136
+00:09:16,653 --> 00:09:22,147
 meters. Its moment of inertia about its
 center is M R squared. Find it about an
 
-141
-00:09:28,581 --> 00:09:30,041
+137
+00:09:22,147 --> 00:09:23,607
 axis through the rim.
 
-142
-00:09:30,491 --> 00:09:31,686
+138
+00:09:24,057 --> 00:09:25,252
 Pause the video now.
 
-143
-00:09:32,136 --> 00:09:38,096
+139
+00:09:25,702 --> 00:09:31,662
 M R squared is zero point five. Add M d
 squared, another zero point five. The
 
-144
-00:09:38,096 --> 00:09:40,882
+140
+00:09:31,662 --> 00:09:34,448
 total is one kilogram meter squared.
 
-145
-00:09:41,182 --> 00:09:45,807
+141
+00:09:34,748 --> 00:09:39,373
 Push a door near the hinge, and it barely
 moves. Push at the handle, and it swings
 
-146
-00:09:45,807 --> 00:09:46,089
+142
+00:09:39,373 --> 00:09:39,655
 open.
 
-147
-00:09:46,539 --> 00:09:50,943
+143
+00:09:40,105 --> 00:09:44,509
 Rotation depends on more than the force.
 It depends on where, and in what
 
-148
-00:09:50,943 --> 00:09:52,149
+144
+00:09:44,509 --> 00:09:45,715
 direction, you push.
 
-149
-00:09:53,299 --> 00:09:55,369
+145
+00:09:46,865 --> 00:09:48,935
 Torque is the turning effect of a force.
 
-150
-00:09:55,819 --> 00:10:00,320
+146
+00:09:49,385 --> 00:09:53,886
 Its magnitude is r, times F, times the
 sine of the angle between them.
 
-151
-00:10:01,470 --> 00:10:05,438
+147
+00:09:55,036 --> 00:09:59,004
 Only the part of the force perpendicular
 to r causes rotation.
 
-152
-00:10:05,888 --> 00:10:10,541
+148
+00:09:59,454 --> 00:10:04,107
 A force aimed straight at the axis, or
 straight away from it, gives no torque at
 
-153
-00:10:10,541 --> 00:10:10,773
+149
+00:10:04,107 --> 00:10:04,339
 all.
 
-154
-00:10:11,923 --> 00:10:15,251
+150
+00:10:05,489 --> 00:10:08,817
 Torque is really a vector: the cross
 product of r and F.
 
-155
-00:10:15,701 --> 00:10:17,259
+151
+00:10:09,267 --> 00:10:10,825
 Tau equals r cross F.
 
-156
-00:10:18,409 --> 00:10:23,529
+152
+00:10:11,975 --> 00:10:17,095
 Its direction comes from the right-hand
 rule. Point your fingers along r, and curl
 
-157
-00:10:23,529 --> 00:10:24,403
+153
+00:10:17,095 --> 00:10:17,969
 them toward F.
 
-158
-00:10:24,853 --> 00:10:29,120
+154
+00:10:18,419 --> 00:10:22,686
 Your thumb gives the direction of the
 torque, along the axis of rotation.
 
-159
-00:10:30,270 --> 00:10:35,155
+155
+00:10:23,836 --> 00:10:28,721
 In components, for vectors in the x y
 plane, the cross product points along z.
 
-160
-00:10:35,605 --> 00:10:40,235
+156
+00:10:29,171 --> 00:10:33,801
 Its value is r x times F y, minus r y
 times F x.
 
-161
-00:10:41,385 --> 00:10:42,750
+157
+00:10:34,951 --> 00:10:36,316
 Now try one yourself.
 
-162
-00:10:43,200 --> 00:10:48,135
+158
+00:10:36,766 --> 00:10:41,701
 A force of ten newtons is applied half a
 meter from an axis, at thirty degrees to
 
-163
-00:10:48,135 --> 00:10:50,389
+159
+00:10:41,701 --> 00:10:43,955
 the position vector. Find the torque.
 
-164
-00:10:50,839 --> 00:10:52,034
+160
+00:10:44,405 --> 00:10:45,600
 Pause the video now.
 
-165
-00:10:52,484 --> 00:10:57,902
+161
+00:10:46,050 --> 00:10:51,468
 Zero point five, times ten, times the sine
 of thirty degrees, is two point five
 
-166
-00:10:57,902 --> 00:10:58,863
+162
+00:10:51,468 --> 00:10:52,429
 newton meters.
 
-167
-00:10:59,163 --> 00:11:02,320
+163
+00:10:52,729 --> 00:10:55,886
 Now let's work through a complete example,
 step by step.
 
-168
-00:11:03,470 --> 00:11:08,890
+164
+00:10:57,036 --> 00:11:02,456
 A force acts on an object at the position
 two i hat, plus one j hat, in meters,
 
-169
-00:11:08,890 --> 00:11:10,468
+165
+00:11:02,456 --> 00:11:04,034
 measured from the axis.
 
-170
-00:11:10,918 --> 00:11:14,352
+166
+00:11:04,484 --> 00:11:07,918
 The force is three i hat, plus four j hat,
 in newtons.
 
-171
-00:11:14,802 --> 00:11:18,514
+167
+00:11:08,368 --> 00:11:12,080
 Find the torque about the axis, and the
 angle between r and F.
 
-172
-00:11:19,664 --> 00:11:23,675
+168
+00:11:13,230 --> 00:11:17,241
 Torque is r cross F. In the x y plane, it
 points along z.
 
-173
-00:11:24,125 --> 00:11:28,498
+169
+00:11:17,691 --> 00:11:22,064
 The magnitude also equals r F sine theta,
 which gives the angle.
 
-174
-00:11:29,648 --> 00:11:36,112
+170
+00:11:23,214 --> 00:11:29,678
 R x times F y is two times four: eight. R
 y times F x is one times three: three.
 
-175
-00:11:36,562 --> 00:11:40,978
+171
+00:11:30,128 --> 00:11:34,544
 So the torque is five newton meters, along
 plus z: counterclockwise.
 
-176
-00:11:41,428 --> 00:11:46,923
+172
+00:11:34,994 --> 00:11:40,489
 The length of r is the square root of
 five: two point two four meters. The size
 
-177
-00:11:46,923 --> 00:11:48,383
+173
+00:11:40,489 --> 00:11:41,949
 of F is five newtons.
 
-178
-00:11:48,833 --> 00:11:54,389
+174
+00:11:42,399 --> 00:11:47,955
 Sine theta is five, over two point two
 four times five: zero point four four
 
-179
-00:11:54,389 --> 00:11:54,828
+175
+00:11:47,955 --> 00:11:48,394
 seven.
 
-180
-00:11:55,278 --> 00:11:58,307
+176
+00:11:48,844 --> 00:11:51,873
 So the angle is about twenty six point six
 degrees.
 
-181
-00:11:59,457 --> 00:12:03,971
+177
+00:11:53,023 --> 00:11:57,537
 The torque is five newton meters,
 counterclockwise, and the force makes an
 
-182
-00:12:03,971 --> 00:12:07,692
+178
+00:11:57,537 --> 00:12:01,258
 angle of about twenty seven degrees with
 the position vector.
 
-183
-00:12:08,142 --> 00:12:13,170
+179
+00:12:01,708 --> 00:12:06,736
 Positive z means counterclockwise, seen
 from above. Negative z would mean
 
-184
-00:12:13,170 --> 00:12:13,859
+180
+00:12:06,736 --> 00:12:07,425
 clockwise.
 
-185
-00:12:14,309 --> 00:12:18,533
+181
+00:12:07,875 --> 00:12:12,099
 Tip: the order matters. R cross F is not
 the same as F cross r.
 
-186
-00:12:18,983 --> 00:12:22,972
+182
+00:12:12,549 --> 00:12:16,538
 Tip: always measure r from the axis to the
 point where the force acts.
 
-187
-00:12:24,122 --> 00:12:28,968
+183
+00:12:17,688 --> 00:12:22,534
 Your turn. At the same position, a
 different force acts: four i hat, plus two
 
-188
-00:12:28,968 --> 00:12:30,416
+184
+00:12:22,534 --> 00:12:23,982
 j hat. Find the torque.
 
-189
-00:12:30,866 --> 00:12:32,060
+185
+00:12:24,432 --> 00:12:25,626
 Pause the video now.
 
-190
-00:12:32,510 --> 00:12:37,668
+186
+00:12:26,076 --> 00:12:31,234
 Two times two, minus one times four, is
 zero. The force is parallel to r, so
 
-191
-00:12:37,668 --> 00:12:38,889
+187
+00:12:31,234 --> 00:12:32,455
 there's no torque.
 
-192
-00:12:39,189 --> 00:12:43,157
+188
+00:12:32,755 --> 00:12:36,723
 For straight line motion, force equals
 mass times acceleration.
 
-193
-00:12:43,607 --> 00:12:47,532
+189
+00:12:37,173 --> 00:12:41,098
 Rotation has its own version, and it has
 exactly the same shape.
 
-194
-00:12:48,682 --> 00:12:53,333
+190
+00:12:42,248 --> 00:12:46,899
 The net torque equals the moment of
 inertia, times the angular acceleration.
 
-195
-00:12:53,783 --> 00:12:58,763
+191
+00:12:47,349 --> 00:12:52,329
 Torque plays the role of force, I plays
 the role of mass, and alpha plays the role
 
-196
-00:12:58,763 --> 00:12:59,735
+192
+00:12:52,329 --> 00:12:53,301
 of acceleration.
 
-197
-00:13:00,885 --> 00:13:05,789
+193
+00:12:54,451 --> 00:12:59,355
 So a bigger moment of inertia means a
 smaller angular acceleration, for the same
 
-198
-00:13:05,789 --> 00:13:06,218
+194
+00:12:59,355 --> 00:12:59,784
 torque.
 
-199
-00:13:06,668 --> 00:13:09,634
+195
+00:13:00,234 --> 00:13:03,200
 That's why a heavy flywheel takes so long
 to spin up.
 
-200
-00:13:10,784 --> 00:13:15,736
+196
+00:13:04,350 --> 00:13:09,302
 Many problems mix rotation and straight
 line motion. Take a block hanging from a
 
-201
-00:13:15,736 --> 00:13:17,717
+197
+00:13:09,302 --> 00:13:11,283
 string, wrapped around a pulley.
 
-202
-00:13:18,167 --> 00:13:22,519
+198
+00:13:11,733 --> 00:13:16,085
 Write F equals m a for the block, and
 torque equals I alpha for the pulley.
 
-203
-00:13:23,669 --> 00:13:28,378
+199
+00:13:17,235 --> 00:13:21,944
 Then link them. If the string doesn't
 slip, the block's acceleration equals the
 
-204
-00:13:28,378 --> 00:13:30,048
+200
+00:13:21,944 --> 00:13:23,614
 pulley's radius times alpha.
 
-205
-00:13:30,498 --> 00:13:33,548
+201
+00:13:24,064 --> 00:13:27,114
 Now there are enough equations to solve
 for everything.
 
-206
-00:13:34,698 --> 00:13:39,264
+202
+00:13:28,264 --> 00:13:32,830
 One warning: when the pulley has mass, the
 tension is not the same on both sides.
 
-207
-00:13:39,714 --> 00:13:43,490
+203
+00:13:33,280 --> 00:13:37,056
 It's that difference in tension that
 provides the torque to turn the pulley.
 
-208
-00:13:44,640 --> 00:13:46,005
+204
+00:13:38,206 --> 00:13:39,571
 Now try one yourself.
 
-209
-00:13:46,455 --> 00:13:51,643
+205
+00:13:40,021 --> 00:13:45,209
 A wheel with a moment of inertia of two
 kilogram meters squared, feels a net
 
-210
-00:13:51,643 --> 00:13:55,671
+206
+00:13:45,209 --> 00:13:49,237
 torque of six newton meters. Find its
 angular acceleration.
 
-211
-00:13:56,121 --> 00:13:57,316
+207
+00:13:49,687 --> 00:13:50,882
 Pause the video now.
 
-212
-00:13:57,766 --> 00:14:02,868
+208
+00:13:51,332 --> 00:13:56,434
 Alpha is torque over I: six divided by
 two, which is three radians per second
 
-213
-00:14:02,868 --> 00:14:03,398
+209
+00:13:56,434 --> 00:13:56,964
 squared.
 
-214
-00:14:03,698 --> 00:14:06,855
+210
+00:13:57,264 --> 00:14:00,421
 Now let's work through a complete example,
 step by step.
 
-215
-00:14:08,005 --> 00:14:12,016
+211
+00:14:01,571 --> 00:14:05,582
 A two kilogram block hangs from a light
 string, wrapped around a pulley.
 
-216
-00:14:12,466 --> 00:14:18,508
+212
+00:14:06,032 --> 00:14:12,074
 The pulley is a solid disk, with a mass of
 four kilograms and a radius of zero point
 
-217
-00:14:18,508 --> 00:14:20,594
+213
+00:14:12,074 --> 00:14:14,160
 two meters. Use g equals ten.
 
-218
-00:14:21,044 --> 00:14:25,401
+214
+00:14:14,610 --> 00:14:18,967
 The block is released. Find its
 acceleration, the tension in the string,
 
-219
-00:14:25,401 --> 00:14:27,700
+215
+00:14:18,967 --> 00:14:21,266
 and the pulley's angular acceleration.
 
-220
-00:14:28,850 --> 00:14:31,005
+216
+00:14:22,416 --> 00:14:24,571
 For the block, taking down as positive.
 
-221
-00:14:31,455 --> 00:14:33,695
+217
+00:14:25,021 --> 00:14:27,261
 For the pulley, the tension provides the
 torque.
 
-222
-00:14:34,145 --> 00:14:36,961
+218
+00:14:27,711 --> 00:14:30,527
 The string doesn't slip, so the two
 motions are linked.
 
-223
-00:14:38,111 --> 00:14:43,444
+219
+00:14:31,677 --> 00:14:37,010
 In the pulley equation, replace alpha with
 a over R. The tension is one half M a.
 
-224
-00:14:43,894 --> 00:14:49,825
+220
+00:14:37,460 --> 00:14:43,391
 Substitute into the block equation: m g
 equals m, plus one half M, all times a.
 
-225
-00:14:50,275 --> 00:14:54,669
+221
+00:14:43,841 --> 00:14:48,235
 Twenty, divided by two plus two, is five
 meters per second squared.
 
-226
-00:14:55,119 --> 00:14:58,831
+222
+00:14:48,685 --> 00:14:52,397
 The tension is one half, times four, times
 five: ten newtons.
 
-227
-00:14:59,281 --> 00:15:04,273
+223
+00:14:52,847 --> 00:14:57,839
 Alpha is five over zero point two: twenty
 five radians per second squared.
 
-228
-00:15:05,423 --> 00:15:10,145
+224
+00:14:58,989 --> 00:15:03,711
 The block accelerates at five meters per
 second squared, the tension is ten
 
-229
-00:15:10,145 --> 00:15:14,740
+225
+00:15:03,711 --> 00:15:08,306
 newtons, and the pulley's angular
 acceleration is twenty five radians per
 
-230
-00:15:14,740 --> 00:15:15,685
+226
+00:15:08,306 --> 00:15:09,251
 second squared.
 
-231
-00:15:16,135 --> 00:15:21,383
+227
+00:15:09,701 --> 00:15:14,949
 The block falls at half of g. The pulley
 acts like an extra two kilograms that has
 
-232
-00:15:21,383 --> 00:15:22,535
+228
+00:15:14,949 --> 00:15:16,101
 to be accelerated.
 
-233
-00:15:22,985 --> 00:15:28,218
+229
+00:15:16,551 --> 00:15:21,784
 Tip: the pulley's radius cancelled out of
 the acceleration. Only its mass and shape
 
-234
-00:15:28,218 --> 00:15:28,659
+230
+00:15:21,784 --> 00:15:22,225
 matter.
 
-235
-00:15:29,109 --> 00:15:33,589
+231
+00:15:22,675 --> 00:15:27,155
 Tip: the tension is less than the weight,
 or the block wouldn't accelerate downward.
 
-236
-00:15:34,739 --> 00:15:39,027
+232
+00:15:28,305 --> 00:15:32,593
 Your turn. If the pulley had no mass, what
 would the block's acceleration be?
 
-237
-00:15:39,477 --> 00:15:40,672
+233
+00:15:33,043 --> 00:15:34,238
 Pause the video now.
 
-238
-00:15:41,122 --> 00:15:46,243
+234
+00:15:34,688 --> 00:15:39,809
 With no pulley mass, the tension is zero,
 and the block is in free fall: ten meters
 
-239
-00:15:46,243 --> 00:15:47,415
+235
+00:15:39,809 --> 00:15:40,981
 per second squared.
 
-240
-00:15:47,715 --> 00:15:52,452
+236
+00:15:41,281 --> 00:15:46,018
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-241
-00:15:52,452 --> 00:15:53,667
+237
+00:15:46,018 --> 00:15:47,233
 idea from this unit.
 
-242
-00:15:54,817 --> 00:16:00,724
+238
+00:15:48,383 --> 00:15:54,290
 A uniform rod, of mass three kilograms and
 length two meters, is hinged at one end.
 
-243
-00:16:00,724 --> 00:16:04,566
+239
+00:15:54,290 --> 00:15:58,132
 It's held horizontal, then released. Use g
 equals ten.
 
-244
-00:16:05,016 --> 00:16:09,831
+240
+00:15:58,582 --> 00:16:03,397
 At the instant of release, find the rod's
 moment of inertia about the hinge, the
 
-245
-00:16:09,831 --> 00:16:12,419
+241
+00:16:03,397 --> 00:16:05,985
 torque on it, and its angular
 acceleration.
 
-246
-00:16:12,869 --> 00:16:16,816
+242
+00:16:06,435 --> 00:16:10,382
 Then find the acceleration of the free
 end, and the force from the hinge.
 
-247
-00:16:17,966 --> 00:16:22,703
+243
+00:16:11,532 --> 00:16:16,269
 About the center, I is one twelfth M L
 squared. Shift to the end with the
 
-248
-00:16:22,703 --> 00:16:24,131
+244
+00:16:16,269 --> 00:16:17,697
 parallel axis theorem.
 
-249
-00:16:24,581 --> 00:16:28,869
+245
+00:16:18,147 --> 00:16:22,435
 Gravity acts at the center of mass, a
 distance L over two from the hinge.
 
-250
-00:16:29,319 --> 00:16:32,007
+246
+00:16:22,885 --> 00:16:25,573
 Newton's second law for rotation gives
 alpha.
 
-251
-00:16:32,457 --> 00:16:36,233
+247
+00:16:26,023 --> 00:16:29,799
 For the hinge force, use Newton's second
 law on the center of mass.
 
-252
-00:16:37,383 --> 00:16:38,108
+248
+00:16:30,949 --> 00:16:31,674
 Part a.
 
-253
-00:16:38,558 --> 00:16:44,125
+249
+00:16:32,124 --> 00:16:37,691
 One twelfth, times three, times four, is
 one. Add three times one squared, which is
 
-254
-00:16:44,125 --> 00:16:47,412
+250
+00:16:37,691 --> 00:16:40,978
 three. The total is four kilogram meters
 squared.
 
-255
-00:16:47,862 --> 00:16:48,694
+251
+00:16:41,428 --> 00:16:42,260
 Part b.
 
-256
-00:16:49,144 --> 00:16:54,095
+252
+00:16:42,710 --> 00:16:47,661
 The weight is thirty newtons, acting one
 meter from the hinge, at a right angle to
 
-257
-00:16:54,095 --> 00:16:55,906
+253
+00:16:47,661 --> 00:16:49,472
 the rod: thirty newton meters.
 
-258
-00:16:56,356 --> 00:16:57,167
+254
+00:16:49,922 --> 00:16:50,733
 Part c.
 
-259
-00:16:57,617 --> 00:17:01,606
+255
+00:16:51,183 --> 00:16:55,172
 Thirty over four is seven point five
 radians per second squared.
 
-260
-00:17:02,056 --> 00:17:02,888
+256
+00:16:55,622 --> 00:16:56,454
 Part d.
 
-261
-00:17:03,338 --> 00:17:08,571
+257
+00:16:56,904 --> 00:17:02,137
 The free end is two meters from the hinge.
 Two times seven point five is fifteen
 
-262
-00:17:08,571 --> 00:17:10,272
+258
+00:17:02,137 --> 00:17:03,838
 meters per second squared.
 
-263
-00:17:10,722 --> 00:17:11,532
+259
+00:17:04,288 --> 00:17:05,098
 Part e.
 
-264
-00:17:11,982 --> 00:17:16,783
+260
+00:17:05,548 --> 00:17:10,349
 The center of mass is one meter out, so
 its acceleration is seven point five
 
-265
-00:17:16,783 --> 00:17:18,425
+261
+00:17:10,349 --> 00:17:11,991
 meters per second squared.
 
-266
-00:17:18,875 --> 00:17:24,137
+262
+00:17:12,441 --> 00:17:17,703
 Thirty, minus the hinge force, equals
 three times seven point five. So the hinge
 
-267
-00:17:24,137 --> 00:17:26,768
+263
+00:17:17,703 --> 00:17:20,334
 pushes up with seven point five newtons.
 
-268
-00:17:27,918 --> 00:17:32,508
+264
+00:17:21,484 --> 00:17:26,074
 The rod starts with an angular
 acceleration of seven point five radians
 
-269
-00:17:32,508 --> 00:17:37,226
+265
+00:17:26,074 --> 00:17:30,792
 per second squared. Its free end
 accelerates at fifteen meters per second
 
-270
-00:17:37,226 --> 00:17:40,910
+266
+00:17:30,792 --> 00:17:34,476
 squared, and the hinge supplies seven
 point five newtons.
 
-271
-00:17:41,360 --> 00:17:46,699
+267
+00:17:34,926 --> 00:17:40,265
 The free end accelerates faster than g. A
 coin resting on the end of the rod would
 
-272
-00:17:46,699 --> 00:17:47,675
+268
+00:17:40,265 --> 00:17:41,241
 be left behind.
 
-273
-00:17:48,125 --> 00:17:52,318
+269
+00:17:41,691 --> 00:17:45,884
 Tip: for the torque of gravity, treat all
 the weight as acting at the center of
 
-274
-00:17:52,318 --> 00:17:52,584
+270
+00:17:45,884 --> 00:17:46,150
 mass.
 
-275
-00:17:53,034 --> 00:17:58,631
+271
+00:17:46,600 --> 00:17:52,197
 Tip: the hinge force is only a quarter of
 the weight at release. It is not equal to
 
-276
-00:17:58,631 --> 00:17:58,900
+272
+00:17:52,197 --> 00:17:52,466
 M g.
 
-277
-00:18:00,050 --> 00:18:05,682
+273
+00:17:53,616 --> 00:17:59,248
 Your turn. Later, the rod has swung down
 to sixty degrees below the horizontal. The
 
-278
-00:18:05,682 --> 00:18:10,568
+274
+00:17:59,248 --> 00:18:04,134
 cosine of sixty degrees is one half. Find
 the angular acceleration then.
 
-279
-00:18:11,018 --> 00:18:12,212
+275
+00:18:04,584 --> 00:18:05,778
 Pause the video now.
 
-280
-00:18:12,662 --> 00:18:17,843
+276
+00:18:06,228 --> 00:18:11,409
 The torque is thirty times one half:
 fifteen newton meters. Divided by four,
 
-281
-00:18:17,843 --> 00:18:21,729
+277
+00:18:11,409 --> 00:18:15,295
 that's three point seven five radians per
 second squared.
 
-282
-00:18:22,179 --> 00:18:27,256
+278
+00:18:15,745 --> 00:18:20,822
 That completes Unit 5. Next, the energy
 and momentum of rotating systems.
 
-283
-00:18:28,406 --> 00:18:33,106
+279
+00:18:21,972 --> 00:18:26,672
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-284
-00:18:33,106 --> 00:18:34,465
+280
+00:18:26,672 --> 00:18:28,031
 don't miss the next one.
 
