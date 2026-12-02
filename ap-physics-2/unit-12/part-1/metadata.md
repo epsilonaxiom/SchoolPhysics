@@ -17,41 +17,41 @@ Course: AP Physics 2 · Unit 12: Magnetism and Electromagnetism · Part 1 of 2
 Previous: Kirchhoff's Rules, Capacitors, RC Circuits and Meters (Unit 11, Part 2)
 Next: Magnetic Flux, Faraday's Law, Generators and Transformers (Unit 12, Part 2)
 
-0:00 Introduction
-0:26 Magnetic Fields and Magnetic Materials
-0:40 No isolated poles
-0:51 Magnetic field lines
-1:11 Ferromagnetic materials
-1:24 Your turn
-1:37 Worked example: A Compass Near a Magnet
-2:10 Work table
-2:31 Result and tips
-2:56 Your turn
-3:14 Magnetism and Moving Charges
-3:33 When the force is zero
-3:45 The right hand rule
-3:58 No work, constant speed
-4:08 Circular motion
-4:20 Your turn
-4:45 Worked example: An Electron in a Magnetic Field
-5:22 Work table
-5:59 Result and tips
-6:26 Your turn
-6:37 Force on a Current-Carrying Wire
-7:07 Example: force on a wire
-7:41 Your turn
-7:59 Worked example: Floating a Wire
-8:30 Work table
-8:46 Result and tips
-9:06 Your turn
-9:23 Fields of Wires and Solenoids
-9:33 Field of a long wire
-10:02 Solenoids
-10:22 Your turn
-10:37 Worked example: A Wire Versus a Solenoid
-11:02 Work table
-11:30 Result and tips
-11:53 Your turn
+0:00 Can you solve this?
+0:29 Magnetic Fields and Magnetic Materials
+0:43 No isolated poles
+0:54 Magnetic field lines
+1:14 Ferromagnetic materials
+1:27 Your turn
+1:40 Worked example: A Compass Near a Magnet
+2:13 Work table
+2:34 Result and tips
+2:59 Your turn
+3:17 Magnetism and Moving Charges
+3:36 When the force is zero
+3:48 The right hand rule
+4:01 No work, constant speed
+4:11 Circular motion
+4:23 Your turn
+4:48 Worked example: An Electron in a Magnetic Field
+5:25 Work table
+6:02 Result and tips
+6:29 Your turn
+6:40 Force on a Current-Carrying Wire
+7:10 Example: force on a wire
+7:44 Your turn
+8:02 Worked example: Floating a Wire
+8:33 Work table
+8:49 Result and tips
+9:09 Your turn
+9:26 Fields of Wires and Solenoids
+9:36 Field of a long wire
+10:05 Solenoids
+10:25 Your turn
+10:40 Worked example: A Wire Versus a Solenoid
+11:05 Work table
+11:33 Result and tips
+11:56 Your turn
 
 AP Physics 2, the complete course (7 units, full syllabus):
 • Unit 9: Thermodynamics

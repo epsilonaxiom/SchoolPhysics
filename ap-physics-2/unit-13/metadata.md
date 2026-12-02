@@ -17,64 +17,64 @@ Course: AP Physics 2 · Unit 13: Geometric Optics
 Previous: Magnetic Flux, Faraday's Law, Generators and Transformers (Unit 12, Part 2)
 Next: Waves, Intensity, Interference and Standing Waves (Unit 14, Part 1)
 
-0:00 Introduction
-0:35 Reflection and the Ray Model
-0:51 The law of reflection
-1:03 Specular and diffuse reflection
-1:36 Your turn
-1:54 Worked example: You and Your Mirror Image
-2:27 Work table
-2:54 Result and tips
-3:17 Your turn
-3:34 Images from Plane and Curved Mirrors
-3:54 Principal rays
-4:06 Real images
-4:20 Inside the focal point
-4:31 Convex mirrors
-4:41 Your turn
-4:54 Worked example: Three Positions, One Concave Mirror
-5:28 Work table
-6:00 Result and tips
-6:25 Your turn
-6:36 Refraction and Total Internal Reflection
-6:54 Snell's law
-7:16 The critical angle
-7:27 Total internal reflection
-7:38 Your turn
-7:55 Worked example: Light Entering and Leaving Water
-8:24 Work table
-8:54 Result and tips
-9:19 Your turn
-9:36 Images from Thin Lenses
-10:02 Principal rays
-10:23 Virtual images
-10:36 Your turn
-10:53 Worked example: One Lens, Three Jobs
-11:26 Work table
-11:51 Result and tips
-12:15 Your turn
-12:27 The Thin Lens Equation and Magnification
-12:43 The sign of f
-12:54 The sign of the image distance
-13:24 Your turn
-13:42 Worked example: Locating an Image Exactly
-14:08 Work table
-14:46 Result and tips
-15:12 Your turn
-15:31 Optical Instruments: Cameras, Eyes and Microscopes
-15:49 The eye
-16:16 Microscopes
-16:28 Your turn
-16:43 Worked example: Focusing a Camera, Fixing an Eye
-17:06 The plan
-17:20 Work table
-17:49 Result and tips
-18:17 Your turn
-18:29 Putting it together: A Lens, a Mirror and a Screen
-19:02 The plan
-19:12 Work table
-19:54 Result and tips
-20:26 Your turn
+0:00 Can you solve this?
+0:25 Reflection and the Ray Model
+0:41 The law of reflection
+0:53 Specular and diffuse reflection
+1:26 Your turn
+1:44 Worked example: You and Your Mirror Image
+2:17 Work table
+2:44 Result and tips
+3:07 Your turn
+3:24 Images from Plane and Curved Mirrors
+3:44 Principal rays
+3:56 Real images
+4:10 Inside the focal point
+4:21 Convex mirrors
+4:31 Your turn
+4:44 Worked example: Three Positions, One Concave Mirror
+5:18 Work table
+5:50 Result and tips
+6:15 Your turn
+6:26 Refraction and Total Internal Reflection
+6:44 Snell's law
+7:06 The critical angle
+7:17 Total internal reflection
+7:28 Your turn
+7:45 Worked example: Light Entering and Leaving Water
+8:14 Work table
+8:44 Result and tips
+9:09 Your turn
+9:26 Images from Thin Lenses
+9:52 Principal rays
+10:13 Virtual images
+10:26 Your turn
+10:43 Worked example: One Lens, Three Jobs
+11:16 Work table
+11:41 Result and tips
+12:05 Your turn
+12:17 The Thin Lens Equation and Magnification
+12:33 The sign of f
+12:44 The sign of the image distance
+13:14 Your turn
+13:32 Worked example: Locating an Image Exactly
+13:58 Work table
+14:36 Result and tips
+15:02 Your turn
+15:21 Optical Instruments: Cameras, Eyes and Microscopes
+15:39 The eye
+16:06 Microscopes
+16:18 Your turn
+16:33 Worked example: Focusing a Camera, Fixing an Eye
+16:56 The plan
+17:10 Work table
+17:39 Result and tips
+18:07 Your turn
+18:19 Putting it together: A Lens, a Mirror and a Screen
+18:52 The plan
+19:02 Work table
+19:44 Result and tips
+20:16 Your turn
 
 AP Physics 2, the complete course (7 units, full syllabus):
 • Unit 9: Thermodynamics
