@@ -1,1320 +1,1308 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:04,395
+A negative dust particle is released near
+a positively charged sphere.
 
 2
-00:00:02,455 --> 00:00:08,242
-This is AP Physics C: Electricity and
-Magnetism, Unit 9, Electric Potential. In
+00:00:04,845 --> 00:00:07,234
+How fast is it going when it hits the
+surface?
 
 3
-00:00:08,242 --> 00:00:12,930
-this video, we'll cover five topics, each
-with a worked example.
+00:00:07,684 --> 00:00:12,593
+It moves from sixty volts to one hundred
+eighty, and arrives at twenty meters per
 
 4
-00:00:13,380 --> 00:00:15,663
-Electric Potential Energy and Potential.
+00:00:12,593 --> 00:00:13,017
+second.
 
 5
-00:00:16,113 --> 00:00:18,609
-Potential from the Field: V as an
-Integral.
+00:00:13,467 --> 00:00:16,987
+By the end of this video, you'll solve it
+yourself, step by step.
 
 6
-00:00:19,059 --> 00:00:22,920
-Field from the Potential: E = −dV/dx.
+00:00:18,137 --> 00:00:19,993
+This is School Physics, Explained.
 
 7
-00:00:23,370 --> 00:00:26,229
-Potential of Continuous Charge
-Distributions.
+00:00:20,443 --> 00:00:25,713
+AP Physics C: Electricity and Magnetism,
+Unit 9: Electric Potential.
 
 8
-00:00:26,679 --> 00:00:28,449
-Equipotentials and Conductors.
-
-9
-00:00:28,899 --> 00:00:32,654
-And at the end, one bigger problem that
-puts the whole unit together.
-
-10
-00:00:33,104 --> 00:00:34,192
-Let's get started.
-
-11
-00:00:35,833 --> 00:00:40,716
+00:00:27,566 --> 00:00:32,449
 Lift a book, and you store energy in it.
 Push two positive charges together, and
 
-12
-00:00:40,716 --> 00:00:41,998
+9
+00:00:32,449 --> 00:00:33,731
 you store energy too.
 
-13
-00:00:42,448 --> 00:00:45,712
+10
+00:00:34,181 --> 00:00:37,445
 Electric potential tells us how much, for
 every coulomb.
 
-14
-00:00:46,862 --> 00:00:50,852
+11
+00:00:38,595 --> 00:00:42,585
 The electric force is conservative, so it
 has a potential energy.
 
-15
-00:00:51,302 --> 00:00:57,915
+12
+00:00:43,035 --> 00:00:49,648
 For two point charges, U equals k q one q
 two over r, with zero taken at infinity.
 
-16
-00:00:59,065 --> 00:01:04,236
+13
+00:00:50,798 --> 00:00:55,969
 If the charges have the same sign, U is
 positive. You have to do work to push them
 
-17
-00:01:04,236 --> 00:01:04,804
+14
+00:00:55,969 --> 00:00:56,537
 together.
 
-18
-00:01:05,254 --> 00:01:08,475
+15
+00:00:56,987 --> 00:01:00,208
 If they have opposite signs, U is
 negative. They're bound.
 
-19
-00:01:09,625 --> 00:01:15,278
+16
+00:01:01,358 --> 00:01:07,011
 Electric potential is the potential energy
 per unit charge: V equals U over q.
 
-20
-00:01:15,728 --> 00:01:19,270
+17
+00:01:07,461 --> 00:01:11,003
 It's measured in volts. One volt is one
 joule per coulomb.
 
-21
-00:01:20,420 --> 00:01:23,428
+18
+00:01:12,153 --> 00:01:15,161
 For a point charge, V equals k q over r.
 
-22
-00:01:23,878 --> 00:01:28,504
+19
+00:01:15,611 --> 00:01:20,237
 Potential is a scalar. For several
 charges, just add the numbers, with their
 
-23
-00:01:28,504 --> 00:01:28,870
+20
+00:01:20,237 --> 00:01:20,603
 signs.
 
-24
-00:01:30,020 --> 00:01:35,507
+21
+00:01:21,753 --> 00:01:27,240
 When a charge q moves through a potential
 difference, its potential energy changes
 
-25
-00:01:35,507 --> 00:01:36,377
+22
+00:01:27,240 --> 00:01:28,110
 by q delta V.
 
-26
-00:01:36,827 --> 00:01:41,755
+23
+00:01:28,560 --> 00:01:33,488
 A positive charge released from rest moves
 toward lower potential, and speeds up.
 
-27
-00:01:42,905 --> 00:01:44,270
+24
+00:01:34,638 --> 00:01:36,003
 Now try one yourself.
 
-28
-00:01:44,720 --> 00:01:50,223
+25
+00:01:36,453 --> 00:01:41,956
 Find the potential three meters from a
 charge of two microcoulombs. Use k equals
 
-29
-00:01:50,223 --> 00:01:52,080
+26
+00:01:41,956 --> 00:01:43,813
 nine times ten to the nine.
 
-30
-00:01:52,530 --> 00:01:53,725
+27
+00:01:44,263 --> 00:01:45,458
 Pause the video now.
 
-31
-00:01:54,175 --> 00:01:59,546
+28
+00:01:45,908 --> 00:01:51,279
 Nine times ten to the nine, times two
 times ten to the negative six, over three,
 
-32
-00:01:59,546 --> 00:02:01,023
+29
+00:01:51,279 --> 00:01:52,756
 is six thousand volts.
 
-33
-00:02:01,323 --> 00:02:04,480
+30
+00:01:53,056 --> 00:01:56,213
 Now let's work through a complete example,
 step by step.
 
-34
-00:02:05,630 --> 00:02:11,260
+31
+00:01:57,363 --> 00:02:02,993
 A charge of plus four microcoulombs is
 fixed in place. Use k equals nine times
 
-35
-00:02:11,260 --> 00:02:12,414
+32
+00:02:02,993 --> 00:02:04,147
 ten to the nine.
 
-36
-00:02:12,864 --> 00:02:18,455
+33
+00:02:04,597 --> 00:02:10,188
 A small particle, with a charge of plus
 two microcoulombs and a mass of zero point
 
-37
-00:02:18,455 --> 00:02:23,296
+34
+00:02:10,188 --> 00:02:15,029
 zero one kilograms, is released from rest
 zero point three meters away.
 
-38
-00:02:23,746 --> 00:02:27,778
+35
+00:02:15,479 --> 00:02:19,511
 Find its speed when it's zero point nine
 meters from the fixed charge.
 
-39
-00:02:28,928 --> 00:02:32,000
+36
+00:02:20,661 --> 00:02:23,733
 The potential of the fixed charge is k Q
 over r.
 
-40
-00:02:32,450 --> 00:02:36,717
+37
+00:02:24,183 --> 00:02:28,450
 The change in potential energy is q times
 the change in potential.
 
-41
-00:02:37,167 --> 00:02:42,415
+38
+00:02:28,900 --> 00:02:34,148
 Energy is conserved: the kinetic energy
 gained equals the potential energy lost.
 
-42
-00:02:43,565 --> 00:02:48,521
+39
+00:02:35,298 --> 00:02:40,254
 At zero point three meters: thirty six
 thousand over zero point three is one
 
-43
-00:02:48,521 --> 00:02:50,477
+40
+00:02:40,254 --> 00:02:42,210
 hundred twenty thousand volts.
 
-44
-00:02:50,927 --> 00:02:55,279
+41
+00:02:42,660 --> 00:02:47,012
 At zero point nine meters, it's one third
 of that: forty thousand volts.
 
-45
-00:02:55,729 --> 00:03:01,379
+42
+00:02:47,462 --> 00:02:53,112
 The potential drops by eighty thousand
 volts. Times two microcoulombs, the energy
 
-46
-00:03:01,379 --> 00:03:03,750
+43
+00:02:53,112 --> 00:02:55,483
 lost is zero point one six joules.
 
-47
-00:03:04,200 --> 00:03:10,458
+44
+00:02:55,933 --> 00:03:02,191
 One half, times zero point zero one, times
 v squared, is zero point one six. So v
 
-48
-00:03:10,458 --> 00:03:12,158
+45
+00:03:02,191 --> 00:03:03,891
 squared is thirty two.
 
-49
-00:03:12,608 --> 00:03:15,317
+46
+00:03:04,341 --> 00:03:07,050
 The speed is five point seven meters per
 second.
 
-50
-00:03:16,467 --> 00:03:21,616
+47
+00:03:08,200 --> 00:03:13,349
 The particle is moving at five point seven
 meters per second when it reaches zero
 
-51
-00:03:21,616 --> 00:03:22,760
+48
+00:03:13,349 --> 00:03:14,493
 point nine meters.
 
-52
-00:03:23,210 --> 00:03:27,935
+49
+00:03:14,943 --> 00:03:19,668
 The positive charge moved from high
 potential to low, and gained kinetic
 
-53
-00:03:27,935 --> 00:03:28,394
+50
+00:03:19,668 --> 00:03:20,127
 energy.
 
-54
-00:03:28,844 --> 00:03:33,730
+51
+00:03:20,577 --> 00:03:25,463
 Tip: potential is a scalar. There are no
 components, and no directions to track.
 
-55
-00:03:34,180 --> 00:03:39,562
+52
+00:03:25,913 --> 00:03:31,295
 Tip: the force changes with distance, so
 constant-acceleration equations don't work
 
-56
-00:03:39,562 --> 00:03:40,729
+53
+00:03:31,295 --> 00:03:32,462
 here. Energy does.
 
-57
-00:03:41,879 --> 00:03:46,636
+54
+00:03:33,612 --> 00:03:38,369
 Your turn. For the same charges, find the
 potential energy of the pair at the start.
 
-58
-00:03:47,086 --> 00:03:48,281
+55
+00:03:38,819 --> 00:03:40,014
 Pause the video now.
 
-59
-00:03:48,731 --> 00:03:55,041
+56
+00:03:40,464 --> 00:03:46,774
 Q times V is two times ten to the negative
 six, times one point two times ten to the
 
-60
-00:03:55,041 --> 00:03:57,520
+57
+00:03:46,774 --> 00:03:49,253
 five: zero point two four joules.
 
-61
-00:03:57,820 --> 00:04:00,316
+58
+00:03:49,553 --> 00:03:52,049
 Work is the integral of force over
 distance.
 
-62
-00:04:00,766 --> 00:04:05,331
+59
+00:03:52,499 --> 00:03:57,064
 Divide everything by the charge, and you
 get a link between potential and field.
 
-63
-00:04:06,481 --> 00:04:11,787
+60
+00:03:58,214 --> 00:04:03,520
 The potential difference between two
 points is the negative integral of E dot d
 
-64
-00:04:11,787 --> 00:04:11,921
+61
+00:04:03,520 --> 00:04:03,654
 r.
 
-65
-00:04:12,371 --> 00:04:15,251
+62
+00:04:04,104 --> 00:04:06,984
 It's the work per unit charge done against
 the field.
 
-66
-00:04:16,401 --> 00:04:20,391
+63
+00:04:08,134 --> 00:04:12,124
 The minus sign matters. Moving along the
 field, the potential falls.
 
-67
-00:04:20,841 --> 00:04:23,827
+64
+00:04:12,574 --> 00:04:15,560
 The field points downhill, from high
 potential to low.
 
-68
-00:04:24,977 --> 00:04:27,473
+65
+00:04:16,710 --> 00:04:19,206
 In a uniform field, the integral is easy.
 
-69
-00:04:27,923 --> 00:04:33,096
+66
+00:04:19,656 --> 00:04:24,829
 The potential difference is just E times
 d, where d is the distance moved along the
 
-70
-00:04:33,096 --> 00:04:33,470
+67
+00:04:24,829 --> 00:04:25,203
 field.
 
-71
-00:04:34,620 --> 00:04:39,655
+68
+00:04:26,353 --> 00:04:31,388
 For a point charge, integrate k q over r
 squared, inward from infinity.
 
-72
-00:04:40,105 --> 00:04:43,817
+69
+00:04:31,838 --> 00:04:35,550
 The result is k q over r, exactly what we
 had before.
 
-73
-00:04:44,967 --> 00:04:48,956
+70
+00:04:36,700 --> 00:04:40,689
 Because the field is conservative, the
 answer doesn't depend on the path.
 
-74
-00:04:49,406 --> 00:04:51,198
+71
+00:04:41,139 --> 00:04:42,931
 So pick the easiest path you can.
 
-75
-00:04:52,348 --> 00:04:53,713
+72
+00:04:44,081 --> 00:04:45,446
 Now try one yourself.
 
-76
-00:04:54,163 --> 00:04:59,711
+73
+00:04:45,896 --> 00:04:51,444
 A uniform field of two hundred volts per
 meter points along the x axis. What is the
 
-77
-00:04:59,711 --> 00:05:04,190
+74
+00:04:51,444 --> 00:04:55,923
 potential difference across zero point
 five meters along the field?
 
-78
-00:05:04,640 --> 00:05:05,835
+75
+00:04:56,373 --> 00:04:57,568
 Pause the video now.
 
-79
-00:05:06,285 --> 00:05:11,364
+76
+00:04:58,018 --> 00:05:03,097
 E times d is two hundred times zero point
 five: one hundred volts, with the
 
-80
-00:05:11,364 --> 00:05:13,666
+77
+00:05:03,097 --> 00:05:05,399
 potential falling along the field.
 
-81
-00:05:13,966 --> 00:05:17,123
+78
+00:05:05,699 --> 00:05:08,856
 Now let's work through a complete example,
 step by step.
 
-82
-00:05:18,273 --> 00:05:22,583
+79
+00:05:10,006 --> 00:05:14,316
 A long straight wire carries a charge of
 one microcoulomb per meter.
 
-83
-00:05:23,033 --> 00:05:27,086
+80
+00:05:14,766 --> 00:05:18,819
 Its field points straight outward, with
 size two k lambda over r.
 
-84
-00:05:27,536 --> 00:05:32,559
+81
+00:05:19,269 --> 00:05:24,292
 Find the potential difference in going
 from zero point one meters, out to zero
 
-85
-00:05:32,559 --> 00:05:34,555
+82
+00:05:24,292 --> 00:05:26,288
 point two meters from the wire.
 
-86
-00:05:35,705 --> 00:05:39,459
+83
+00:05:27,438 --> 00:05:31,192
 The potential difference is the negative
 integral of E d r.
 
-87
-00:05:39,909 --> 00:05:41,765
+84
+00:05:31,642 --> 00:05:33,498
 Move straight outward, along the field.
 
-88
-00:05:42,915 --> 00:05:48,601
+85
+00:05:34,648 --> 00:05:40,334
 Two k lambda is constant. It's two, times
 nine times ten to the nine, times ten to
 
-89
-00:05:48,601 --> 00:05:51,513
+86
+00:05:40,334 --> 00:05:43,246
 the negative six: eighteen thousand volts.
 
-90
-00:05:51,963 --> 00:05:55,632
+87
+00:05:43,696 --> 00:05:47,365
 The integral of one over r is the natural
 log of r.
 
-91
-00:05:56,082 --> 00:06:00,861
+88
+00:05:47,815 --> 00:05:52,594
 The ratio is two, and the natural log of
 two is zero point six nine three.
 
-92
-00:06:01,311 --> 00:06:06,135
+89
+00:05:53,044 --> 00:05:57,868
 Eighteen thousand times zero point six
 nine three is twelve thousand five
 
-93
-00:06:06,135 --> 00:06:09,439
+90
+00:05:57,868 --> 00:06:01,172
 hundred. With the minus sign, the
 potential falls.
 
-94
-00:06:10,589 --> 00:06:15,674
+91
+00:06:02,322 --> 00:06:07,407
 The potential falls by twelve thousand
 five hundred volts as you move from zero
 
-95
-00:06:15,674 --> 00:06:17,927
+92
+00:06:07,407 --> 00:06:09,660
 point one to zero point two meters.
 
-96
-00:06:18,377 --> 00:06:23,525
+93
+00:06:10,110 --> 00:06:15,258
 Only the ratio of the distances matters.
 Going from one meter to two meters gives
 
-97
-00:06:23,525 --> 00:06:24,415
+94
+00:06:15,258 --> 00:06:16,148
 the same drop.
 
-98
-00:06:24,865 --> 00:06:29,473
+95
+00:06:16,598 --> 00:06:21,206
 Tip: moving along the field, the potential
 must fall. Use that to check your sign.
 
-99
-00:06:29,923 --> 00:06:34,692
+96
+00:06:21,656 --> 00:06:26,425
 Tip: for an infinite line, you can't put
 zero potential at infinity. Only
 
-100
-00:06:34,692 --> 00:06:36,195
+97
+00:06:26,425 --> 00:06:27,928
 differences make sense.
 
-101
-00:06:37,345 --> 00:06:42,249
+98
+00:06:29,078 --> 00:06:33,982
 Your turn. For the same wire, find the
 potential difference in going from zero
 
-102
-00:06:42,249 --> 00:06:44,513
+99
+00:06:33,982 --> 00:06:36,246
 point two to zero point four meters.
 
-103
-00:06:44,963 --> 00:06:46,157
+100
+00:06:36,696 --> 00:06:37,890
 Pause the video now.
 
-104
-00:06:46,607 --> 00:06:51,600
+101
+00:06:38,340 --> 00:06:43,333
 The ratio is two again, so the answer is
 the same: negative twelve thousand five
 
-105
-00:06:51,600 --> 00:06:52,474
+102
+00:06:43,333 --> 00:06:44,207
 hundred volts.
 
-106
-00:06:52,774 --> 00:06:57,283
+103
+00:06:44,507 --> 00:06:49,016
 On a map, contour lines show height. Where
 the lines are packed close together, the
 
-107
-00:06:57,283 --> 00:06:58,043
+104
+00:06:49,016 --> 00:06:49,776
 hill is steep.
 
-108
-00:06:58,493 --> 00:07:01,437
+105
+00:06:50,226 --> 00:06:53,170
 The electric field is the steepness of the
 potential.
 
-109
-00:07:02,587 --> 00:07:06,278
+106
+00:06:54,320 --> 00:06:58,011
 In one dimension, E equals negative d V by
 d x.
 
-110
-00:07:06,728 --> 00:07:09,757
+107
+00:06:58,461 --> 00:07:01,490
 The field is the negative slope of the
 potential graph.
 
-111
-00:07:10,907 --> 00:07:13,937
+108
+00:07:02,640 --> 00:07:05,670
 Where the potential changes quickly, the
 field is strong.
 
-112
-00:07:14,387 --> 00:07:16,883
+109
+00:07:06,120 --> 00:07:08,616
 Where the potential is flat, the field is
 zero.
 
-113
-00:07:18,033 --> 00:07:23,217
+110
+00:07:09,766 --> 00:07:14,950
 The minus sign tells us the direction. The
 field points toward decreasing potential.
 
-114
-00:07:23,667 --> 00:07:26,568
+111
+00:07:15,400 --> 00:07:18,301
 If V rises to the right, the field points
 to the left.
 
-115
-00:07:27,718 --> 00:07:31,451
+112
+00:07:19,451 --> 00:07:23,184
 In three dimensions, each component comes
 from its own derivative.
 
-116
-00:07:31,901 --> 00:07:36,808
+113
+00:07:23,634 --> 00:07:28,541
 E x is negative partial V by partial x,
 and likewise for y and z.
 
-117
-00:07:37,958 --> 00:07:41,521
+114
+00:07:29,691 --> 00:07:33,254
 Let's check it with a point charge. V is k
 q over r.
 
-118
-00:07:41,971 --> 00:07:48,200
+115
+00:07:33,704 --> 00:07:39,933
 Negative d V by d r is k q over r squared.
 That's the field of a point charge.
 
-119
-00:07:49,350 --> 00:07:50,715
+116
+00:07:41,083 --> 00:07:42,448
 Now try one yourself.
 
-120
-00:07:51,165 --> 00:07:56,668
+117
+00:07:42,898 --> 00:07:48,401
 The potential in a region is V equals
 fifty x, in volts, with x in meters. Find
 
-121
-00:07:56,668 --> 00:07:57,992
+118
+00:07:48,401 --> 00:07:49,725
 the electric field.
 
-122
-00:07:58,442 --> 00:07:59,637
+119
+00:07:50,175 --> 00:07:51,370
 Pause the video now.
 
-123
-00:08:00,087 --> 00:08:05,988
+120
+00:07:51,820 --> 00:07:57,721
 D V by d x is fifty. So E is negative
 fifty volts per meter: fifty volts per
 
-124
-00:08:05,988 --> 00:08:08,705
+121
+00:07:57,721 --> 00:08:00,438
 meter, in the negative x direction.
 
-125
-00:08:09,006 --> 00:08:12,163
+122
+00:08:00,739 --> 00:08:03,896
 Now let's work through a complete example,
 step by step.
 
-126
-00:08:13,313 --> 00:08:18,842
+123
+00:08:05,046 --> 00:08:10,575
 Along the x axis, the potential is three x
 squared, minus twelve x, in volts, with x
 
-127
-00:08:18,842 --> 00:08:19,500
+124
+00:08:10,575 --> 00:08:11,233
 in meters.
 
-128
-00:08:19,950 --> 00:08:24,366
+125
+00:08:11,683 --> 00:08:16,099
 A charge of plus two microcoulombs can be
 placed anywhere on the axis.
 
-129
-00:08:24,816 --> 00:08:30,169
+126
+00:08:16,549 --> 00:08:21,902
 Find the field at x equals zero and at x
 equals three. Find where the field is
 
-130
-00:08:30,169 --> 00:08:33,669
+127
+00:08:21,902 --> 00:08:25,402
 zero, and the force on the charge at x
 equals zero.
 
-131
-00:08:34,819 --> 00:08:38,019
+128
+00:08:26,552 --> 00:08:29,752
 The field is the negative derivative of
 the potential.
 
-132
-00:08:38,469 --> 00:08:40,688
+129
+00:08:30,202 --> 00:08:32,421
 The force on a charge is q times E.
 
-133
-00:08:41,838 --> 00:08:46,915
+130
+00:08:33,571 --> 00:08:38,648
 The derivative of V is six x minus twelve.
 So E is twelve minus six x.
 
-134
-00:08:47,365 --> 00:08:51,120
+131
+00:08:39,098 --> 00:08:42,853
 At x equals zero, the field is plus twelve
 volts per meter.
 
-135
-00:08:51,570 --> 00:08:56,477
+132
+00:08:43,303 --> 00:08:48,210
 At x equals three, it's twelve minus
 eighteen: negative six volts per meter.
 
-136
-00:08:56,927 --> 00:09:01,599
+133
+00:08:48,660 --> 00:08:53,332
 The field is zero where twelve equals six
 x: at x equals two meters.
 
-137
-00:09:02,049 --> 00:09:07,853
+134
+00:08:53,782 --> 00:08:59,586
 The force at x equals zero is two times
 ten to the negative six, times twelve: two
 
-138
-00:09:07,853 --> 00:09:11,393
+135
+00:08:59,586 --> 00:09:03,126
 point four times ten to the negative five
 newtons.
 
-139
-00:09:12,543 --> 00:09:17,658
+136
+00:09:04,276 --> 00:09:09,391
 The field is plus twelve volts per meter
 at the origin, and negative six at three
 
-140
-00:09:17,658 --> 00:09:22,143
+137
+00:09:09,391 --> 00:09:13,876
 meters. It's zero at two meters, where the
 potential is at its minimum.
 
-141
-00:09:22,593 --> 00:09:28,308
+138
+00:09:14,326 --> 00:09:20,041
 On both sides, the field points toward x
 equals two. A positive charge there is in
 
-142
-00:09:28,308 --> 00:09:29,633
+139
+00:09:20,041 --> 00:09:21,366
 stable equilibrium.
 
-143
-00:09:30,083 --> 00:09:35,555
+140
+00:09:21,816 --> 00:09:27,288
 Tip: zero field doesn't mean zero
 potential. At x equals two, V is negative
 
-144
-00:09:35,555 --> 00:09:36,504
+141
+00:09:27,288 --> 00:09:28,237
 twelve volts.
 
-145
-00:09:36,954 --> 00:09:40,581
+142
+00:09:28,687 --> 00:09:32,314
 Tip: volts per meter and newtons per
 coulomb are the same unit.
 
-146
-00:09:41,731 --> 00:09:47,602
+143
+00:09:33,464 --> 00:09:39,335
 Your turn. Another potential is V equals
 four x cubed, in volts. Find the field at
 
-147
-00:09:47,602 --> 00:09:48,963
+144
+00:09:39,335 --> 00:09:40,696
 x equals one meter.
 
-148
-00:09:49,413 --> 00:09:50,607
+145
+00:09:41,146 --> 00:09:42,340
 Pause the video now.
 
-149
-00:09:51,057 --> 00:09:56,193
+146
+00:09:42,790 --> 00:09:47,926
 The derivative is twelve x squared. At one
 meter, that's twelve. So the field is
 
-150
-00:09:56,193 --> 00:09:58,247
+147
+00:09:47,926 --> 00:09:49,980
 negative twelve volts per meter.
 
-151
-00:09:58,546 --> 00:10:02,023
+148
+00:09:50,279 --> 00:09:53,756
 Finding the field of a charged object
 meant adding vectors.
 
-152
-00:10:02,473 --> 00:10:06,420
+149
+00:09:54,206 --> 00:09:58,153
 Finding the potential is easier, because
 potential is just a number.
 
-153
-00:10:07,570 --> 00:10:10,557
+150
+00:09:59,303 --> 00:10:02,290
 Slice the object into pieces of charge d
 q.
 
-154
-00:10:11,007 --> 00:10:16,148
+151
+00:10:02,740 --> 00:10:07,881
 Each piece contributes d V equals k d q
 over r. Then integrate.
 
-155
-00:10:17,298 --> 00:10:19,773
+152
+00:10:09,031 --> 00:10:11,506
 There are no components, and nothing
 cancels.
 
-156
-00:10:20,223 --> 00:10:24,639
+153
+00:10:11,956 --> 00:10:16,372
 That's why it's often smart to find V
 first, and then differentiate to get E.
 
-157
-00:10:25,789 --> 00:10:31,166
+154
+00:10:17,522 --> 00:10:22,899
 Take a ring of charge Q and radius R.
 Every piece is the same distance from a
 
-158
-00:10:31,166 --> 00:10:32,423
+155
+00:10:22,899 --> 00:10:24,156
 point on the axis.
 
-159
-00:10:32,873 --> 00:10:37,417
+156
+00:10:24,606 --> 00:10:29,150
 So V equals k Q, over the square root of x
 squared plus R squared.
 
-160
-00:10:38,567 --> 00:10:42,301
+157
+00:10:30,300 --> 00:10:34,034
 Now differentiate with respect to x, and
 put in the minus sign.
 
-161
-00:10:42,751 --> 00:10:47,556
+158
+00:10:34,484 --> 00:10:39,289
 You get k Q x, over x squared plus R
 squared to the three halves. That's the
 
-162
-00:10:47,556 --> 00:10:49,705
+159
+00:10:39,289 --> 00:10:41,438
 ring's field, with much less work.
 
-163
-00:10:50,855 --> 00:10:54,984
+160
+00:10:42,588 --> 00:10:46,717
 There's a second method. If you already
 know the field, from Gauss's law,
 
-164
-00:10:54,984 --> 00:10:55,719
+161
+00:10:46,717 --> 00:10:47,452
 integrate it.
 
-165
-00:10:56,169 --> 00:11:00,095
+162
+00:10:47,902 --> 00:10:51,828
 V is the negative integral of E d r, in
 from infinity.
 
-166
-00:11:01,245 --> 00:11:02,610
+163
+00:10:52,978 --> 00:10:54,343
 Now try one yourself.
 
-167
-00:11:03,060 --> 00:11:08,569
+164
+00:10:54,793 --> 00:11:00,302
 A ring of radius zero point three meters
 carries two nanocoulombs. Find the
 
-168
-00:11:08,569 --> 00:11:13,343
+165
+00:11:00,302 --> 00:11:05,076
 potential at its center. Use k equals nine
 times ten to the nine.
 
-169
-00:11:13,793 --> 00:11:14,987
+166
+00:11:05,526 --> 00:11:06,720
 Pause the video now.
 
-170
-00:11:15,437 --> 00:11:20,814
+167
+00:11:07,170 --> 00:11:12,547
 Every piece is zero point three meters
 away. Nine times two, over zero point
 
-171
-00:11:20,814 --> 00:11:22,371
+168
+00:11:12,547 --> 00:11:14,104
 three, is sixty volts.
 
-172
-00:11:22,671 --> 00:11:25,828
+169
+00:11:14,404 --> 00:11:17,561
 Now let's work through a complete example,
 step by step.
 
-173
-00:11:26,978 --> 00:11:32,226
+170
+00:11:18,711 --> 00:11:23,959
 A thin rod, two meters long, carries four
 microcoulombs of charge, spread evenly.
 
-174
-00:11:32,676 --> 00:11:36,644
+171
+00:11:24,409 --> 00:11:28,377
 Point P is on the line of the rod, one
 meter beyond its near end.
 
-175
-00:11:37,094 --> 00:11:43,058
+172
+00:11:28,827 --> 00:11:34,791
 Find the potential at P, taking zero at
 infinity. Use k equals nine times ten to
 
-176
-00:11:43,058 --> 00:11:43,729
+173
+00:11:34,791 --> 00:11:35,462
 the nine.
 
-177
-00:11:44,879 --> 00:11:49,658
+174
+00:11:36,612 --> 00:11:41,391
 Measure x from P. The rod runs from x
 equals one, to x equals three.
 
-178
-00:11:50,108 --> 00:11:55,484
+175
+00:11:41,841 --> 00:11:47,217
 A piece of charge lambda d x, at distance
 x, adds k lambda d x over x.
 
-179
-00:11:55,934 --> 00:11:58,323
+176
+00:11:47,667 --> 00:11:50,056
 Potential is a scalar, so just integrate.
 
-180
-00:11:59,473 --> 00:12:04,806
+177
+00:11:51,206 --> 00:11:56,539
 Lambda is two microcoulombs per meter. So
 k lambda is eighteen thousand volts.
 
-181
-00:12:05,256 --> 00:12:08,350
+178
+00:11:56,989 --> 00:12:00,083
 The integral gives the natural log of
 three over one.
 
-182
-00:12:08,800 --> 00:12:11,808
+179
+00:12:00,533 --> 00:12:03,541
 The natural log of three is one point one
 zero.
 
-183
-00:12:12,258 --> 00:12:16,972
+180
+00:12:03,991 --> 00:12:08,705
 Eighteen thousand times one point one zero
 is about twenty thousand volts.
 
-184
-00:12:18,122 --> 00:12:20,981
+181
+00:12:09,855 --> 00:12:12,714
 The potential at P is about twenty
 thousand volts.
 
-185
-00:12:21,431 --> 00:12:26,219
+182
+00:12:13,164 --> 00:12:17,952
 If all the charge sat at the rod's center,
 two meters away, we'd get eighteen
 
-186
-00:12:26,219 --> 00:12:28,706
+183
+00:12:17,952 --> 00:12:20,439
 thousand volts. Close, but not the same.
 
-187
-00:12:29,156 --> 00:12:32,548
+184
+00:12:20,889 --> 00:12:24,281
 Tip: for potential, the power of the
 distance is one, not two.
 
-188
-00:12:32,998 --> 00:12:37,918
+185
+00:12:24,731 --> 00:12:29,651
 Tip: there's no direction to worry about.
 That's why potential integrals are easier
 
-189
-00:12:37,918 --> 00:12:39,163
+186
+00:12:29,651 --> 00:12:30,896
 than field integrals.
 
-190
-00:12:40,313 --> 00:12:45,785
+187
+00:12:32,046 --> 00:12:37,518
 Your turn. A ring of radius zero point
 three meters carries six nanocoulombs.
 
-191
-00:12:45,785 --> 00:12:50,830
+188
+00:12:37,518 --> 00:12:42,563
 Find the potential on its axis, zero point
 four meters from the center.
 
-192
-00:12:51,280 --> 00:12:52,475
+189
+00:12:43,013 --> 00:12:44,208
 Pause the video now.
 
-193
-00:12:52,925 --> 00:12:58,258
+190
+00:12:44,658 --> 00:12:49,991
 Every piece is zero point five meters
 away. Nine times six, over zero point
 
-194
-00:12:58,258 --> 00:13:00,605
+191
+00:12:49,991 --> 00:12:52,338
 five, is one hundred eight volts.
 
-195
-00:13:00,905 --> 00:13:04,980
+192
+00:12:52,638 --> 00:12:56,713
 Walk along a contour line on a hillside,
 and you never go up or down.
 
-196
-00:13:05,430 --> 00:13:09,568
+193
+00:12:57,163 --> 00:13:01,301
 Electric fields have contour lines too.
 They're called equipotentials.
 
-197
-00:13:10,718 --> 00:13:14,857
+194
+00:13:02,451 --> 00:13:06,590
 An equipotential is a surface where the
 potential is the same everywhere.
 
-198
-00:13:15,307 --> 00:13:17,419
+195
+00:13:07,040 --> 00:13:09,152
 Moving a charge along it takes no work.
 
-199
-00:13:18,569 --> 00:13:22,004
+196
+00:13:10,302 --> 00:13:13,737
 Field lines always cross equipotentials at
 right angles.
 
-200
-00:13:22,454 --> 00:13:26,437
+197
+00:13:14,187 --> 00:13:18,170
 If they didn't, there would be a field
 component along the surface, and the
 
-201
-00:13:26,437 --> 00:13:27,659
+198
+00:13:18,170 --> 00:13:19,392
 potential would change.
 
-202
-00:13:28,809 --> 00:13:33,993
+199
+00:13:20,542 --> 00:13:25,726
 For a point charge, the equipotentials are
 spheres. For a uniform field, they're
 
-203
-00:13:33,993 --> 00:13:35,742
+200
+00:13:25,726 --> 00:13:27,475
 flat, evenly spaced planes.
 
-204
-00:13:36,192 --> 00:13:39,158
+201
+00:13:27,925 --> 00:13:30,891
 Where equipotentials crowd together, the
 field is strong.
 
-205
-00:13:40,308 --> 00:13:43,849
+202
+00:13:32,041 --> 00:13:35,582
 In a conductor at equilibrium, the field
 inside is zero.
 
-206
-00:13:44,299 --> 00:13:48,064
+203
+00:13:36,032 --> 00:13:39,797
 So the whole conductor is at one
 potential. Its surface is an
 
-207
-00:13:48,064 --> 00:13:48,928
+204
+00:13:39,797 --> 00:13:40,661
 equipotential.
 
-208
-00:13:50,078 --> 00:13:54,921
+205
+00:13:41,811 --> 00:13:46,654
 That means the field just outside a
 conductor is perpendicular to its surface.
 
-209
-00:13:55,371 --> 00:13:59,738
+206
+00:13:47,104 --> 00:13:51,471
 And charge gathers where the surface
 curves most sharply, making the field
 
-210
-00:13:59,738 --> 00:14:00,918
+207
+00:13:51,471 --> 00:13:52,651
 strongest at points.
 
-211
-00:14:02,068 --> 00:14:03,433
+208
+00:13:53,801 --> 00:13:55,166
 Now try one yourself.
 
-212
-00:14:03,883 --> 00:14:08,892
+209
+00:13:55,616 --> 00:14:00,625
 A charge of two microcoulombs is moved
 from one point to another on the same
 
-213
-00:14:08,892 --> 00:14:11,990
+210
+00:14:00,625 --> 00:14:03,723
 equipotential. How much work does the
 field do?
 
-214
-00:14:12,440 --> 00:14:13,634
+211
+00:14:04,173 --> 00:14:05,367
 Pause the video now.
 
-215
-00:14:14,084 --> 00:14:17,135
+212
+00:14:05,817 --> 00:14:08,868
 The potential difference is zero, so the
 work is zero.
 
-216
-00:14:17,435 --> 00:14:20,592
+213
+00:14:09,168 --> 00:14:12,325
 Now let's work through a complete example,
 step by step.
 
-217
-00:14:21,742 --> 00:14:27,466
+214
+00:14:13,475 --> 00:14:19,199
 Two conducting spheres have radii of zero
 point one and zero point three meters.
 
-218
-00:14:27,466 --> 00:14:31,044
+215
+00:14:19,199 --> 00:14:22,777
 They're far apart, and joined by a long
 thin wire.
 
-219
-00:14:31,494 --> 00:14:37,064
+216
+00:14:23,227 --> 00:14:28,797
 A total charge of eight nanocoulombs is
 placed on them. Use k equals nine times
 
-220
-00:14:37,064 --> 00:14:38,192
+217
+00:14:28,797 --> 00:14:29,925
 ten to the nine.
 
-221
-00:14:38,642 --> 00:14:43,101
+218
+00:14:30,375 --> 00:14:34,834
 Find the charge on each sphere, their
 potential, and the field at each surface.
 
-222
-00:14:44,251 --> 00:14:48,816
+219
+00:14:35,984 --> 00:14:40,549
 Joined by a wire, they form one conductor.
 So they're at the same potential.
 
-223
-00:14:49,266 --> 00:14:53,085
+220
+00:14:40,999 --> 00:14:44,818
 The field at the surface of a sphere is k
 q over R squared.
 
-224
-00:14:54,235 --> 00:14:59,312
+221
+00:14:45,968 --> 00:14:51,045
 The charge is in proportion to the radius.
 So q two is three times q one.
 
-225
-00:14:59,762 --> 00:15:04,413
+222
+00:14:51,495 --> 00:14:56,146
 Four parts make eight nanocoulombs. So q
 one is two, and q two is six.
 
-226
-00:15:04,863 --> 00:15:09,812
+223
+00:14:56,596 --> 00:15:01,545
 The potential is nine times two, over zero
 point one: one hundred eighty volts.
 
-227
-00:15:10,262 --> 00:15:14,966
+224
+00:15:01,995 --> 00:15:06,699
 At the small sphere, the field is one
 eighty over zero point one: eighteen
 
-228
-00:15:14,966 --> 00:15:16,492
+225
+00:15:06,699 --> 00:15:08,225
 hundred volts per meter.
 
-229
-00:15:16,942 --> 00:15:22,046
+226
+00:15:08,675 --> 00:15:13,779
 At the large sphere, it's one eighty over
 zero point three: six hundred volts per
 
-230
-00:15:22,046 --> 00:15:22,424
+227
+00:15:13,779 --> 00:15:14,157
 meter.
 
-231
-00:15:23,574 --> 00:15:28,595
+228
+00:15:15,307 --> 00:15:20,328
 The small sphere holds two nanocoulombs,
 and the large one six. Both are at one
 
-232
-00:15:28,595 --> 00:15:33,934
+229
+00:15:20,328 --> 00:15:25,667
 hundred eighty volts. The surface field is
 eighteen hundred at the small sphere, and
 
-233
-00:15:33,934 --> 00:15:35,777
+230
+00:15:25,667 --> 00:15:27,510
 six hundred at the large one.
 
-234
-00:15:36,227 --> 00:15:39,299
+231
+00:15:27,960 --> 00:15:31,032
 The smaller sphere has less charge, but a
 stronger field.
 
-235
-00:15:39,749 --> 00:15:43,843
+232
+00:15:31,482 --> 00:15:35,576
 Tip: this is why charge and field
 concentrate at sharp points on a
 
-236
-00:15:43,843 --> 00:15:44,464
+233
+00:15:35,576 --> 00:15:36,197
 conductor.
 
-237
-00:15:44,914 --> 00:15:49,927
+234
+00:15:36,647 --> 00:15:41,660
 Tip: charge is shared in proportion to
 radius. Not equally, and not by area.
 
-238
-00:15:51,077 --> 00:15:56,516
+235
+00:15:42,810 --> 00:15:48,249
 Your turn. Two joined spheres have radii
 of zero point one and zero point four
 
-239
-00:15:56,516 --> 00:16:01,466
+236
+00:15:48,249 --> 00:15:53,199
 meters, and share ten nanocoulombs. Find
 the charge on the smaller one.
 
-240
-00:16:01,916 --> 00:16:03,111
+237
+00:15:53,649 --> 00:15:54,844
 Pause the video now.
 
-241
-00:16:03,561 --> 00:16:08,937
+238
+00:15:55,294 --> 00:16:00,670
 The charges are in the ratio one to four.
 One fifth of ten is two nanocoulombs.
 
-242
-00:16:09,237 --> 00:16:14,134
+239
+00:16:00,970 --> 00:16:05,867
 Now let's put the unit together, with one
 bigger problem that combines its main
 
-243
-00:16:14,134 --> 00:16:14,506
+240
+00:16:05,867 --> 00:16:06,239
 ideas.
 
-244
-00:16:15,656 --> 00:16:21,770
+241
+00:16:07,389 --> 00:16:13,503
 A conducting sphere, of radius zero point
 two meters, carries a charge of plus four
 
-245
-00:16:21,770 --> 00:16:25,747
+242
+00:16:13,503 --> 00:16:17,480
 nanocoulombs. Use k equals nine times ten
 to the nine.
 
-246
-00:16:26,197 --> 00:16:31,726
+243
+00:16:17,930 --> 00:16:23,459
 A dust particle, with a charge of negative
 two nanocoulombs and a mass of one point
 
-247
-00:16:31,726 --> 00:16:36,522
+244
+00:16:23,459 --> 00:16:28,255
 two times ten to the negative nine
 kilograms, is released from rest zero
 
-248
-00:16:36,522 --> 00:16:38,720
+245
+00:16:28,255 --> 00:16:30,453
 point six meters from the center.
 
-249
-00:16:39,170 --> 00:16:44,292
+246
+00:16:30,903 --> 00:16:36,025
 Find the potential at zero point six
 meters, at the surface, and at the center.
 
-250
-00:16:44,292 --> 00:16:49,478
+247
+00:16:36,025 --> 00:16:41,211
 Check the field at zero point six meters.
 Then find the particle's speed when it
 
-251
-00:16:49,478 --> 00:16:50,775
+248
+00:16:41,211 --> 00:16:42,508
 reaches the surface.
 
-252
-00:16:51,925 --> 00:16:54,357
+249
+00:16:43,658 --> 00:16:46,090
 Outside, the sphere acts like a point
 charge.
 
-253
-00:16:54,807 --> 00:16:59,820
+250
+00:16:46,540 --> 00:16:51,553
 Inside a conductor, the field is zero, so
 the potential stays at its surface value.
 
-254
-00:17:00,270 --> 00:17:05,186
+251
+00:16:52,003 --> 00:16:56,919
 The field is the negative slope of the
 potential, and energy is conserved for the
 
-255
-00:17:05,186 --> 00:17:05,732
+252
+00:16:56,919 --> 00:16:57,465
 particle.
 
-256
-00:17:06,882 --> 00:17:07,607
+253
+00:16:58,615 --> 00:16:59,340
 Part a.
 
-257
-00:17:08,057 --> 00:17:13,433
+254
+00:16:59,790 --> 00:17:05,166
 At zero point six meters: thirty six over
 zero point six is sixty volts.
 
-258
-00:17:13,883 --> 00:17:18,969
+255
+00:17:05,616 --> 00:17:10,702
 At the surface: thirty six over zero point
 two is one hundred eighty volts. The
 
-259
-00:17:18,969 --> 00:17:21,030
+256
+00:17:10,702 --> 00:17:12,763
 center is at the same potential.
 
-260
-00:17:21,480 --> 00:17:22,312
+257
+00:17:13,213 --> 00:17:14,045
 Part b.
 
-261
-00:17:22,762 --> 00:17:29,258
+258
+00:17:14,495 --> 00:17:20,991
 Negative d V by d r is k Q over r squared:
 thirty six over zero point three six.
 
-262
-00:17:29,258 --> 00:17:32,831
+259
+00:17:20,991 --> 00:17:24,564
 That's one hundred volts per meter,
 outward.
 
-263
-00:17:33,281 --> 00:17:34,092
+260
+00:17:25,014 --> 00:17:25,825
 Part c.
 
-264
-00:17:34,542 --> 00:17:39,620
+261
+00:17:26,275 --> 00:17:31,353
 The potential rises by one hundred twenty
 volts. For a negative charge, the
 
-265
-00:17:39,620 --> 00:17:45,038
+262
+00:17:31,353 --> 00:17:36,771
 potential energy falls: by two times ten
 to the negative nine, times one twenty.
 
-266
-00:17:45,488 --> 00:17:50,899
+263
+00:17:37,221 --> 00:17:42,632
 Set that equal to one half m v squared. V
 squared is four hundred, so the speed is
 
-267
-00:17:50,899 --> 00:17:52,549
+264
+00:17:42,632 --> 00:17:44,282
 twenty meters per second.
 
-268
-00:17:53,699 --> 00:17:58,863
+265
+00:17:45,432 --> 00:17:50,596
 The potential is sixty volts at zero point
 six meters, and one hundred eighty volts
 
-269
-00:17:58,863 --> 00:18:03,716
+266
+00:17:50,596 --> 00:17:55,449
 everywhere on and inside the sphere. The
 field at zero point six meters is one
 
-270
-00:18:03,716 --> 00:18:08,568
+267
+00:17:55,449 --> 00:18:00,301
 hundred volts per meter, and the particle
 arrives at twenty meters per second.
 
-271
-00:18:09,018 --> 00:18:14,245
+268
+00:18:00,751 --> 00:18:05,978
 The negative particle moved toward higher
 potential, the opposite of what a positive
 
-272
-00:18:14,245 --> 00:18:14,992
+269
+00:18:05,978 --> 00:18:06,725
 charge does.
 
-273
-00:18:15,442 --> 00:18:19,687
+270
+00:18:07,175 --> 00:18:11,420
 Tip: inside a conductor, the field is
 zero, but the potential is not.
 
-274
-00:18:20,137 --> 00:18:23,657
+271
+00:18:11,870 --> 00:18:15,390
 Tip: keep the sign of the charge when you
 work out q delta V.
 
-275
-00:18:24,807 --> 00:18:29,401
+272
+00:18:16,540 --> 00:18:21,134
 Your turn. How much work is needed to
 bring a charge of plus one nanocoulomb
 
-276
-00:18:29,401 --> 00:18:31,698
+273
+00:18:21,134 --> 00:18:23,431
 from far away to the sphere's surface?
 
-277
-00:18:32,148 --> 00:18:33,342
+274
+00:18:23,881 --> 00:18:25,075
 Pause the video now.
 
-278
-00:18:33,792 --> 00:18:39,264
+275
+00:18:25,525 --> 00:18:30,997
 Q times V is ten to the negative nine,
 times one eighty: one point eight times
 
-279
-00:18:39,264 --> 00:18:41,579
+276
+00:18:30,997 --> 00:18:33,312
 ten to the negative seven joules.
 
-280
-00:18:42,029 --> 00:18:45,784
+277
+00:18:33,762 --> 00:18:37,517
 That completes Unit 9. Next, conductors
 and capacitors.
 
-281
-00:18:46,934 --> 00:18:51,633
+278
+00:18:38,667 --> 00:18:43,366
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-282
-00:18:51,633 --> 00:18:52,992
+279
+00:18:43,366 --> 00:18:44,725
 don't miss the next one.
 
