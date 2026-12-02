@@ -1,1174 +1,1168 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:05,385
+A gas runs around a rectangular cycle on a
+P V diagram, between three hundred and
 
 2
-00:00:02,455 --> 00:00:07,448
-This is AP Physics 2, Unit 9,
-Thermodynamics, Part 2. In this video,
+00:00:05,385 --> 00:00:06,848
+twelve hundred kelvin.
 
 3
-00:00:07,448 --> 00:00:11,266
-we'll cover four topics, each with a
-worked example.
+00:00:07,298 --> 00:00:10,967
+How efficient is this engine, compared
+with the best possible one?
 
 4
-00:00:11,716 --> 00:00:14,724
-Thermodynamic Processes on PV Diagrams.
+00:00:11,417 --> 00:00:15,471
+About fifteen percent, far below the
+Carnot limit of seventy five.
 
 5
-00:00:15,174 --> 00:00:16,838
-Heat Engines and Efficiency.
+00:00:15,921 --> 00:00:19,441
+By the end of this video, you'll solve it
+yourself, step by step.
 
 6
-00:00:17,288 --> 00:00:18,589
-Thermal Conductivity.
+00:00:20,591 --> 00:00:22,447
+This is School Physics, Explained.
 
 7
-00:00:19,039 --> 00:00:20,575
-Entropy and the Second Law.
+00:00:22,897 --> 00:00:28,657
+AP Physics 2, Unit 9, Part 2: PV Diagrams,
+Heat Engines and Entropy.
 
 8
-00:00:21,025 --> 00:00:24,780
-And at the end, one bigger problem that
-puts the whole unit together.
-
-9
-00:00:25,230 --> 00:00:26,318
-Let's get started.
-
-10
-00:00:27,966 --> 00:00:32,873
+00:00:30,682 --> 00:00:35,589
 Every state of a gas can be drawn as a
 single point: pressure up, volume across.
 
-11
-00:00:33,323 --> 00:00:36,480
+9
+00:00:36,039 --> 00:00:39,196
 The path between two points tells the
 whole energy story.
 
-12
-00:00:37,630 --> 00:00:42,067
+10
+00:00:40,346 --> 00:00:44,783
 On a P V diagram, the work done by the gas
 is the area under the path.
 
-13
-00:00:42,517 --> 00:00:47,621
+11
+00:00:45,233 --> 00:00:50,337
 Moving right is an expansion: the gas does
 work. Moving left is a compression: work
 
-14
-00:00:47,621 --> 00:00:48,789
+12
+00:00:50,337 --> 00:00:51,505
 is done on the gas.
 
-15
-00:00:49,939 --> 00:00:54,249
+13
+00:00:52,655 --> 00:00:56,965
 An isobaric process is at constant
 pressure: a horizontal line.
 
-16
-00:00:54,699 --> 00:01:00,011
+14
+00:00:57,415 --> 00:01:02,727
 An isochoric process is at constant
 volume: a vertical line, with zero work.
 
-17
-00:01:01,161 --> 00:01:06,326
+15
+00:01:03,877 --> 00:01:09,042
 An isothermal process is at constant
 temperature: a curve where P V stays
 
-18
-00:01:06,326 --> 00:01:06,963
+16
+00:01:09,042 --> 00:01:09,679
 constant.
 
-19
-00:01:07,413 --> 00:01:12,292
+17
+00:01:10,129 --> 00:01:15,008
 The internal energy doesn't change, so the
 heat added equals the work done by the
 
-20
-00:01:12,292 --> 00:01:12,533
+18
+00:01:15,008 --> 00:01:15,249
 gas.
 
-21
-00:01:13,683 --> 00:01:17,865
+19
+00:01:16,399 --> 00:01:20,581
 An adiabatic process has no heat transfer:
 Q equals zero.
 
-22
-00:01:18,315 --> 00:01:22,731
+20
+00:01:21,031 --> 00:01:25,447
 Its curve is steeper than an isotherm,
 because the gas cools as it expands.
 
-23
-00:01:23,881 --> 00:01:29,033
+21
+00:01:26,597 --> 00:01:31,749
 In a closed cycle, the gas returns to its
 starting state, so the total change in
 
-24
-00:01:29,033 --> 00:01:30,579
+22
+00:01:31,749 --> 00:01:33,295
 internal energy is zero.
 
-25
-00:01:31,029 --> 00:01:34,635
+23
+00:01:33,745 --> 00:01:37,351
 The net work done by the gas is the area
 enclosed by the loop.
 
-26
-00:01:35,785 --> 00:01:37,150
+24
+00:01:38,501 --> 00:01:39,866
 Now try one yourself.
 
-27
-00:01:37,600 --> 00:01:43,218
+25
+00:01:40,316 --> 00:01:45,934
 A gas expands at a constant pressure of
 two hundred thousand pascals, from zero
 
-28
-00:01:43,218 --> 00:01:48,907
+26
+00:01:45,934 --> 00:01:51,623
 point zero one to zero point zero three
 cubic meters. How much work does the gas
 
-29
-00:01:48,907 --> 00:01:49,120
+27
+00:01:51,623 --> 00:01:51,836
 do?
 
-30
-00:01:49,570 --> 00:01:50,765
+28
+00:01:52,286 --> 00:01:53,481
 Pause the video now.
 
-31
-00:01:51,215 --> 00:01:57,112
+29
+00:01:53,931 --> 00:01:59,828
 The area is P times delta V. Two hundred
 thousand, times zero point zero two, is
 
-32
-00:01:57,112 --> 00:01:58,660
+30
+00:01:59,828 --> 00:02:01,376
 four thousand joules.
 
-33
-00:01:58,960 --> 00:02:02,117
+31
+00:02:01,676 --> 00:02:04,833
 Now let's work through a complete example,
 step by step.
 
-34
-00:02:03,267 --> 00:02:09,240
+32
+00:02:05,983 --> 00:02:11,956
 One mole of a monatomic ideal gas starts
 at state A: three times ten to the fifth
 
-35
-00:02:09,240 --> 00:02:12,633
+33
+00:02:11,956 --> 00:02:15,349
 pascals, and zero point zero one cubic
 meters.
 
-36
-00:02:13,083 --> 00:02:18,808
+34
+00:02:15,799 --> 00:02:21,524
 It expands at constant pressure to state
 B, at zero point zero three cubic meters.
 
-37
-00:02:18,808 --> 00:02:23,974
+35
+00:02:21,524 --> 00:02:26,690
 Then, at constant volume, its pressure
 drops to one times ten to the fifth
 
-38
-00:02:23,974 --> 00:02:25,371
+36
+00:02:26,690 --> 00:02:28,087
 pascals, at state C.
 
-39
-00:02:25,821 --> 00:02:30,180
+37
+00:02:28,537 --> 00:02:32,896
 Find the work done by the gas, the
 temperature at each state, and the total
 
-40
-00:02:30,180 --> 00:02:31,517
+38
+00:02:32,896 --> 00:02:34,233
 heat added from A to C.
 
-41
-00:02:32,667 --> 00:02:34,949
+39
+00:02:35,383 --> 00:02:37,665
 Work by the gas is the area under the
 path.
 
-42
-00:02:35,399 --> 00:02:37,981
+40
+00:02:38,115 --> 00:02:40,697
 Each temperature comes from the ideal gas
 law.
 
-43
-00:02:38,431 --> 00:02:40,692
+41
+00:02:41,147 --> 00:02:43,408
 The first law, written with work by the
 gas.
 
-44
-00:02:41,842 --> 00:02:47,555
+42
+00:02:44,558 --> 00:02:50,271
 From A to B: three times ten to the fifth,
 times zero point zero two, is six thousand
 
-45
-00:02:47,555 --> 00:02:52,125
+43
+00:02:50,271 --> 00:02:54,841
 joules. From B to C, the volume doesn't
 change, so the work is zero.
 
-46
-00:02:52,575 --> 00:02:57,946
+44
+00:02:55,291 --> 00:03:00,662
 At A, P V is three thousand joules. Divide
 by eight point three one: three hundred
 
-47
-00:02:57,946 --> 00:02:59,060
+45
+00:03:00,662 --> 00:03:01,776
 sixty one kelvin.
 
-48
-00:02:59,510 --> 00:03:05,406
+46
+00:03:02,226 --> 00:03:08,122
 At B, P V is nine thousand, so T is one
 thousand eighty three kelvin. At C, P V is
 
-49
-00:03:05,406 --> 00:03:09,217
+47
+00:03:08,122 --> 00:03:11,933
 three thousand again: three hundred sixty
 one kelvin.
 
-50
-00:03:09,667 --> 00:03:15,072
+48
+00:03:12,383 --> 00:03:17,788
 A and C are at the same temperature, so
 the internal energy change from A to C is
 
-51
-00:03:15,072 --> 00:03:15,405
+49
+00:03:17,788 --> 00:03:18,121
 zero.
 
-52
-00:03:15,855 --> 00:03:20,677
+50
+00:03:18,571 --> 00:03:23,393
 So the total heat added equals the work
 done by the gas: six thousand joules.
 
-53
-00:03:21,827 --> 00:03:26,886
+51
+00:03:24,543 --> 00:03:29,602
 The gas does six thousand joules of work.
 The temperatures are three hundred sixty
 
-54
-00:03:26,886 --> 00:03:32,069
+52
+00:03:29,602 --> 00:03:34,785
 one, one thousand eighty three, and three
 hundred sixty one kelvin. And the net heat
 
-55
-00:03:32,069 --> 00:03:33,859
+53
+00:03:34,785 --> 00:03:36,575
 added is six thousand joules.
 
-56
-00:03:34,309 --> 00:03:38,597
+54
+00:03:37,025 --> 00:03:41,313
 A and C lie on the same isotherm, because
 P times V is the same.
 
-57
-00:03:39,047 --> 00:03:43,079
+55
+00:03:41,763 --> 00:03:45,795
 Tip: vertical lines on a P V diagram never
 involve work.
 
-58
-00:03:43,529 --> 00:03:47,689
+56
+00:03:46,245 --> 00:03:50,405
 Tip: internal energy depends only on the
 end points, not on the path.
 
-59
-00:03:48,839 --> 00:03:54,187
+57
+00:03:51,555 --> 00:03:56,903
 Your turn. A gas expands isothermally, and
 does five hundred joules of work. How much
 
-60
-00:03:54,187 --> 00:03:55,068
+58
+00:03:56,903 --> 00:03:57,784
 heat is added?
 
-61
-00:03:55,518 --> 00:03:56,713
+59
+00:03:58,234 --> 00:03:59,429
 Pause the video now.
 
-62
-00:03:57,163 --> 00:04:02,662
+60
+00:03:59,879 --> 00:04:05,378
 The temperature is constant, so delta U is
 zero. The heat added equals the work done
 
-63
-00:04:02,662 --> 00:04:04,757
+61
+00:04:05,378 --> 00:04:07,473
 by the gas: five hundred joules.
 
-64
-00:04:05,058 --> 00:04:08,514
+62
+00:04:07,774 --> 00:04:11,230
 A car engine turns the heat of burning
 fuel into motion.
 
-65
-00:04:08,964 --> 00:04:11,524
+63
+00:04:11,680 --> 00:04:14,240
 But it can never turn all of that heat
 into work.
 
-66
-00:04:12,674 --> 00:04:16,386
+64
+00:04:15,390 --> 00:04:19,102
 A heat engine takes in heat, Q H, from a
 hot reservoir.
 
-67
-00:04:16,836 --> 00:04:21,926
+65
+00:04:19,552 --> 00:04:24,642
 It turns part of that energy into work,
 and rejects the rest, Q C, to a cold
 
-68
-00:04:21,926 --> 00:04:22,596
+66
+00:04:24,642 --> 00:04:25,312
 reservoir.
 
-69
-00:04:23,746 --> 00:04:28,311
+67
+00:04:26,462 --> 00:04:31,027
 Over one full cycle, the internal energy
 returns to its starting value.
 
-70
-00:04:28,761 --> 00:04:33,583
+68
+00:04:31,477 --> 00:04:36,299
 So conservation of energy gives: W equals
 Q H minus Q C.
 
-71
-00:04:34,733 --> 00:04:38,125
+69
+00:04:37,449 --> 00:04:40,841
 Efficiency is what you get, divided by
 what you pay for.
 
-72
-00:04:38,575 --> 00:04:43,695
+70
+00:04:41,291 --> 00:04:46,411
 e equals W over Q H, which is one minus Q
 C over Q H.
 
-73
-00:04:44,845 --> 00:04:50,137
+71
+00:04:47,561 --> 00:04:52,853
 Example: each cycle, an engine absorbs one
 thousand joules, and rejects six hundred
 
-74
-00:04:50,137 --> 00:04:50,583
+72
+00:04:52,853 --> 00:04:53,299
 joules.
 
-75
-00:04:51,033 --> 00:04:55,087
+73
+00:04:53,749 --> 00:04:57,803
 It does four hundred joules of work, so
 its efficiency is forty percent.
 
-76
-00:04:56,237 --> 00:05:00,823
+74
+00:04:58,953 --> 00:05:03,539
 The best possible engine between two
 temperatures is called a Carnot engine.
 
-77
-00:05:01,273 --> 00:05:06,713
+75
+00:05:03,989 --> 00:05:09,429
 Its efficiency is one minus T C over T H,
 with both temperatures in kelvin.
 
-78
-00:05:07,163 --> 00:05:08,699
+76
+00:05:09,879 --> 00:05:11,415
 No real engine can beat it.
 
-79
-00:05:09,849 --> 00:05:11,215
+77
+00:05:12,565 --> 00:05:13,931
 Now try one yourself.
 
-80
-00:05:11,665 --> 00:05:16,798
+78
+00:05:14,381 --> 00:05:19,514
 An engine runs between six hundred kelvin
 and three hundred kelvin. What's its
 
-81
-00:05:16,798 --> 00:05:18,641
+79
+00:05:19,514 --> 00:05:21,357
 maximum possible efficiency?
 
-82
-00:05:19,091 --> 00:05:20,285
+80
+00:05:21,807 --> 00:05:23,001
 Pause the video now.
 
-83
-00:05:20,735 --> 00:05:24,127
+81
+00:05:23,451 --> 00:05:26,843
 One minus three hundred over six hundred:
 fifty percent.
 
-84
-00:05:24,427 --> 00:05:27,584
+82
+00:05:27,143 --> 00:05:30,300
 Now let's work through a complete example,
 step by step.
 
-85
-00:05:28,734 --> 00:05:33,156
+83
+00:05:31,450 --> 00:05:35,872
 Each cycle, an engine takes in two
 thousand five hundred joules from a
 
-86
-00:05:33,156 --> 00:05:35,241
+84
+00:05:35,872 --> 00:05:37,957
 reservoir at five hundred kelvin.
 
-87
-00:05:35,691 --> 00:05:40,439
+85
+00:05:38,407 --> 00:05:43,155
 It rejects one thousand seven hundred
 fifty joules to a reservoir at three
 
-88
-00:05:40,439 --> 00:05:43,968
+86
+00:05:43,155 --> 00:05:46,684
 hundred kelvin, and it runs twenty cycles
 every second.
 
-89
-00:05:44,418 --> 00:05:49,048
+87
+00:05:47,134 --> 00:05:51,764
 Find the work per cycle, the efficiency,
 the Carnot limit, and the power output.
 
-90
-00:05:50,198 --> 00:05:52,011
+88
+00:05:52,914 --> 00:05:54,727
 Work is heat in, minus heat out.
 
-91
-00:05:52,461 --> 00:05:57,176
+89
+00:05:55,177 --> 00:05:59,892
 Efficiency is work over heat in. The
 Carnot limit uses the temperatures.
 
-92
-00:05:57,626 --> 00:06:00,762
+90
+00:06:00,342 --> 00:06:03,478
 Power is work per cycle, times cycles per
 second.
 
-93
-00:06:01,912 --> 00:06:06,404
+91
+00:06:04,628 --> 00:06:09,120
 Two thousand five hundred, minus one
 thousand seven hundred fifty: seven
 
-94
-00:06:06,404 --> 00:06:07,714
+92
+00:06:09,120 --> 00:06:10,430
 hundred fifty joules.
 
-95
-00:06:08,164 --> 00:06:13,242
+93
+00:06:10,880 --> 00:06:15,958
 Seven fifty over two thousand five hundred
 is zero point three: thirty percent.
 
-96
-00:06:13,692 --> 00:06:17,361
+94
+00:06:16,408 --> 00:06:20,077
 One minus three hundred over five hundred
 is forty percent.
 
-97
-00:06:17,811 --> 00:06:22,334
+95
+00:06:20,527 --> 00:06:25,050
 Seven hundred fifty joules, twenty times a
 second: fifteen thousand watts.
 
-98
-00:06:23,484 --> 00:06:28,550
+96
+00:06:26,200 --> 00:06:31,266
 The engine does seven hundred fifty joules
 of work per cycle, at thirty percent
 
-99
-00:06:28,550 --> 00:06:33,104
+97
+00:06:31,266 --> 00:06:35,820
 efficiency. The Carnot limit is forty
 percent, and the power is fifteen
 
-100
-00:06:33,104 --> 00:06:33,745
+98
+00:06:35,820 --> 00:06:36,461
 kilowatts.
 
-101
-00:06:34,195 --> 00:06:38,782
+99
+00:06:36,911 --> 00:06:41,498
 Thirty percent is below the forty percent
 limit, so this engine is possible.
 
-102
-00:06:39,232 --> 00:06:42,240
+100
+00:06:41,948 --> 00:06:44,956
 Tip: the Carnot formula needs kelvin
 temperatures.
 
-103
-00:06:42,690 --> 00:06:46,658
+101
+00:06:45,406 --> 00:06:49,374
 Tip: any claimed efficiency above the
 Carnot limit is impossible.
 
-104
-00:06:47,808 --> 00:06:52,791
+102
+00:06:50,524 --> 00:06:55,507
 Your turn. An engine with an efficiency of
 twenty five percent does five hundred
 
-105
-00:06:52,791 --> 00:06:56,341
+103
+00:06:55,507 --> 00:06:59,057
 joules of work each cycle. How much heat
 does it take in?
 
-106
-00:06:56,791 --> 00:06:57,986
+104
+00:06:59,507 --> 00:07:00,702
 Pause the video now.
 
-107
-00:06:58,436 --> 00:07:04,504
+105
+00:07:01,152 --> 00:07:07,220
 Q H is the work divided by the efficiency:
 five hundred over zero point two five is
 
-108
-00:07:04,504 --> 00:07:05,966
+106
+00:07:07,220 --> 00:07:08,682
 two thousand joules.
 
-109
-00:07:06,266 --> 00:07:11,301
+107
+00:07:08,982 --> 00:07:14,017
 A metal spoon in hot soup quickly gets too
 hot to hold. A wooden spoon doesn't.
 
-110
-00:07:11,751 --> 00:07:13,841
+108
+00:07:14,467 --> 00:07:16,557
 The difference is thermal conductivity.
 
-111
-00:07:14,991 --> 00:07:19,749
+109
+00:07:17,707 --> 00:07:22,465
 In conduction, energy passes from molecule
 to molecule through a material.
 
-112
-00:07:20,199 --> 00:07:25,148
+110
+00:07:22,915 --> 00:07:27,864
 The rate of energy transfer is Q over
 delta t, in joules per second: watts.
 
-113
-00:07:26,298 --> 00:07:30,586
+111
+00:07:29,014 --> 00:07:33,302
 The rate equals k, times A, times delta T,
 divided by L.
 
-114
-00:07:31,036 --> 00:07:35,644
+112
+00:07:33,752 --> 00:07:38,360
 k is the thermal conductivity, A is the
 area, delta T is the temperature
 
-115
-00:07:35,644 --> 00:07:37,884
+113
+00:07:38,360 --> 00:07:40,600
 difference, and L is the thickness.
 
-116
-00:07:39,034 --> 00:07:43,087
+114
+00:07:41,750 --> 00:07:45,803
 A bigger area, or a bigger temperature
 difference, means faster transfer.
 
-117
-00:07:43,537 --> 00:07:45,585
+115
+00:07:46,253 --> 00:07:48,301
 A thicker layer means slower transfer.
 
-118
-00:07:46,735 --> 00:07:52,325
+116
+00:07:49,451 --> 00:07:55,041
 Metals have a high conductivity: copper is
 about four hundred watts per meter kelvin.
 
-119
-00:07:52,775 --> 00:07:58,289
+117
+00:07:55,491 --> 00:08:01,005
 Insulators are low: glass is about zero
 point eight, and air is only zero point
 
-120
-00:07:58,289 --> 00:07:59,196
+118
+00:08:01,005 --> 00:08:01,912
 zero two six.
 
-121
-00:08:00,346 --> 00:08:05,367
+119
+00:08:03,062 --> 00:08:08,083
 Example: a glass window, two square meters
 in area, and five millimeters thick, with
 
-122
-00:08:05,367 --> 00:08:07,578
+120
+00:08:08,083 --> 00:08:10,294
 a twenty kelvin difference across it.
 
-123
-00:08:08,028 --> 00:08:13,582
+121
+00:08:10,744 --> 00:08:16,298
 The rate is zero point eight, times two,
 times twenty, over zero point zero zero
 
-124
-00:08:13,582 --> 00:08:16,220
+122
+00:08:16,298 --> 00:08:18,936
 five: six thousand four hundred watts.
 
-125
-00:08:17,370 --> 00:08:18,735
+123
+00:08:20,086 --> 00:08:21,451
 Now try one yourself.
 
-126
-00:08:19,185 --> 00:08:23,686
+124
+00:08:21,901 --> 00:08:26,402
 If the same window were made twice as
 thick, what would the rate of energy loss
 
-127
-00:08:23,686 --> 00:08:23,857
+125
+00:08:26,402 --> 00:08:26,573
 be?
 
-128
-00:08:24,307 --> 00:08:25,502
+126
+00:08:27,023 --> 00:08:28,218
 Pause the video now.
 
-129
-00:08:25,952 --> 00:08:30,519
+127
+00:08:28,668 --> 00:08:33,235
 The rate is proportional to one over L, so
 it's cut in half: three thousand two
 
-130
-00:08:30,519 --> 00:08:31,328
+128
+00:08:33,235 --> 00:08:34,044
 hundred watts.
 
-131
-00:08:31,628 --> 00:08:34,785
+129
+00:08:34,344 --> 00:08:37,501
 Now let's work through a complete example,
 step by step.
 
-132
-00:08:35,935 --> 00:08:40,885
+130
+00:08:38,651 --> 00:08:43,601
 A brick wall is zero point two meters
 thick, with an area of twelve square
 
-133
-00:08:40,885 --> 00:08:45,834
+131
+00:08:43,601 --> 00:08:48,550
 meters. Its thermal conductivity is zero
 point six watts per meter kelvin.
 
-134
-00:08:46,284 --> 00:08:49,996
+132
+00:08:49,000 --> 00:08:52,712
 It's twenty degrees Celsius inside, and
 zero degrees outside.
 
-135
-00:08:50,446 --> 00:08:55,195
+133
+00:08:53,162 --> 00:08:57,911
 Find the rate of energy loss, the energy
 lost in one hour, and the thickness that
 
-136
-00:08:55,195 --> 00:08:57,891
+134
+00:08:57,911 --> 00:09:00,607
 would cut the rate to two hundred forty
 watts.
 
-137
-00:08:59,041 --> 00:09:00,663
+135
+00:09:01,757 --> 00:09:03,379
 Use the conduction equation.
 
-138
-00:09:01,113 --> 00:09:02,862
+136
+00:09:03,829 --> 00:09:05,578
 Energy is rate times time.
 
-139
-00:09:04,012 --> 00:09:09,434
+137
+00:09:06,728 --> 00:09:12,150
 Zero point six, times twelve, times
 twenty, is one hundred forty four. Divide
 
-140
-00:09:09,434 --> 00:09:12,673
+138
+00:09:12,150 --> 00:09:15,389
 by zero point two: seven hundred twenty
 watts.
 
-141
-00:09:13,123 --> 00:09:18,243
+139
+00:09:15,839 --> 00:09:20,959
 One hour is three thousand six hundred
 seconds. So the energy is about two point
 
-142
-00:09:18,243 --> 00:09:19,459
+140
+00:09:20,959 --> 00:09:22,175
 six million joules.
 
-143
-00:09:19,909 --> 00:09:25,368
+141
+00:09:22,625 --> 00:09:28,084
 Two hundred forty watts is one third of
 seven hundred twenty. Since the rate goes
 
-144
-00:09:25,368 --> 00:09:30,491
+142
+00:09:28,084 --> 00:09:33,207
 as one over L, the wall must be three
 times as thick: zero point six meters.
 
-145
-00:09:31,641 --> 00:09:37,098
+143
+00:09:34,357 --> 00:09:39,814
 The wall loses seven hundred twenty watts,
 or two point six megajoules each hour. A
 
-146
-00:09:37,098 --> 00:09:42,030
+144
+00:09:39,814 --> 00:09:44,746
 wall zero point six meters thick would cut
 that to two hundred forty watts.
 
-147
-00:09:42,480 --> 00:09:47,406
+145
+00:09:45,196 --> 00:09:50,122
 That's why real walls add a layer with a
 much lower conductivity, instead of more
 
-148
-00:09:47,406 --> 00:09:47,771
+146
+00:09:50,122 --> 00:09:50,487
 brick.
 
-149
-00:09:48,221 --> 00:09:51,847
+147
+00:09:50,937 --> 00:09:54,563
 Tip: delta T is the same number in kelvin
 and in Celsius.
 
-150
-00:09:52,297 --> 00:09:54,985
+148
+00:09:55,013 --> 00:09:57,701
 Tip: the thickness goes on the bottom of
 the fraction.
 
-151
-00:09:56,135 --> 00:10:01,598
+149
+00:09:58,851 --> 00:10:04,314
 Your turn. A copper rod has a conductivity
 of four hundred, an area of one times ten
 
-152
-00:10:01,598 --> 00:10:06,865
+150
+00:10:04,314 --> 00:10:09,581
 to the minus four square meters, and a
 length of zero point five meters. Its ends
 
-153
-00:10:06,865 --> 00:10:10,962
+151
+00:10:09,581 --> 00:10:13,678
 differ by one hundred kelvin. Find the
 rate of energy transfer.
 
-154
-00:10:11,412 --> 00:10:12,607
+152
+00:10:14,128 --> 00:10:15,323
 Pause the video now.
 
-155
-00:10:13,057 --> 00:10:18,779
+153
+00:10:15,773 --> 00:10:21,495
 Four hundred, times ten to the minus four,
 times one hundred, is four. Divide by zero
 
-156
-00:10:18,779 --> 00:10:20,395
+154
+00:10:21,495 --> 00:10:23,111
 point five: eight watts.
 
-157
-00:10:20,696 --> 00:10:24,237
+155
+00:10:23,412 --> 00:10:26,953
 A dropped glass shatters, but the pieces
 never jump back together.
 
-158
-00:10:24,687 --> 00:10:28,207
+156
+00:10:27,403 --> 00:10:30,923
 Conservation of energy would allow it.
 Something else forbids it.
 
-159
-00:10:29,357 --> 00:10:33,880
+157
+00:10:32,073 --> 00:10:36,596
 Entropy, S, measures how spread out, or
 disordered, the energy of a system is.
 
-160
-00:10:34,330 --> 00:10:38,213
+158
+00:10:37,046 --> 00:10:40,929
 The more ways the molecules can be
 arranged, the higher the entropy.
 
-161
-00:10:39,363 --> 00:10:45,215
+159
+00:10:42,079 --> 00:10:47,931
 The second law of thermodynamics says: the
 total entropy of an isolated system never
 
-162
-00:10:45,215 --> 00:10:45,912
+160
+00:10:47,931 --> 00:10:48,628
 decreases.
 
-163
-00:10:46,362 --> 00:10:51,909
+161
+00:10:49,078 --> 00:10:54,625
 It stays the same in an ideal, reversible
 process, and it rises in every real one.
 
-164
-00:10:53,059 --> 00:10:58,777
+162
+00:10:55,775 --> 00:11:01,493
 When heat Q flows into a system at
 temperature T, its entropy rises by Q over
 
-165
-00:10:58,777 --> 00:10:58,925
+163
+00:11:01,493 --> 00:11:01,641
 T.
 
-166
-00:10:59,375 --> 00:11:02,810
+164
+00:11:02,091 --> 00:11:05,526
 When heat flows out, its entropy falls by
 Q over T.
 
-167
-00:11:03,960 --> 00:11:09,042
+165
+00:11:06,676 --> 00:11:11,758
 Let one thousand joules flow from a
 reservoir at five hundred kelvin, to one
 
-168
-00:11:09,042 --> 00:11:10,915
+166
+00:11:11,758 --> 00:11:13,631
 at two hundred fifty kelvin.
 
-169
-00:11:11,365 --> 00:11:15,503
+167
+00:11:14,081 --> 00:11:18,219
 The hot one loses two joules per kelvin.
 The cold one gains four.
 
-170
-00:11:15,953 --> 00:11:21,292
+168
+00:11:18,669 --> 00:11:24,008
 The total entropy rises by two joules per
 kelvin. So this flow is allowed, and the
 
-171
-00:11:21,292 --> 00:11:22,268
+169
+00:11:24,008 --> 00:11:24,984
 reverse is not.
 
-172
-00:11:23,418 --> 00:11:28,748
+170
+00:11:26,134 --> 00:11:31,464
 The second law is why heat flows from hot
 to cold, and why no engine is one hundred
 
-173
-00:11:28,748 --> 00:11:29,903
+171
+00:11:31,464 --> 00:11:32,619
 percent efficient.
 
-174
-00:11:30,353 --> 00:11:35,549
+172
+00:11:33,069 --> 00:11:38,265
 An engine must dump some heat into a cold
 reservoir, to keep the total entropy from
 
-175
-00:11:35,549 --> 00:11:36,049
+173
+00:11:38,265 --> 00:11:38,765
 falling.
 
-176
-00:11:37,199 --> 00:11:38,565
+174
+00:11:39,915 --> 00:11:41,281
 Now try one yourself.
 
-177
-00:11:39,015 --> 00:11:44,081
+175
+00:11:41,731 --> 00:11:46,797
 Two thousand joules of heat flow into a
 large block of ice at two hundred seventy
 
-178
-00:11:44,081 --> 00:11:47,271
+176
+00:11:46,797 --> 00:11:49,987
 three kelvin. What's the entropy change of
 the ice?
 
-179
-00:11:47,721 --> 00:11:48,915
+177
+00:11:50,437 --> 00:11:51,631
 Pause the video now.
 
-180
-00:11:49,365 --> 00:11:54,279
+178
+00:11:52,081 --> 00:11:56,995
 Two thousand over two hundred seventy
 three: about plus seven point three joules
 
-181
-00:11:54,279 --> 00:11:54,955
+179
+00:11:56,995 --> 00:11:57,671
 per kelvin.
 
-182
-00:11:55,254 --> 00:11:58,411
+180
+00:11:57,970 --> 00:12:01,127
 Now let's work through a complete example,
 step by step.
 
-183
-00:11:59,561 --> 00:12:04,937
+181
+00:12:02,277 --> 00:12:07,653
 Six hundred joules of heat flow from a hot
 plate at four hundred kelvin, into a room
 
-184
-00:12:04,937 --> 00:12:06,473
+182
+00:12:07,653 --> 00:12:09,189
 at three hundred kelvin.
 
-185
-00:12:06,923 --> 00:12:10,017
+183
+00:12:09,639 --> 00:12:12,733
 Both are large enough that their
 temperatures don't change.
 
-186
-00:12:10,467 --> 00:12:15,036
+184
+00:12:13,183 --> 00:12:17,752
 Find the entropy change of each, and the
 total. Then decide whether the reverse
 
-187
-00:12:15,036 --> 00:12:16,077
+185
+00:12:17,752 --> 00:12:18,793
 flow could happen.
 
-188
-00:12:17,227 --> 00:12:22,795
+186
+00:12:19,943 --> 00:12:25,511
 Entropy change is Q over T: negative for
 heat leaving, positive for heat entering.
 
-189
-00:12:23,245 --> 00:12:26,467
+187
+00:12:25,961 --> 00:12:29,183
 The second law requires the total to be
 zero or more.
 
-190
-00:12:27,617 --> 00:12:33,244
+188
+00:12:30,333 --> 00:12:35,960
 The hot plate loses six hundred joules at
 four hundred kelvin: minus one point five
 
-191
-00:12:33,244 --> 00:12:34,465
+189
+00:12:35,960 --> 00:12:37,181
 joules per kelvin.
 
-192
-00:12:34,915 --> 00:12:39,672
+190
+00:12:37,631 --> 00:12:42,388
 The room gains six hundred joules at three
 hundred kelvin: plus two joules per
 
-193
-00:12:39,672 --> 00:12:40,099
+191
+00:12:42,388 --> 00:12:42,815
 kelvin.
 
-194
-00:12:40,549 --> 00:12:43,813
+192
+00:12:43,265 --> 00:12:46,529
 The total is plus zero point five joules
 per kelvin.
 
-195
-00:12:44,263 --> 00:12:49,323
+193
+00:12:46,979 --> 00:12:52,039
 Reverse the flow, and every sign flips:
 the total would be minus zero point five.
 
-196
-00:12:49,323 --> 00:12:50,385
+194
+00:12:52,039 --> 00:12:53,101
 That's forbidden.
 
-197
-00:12:51,535 --> 00:12:57,219
+195
+00:12:54,251 --> 00:12:59,935
 The hot plate's entropy falls by one point
 five, the room's rises by two, and the
 
-198
-00:12:57,219 --> 00:13:02,903
+196
+00:12:59,935 --> 00:13:05,619
 total rises by zero point five joules per
 kelvin. The reverse can't happen on its
 
-199
-00:13:02,903 --> 00:13:03,183
+197
+00:13:05,619 --> 00:13:05,899
 own.
 
-200
-00:13:03,633 --> 00:13:07,985
+198
+00:13:06,349 --> 00:13:10,701
 The colder object always gains more
 entropy than the hotter one loses.
 
-201
-00:13:08,435 --> 00:13:12,531
+199
+00:13:11,151 --> 00:13:15,247
 Tip: entropy of one object can fall, as
 long as the total doesn't.
 
-202
-00:13:12,981 --> 00:13:17,995
+200
+00:13:15,697 --> 00:13:20,711
 Tip: divide by the kelvin temperature of
 the object that gains or loses the heat.
 
-203
-00:13:19,145 --> 00:13:24,018
+201
+00:13:21,861 --> 00:13:26,734
 Your turn. Ten grams of ice melt at two
 hundred seventy three kelvin, absorbing
 
-204
-00:13:24,018 --> 00:13:28,830
+202
+00:13:26,734 --> 00:13:31,546
 three thousand three hundred forty joules.
 Find the entropy change of the ice.
 
-205
-00:13:29,280 --> 00:13:30,475
+203
+00:13:31,996 --> 00:13:33,191
 Pause the video now.
 
-206
-00:13:30,925 --> 00:13:35,637
+204
+00:13:33,641 --> 00:13:38,353
 Three thousand three hundred forty, over
 two hundred seventy three: about plus
 
-207
-00:13:35,637 --> 00:13:37,751
+205
+00:13:38,353 --> 00:13:40,467
 twelve point two joules per kelvin.
 
-208
-00:13:38,052 --> 00:13:42,789
+206
+00:13:40,768 --> 00:13:45,505
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-209
-00:13:42,789 --> 00:13:44,004
+207
+00:13:45,505 --> 00:13:46,720
 idea from this unit.
 
-210
-00:13:45,154 --> 00:13:50,594
+208
+00:13:47,870 --> 00:13:53,310
 A monatomic ideal gas runs around a
 rectangular cycle on a P V diagram.
 
-211
-00:13:51,044 --> 00:13:56,707
+209
+00:13:53,760 --> 00:13:59,423
 It starts at state A: one times ten to the
 fifth pascals, zero point zero one cubic
 
-212
-00:13:56,707 --> 00:13:58,959
+210
+00:13:59,423 --> 00:14:01,675
 meters, and three hundred kelvin.
 
-213
-00:13:59,409 --> 00:14:04,232
+211
+00:14:02,125 --> 00:14:06,948
 The pressure doubles at constant volume,
 to B. The volume doubles at constant
 
-214
-00:14:04,232 --> 00:14:09,243
+212
+00:14:06,948 --> 00:14:11,959
 pressure, to C. Then the pressure drops
 back, to D, and the volume returns to A.
 
-215
-00:14:09,693 --> 00:14:14,339
+213
+00:14:12,409 --> 00:14:17,055
 Find the temperature at each corner, the
 net work, the heat taken in, and the
 
-216
-00:14:14,339 --> 00:14:17,053
+214
+00:14:17,055 --> 00:14:19,769
 efficiency. Compare it with the Carnot
 limit.
 
-217
-00:14:18,203 --> 00:14:22,513
+215
+00:14:20,919 --> 00:14:25,229
 For a fixed amount of gas, temperature is
 proportional to P times V.
 
-218
-00:14:22,963 --> 00:14:25,608
+216
+00:14:25,679 --> 00:14:28,324
 The net work is the area enclosed by the
 cycle.
 
-219
-00:14:26,058 --> 00:14:31,004
+217
+00:14:28,774 --> 00:14:33,720
 Heat enters during the two steps where the
 temperature rises. Use the first law on
 
-220
-00:14:31,004 --> 00:14:31,306
+218
+00:14:33,720 --> 00:14:34,022
 each.
 
-221
-00:14:31,756 --> 00:14:33,847
+219
+00:14:34,472 --> 00:14:36,563
 Efficiency is net work over heat in.
 
-222
-00:14:34,997 --> 00:14:35,722
+220
+00:14:37,713 --> 00:14:38,438
 Part a.
 
-223
-00:14:36,172 --> 00:14:41,568
+221
+00:14:38,888 --> 00:14:44,284
 From A to B, P V doubles, so T is six
 hundred kelvin. At C it doubles again:
 
-224
-00:14:41,568 --> 00:14:45,687
+222
+00:14:44,284 --> 00:14:48,403
 twelve hundred kelvin. At D it halves: six
 hundred kelvin.
 
-225
-00:14:46,137 --> 00:14:46,969
+223
+00:14:48,853 --> 00:14:49,685
 Part b.
 
-226
-00:14:47,419 --> 00:14:52,776
+224
+00:14:50,135 --> 00:14:55,492
 The loop is one times ten to the fifth
 pascals tall, and zero point zero one
 
-227
-00:14:52,776 --> 00:14:55,525
+225
+00:14:55,492 --> 00:14:58,241
 cubic meters wide: one thousand joules.
 
-228
-00:14:55,975 --> 00:14:56,786
+226
+00:14:58,691 --> 00:14:59,502
 Part c.
 
-229
-00:14:57,236 --> 00:15:02,506
+227
+00:14:59,952 --> 00:15:05,222
 From A to B there's no work. P V rises by
 one thousand joules, so Q is three halves
 
-230
-00:15:02,506 --> 00:15:05,172
+228
+00:15:05,222 --> 00:15:07,888
 of that: one thousand five hundred joules.
 
-231
-00:15:05,622 --> 00:15:11,518
+229
+00:15:08,338 --> 00:15:14,234
 From B to C, P V rises by two thousand
 joules. Delta U is three thousand, and the
 
-232
-00:15:11,518 --> 00:15:16,395
+230
+00:15:14,234 --> 00:15:19,111
 gas does two thousand joules of work. So Q
 is five thousand joules.
 
-233
-00:15:16,845 --> 00:15:19,960
+231
+00:15:19,561 --> 00:15:22,676
 The total heat in is six thousand five
 hundred joules.
 
-234
-00:15:20,410 --> 00:15:21,242
+232
+00:15:23,126 --> 00:15:23,958
 Part d.
 
-235
-00:15:21,692 --> 00:15:25,788
+233
+00:15:24,408 --> 00:15:28,504
 One thousand over six thousand five
 hundred is about fifteen percent.
 
-236
-00:15:26,238 --> 00:15:30,931
+234
+00:15:28,954 --> 00:15:33,647
 The Carnot limit between three hundred and
 twelve hundred kelvin is seventy five
 
-237
-00:15:30,931 --> 00:15:31,401
+235
+00:15:33,647 --> 00:15:34,117
 percent.
 
-238
-00:15:32,551 --> 00:15:37,091
+236
+00:15:35,267 --> 00:15:39,807
 The corners are at three hundred, six
 hundred, twelve hundred and six hundred
 
-239
-00:15:37,091 --> 00:15:41,513
+237
+00:15:39,807 --> 00:15:44,229
 kelvin. The net work is one thousand
 joules, from six thousand five hundred
 
-240
-00:15:41,513 --> 00:15:45,995
+238
+00:15:44,229 --> 00:15:48,711
 joules of heat: an efficiency of about
 fifteen percent, far below the Carnot
 
-241
-00:15:45,995 --> 00:15:47,292
+239
+00:15:48,711 --> 00:15:50,008
 limit of seventy five.
 
-242
-00:15:47,742 --> 00:15:52,606
+240
+00:15:50,458 --> 00:15:55,322
 Real cycles fall well short of Carnot,
 exactly as the second law demands.
 
-243
-00:15:53,056 --> 00:15:57,941
+241
+00:15:55,772 --> 00:16:00,657
 Tip: for a monatomic gas, delta U is three
 halves of the change in P V.
 
-244
-00:15:58,391 --> 00:16:02,274
+242
+00:16:01,107 --> 00:16:04,990
 Tip: count only the steps where heat flows
 in when you find Q H.
 
-245
-00:16:03,424 --> 00:16:07,051
+243
+00:16:06,140 --> 00:16:09,767
 Your turn. How much heat does this engine
 reject in each cycle?
 
-246
-00:16:07,501 --> 00:16:08,695
+244
+00:16:10,217 --> 00:16:11,411
 Pause the video now.
 
-247
-00:16:09,145 --> 00:16:14,214
+245
+00:16:11,861 --> 00:16:16,930
 Over a full cycle, delta U is zero. So the
 heat rejected is six thousand five
 
-248
-00:16:14,214 --> 00:16:18,361
+246
+00:16:16,930 --> 00:16:21,077
 hundred, minus one thousand: five thousand
 five hundred joules.
 
-249
-00:16:18,811 --> 00:16:24,379
+247
+00:16:21,527 --> 00:16:27,095
 That completes Unit 9, Thermodynamics.
 Next, electric force, field and potential.
 
-250
-00:16:25,529 --> 00:16:30,229
+248
+00:16:28,245 --> 00:16:32,945
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-251
-00:16:30,229 --> 00:16:31,588
+249
+00:16:32,945 --> 00:16:34,304
 don't miss the next one.
 

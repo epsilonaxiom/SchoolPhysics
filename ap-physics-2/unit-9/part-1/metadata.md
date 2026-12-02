@@ -17,7 +17,7 @@ Course: AP Physics 2 · Unit 9: Thermodynamics · Part 1 of 2
 Previous: AP Physics 1, Unit 8: Fluids
 Next: PV Diagrams, Heat Engines, Conduction and Entropy (Unit 9, Part 2)
 
-0:00 Introduction
+0:00 Can you solve this?
 0:27 Kinetic Theory of Temperature and Pressure
 0:46 Where pressure comes from
 0:57 Temperature and kinetic energy
