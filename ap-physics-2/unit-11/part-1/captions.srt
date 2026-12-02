@@ -1,1057 +1,1051 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:05,253
+A twelve volt battery drives a two ohm
+resistor, in series with a six ohm and a
 
 2
-00:00:02,455 --> 00:00:08,252
-This is AP Physics 2, Unit 11, Electric
-Circuits, Part 1. In this video, we'll
+00:00:05,253 --> 00:00:07,381
+twelve ohm resistor in parallel.
 
 3
-00:00:08,252 --> 00:00:11,671
-cover five topics, each with a worked
-example.
+00:00:07,831 --> 00:00:09,751
+How much current flows through each one?
 
 4
-00:00:12,121 --> 00:00:13,252
-Electric Current.
+00:00:10,201 --> 00:00:15,279
+Two amperes, then one point three three,
+and zero point six seven in the branches.
 
 5
-00:00:13,702 --> 00:00:15,409
-Simple Circuits and Schematics.
+00:00:15,729 --> 00:00:19,249
+By the end of this video, you'll solve it
+yourself, step by step.
 
 6
-00:00:15,859 --> 00:00:18,077
-Resistance, Resistivity and Ohm's Law.
+00:00:20,399 --> 00:00:22,255
+This is School Physics, Explained.
 
 7
-00:00:18,527 --> 00:00:19,637
-Electric Power.
+00:00:22,705 --> 00:00:28,785
+AP Physics 2, Unit 11, Part 1: Current,
+Resistance, Power and Compound Circuits.
 
 8
-00:00:20,087 --> 00:00:21,644
-Compound DC Circuits.
-
-9
-00:00:22,094 --> 00:00:23,182
-Let's get started.
-
-10
-00:00:24,816 --> 00:00:28,059
+00:00:30,632 --> 00:00:33,875
 Flip a switch, and a lamp across the room
 lights instantly.
 
-11
-00:00:28,509 --> 00:00:31,623
+9
+00:00:34,325 --> 00:00:37,439
 What actually moves through the wire is
 electric current.
 
-12
-00:00:32,773 --> 00:00:35,867
+10
+00:00:38,589 --> 00:00:41,683
 Current is the rate at which charge flows
 past a point.
 
-13
-00:00:36,317 --> 00:00:41,965
+11
+00:00:42,133 --> 00:00:47,781
 Current equals charge divided by time, and
 it's measured in amperes. One ampere is
 
-14
-00:00:41,965 --> 00:00:43,549
+12
+00:00:47,781 --> 00:00:49,365
 one coulomb per second.
 
-15
-00:00:44,699 --> 00:00:47,707
+13
+00:00:50,515 --> 00:00:53,523
 In a metal wire, the moving charges are
 electrons.
 
-16
-00:00:48,157 --> 00:00:52,920
+14
+00:00:53,973 --> 00:00:58,736
 By convention, current points the way
 positive charge would move: out of the
 
-17
-00:00:52,920 --> 00:00:56,242
+15
+00:00:58,736 --> 00:01:02,058
 positive terminal, and opposite to the
 electron flow.
 
-18
-00:00:57,392 --> 00:01:01,232
+16
+00:01:03,208 --> 00:01:07,048
 Charge only flows when there's a potential
 difference across the wire.
 
-19
-00:01:01,682 --> 00:01:06,610
+17
+00:01:07,498 --> 00:01:12,426
 A battery provides it. Its emf is the
 energy it gives to each coulomb of charge.
 
-20
-00:01:07,760 --> 00:01:12,133
+18
+00:01:13,576 --> 00:01:17,949
 The electrons themselves drift slowly,
 less than a millimeter each second.
 
-21
-00:01:12,583 --> 00:01:17,738
+19
+00:01:18,399 --> 00:01:23,554
 But the electric field is set up through
 the whole wire almost instantly, so every
 
-22
-00:01:17,738 --> 00:01:19,687
+20
+00:01:23,554 --> 00:01:25,503
 electron starts moving at once.
 
-23
-00:01:20,837 --> 00:01:24,379
+21
+00:01:26,653 --> 00:01:30,195
 Here's an example. A current of two
 amperes flows for one minute.
 
-24
-00:01:24,829 --> 00:01:29,496
+22
+00:01:30,645 --> 00:01:35,312
 The charge is current times time: two
 times sixty, which is one hundred twenty
 
-25
-00:01:29,496 --> 00:01:30,034
+23
+00:01:35,312 --> 00:01:35,850
 coulombs.
 
-26
-00:01:31,184 --> 00:01:32,549
+24
+00:01:37,000 --> 00:01:38,365
 Now try one yourself.
 
-27
-00:01:32,999 --> 00:01:37,735
+25
+00:01:38,815 --> 00:01:43,551
 Thirty coulombs of charge pass through a
 bulb in twelve seconds. Find the current.
 
-28
-00:01:38,185 --> 00:01:39,380
+26
+00:01:44,001 --> 00:01:45,196
 Pause the video now.
 
-29
-00:01:39,830 --> 00:01:43,073
+27
+00:01:45,646 --> 00:01:48,889
 Thirty divided by twelve is two point five
 amperes.
 
-30
-00:01:43,373 --> 00:01:46,530
+28
+00:01:49,189 --> 00:01:52,346
 Now let's work through a complete example,
 step by step.
 
-31
-00:01:47,680 --> 00:01:52,992
+29
+00:01:53,496 --> 00:01:58,808
 A phone charger delivers a steady current
 of one point five amperes for two hours.
 
-32
-00:01:53,442 --> 00:01:57,823
+30
+00:01:59,258 --> 00:02:03,639
 Find the total charge delivered, and the
 number of electrons that passed through
 
-33
-00:01:57,823 --> 00:01:58,370
+31
+00:02:03,639 --> 00:02:04,186
 the cable.
 
-34
-00:01:59,520 --> 00:02:02,592
+32
+00:02:05,336 --> 00:02:08,408
 Charge is current times time, with the
 time in seconds.
 
-35
-00:02:03,042 --> 00:02:05,965
+33
+00:02:08,858 --> 00:02:11,781
 Each electron carries the elementary
 charge, e.
 
-36
-00:02:07,115 --> 00:02:11,936
+34
+00:02:12,931 --> 00:02:17,752
 Two hours is two times thirty six hundred:
 seven thousand two hundred seconds.
 
-37
-00:02:12,386 --> 00:02:17,276
+35
+00:02:18,202 --> 00:02:23,092
 One point five times seven thousand two
 hundred is ten thousand eight hundred
 
-38
-00:02:17,276 --> 00:02:17,848
+36
+00:02:23,092 --> 00:02:23,664
 coulombs.
 
-39
-00:02:18,298 --> 00:02:23,162
+37
+00:02:24,114 --> 00:02:28,978
 Divide by e: about six point eight times
 ten to the twenty second electrons.
 
-40
-00:02:24,312 --> 00:02:29,351
+38
+00:02:30,128 --> 00:02:35,167
 The charger delivers about eleven thousand
 coulombs, carried by nearly seventy
 
-41
-00:02:29,351 --> 00:02:31,096
+39
+00:02:35,167 --> 00:02:36,912
 billion trillion electrons.
 
-42
-00:02:31,546 --> 00:02:35,044
+40
+00:02:37,362 --> 00:02:40,860
 That's a huge number of electrons, each
 one drifting slowly.
 
-43
-00:02:35,494 --> 00:02:38,140
+41
+00:02:41,310 --> 00:02:43,956
 Tip: always convert the time to seconds
 first.
 
-44
-00:02:38,590 --> 00:02:41,640
+42
+00:02:44,406 --> 00:02:47,456
 Tip: an ampere is a coulomb per second,
 not a coulomb.
 
-45
-00:02:42,790 --> 00:02:47,905
+43
+00:02:48,606 --> 00:02:53,721
 Your turn. A current of zero point two
 amperes flows for five minutes. Find the
 
-46
-00:02:47,905 --> 00:02:48,358
+44
+00:02:53,721 --> 00:02:54,174
 charge.
 
-47
-00:02:48,808 --> 00:02:50,003
+45
+00:02:54,624 --> 00:02:55,819
 Pause the video now.
 
-48
-00:02:50,453 --> 00:02:55,442
+46
+00:02:56,269 --> 00:03:01,258
 Five minutes is three hundred seconds.
 Zero point two times three hundred is
 
-49
-00:02:55,442 --> 00:02:56,426
+47
+00:03:01,258 --> 00:03:02,242
 sixty coulombs.
 
-50
-00:02:56,726 --> 00:02:59,478
+48
+00:03:02,542 --> 00:03:05,294
 A real circuit is a tangle of wires and
 parts.
 
-51
-00:02:59,928 --> 00:03:03,491
+49
+00:03:05,744 --> 00:03:09,307
 A schematic turns it into a clean diagram
 anyone can read.
 
-52
-00:03:04,641 --> 00:03:05,942
+50
+00:03:10,457 --> 00:03:11,758
 Each part has a symbol.
 
-53
-00:03:06,392 --> 00:03:12,085
+51
+00:03:12,208 --> 00:03:17,901
 A battery is a long line and a short line.
 A resistor is a zigzag. A bulb is a circle
 
-54
-00:03:12,085 --> 00:03:15,501
+52
+00:03:17,901 --> 00:03:21,317
 with a cross, and a switch is a gap that
 can close.
 
-55
-00:03:16,651 --> 00:03:18,187
+53
+00:03:22,467 --> 00:03:24,003
 Current needs a complete loop.
 
-56
-00:03:18,637 --> 00:03:23,181
+54
+00:03:24,453 --> 00:03:28,997
 Open the switch, and the loop is broken,
 so the current stops everywhere at once.
 
-57
-00:03:24,331 --> 00:03:28,982
+55
+00:03:30,147 --> 00:03:34,798
 In a simple circuit, the battery raises
 the potential, and the resistor drops it.
 
-58
-00:03:29,432 --> 00:03:34,310
+56
+00:03:35,248 --> 00:03:40,126
 Ideal wires have no resistance, so every
 point on one wire is at the same
 
-59
-00:03:34,310 --> 00:03:34,979
+57
+00:03:40,126 --> 00:03:40,795
 potential.
 
-60
-00:03:36,129 --> 00:03:37,345
+58
+00:03:41,945 --> 00:03:43,161
 Current isn't used up.
 
-61
-00:03:37,795 --> 00:03:43,254
+59
+00:03:43,611 --> 00:03:49,070
 The same current flows into a bulb and out
 of it. What the bulb takes away is energy,
 
-62
-00:03:43,254 --> 00:03:43,960
+60
+00:03:49,070 --> 00:03:49,776
 not charge.
 
-63
-00:03:45,110 --> 00:03:49,377
+61
+00:03:50,926 --> 00:03:55,193
 A short circuit is a path with almost no
 resistance across the battery.
 
-64
-00:03:49,827 --> 00:03:53,112
+62
+00:03:55,643 --> 00:03:58,928
 The current becomes very large, and the
 wires can overheat.
 
-65
-00:03:54,262 --> 00:03:55,627
+63
+00:04:00,078 --> 00:04:01,443
 Now try one yourself.
 
-66
-00:03:56,077 --> 00:04:01,467
+64
+00:04:01,893 --> 00:04:07,283
 A battery, a closed switch and a bulb form
 one loop. The current entering the bulb is
 
-67
-00:04:01,467 --> 00:04:05,208
+65
+00:04:07,283 --> 00:04:11,024
 zero point four amperes. Find the current
 leaving the bulb.
 
-68
-00:04:05,658 --> 00:04:06,853
+66
+00:04:11,474 --> 00:04:12,669
 Pause the video now.
 
-69
-00:04:07,303 --> 00:04:11,228
+67
+00:04:13,119 --> 00:04:17,044
 It's the same: zero point four amperes.
 Current isn't used up.
 
-70
-00:04:11,528 --> 00:04:14,685
+68
+00:04:17,344 --> 00:04:20,501
 Now let's work through a complete example,
 step by step.
 
-71
-00:04:15,835 --> 00:04:20,791
+69
+00:04:21,651 --> 00:04:26,607
 A six volt battery, a switch, and two
 identical bulbs are connected in a single
 
-72
-00:04:20,791 --> 00:04:21,105
+70
+00:04:26,607 --> 00:04:26,921
 loop.
 
-73
-00:04:21,555 --> 00:04:26,121
+71
+00:04:27,371 --> 00:04:31,937
 With the switch closed, the current
 leaving the battery is zero point two five
 
-74
-00:04:26,121 --> 00:04:26,589
+72
+00:04:31,937 --> 00:04:32,405
 amperes.
 
-75
-00:04:27,039 --> 00:04:31,509
+73
+00:04:32,855 --> 00:04:37,325
 Find the current and voltage for each
 bulb. Then find what changes when the
 
-76
-00:04:31,509 --> 00:04:32,522
+74
+00:04:37,325 --> 00:04:38,338
 switch is opened.
 
-77
-00:04:33,672 --> 00:04:36,467
+75
+00:04:39,488 --> 00:04:42,283
 In a single loop, the current is the same
 everywhere.
 
-78
-00:04:36,917 --> 00:04:39,263
+76
+00:04:42,733 --> 00:04:45,079
 The battery's voltage is shared by the
 bulbs.
 
-79
-00:04:39,713 --> 00:04:41,399
+77
+00:04:45,529 --> 00:04:47,215
 An open switch breaks the loop.
 
-80
-00:04:42,549 --> 00:04:47,007
+78
+00:04:48,365 --> 00:04:52,823
 There's only one path, so each bulb
 carries zero point two five amperes.
 
-81
-00:04:47,457 --> 00:04:52,300
+79
+00:04:53,273 --> 00:04:58,116
 The bulbs are identical, so they split the
 six volts equally: three volts each.
 
-82
-00:04:52,750 --> 00:04:57,059
+80
+00:04:58,566 --> 00:05:02,875
 Open the switch, and the current is zero
 everywhere. Both bulbs go dark.
 
-83
-00:04:57,509 --> 00:05:02,738
+81
+00:05:03,325 --> 00:05:08,554
 With no current, there's no voltage across
 either bulb. The whole six volts appears
 
-84
-00:05:02,738 --> 00:05:04,187
+82
+00:05:08,554 --> 00:05:10,003
 across the open switch.
 
-85
-00:05:05,337 --> 00:05:10,468
+83
+00:05:11,153 --> 00:05:16,284
 Closed: zero point two five amperes and
 three volts for each bulb. Open: no
 
-86
-00:05:10,468 --> 00:05:13,273
+84
+00:05:16,284 --> 00:05:19,089
 current, and six volts across the switch.
 
-87
-00:05:13,723 --> 00:05:17,605
+85
+00:05:19,539 --> 00:05:23,421
 Current is the same before and after each
 bulb. It isn't used up.
 
-88
-00:05:18,055 --> 00:05:21,554
+86
+00:05:23,871 --> 00:05:27,370
 Tip: a switch anywhere in a single loop
 controls the whole loop.
 
-89
-00:05:22,004 --> 00:05:25,993
+87
+00:05:27,820 --> 00:05:31,809
 Tip: an open switch has voltage across it,
 but no current through it.
 
-90
-00:05:27,143 --> 00:05:31,754
+88
+00:05:32,959 --> 00:05:37,570
 Your turn. In the same loop, with the
 switch closed, one bulb burns out, leaving
 
-91
-00:05:31,754 --> 00:05:34,290
+89
+00:05:37,570 --> 00:05:40,106
 a gap. What's the current in the other
 bulb?
 
-92
-00:05:34,740 --> 00:05:35,935
+90
+00:05:40,556 --> 00:05:41,751
 Pause the video now.
 
-93
-00:05:36,385 --> 00:05:38,859
+91
+00:05:42,201 --> 00:05:44,675
 The loop is broken, so the current is
 zero.
 
-94
-00:05:39,160 --> 00:05:43,811
+92
+00:05:44,976 --> 00:05:49,627
 A thin wire in a toaster glows red, but
 the thick cord feeding it stays cool.
 
-95
-00:05:44,261 --> 00:05:45,754
+93
+00:05:50,077 --> 00:05:51,570
 The difference is resistance.
 
-96
-00:05:46,904 --> 00:05:50,744
+94
+00:05:52,720 --> 00:05:56,560
 Resistance measures how hard it is to push
 current through an object.
 
-97
-00:05:51,194 --> 00:05:56,015
+95
+00:05:57,010 --> 00:06:01,831
 It equals the potential difference divided
 by the current, and it's measured in ohms.
 
-98
-00:05:57,165 --> 00:06:01,787
+96
+00:06:02,981 --> 00:06:07,603
 Ohm's law says that for many materials,
 current is proportional to potential
 
-99
-00:06:01,787 --> 00:06:02,456
+97
+00:06:07,603 --> 00:06:08,272
 difference.
 
-100
-00:06:02,906 --> 00:06:07,344
+98
+00:06:08,722 --> 00:06:13,160
 Current equals potential difference
 divided by resistance. The graph of
 
-101
-00:06:07,344 --> 00:06:10,031
+99
+00:06:13,160 --> 00:06:15,847
 current against voltage is a straight
 line.
 
-102
-00:06:11,181 --> 00:06:14,104
+100
+00:06:16,997 --> 00:06:19,920
 Resistance depends on the object's shape
 and material.
 
-103
-00:06:14,554 --> 00:06:19,738
+101
+00:06:20,370 --> 00:06:25,554
 Resistance equals resistivity, times
 length, divided by cross-sectional area.
 
-104
-00:06:20,888 --> 00:06:24,707
+102
+00:06:26,704 --> 00:06:30,523
 So a longer wire has more resistance, and
 a thicker wire has less.
 
-105
-00:06:25,157 --> 00:06:30,231
+103
+00:06:30,973 --> 00:06:36,047
 Resistivity, rho, is a property of the
 material. It's tiny for copper, and huge
 
-106
-00:06:30,231 --> 00:06:30,938
+104
+00:06:36,047 --> 00:06:36,754
 for rubber.
 
-107
-00:06:32,088 --> 00:06:33,816
+105
+00:06:37,904 --> 00:06:39,632
 Not everything obeys Ohm's law.
 
-108
-00:06:34,266 --> 00:06:38,511
+106
+00:06:40,082 --> 00:06:44,327
 A bulb's filament heats up, and its
 resistance rises, so its graph curves.
 
-109
-00:06:39,661 --> 00:06:41,027
+107
+00:06:45,477 --> 00:06:46,843
 Now try one yourself.
 
-110
-00:06:41,477 --> 00:06:46,366
+108
+00:06:47,293 --> 00:06:52,182
 A wire has a resistance of eight ohms.
 It's replaced by a wire of the same
 
-111
-00:06:46,366 --> 00:06:50,991
+109
+00:06:52,182 --> 00:06:56,807
 material, twice as long, with twice the
 area. Find the new resistance.
 
-112
-00:06:51,441 --> 00:06:52,636
+110
+00:06:57,257 --> 00:06:58,452
 Pause the video now.
 
-113
-00:06:53,086 --> 00:06:57,202
+111
+00:06:58,902 --> 00:07:03,018
 Doubling the length doubles it, and
 doubling the area halves it. It stays
 
-114
-00:06:57,202 --> 00:06:57,822
+112
+00:07:03,018 --> 00:07:03,638
 eight ohms.
 
-115
-00:06:58,122 --> 00:07:01,279
+113
+00:07:03,938 --> 00:07:07,095
 Now let's work through a complete example,
 step by step.
 
-116
-00:07:02,429 --> 00:07:07,774
+114
+00:07:08,245 --> 00:07:13,590
 A copper wire is twenty meters long, with
 a cross-sectional area of one times ten to
 
-117
-00:07:07,774 --> 00:07:09,683
+115
+00:07:13,590 --> 00:07:15,499
 the minus sixth square meters.
 
-118
-00:07:10,133 --> 00:07:15,262
+116
+00:07:15,949 --> 00:07:21,078
 The resistivity of copper is one point
 seven times ten to the minus eighth ohm
 
-119
-00:07:15,262 --> 00:07:15,722
+117
+00:07:21,078 --> 00:07:21,538
 meters.
 
-120
-00:07:16,172 --> 00:07:20,587
+118
+00:07:21,988 --> 00:07:26,403
 Find the wire's resistance, and the
 current when one point seven volts is
 
-121
-00:07:20,587 --> 00:07:21,676
+119
+00:07:26,403 --> 00:07:27,492
 applied across it.
 
-122
-00:07:22,826 --> 00:07:25,535
+120
+00:07:28,642 --> 00:07:31,351
 Resistance comes from the resistivity and
 the shape.
 
-123
-00:07:25,985 --> 00:07:27,607
+121
+00:07:31,801 --> 00:07:33,423
 Then Ohm's law gives the current.
 
-124
-00:07:28,757 --> 00:07:32,703
+122
+00:07:34,573 --> 00:07:38,519
 Rho times L is three point four times ten
 to the minus seventh.
 
-125
-00:07:33,153 --> 00:07:36,225
+123
+00:07:38,969 --> 00:07:42,041
 Divide by the area: zero point three four
 ohms.
 
-126
-00:07:36,675 --> 00:07:41,561
+124
+00:07:42,491 --> 00:07:47,377
 One point seven volts, over zero point
 three four ohms, is five amperes.
 
-127
-00:07:42,711 --> 00:07:47,916
+125
+00:07:48,527 --> 00:07:53,732
 The wire's resistance is zero point three
 four ohms, and it carries five amperes.
 
-128
-00:07:48,366 --> 00:07:53,422
+126
+00:07:54,182 --> 00:07:59,238
 Even twenty meters of copper has less than
 one ohm. That's why it's used for wiring.
 
-129
-00:07:53,872 --> 00:07:57,349
+127
+00:07:59,688 --> 00:08:03,165
 Tip: the area is the cross-section, not
 the surface of the wire.
 
-130
-00:07:57,799 --> 00:08:02,770
+128
+00:08:03,615 --> 00:08:08,586
 Tip: resistivity belongs to the material.
 Resistance belongs to the object.
 
-131
-00:08:03,920 --> 00:08:09,055
+129
+00:08:09,736 --> 00:08:14,871
 Your turn. A heating wire has a resistance
 of ten ohms. Find the current when it's
 
-132
-00:08:09,055 --> 00:08:10,683
+130
+00:08:14,871 --> 00:08:16,499
 connected to twelve volts.
 
-133
-00:08:11,133 --> 00:08:12,327
+131
+00:08:16,949 --> 00:08:18,143
 Pause the video now.
 
-134
-00:08:12,777 --> 00:08:15,359
+132
+00:08:18,593 --> 00:08:21,175
 Twelve over ten is one point two amperes.
 
-135
-00:08:15,658 --> 00:08:19,818
+133
+00:08:21,474 --> 00:08:25,634
 A sixty watt bulb and a hundred watt bulb
 plug into the same outlet.
 
-136
-00:08:20,268 --> 00:08:24,996
+134
+00:08:26,084 --> 00:08:30,812
 The number tells you how fast each one
 turns electrical energy into light and
 
-137
-00:08:24,996 --> 00:08:25,303
+135
+00:08:30,812 --> 00:08:31,119
 heat.
 
-138
-00:08:26,453 --> 00:08:28,522
+136
+00:08:32,269 --> 00:08:34,338
 Power is the rate of energy transfer.
 
-139
-00:08:28,972 --> 00:08:34,559
+137
+00:08:34,788 --> 00:08:40,375
 Each coulomb loses an energy of delta V,
 and I coulombs pass each second. So power
 
-140
-00:08:34,559 --> 00:08:37,420
+138
+00:08:40,375 --> 00:08:43,236
 equals current times potential difference.
 
-141
-00:08:38,570 --> 00:08:41,727
+139
+00:08:44,386 --> 00:08:47,543
 Combine that with Ohm's law, and you get
 two more forms.
 
-142
-00:08:42,177 --> 00:08:46,741
+140
+00:08:47,993 --> 00:08:52,557
 Power equals current squared times
 resistance, and power equals potential
 
-143
-00:08:46,741 --> 00:08:49,367
+141
+00:08:52,557 --> 00:08:55,183
 difference squared, divided by resistance.
 
-144
-00:08:50,517 --> 00:08:52,309
+142
+00:08:56,333 --> 00:08:58,125
 Energy is power times time.
 
-145
-00:08:52,759 --> 00:08:57,687
+143
+00:08:58,575 --> 00:09:03,503
 Electric companies bill in kilowatt-hours:
 one kilowatt, running for one hour.
 
-146
-00:08:58,837 --> 00:09:01,503
+144
+00:09:04,653 --> 00:09:07,319
 A real battery has internal resistance, r.
 
-147
-00:09:01,953 --> 00:09:06,860
+145
+00:09:07,769 --> 00:09:12,676
 Its terminal voltage is the emf, minus
 current times r. The more current you
 
-148
-00:09:06,860 --> 00:09:09,249
+146
+00:09:12,676 --> 00:09:15,065
 draw, the lower the terminal voltage.
 
-149
-00:09:10,399 --> 00:09:12,405
+147
+00:09:16,215 --> 00:09:18,221
 For bulbs, brightness follows power.
 
-150
-00:09:12,855 --> 00:09:17,096
+148
+00:09:18,671 --> 00:09:22,912
 With the same current, the larger
 resistance is brighter. With the same
 
-151
-00:09:17,096 --> 00:09:19,724
+149
+00:09:22,912 --> 00:09:25,540
 voltage, the smaller resistance is
 brighter.
 
-152
-00:09:20,874 --> 00:09:22,239
+150
+00:09:26,690 --> 00:09:28,055
 Now try one yourself.
 
-153
-00:09:22,689 --> 00:09:27,473
+151
+00:09:28,505 --> 00:09:33,289
 A heater draws five amperes from a one
 hundred twenty volt outlet. Find its
 
-154
-00:09:27,473 --> 00:09:29,132
+152
+00:09:33,289 --> 00:09:34,948
 power, and its resistance.
 
-155
-00:09:29,582 --> 00:09:30,777
+153
+00:09:35,398 --> 00:09:36,593
 Pause the video now.
 
-156
-00:09:31,227 --> 00:09:36,363
+154
+00:09:37,043 --> 00:09:42,179
 Power is five times one hundred twenty:
 six hundred watts. Resistance is one
 
-157
-00:09:36,363 --> 00:09:39,269
+155
+00:09:42,179 --> 00:09:45,085
 hundred twenty over five: twenty four
 ohms.
 
-158
-00:09:39,570 --> 00:09:42,727
+156
+00:09:45,386 --> 00:09:48,543
 Now let's work through a complete example,
 step by step.
 
-159
-00:09:43,877 --> 00:09:48,869
+157
+00:09:49,693 --> 00:09:54,685
 A hair dryer is rated at twelve hundred
 watts on a one hundred twenty volt outlet.
 
-160
-00:09:49,319 --> 00:09:54,290
+158
+00:09:55,135 --> 00:10:00,106
 It runs for fifteen minutes. Electricity
 costs twenty cents per kilowatt-hour.
 
-161
-00:09:54,740 --> 00:09:58,217
+159
+00:10:00,556 --> 00:10:04,033
 Find the current, the resistance, the
 energy used, and the cost.
 
-162
-00:09:59,367 --> 00:10:01,202
+160
+00:10:05,183 --> 00:10:07,018
 Power is current times voltage.
 
-163
-00:10:01,652 --> 00:10:03,764
+161
+00:10:07,468 --> 00:10:09,580
 Resistance is voltage over current.
 
-164
-00:10:04,214 --> 00:10:06,006
+162
+00:10:10,030 --> 00:10:11,822
 Energy is power times time.
 
-165
-00:10:07,156 --> 00:10:10,484
+163
+00:10:12,972 --> 00:10:16,300
 Twelve hundred over one hundred twenty is
 ten amperes.
 
-166
-00:10:10,934 --> 00:10:14,433
+164
+00:10:16,750 --> 00:10:20,249
 One hundred twenty volts over ten amperes
 is twelve ohms.
 
-167
-00:10:14,883 --> 00:10:20,204
+165
+00:10:20,699 --> 00:10:26,020
 Fifteen minutes is nine hundred seconds.
 Twelve hundred times nine hundred is one
 
-168
-00:10:20,204 --> 00:10:22,307
+166
+00:10:26,020 --> 00:10:28,123
 point zero eight million joules.
 
-169
-00:10:22,757 --> 00:10:27,644
+167
+00:10:28,573 --> 00:10:33,460
 In kilowatt-hours, that's one point two
 kilowatts, times a quarter of an hour:
 
-170
-00:10:27,644 --> 00:10:28,709
+168
+00:10:33,460 --> 00:10:34,525
 zero point three.
 
-171
-00:10:29,159 --> 00:10:31,612
+169
+00:10:34,975 --> 00:10:37,428
 At twenty cents each, the cost is six
 cents.
 
-172
-00:10:32,762 --> 00:10:37,716
+170
+00:10:38,578 --> 00:10:43,532
 The dryer draws ten amperes, has a
 resistance of twelve ohms, and uses zero
 
-173
-00:10:37,716 --> 00:10:41,018
+171
+00:10:43,532 --> 00:10:46,834
 point three kilowatt-hours, which costs
 six cents.
 
-174
-00:10:41,468 --> 00:10:46,503
+172
+00:10:47,284 --> 00:10:52,319
 Ten amperes is a lot. Two dryers on one
 household circuit can trip the breaker.
 
-175
-00:10:46,953 --> 00:10:50,281
+173
+00:10:52,769 --> 00:10:56,097
 Tip: a kilowatt-hour is a unit of energy,
 not power.
 
-176
-00:10:50,731 --> 00:10:55,445
+174
+00:10:56,547 --> 00:11:01,261
 Tip: check with a second formula. Ten
 squared, times twelve, is twelve hundred
 
-177
-00:10:55,445 --> 00:10:55,808
+175
+00:11:01,261 --> 00:11:01,624
 watts.
 
-178
-00:10:56,958 --> 00:11:02,470
+176
+00:11:02,774 --> 00:11:08,286
 Your turn. A battery has an emf of nine
 volts, and an internal resistance of zero
 
-179
-00:11:02,470 --> 00:11:07,369
+177
+00:11:08,286 --> 00:11:13,185
 point five ohms. Find its terminal voltage
 when it supplies two amperes.
 
-180
-00:11:07,819 --> 00:11:09,013
+178
+00:11:13,635 --> 00:11:14,829
 Pause the video now.
 
-181
-00:11:09,463 --> 00:11:12,941
+179
+00:11:15,279 --> 00:11:18,757
 Nine, minus two times zero point five, is
 eight volts.
 
-182
-00:11:13,240 --> 00:11:17,933
+180
+00:11:19,056 --> 00:11:23,749
 Old holiday lights went dark when one bulb
 failed. The lights in your house don't.
 
-183
-00:11:18,383 --> 00:11:20,303
+181
+00:11:24,199 --> 00:11:26,119
 The difference is series and parallel.
 
-184
-00:11:21,453 --> 00:11:25,315
+182
+00:11:27,269 --> 00:11:31,131
 Resistors in series share one path, so
 they carry the same current.
 
-185
-00:11:25,765 --> 00:11:30,906
+183
+00:11:31,581 --> 00:11:36,722
 The voltages add, and the equivalent
 resistance is the sum: R one plus R two.
 
-186
-00:11:32,056 --> 00:11:36,821
+184
+00:11:37,872 --> 00:11:42,637
 Resistors in parallel connect across the
 same two points, so they have the same
 
-187
-00:11:36,821 --> 00:11:37,304
+185
+00:11:42,637 --> 00:11:43,120
 voltage.
 
-188
-00:11:37,754 --> 00:11:41,210
+186
+00:11:43,570 --> 00:11:47,026
 The currents add, and the reciprocals of
 the resistances add.
 
-189
-00:11:42,360 --> 00:11:45,773
+187
+00:11:48,176 --> 00:11:51,589
 Adding a resistor in series raises the
 total resistance.
 
-190
-00:11:46,223 --> 00:11:49,487
+188
+00:11:52,039 --> 00:11:55,303
 Adding one in parallel lowers it, below
 the smallest branch.
 
-191
-00:11:50,637 --> 00:11:53,091
+189
+00:11:56,453 --> 00:11:58,907
 For a compound circuit, simplify in steps.
 
-192
-00:11:53,541 --> 00:11:58,529
+190
+00:11:59,357 --> 00:12:04,345
 Replace each parallel group with one
 resistor, then add the series parts, until
 
-193
-00:11:58,529 --> 00:11:59,855
+191
+00:12:04,345 --> 00:12:05,671
 one resistor is left.
 
-194
-00:12:01,005 --> 00:12:02,093
+192
+00:12:06,821 --> 00:12:07,909
 Then work backward.
 
-195
-00:12:02,543 --> 00:12:07,105
+193
+00:12:08,359 --> 00:12:12,921
 Find the total current from the battery,
 then the voltage across each part, then
 
-196
-00:12:07,105 --> 00:12:08,645
+194
+00:12:12,921 --> 00:12:14,461
 the current in each branch.
 
-197
-00:12:09,795 --> 00:12:11,160
+195
+00:12:15,611 --> 00:12:16,976
 Now try one yourself.
 
-198
-00:12:11,610 --> 00:12:17,171
+196
+00:12:17,426 --> 00:12:22,987
 A six ohm and a three ohm resistor are in
 parallel, and that pair is in series with
 
-199
-00:12:17,171 --> 00:12:20,655
+197
+00:12:22,987 --> 00:12:26,471
 a four ohm resistor. Find the equivalent
 resistance.
 
-200
-00:12:21,105 --> 00:12:22,300
+198
+00:12:26,921 --> 00:12:28,116
 Pause the video now.
 
-201
-00:12:22,750 --> 00:12:27,187
+199
+00:12:28,566 --> 00:12:33,003
 Six and three in parallel make two ohms.
 Two plus four is six ohms.
 
-202
-00:12:27,488 --> 00:12:30,645
+200
+00:12:33,304 --> 00:12:36,461
 Now let's work through a complete example,
 step by step.
 
-203
-00:12:31,795 --> 00:12:35,955
+201
+00:12:37,611 --> 00:12:41,771
 A twelve volt battery is connected to a
 two ohm resistor, R one.
 
-204
-00:12:36,405 --> 00:12:41,682
+202
+00:12:42,221 --> 00:12:47,498
 That's in series with a parallel pair: R
 two is six ohms, and R three is twelve
 
-205
-00:12:41,682 --> 00:12:42,016
+203
+00:12:47,498 --> 00:12:47,832
 ohms.
 
-206
-00:12:42,466 --> 00:12:47,095
+204
+00:12:48,282 --> 00:12:52,911
 Find the equivalent resistance, and the
 current and voltage for every resistor.
 
-207
-00:12:48,245 --> 00:12:49,995
+205
+00:12:54,061 --> 00:12:55,811
 Combine the parallel pair first.
 
-208
-00:12:50,445 --> 00:12:52,002
+206
+00:12:56,261 --> 00:12:57,818
 Then add the series resistor.
 
-209
-00:12:52,452 --> 00:12:54,116
+207
+00:12:58,268 --> 00:12:59,932
 Then work backward with Ohm's law.
 
-210
-00:12:55,266 --> 00:13:00,130
+208
+00:13:01,082 --> 00:13:05,946
 One sixth plus one twelfth is three
 twelfths, so R two three is four ohms.
 
-211
-00:13:00,580 --> 00:13:02,308
+209
+00:13:06,396 --> 00:13:08,124
 Two plus four is six ohms.
 
-212
-00:13:02,758 --> 00:13:07,601
+210
+00:13:08,574 --> 00:13:13,417
 Twelve volts over six ohms is two amperes.
 All of it flows through R one.
 
-213
-00:13:08,051 --> 00:13:13,267
+211
+00:13:13,867 --> 00:13:19,083
 R one drops two times two: four volts.
 That leaves eight volts for the parallel
 
-214
-00:13:13,267 --> 00:13:13,597
+212
+00:13:19,083 --> 00:13:19,413
 pair.
 
-215
-00:13:14,047 --> 00:13:19,620
+213
+00:13:19,863 --> 00:13:25,436
 Eight over six is one point three three
 amperes. Eight over twelve is zero point
 
-216
-00:13:19,620 --> 00:13:20,874
+214
+00:13:25,436 --> 00:13:26,690
 six seven amperes.
 
-217
-00:13:22,024 --> 00:13:27,980
+215
+00:13:27,840 --> 00:13:33,796
 The equivalent resistance is six ohms. R
 one carries two amperes, R two carries one
 
-218
-00:13:27,980 --> 00:13:32,285
+216
+00:13:33,796 --> 00:13:38,101
 point three three, and R three carries
 zero point six seven.
 
-219
-00:13:32,735 --> 00:13:35,765
+217
+00:13:38,551 --> 00:13:41,581
 The branch currents add up to two amperes,
 as they must.
 
-220
-00:13:36,215 --> 00:13:40,055
+218
+00:13:42,031 --> 00:13:45,871
 Tip: in parallel, the smaller resistor
 carries the larger current.
 
-221
-00:13:40,505 --> 00:13:44,067
+219
+00:13:46,321 --> 00:13:49,883
 Tip: don't forget to flip the fraction
 after adding reciprocals.
 
-222
-00:13:45,217 --> 00:13:50,499
+220
+00:13:51,033 --> 00:13:56,315
 Your turn. Three thirty ohm resistors are
 connected in parallel. Find the equivalent
 
-223
-00:13:50,499 --> 00:13:51,191
+221
+00:13:56,315 --> 00:13:57,007
 resistance.
 
-224
-00:13:51,641 --> 00:13:52,835
+222
+00:13:57,457 --> 00:13:58,651
 Pause the video now.
 
-225
-00:13:53,285 --> 00:13:57,787
+223
+00:13:59,101 --> 00:14:03,603
 Three over thirty is one tenth, so the
 equivalent resistance is ten ohms.
 
-226
-00:13:58,237 --> 00:13:59,645
+224
+00:14:04,053 --> 00:14:05,461
 Next, Kirchhoff's rules.
 
-227
-00:14:00,795 --> 00:14:05,494
+225
+00:14:06,611 --> 00:14:11,310
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-228
-00:14:05,494 --> 00:14:06,853
+226
+00:14:11,310 --> 00:14:12,669
 don't miss the next one.
 

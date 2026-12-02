@@ -17,50 +17,50 @@ Course: AP Physics 2 · Unit 11: Electric Circuits · Part 1 of 2
 Previous: Electric Potential Energy, Potential and Conductors (Unit 10, Part 2)
 Next: Kirchhoff's Rules, Capacitors, RC Circuits and Meters (Unit 11, Part 2)
 
-0:00 Introduction
-0:25 Electric Current
-0:45 Conventional current
-0:57 Potential difference and emf
-1:08 Drift speed
-1:21 Example: charge from current
-1:31 Your turn
-1:43 Worked example: Charging a Phone
-2:07 Work table
-2:24 Result and tips
-2:43 Your turn
-2:57 Simple Circuits and Schematics
-3:24 Potential around a circuit
-3:54 Your turn
-4:12 Worked example: Two Bulbs and a Switch
-4:43 Work table
-5:05 Result and tips
-5:27 Your turn
-5:39 Resistance, Resistivity and Ohm's Law
-5:57 Ohm's law
-6:21 Length, area and material
-6:40 Your turn
-6:58 Worked example: A Long Copper Wire
-7:29 Work table
-7:43 Result and tips
-8:04 Your turn
-8:16 Electric Power
-8:26 P = IΔV
-8:39 Two more power equations
-8:59 Internal resistance
-9:10 Bulb brightness
-9:21 Your turn
-9:40 Worked example: Running a Hair Dryer
-10:07 Work table
-10:33 Result and tips
-10:57 Your turn
-11:13 Compound DC Circuits
-11:32 Resistors in parallel
-11:51 Simplifying a compound circuit
-12:10 Your turn
-12:27 Worked example: A Series-Parallel Circuit
-12:55 Work table
-13:22 Result and tips
-13:45 Your turn
+0:00 Can you solve this?
+0:31 Electric Current
+0:51 Conventional current
+1:03 Potential difference and emf
+1:14 Drift speed
+1:27 Example: charge from current
+1:37 Your turn
+1:49 Worked example: Charging a Phone
+2:13 Work table
+2:30 Result and tips
+2:49 Your turn
+3:03 Simple Circuits and Schematics
+3:30 Potential around a circuit
+4:00 Your turn
+4:18 Worked example: Two Bulbs and a Switch
+4:49 Work table
+5:11 Result and tips
+5:33 Your turn
+5:45 Resistance, Resistivity and Ohm's Law
+6:03 Ohm's law
+6:27 Length, area and material
+6:46 Your turn
+7:04 Worked example: A Long Copper Wire
+7:35 Work table
+7:49 Result and tips
+8:10 Your turn
+8:22 Electric Power
+8:32 P = IΔV
+8:45 Two more power equations
+9:05 Internal resistance
+9:16 Bulb brightness
+9:27 Your turn
+9:46 Worked example: Running a Hair Dryer
+10:13 Work table
+10:39 Result and tips
+11:03 Your turn
+11:19 Compound DC Circuits
+11:38 Resistors in parallel
+11:57 Simplifying a compound circuit
+12:16 Your turn
+12:33 Worked example: A Series-Parallel Circuit
+13:01 Work table
+13:28 Result and tips
+13:51 Your turn
 
 AP Physics 2, the complete course (7 units, full syllabus):
 • Unit 9: Thermodynamics

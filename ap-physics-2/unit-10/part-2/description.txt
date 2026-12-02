@@ -4,49 +4,49 @@ Course: AP Physics 2 · Unit 10: Electric Force, Field and Potential · Part 2 o
 Previous: Electric Charge, Coulomb's Law and Electric Fields (Unit 10, Part 1)
 Next: AP Physics 2, Unit 11: Electric Circuits
 
-0:00 Introduction
-0:31 Electric Potential Energy
-0:50 The sign of U
-1:18 Example: two charges
-1:34 Your turn
-1:50 Worked example: A Charge Launched by Repulsion
-2:16 The plan
-2:27 Work table
-3:01 Result and tips
-3:25 Your turn
-3:46 Electric Potential and Equipotential Lines
-4:00 Potential of a point charge
-4:12 Potential difference and energy
-4:24 Equipotential lines
-4:35 Uniform fields: E = ΔV/d
-4:46 Your turn
-5:04 Worked example: Potential Near Two Charges
-5:31 The plan
-5:43 Work table
-6:14 Result and tips
-6:39 Your turn
-6:55 Motion of Charges in Uniform Fields
-7:19 Speed from potential difference
-7:38 Example: an electron
-7:59 Your turn
-8:21 Worked example: An Electron Between Deflection Plates
-8:48 The plan
-9:05 Work table
-9:35 Result and tips
-10:02 Your turn
-10:29 Conductors and Electrostatic Shielding
-11:02 Shielding
-11:24 Your turn
-11:45 Worked example: A Charged Metal Shell
-12:04 The plan
-12:15 Work table
-12:44 Result and tips
-13:08 Your turn
-13:22 Putting it together: Accelerating a Proton
-14:01 The plan
-14:17 Work table
-15:07 Result and tips
-15:38 Your turn
+0:00 Can you solve this?
+0:26 Electric Potential Energy
+0:45 The sign of U
+1:13 Example: two charges
+1:29 Your turn
+1:45 Worked example: A Charge Launched by Repulsion
+2:11 The plan
+2:22 Work table
+2:56 Result and tips
+3:20 Your turn
+3:41 Electric Potential and Equipotential Lines
+3:55 Potential of a point charge
+4:07 Potential difference and energy
+4:19 Equipotential lines
+4:30 Uniform fields: E = ΔV/d
+4:41 Your turn
+4:59 Worked example: Potential Near Two Charges
+5:26 The plan
+5:38 Work table
+6:09 Result and tips
+6:34 Your turn
+6:50 Motion of Charges in Uniform Fields
+7:14 Speed from potential difference
+7:33 Example: an electron
+7:54 Your turn
+8:16 Worked example: An Electron Between Deflection Plates
+8:43 The plan
+9:00 Work table
+9:30 Result and tips
+9:57 Your turn
+10:24 Conductors and Electrostatic Shielding
+10:57 Shielding
+11:19 Your turn
+11:40 Worked example: A Charged Metal Shell
+11:59 The plan
+12:10 Work table
+12:39 Result and tips
+13:03 Your turn
+13:17 Putting it together: Accelerating a Proton
+13:56 The plan
+14:12 Work table
+15:02 Result and tips
+15:33 Your turn
 
 AP Physics 2, the complete course (7 units, full syllabus):
 • Unit 9: Thermodynamics
