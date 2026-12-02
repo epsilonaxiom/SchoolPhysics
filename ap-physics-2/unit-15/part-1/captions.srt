@@ -1,877 +1,876 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:05,099
+An X ray photon bounces off an electron,
+and comes out with a longer wavelength.
 
 2
-00:00:02,455 --> 00:00:07,983
-This is AP Physics 2, Unit 15, Modern
-Physics, Part 1. In this video, we'll
+00:00:05,549 --> 00:00:08,045
+How much energy did it hand to the
+electron?
 
 3
-00:00:07,983 --> 00:00:11,373
-cover four topics, each with a worked
-example.
+00:00:08,495 --> 00:00:13,508
+Five hundred seventy one electron volts,
+only about three percent of its energy.
 
 4
-00:00:11,823 --> 00:00:14,425
-Quantum Theory and Wave Particle Duality.
+00:00:13,958 --> 00:00:17,478
+By the end of this video, you'll solve it
+yourself, step by step.
 
 5
-00:00:14,875 --> 00:00:16,859
-Energy Levels and Atomic Spectra.
+00:00:18,628 --> 00:00:20,484
+This is School Physics, Explained.
 
 6
-00:00:17,309 --> 00:00:18,696
-The Photoelectric Effect.
+00:00:20,934 --> 00:00:26,924
+AP Physics 2, Unit 15, Part 1: Photons,
+Energy Levels and the Photoelectric
 
 7
-00:00:19,146 --> 00:00:20,362
-Compton Scattering.
+00:00:26,924 --> 00:00:27,483
+Effect.
 
 8
-00:00:20,812 --> 00:00:21,900
-Let's get started.
-
-9
-00:00:23,550 --> 00:00:28,139
+00:00:29,516 --> 00:00:34,105
 By nineteen hundred, physicists thought
 light was a wave, and matter was made of
 
-10
-00:00:28,139 --> 00:00:28,713
+9
+00:00:34,105 --> 00:00:34,679
 particles.
 
-11
-00:00:29,163 --> 00:00:31,787
+10
+00:00:35,129 --> 00:00:37,753
 Then a few stubborn experiments refused to
 fit.
 
-12
-00:00:32,937 --> 00:00:35,475
+11
+00:00:38,903 --> 00:00:41,441
 The first clue came from hot, glowing
 objects.
 
-13
-00:00:35,925 --> 00:00:41,076
+12
+00:00:41,891 --> 00:00:47,042
 Max Planck could only explain their colors
 by assuming that energy comes in small
 
-14
-00:00:41,076 --> 00:00:42,539
+13
+00:00:47,042 --> 00:00:48,505
 packets, called quanta.
 
-15
-00:00:43,689 --> 00:00:48,553
+14
+00:00:49,655 --> 00:00:54,519
 Einstein took the idea further: light
 itself comes in packets, called photons.
 
-16
-00:00:49,003 --> 00:00:54,999
+15
+00:00:54,969 --> 00:01:00,965
 The energy of one photon equals Planck's
 constant times its frequency: E equals h
 
-17
-00:00:54,999 --> 00:00:55,147
+16
+00:01:00,965 --> 00:01:01,113
 f.
 
-18
-00:00:56,297 --> 00:01:01,995
+17
+00:01:02,263 --> 00:01:07,961
 Since frequency is the speed of light over
 the wavelength, the photon energy is also
 
-19
-00:01:01,995 --> 00:01:03,081
+18
+00:01:07,961 --> 00:01:09,047
 h c over lambda.
 
-20
-00:01:03,531 --> 00:01:08,288
+19
+00:01:09,497 --> 00:01:14,254
 Blue light has a shorter wavelength than
 red, so each blue photon carries more
 
-21
-00:01:08,288 --> 00:01:08,715
+20
+00:01:14,254 --> 00:01:14,681
 energy.
 
-22
-00:01:09,865 --> 00:01:12,425
+21
+00:01:15,831 --> 00:01:18,391
 So is light a wave, or a particle? It's
 both.
 
-23
-00:01:12,875 --> 00:01:18,179
+22
+00:01:18,841 --> 00:01:24,145
 It spreads and interferes like a wave, but
 it delivers its energy in single photons,
 
-24
-00:01:18,179 --> 00:01:19,189
+23
+00:01:24,145 --> 00:01:25,155
 like a particle.
 
-25
-00:01:20,339 --> 00:01:25,385
+24
+00:01:26,305 --> 00:01:31,351
 Planck's constant is tiny: six point six
 three, times ten to the minus thirty
 
-26
-00:01:25,385 --> 00:01:26,761
+25
+00:01:31,351 --> 00:01:32,727
 fourth joule seconds.
 
-27
-00:01:27,211 --> 00:01:30,816
+26
+00:01:33,177 --> 00:01:36,782
 That's why we never notice single photons
 in everyday life.
 
-28
-00:01:31,966 --> 00:01:33,331
+27
+00:01:37,932 --> 00:01:39,297
 Now try one yourself.
 
-29
-00:01:33,781 --> 00:01:38,368
+28
+00:01:39,747 --> 00:01:44,334
 One photon has twice the frequency of
 another. How do their energies compare?
 
-30
-00:01:38,818 --> 00:01:40,013
+29
+00:01:44,784 --> 00:01:45,979
 Pause the video now.
 
-31
-00:01:40,463 --> 00:01:44,452
+30
+00:01:46,429 --> 00:01:50,418
 Energy is proportional to frequency, so it
 has twice the energy.
 
-32
-00:01:44,752 --> 00:01:47,909
+31
+00:01:50,718 --> 00:01:53,875
 Now let's work through a complete example,
 step by step.
 
-33
-00:01:49,059 --> 00:01:53,827
+32
+00:01:55,025 --> 00:01:59,793
 A green laser pointer emits light with a
 wavelength of five hundred thirty two
 
-34
-00:01:53,827 --> 00:01:54,499
+33
+00:01:59,793 --> 00:02:00,465
 nanometers.
 
-35
-00:01:54,949 --> 00:01:56,571
+34
+00:02:00,915 --> 00:02:02,537
 Its power is five milliwatts.
 
-36
-00:01:57,021 --> 00:02:02,741
+35
+00:02:02,987 --> 00:02:08,707
 Find the energy of one photon, in joules
 and in electron volts. Then find how many
 
-37
-00:02:02,741 --> 00:02:04,765
+36
+00:02:08,707 --> 00:02:10,731
 photons it emits each second.
 
-38
-00:02:05,915 --> 00:02:07,685
+37
+00:02:11,881 --> 00:02:13,651
 Photon energy from the wavelength.
 
-39
-00:02:08,135 --> 00:02:13,234
+38
+00:02:14,101 --> 00:02:19,200
 Power is energy per second, so divide the
 power by the energy of one photon.
 
-40
-00:02:14,384 --> 00:02:20,276
+39
+00:02:20,350 --> 00:02:26,242
 h times c is six point six three times ten
 to the minus thirty fourth, times three
 
-41
-00:02:20,276 --> 00:02:26,096
+40
+00:02:26,242 --> 00:02:32,062
 times ten to the eighth: one point nine
 nine times ten to the minus twenty fifth.
 
-42
-00:02:26,546 --> 00:02:32,172
+41
+00:02:32,512 --> 00:02:38,138
 Divide by five point three two times ten
 to the minus seventh meters: three point
 
-43
-00:02:32,172 --> 00:02:35,783
+42
+00:02:38,138 --> 00:02:41,749
 seven four times ten to the minus
 nineteenth joules.
 
-44
-00:02:36,233 --> 00:02:41,587
+43
+00:02:42,199 --> 00:02:47,553
 Divide by one point six times ten to the
 minus nineteenth, to get two point three
 
-45
-00:02:41,587 --> 00:02:42,975
+44
+00:02:47,553 --> 00:02:48,941
 three electron volts.
 
-46
-00:02:43,425 --> 00:02:49,088
+45
+00:02:49,391 --> 00:02:55,054
 Five milliwatts is zero point zero zero
 five joules per second. Divided by the
 
-47
-00:02:49,088 --> 00:02:54,970
+46
+00:02:55,054 --> 00:03:00,936
 photon energy, that's one point three four
 times ten to the sixteenth photons per
 
-48
-00:02:54,970 --> 00:02:55,478
+47
+00:03:00,936 --> 00:03:01,444
 second.
 
-49
-00:02:56,628 --> 00:03:01,913
+48
+00:03:02,594 --> 00:03:07,879
 Each photon carries two point three three
 electron volts, and the laser emits about
 
-50
-00:03:01,913 --> 00:03:04,841
+49
+00:03:07,879 --> 00:03:10,807
 thirteen million billion of them every
 second.
 
-51
-00:03:05,291 --> 00:03:08,449
+50
+00:03:11,257 --> 00:03:14,415
 With that many photons, the beam looks
 perfectly smooth.
 
-52
-00:03:08,899 --> 00:03:14,313
+51
+00:03:14,865 --> 00:03:20,279
 Tip: a handy shortcut is that h c equals
 twelve hundred forty electron volt
 
-53
-00:03:14,313 --> 00:03:15,107
+52
+00:03:20,279 --> 00:03:21,073
 nanometers.
 
-54
-00:03:15,557 --> 00:03:18,949
+53
+00:03:21,523 --> 00:03:24,915
 Tip: convert nanometers to meters when you
 work in joules.
 
-55
-00:03:20,099 --> 00:03:25,052
+54
+00:03:26,065 --> 00:03:31,018
 Your turn. Use the shortcut to find the
 energy, in electron volts, of a photon
 
-56
-00:03:25,052 --> 00:03:28,291
+55
+00:03:31,018 --> 00:03:34,257
 with a wavelength of six hundred twenty
 nanometers.
 
-57
-00:03:28,741 --> 00:03:29,935
+56
+00:03:34,707 --> 00:03:35,901
 Pause the video now.
 
-58
-00:03:30,385 --> 00:03:34,823
+57
+00:03:36,351 --> 00:03:40,789
 Twelve hundred forty over six hundred
 twenty is two electron volts.
 
-59
-00:03:35,122 --> 00:03:40,541
+58
+00:03:41,088 --> 00:03:46,507
 A neon sign glows red. Hydrogen glows
 pink. Sodium streetlights glow yellow.
 
-60
-00:03:40,991 --> 00:03:44,383
+59
+00:03:46,957 --> 00:03:50,349
 Every element has its own set of colors,
 like a fingerprint.
 
-61
-00:03:45,533 --> 00:03:49,586
+60
+00:03:51,499 --> 00:03:55,552
 Pass the light of a glowing gas through a
 prism, and you don't get a rainbow.
 
-62
-00:03:50,036 --> 00:03:52,937
+61
+00:03:56,002 --> 00:03:58,903
 You get a few sharp lines, called an
 emission spectrum.
 
-63
-00:03:54,087 --> 00:03:58,917
+62
+00:04:00,053 --> 00:04:04,883
 The reason is that an electron in an atom
 can only have certain energies, called
 
-64
-00:03:58,917 --> 00:03:59,762
+63
+00:04:04,883 --> 00:04:05,728
 energy levels.
 
-65
-00:04:00,212 --> 00:04:04,009
+64
+00:04:06,178 --> 00:04:09,975
 The lowest one is the ground state. The
 others are excited states.
 
-66
-00:04:05,159 --> 00:04:10,194
+65
+00:04:11,125 --> 00:04:16,160
 When an electron drops from a higher level
 to a lower one, the atom emits a photon.
 
-67
-00:04:10,644 --> 00:04:14,335
+66
+00:04:16,610 --> 00:04:20,301
 The photon's energy equals the difference
 between the two levels.
 
-68
-00:04:15,485 --> 00:04:18,471
+67
+00:04:21,451 --> 00:04:24,437
 An atom can also absorb a photon, and jump
 up.
 
-69
-00:04:18,921 --> 00:04:23,657
+68
+00:04:24,887 --> 00:04:29,623
 But only if the photon's energy exactly
 matches the gap between two levels.
 
-70
-00:04:24,807 --> 00:04:29,738
+69
+00:04:30,773 --> 00:04:35,704
 For hydrogen, the energy levels are
 negative thirteen point six electron
 
-71
-00:04:29,738 --> 00:04:31,655
+70
+00:04:35,704 --> 00:04:37,621
 volts, divided by n squared.
 
-72
-00:04:32,105 --> 00:04:36,201
+71
+00:04:38,071 --> 00:04:42,167
 The energies are negative because the
 electron is bound to the atom.
 
-73
-00:04:37,351 --> 00:04:38,717
+72
+00:04:43,317 --> 00:04:44,683
 Now try one yourself.
 
-74
-00:04:39,167 --> 00:04:44,520
+73
+00:04:45,133 --> 00:04:50,486
 An electron drops from a level at negative
 three electron volts, to a level at
 
-75
-00:04:44,520 --> 00:04:48,639
+74
+00:04:50,486 --> 00:04:54,605
 negative five electron volts. Find the
 energy of the photon.
 
-76
-00:04:49,089 --> 00:04:50,283
+75
+00:04:55,055 --> 00:04:56,249
 Pause the video now.
 
-77
-00:04:50,733 --> 00:04:55,427
+76
+00:04:56,699 --> 00:05:01,393
 The difference is two electron volts, so
 the photon carries two electron volts.
 
-78
-00:04:55,727 --> 00:04:58,884
+77
+00:05:01,693 --> 00:05:04,850
 Now let's work through a complete example,
 step by step.
 
-79
-00:05:00,034 --> 00:05:04,984
+78
+00:05:06,000 --> 00:05:10,950
 An electron in a hydrogen atom drops from
 the third energy level to the second.
 
-80
-00:05:05,434 --> 00:05:09,018
+79
+00:05:11,400 --> 00:05:14,984
 Find the energy of the photon that's
 emitted, and its wavelength.
 
-81
-00:05:10,168 --> 00:05:11,725
+80
+00:05:16,134 --> 00:05:17,691
 Hydrogen's energy levels.
 
-82
-00:05:12,175 --> 00:05:14,052
+81
+00:05:18,141 --> 00:05:20,018
 The photon carries away the difference.
 
-83
-00:05:14,502 --> 00:05:17,297
+82
+00:05:20,468 --> 00:05:23,263
 Then the wavelength comes from h c over
 the energy.
 
-84
-00:05:18,447 --> 00:05:23,970
+83
+00:05:24,413 --> 00:05:29,936
 For n equals three: negative thirteen
 point six over nine, which is negative one
 
-85
-00:05:23,970 --> 00:05:26,042
+84
+00:05:29,936 --> 00:05:32,008
 point five one electron volts.
 
-86
-00:05:26,492 --> 00:05:31,901
+85
+00:05:32,458 --> 00:05:37,867
 For n equals two: negative thirteen point
 six over four, which is negative three
 
-87
-00:05:31,901 --> 00:05:33,660
+86
+00:05:37,867 --> 00:05:39,626
 point four electron volts.
 
-88
-00:05:34,110 --> 00:05:39,668
+87
+00:05:40,076 --> 00:05:45,634
 The difference is negative one point five
 one, minus negative three point four: one
 
-89
-00:05:39,668 --> 00:05:41,811
+88
+00:05:45,634 --> 00:05:47,777
 point eight nine electron volts.
 
-90
-00:05:42,261 --> 00:05:47,680
+89
+00:05:48,227 --> 00:05:53,646
 Twelve hundred forty over one point eight
 nine is six hundred fifty six nanometers.
 
-91
-00:05:48,830 --> 00:05:53,527
+90
+00:05:54,796 --> 00:05:59,493
 The photon has an energy of one point
 eight nine electron volts, and a
 
-92
-00:05:53,527 --> 00:05:56,680
+91
+00:05:59,493 --> 00:06:02,646
 wavelength of six hundred fifty six
 nanometers.
 
-93
-00:05:57,130 --> 00:06:00,373
+92
+00:06:03,096 --> 00:06:06,339
 That's red light: the brightest visible
 line of hydrogen.
 
-94
-00:06:00,823 --> 00:06:04,300
+93
+00:06:06,789 --> 00:06:10,266
 Tip: subtract carefully. The levels are
 negative numbers.
 
-95
-00:06:04,750 --> 00:06:07,438
+94
+00:06:10,716 --> 00:06:13,404
 Tip: the photon energy is always positive.
 
-96
-00:06:08,588 --> 00:06:13,484
+95
+00:06:14,554 --> 00:06:19,450
 Your turn. How much energy does it take to
 remove the electron completely from a
 
-97
-00:06:13,484 --> 00:06:15,564
+96
+00:06:19,450 --> 00:06:21,530
 hydrogen atom in its ground state?
 
-98
-00:06:16,014 --> 00:06:17,209
+97
+00:06:21,980 --> 00:06:23,175
 Pause the video now.
 
-99
-00:06:17,659 --> 00:06:22,874
+98
+00:06:23,625 --> 00:06:28,840
 The ground state is at negative thirteen
 point six electron volts, so it takes
 
-100
-00:06:22,874 --> 00:06:25,147
+99
+00:06:28,840 --> 00:06:31,113
 thirteen point six electron volts.
 
-101
-00:06:25,447 --> 00:06:29,159
+100
+00:06:31,413 --> 00:06:35,125
 Shine light on a metal, and electrons can
 fly off its surface.
 
-102
-00:06:29,609 --> 00:06:33,449
+101
+00:06:35,575 --> 00:06:39,415
 The details of how that happens won
 Einstein his Nobel Prize.
 
-103
-00:06:34,599 --> 00:06:39,346
+102
+00:06:40,565 --> 00:06:45,312
 Experiments showed something strange.
 Below a certain frequency, no electrons
 
-104
-00:06:39,346 --> 00:06:41,874
+103
+00:06:45,312 --> 00:06:47,840
 come out, no matter how bright the light.
 
-105
-00:06:42,324 --> 00:06:46,987
+104
+00:06:48,290 --> 00:06:52,953
 A wave model can't explain that. A
 brighter wave should always deliver more
 
-106
-00:06:46,987 --> 00:06:47,422
+105
+00:06:52,953 --> 00:06:53,388
 energy.
 
-107
-00:06:48,572 --> 00:06:53,159
+106
+00:06:54,538 --> 00:06:59,125
 Einstein's explanation: each electron
 absorbs one single photon.
 
-108
-00:06:53,609 --> 00:06:57,641
+107
+00:06:59,575 --> 00:07:03,607
 If that photon doesn't have enough energy,
 the electron stays put.
 
-109
-00:06:58,791 --> 00:07:03,463
+108
+00:07:04,757 --> 00:07:09,429
 The minimum energy needed to free an
 electron is called the work function, phi.
 
-110
-00:07:03,913 --> 00:07:05,129
+109
+00:07:09,879 --> 00:07:11,095
 It depends on the metal.
 
-111
-00:07:06,279 --> 00:07:08,946
+110
+00:07:12,245 --> 00:07:14,912
 Any energy left over becomes kinetic
 energy.
 
-112
-00:07:09,396 --> 00:07:13,214
+111
+00:07:15,362 --> 00:07:19,180
 So the maximum kinetic energy equals h f
 minus phi.
 
-113
-00:07:14,364 --> 00:07:19,655
+112
+00:07:20,330 --> 00:07:25,621
 The lowest frequency that works is the
 threshold frequency: phi divided by h.
 
-114
-00:07:20,105 --> 00:07:24,670
+113
+00:07:26,071 --> 00:07:30,636
 Brighter light means more photons, so more
 electrons, but not faster ones.
 
-115
-00:07:25,820 --> 00:07:27,186
+114
+00:07:31,786 --> 00:07:33,152
 Now try one yourself.
 
-116
-00:07:27,636 --> 00:07:33,294
+115
+00:07:33,602 --> 00:07:39,260
 Photons with an energy of five electron
 volts strike a metal with a work function
 
-117
-00:07:33,294 --> 00:07:38,324
+116
+00:07:39,260 --> 00:07:44,290
 of two electron volts. Find the maximum
 kinetic energy of the electrons.
 
-118
-00:07:38,774 --> 00:07:39,968
+117
+00:07:44,740 --> 00:07:45,934
 Pause the video now.
 
-119
-00:07:40,418 --> 00:07:42,850
+118
+00:07:46,384 --> 00:07:48,816
 Five minus two is three electron volts.
 
-120
-00:07:43,150 --> 00:07:46,307
+119
+00:07:49,116 --> 00:07:52,273
 Now let's work through a complete example,
 step by step.
 
-121
-00:07:47,457 --> 00:07:52,108
+120
+00:07:53,423 --> 00:07:58,074
 Violet light with a wavelength of four
 hundred nanometers shines on sodium.
 
-122
-00:07:52,558 --> 00:07:56,547
+121
+00:07:58,524 --> 00:08:02,513
 The work function of sodium is two point
 two eight electron volts.
 
-123
-00:07:56,997 --> 00:08:02,119
+122
+00:08:02,963 --> 00:08:08,085
 Find the maximum kinetic energy of the
 electrons, and the longest wavelength that
 
-124
-00:08:02,119 --> 00:08:04,016
+123
+00:08:08,085 --> 00:08:09,982
 can free any electrons at all.
 
-125
-00:08:05,166 --> 00:08:06,574
+124
+00:08:11,132 --> 00:08:12,540
 Find the photon energy.
 
-126
-00:08:07,024 --> 00:08:08,475
+125
+00:08:12,990 --> 00:08:14,441
 Subtract the work function.
 
-127
-00:08:08,925 --> 00:08:12,850
+126
+00:08:14,891 --> 00:08:18,816
 At the threshold, the photon energy just
 equals the work function.
 
-128
-00:08:14,000 --> 00:08:18,864
+127
+00:08:19,966 --> 00:08:24,830
 Twelve hundred forty over four hundred is
 three point one electron volts.
 
-129
-00:08:19,314 --> 00:08:24,198
+128
+00:08:25,280 --> 00:08:30,164
 Three point one, minus two point two
 eight, is zero point eight two electron
 
-130
-00:08:24,198 --> 00:08:24,583
+129
+00:08:30,164 --> 00:08:30,549
 volts.
 
-131
-00:08:25,033 --> 00:08:29,986
+130
+00:08:30,999 --> 00:08:35,952
 For the threshold, twelve hundred forty
 over two point two eight is five hundred
 
-132
-00:08:29,986 --> 00:08:31,348
+131
+00:08:35,952 --> 00:08:37,314
 forty four nanometers.
 
-133
-00:08:32,498 --> 00:08:37,876
+132
+00:08:38,464 --> 00:08:43,842
 The fastest electrons leave with zero
 point eight two electron volts. Light with
 
-134
-00:08:37,876 --> 00:08:43,186
+133
+00:08:43,842 --> 00:08:49,152
 a wavelength longer than five hundred
 forty four nanometers frees no electrons.
 
-135
-00:08:43,636 --> 00:08:48,863
+134
+00:08:49,602 --> 00:08:54,829
 So green and violet light work on sodium,
 but red light never does, however bright.
 
-136
-00:08:49,313 --> 00:08:53,558
+135
+00:08:55,279 --> 00:08:59,524
 Tip: keep everything in electron volts,
 and the arithmetic stays simple.
 
-137
-00:08:54,008 --> 00:08:57,613
+136
+00:08:59,974 --> 00:09:03,579
 Tip: brightness changes how many
 electrons, not how fast.
 
-138
-00:08:58,763 --> 00:09:03,845
+137
+00:09:04,729 --> 00:09:09,811
 Your turn. The same violet light is made
 twice as bright. What is the maximum
 
-139
-00:09:03,845 --> 00:09:05,099
+138
+00:09:09,811 --> 00:09:11,065
 kinetic energy now?
 
-140
-00:09:05,549 --> 00:09:06,744
+139
+00:09:11,515 --> 00:09:12,710
 Pause the video now.
 
-141
-00:09:07,194 --> 00:09:13,125
+140
+00:09:13,160 --> 00:09:19,091
 Still zero point eight two electron volts.
 Each photon has the same energy as before.
 
-142
-00:09:13,425 --> 00:09:18,560
+141
+00:09:19,391 --> 00:09:24,526
 If light comes in particles, can a photon
 bounce off an electron, like one billiard
 
-143
-00:09:18,560 --> 00:09:19,612
+142
+00:09:24,526 --> 00:09:25,578
 ball off another?
 
-144
-00:09:20,062 --> 00:09:23,390
+143
+00:09:26,028 --> 00:09:29,356
 In nineteen twenty three, Arthur Compton
 showed that it can.
 
-145
-00:09:24,540 --> 00:09:27,462
+144
+00:09:30,506 --> 00:09:33,428
 A photon has no mass, but it does carry
 momentum.
 
-146
-00:09:27,912 --> 00:09:31,795
+145
+00:09:33,878 --> 00:09:37,761
 Its momentum equals Planck's constant
 divided by its wavelength.
 
-147
-00:09:32,945 --> 00:09:36,614
+146
+00:09:38,911 --> 00:09:42,580
 Compton fired X rays at electrons that
 were nearly at rest.
 
-148
-00:09:37,064 --> 00:09:41,160
+147
+00:09:43,030 --> 00:09:47,126
 The X rays scattered off in a new
 direction, and the electrons recoiled.
 
-149
-00:09:42,310 --> 00:09:44,998
+148
+00:09:48,276 --> 00:09:50,964
 The collision obeys the same laws as any
 other.
 
-150
-00:09:45,448 --> 00:09:48,307
+149
+00:09:51,414 --> 00:09:54,273
 Momentum is conserved, and energy is
 conserved.
 
-151
-00:09:49,457 --> 00:09:53,894
+150
+00:09:55,423 --> 00:09:59,860
 The electron gains kinetic energy, so the
 photon must lose energy.
 
-152
-00:09:54,344 --> 00:09:58,120
+151
+00:10:00,310 --> 00:10:04,086
 Lower energy means a lower frequency, and
 a longer wavelength.
 
-153
-00:09:59,270 --> 00:10:02,534
+152
+00:10:05,236 --> 00:10:08,500
 The larger the scattering angle, the
 bigger the wavelength shift.
 
-154
-00:10:02,984 --> 00:10:07,806
+153
+00:10:08,950 --> 00:10:13,772
 This was direct evidence that light
 carries momentum, just as a particle does.
 
-155
-00:10:08,956 --> 00:10:10,321
+154
+00:10:14,922 --> 00:10:16,287
 Now try one yourself.
 
-156
-00:10:10,771 --> 00:10:15,854
+155
+00:10:16,737 --> 00:10:21,820
 In Compton scattering, is the wavelength
 of the scattered photon longer, shorter,
 
-157
-00:10:15,854 --> 00:10:17,235
+156
+00:10:21,820 --> 00:10:23,201
 or the same as before?
 
-158
-00:10:17,685 --> 00:10:18,880
+157
+00:10:23,651 --> 00:10:24,846
 Pause the video now.
 
-159
-00:10:19,330 --> 00:10:22,850
+158
+00:10:25,296 --> 00:10:28,816
 Longer. The photon gave some of its energy
 to the electron.
 
-160
-00:10:23,150 --> 00:10:26,307
+159
+00:10:29,116 --> 00:10:32,273
 Now let's work through a complete example,
 step by step.
 
-161
-00:10:27,457 --> 00:10:33,452
+160
+00:10:33,423 --> 00:10:39,418
 An X ray photon has a wavelength of zero
 point zero seven one zero nanometers.
 
-162
-00:10:33,902 --> 00:10:39,003
+161
+00:10:39,868 --> 00:10:44,969
 It scatters off an electron at rest, and
 leaves with a wavelength of zero point
 
-163
-00:10:39,003 --> 00:10:41,134
+162
+00:10:44,969 --> 00:10:47,100
 zero seven three four nanometers.
 
-164
-00:10:41,584 --> 00:10:46,557
+163
+00:10:47,550 --> 00:10:52,523
 Find the photon's momentum before the
 collision, and the kinetic energy given to
 
-165
-00:10:46,557 --> 00:10:47,365
+164
+00:10:52,523 --> 00:10:53,331
 the electron.
 
-166
-00:10:48,515 --> 00:10:49,774
+165
+00:10:54,481 --> 00:10:55,740
 Photon momentum.
 
-167
-00:10:50,224 --> 00:10:54,235
+166
+00:10:56,190 --> 00:11:00,201
 Energy is conserved, so the electron gains
 what the photon loses.
 
-168
-00:10:54,685 --> 00:10:56,541
+167
+00:11:00,651 --> 00:11:02,507
 Photon energies from the wavelengths.
 
-169
-00:10:57,691 --> 00:11:03,275
+168
+00:11:03,657 --> 00:11:09,241
 Six point six three times ten to the minus
 thirty fourth, over seven point one times
 
-170
-00:11:03,275 --> 00:11:08,661
+169
+00:11:09,241 --> 00:11:14,627
 ten to the minus eleventh meters, is nine
 point three four times ten to the minus
 
-171
-00:11:08,661 --> 00:11:11,387
+170
+00:11:14,627 --> 00:11:17,353
 twenty fourth kilogram meters per second.
 
-172
-00:11:11,837 --> 00:11:17,264
+171
+00:11:17,803 --> 00:11:23,230
 Before: twelve hundred forty over zero
 point zero seven one zero is seventeen
 
-173
-00:11:17,264 --> 00:11:20,647
+172
+00:11:23,230 --> 00:11:26,613
 thousand four hundred sixty five electron
 volts.
 
-174
-00:11:21,097 --> 00:11:26,270
+173
+00:11:27,063 --> 00:11:32,236
 After: twelve hundred forty over zero
 point zero seven three four is sixteen
 
-175
-00:11:26,270 --> 00:11:29,673
+174
+00:11:32,236 --> 00:11:35,639
 thousand eight hundred ninety four
 electron volts.
 
-176
-00:11:30,123 --> 00:11:33,409
+175
+00:11:36,089 --> 00:11:39,375
 The difference is five hundred seventy one
 electron volts.
 
-177
-00:11:34,559 --> 00:11:40,038
+176
+00:11:40,525 --> 00:11:46,004
 The photon's momentum is nine point three
 four times ten to the minus twenty fourth
 
-178
-00:11:40,038 --> 00:11:45,187
+177
+00:11:46,004 --> 00:11:51,153
 kilogram meters per second, and the
 electron recoils with five hundred seventy
 
-179
-00:11:45,187 --> 00:11:46,441
+178
+00:11:51,153 --> 00:11:52,407
 one electron volts.
 
-180
-00:11:46,891 --> 00:11:50,113
+179
+00:11:52,857 --> 00:11:56,079
 The photon lost only about three percent
 of its energy.
 
-181
-00:11:50,563 --> 00:11:55,128
+180
+00:11:56,529 --> 00:12:01,094
 Tip: a longer wavelength after the
 collision means the photon lost energy.
 
-182
-00:11:55,578 --> 00:11:59,567
+181
+00:12:01,544 --> 00:12:05,533
 Tip: treat it like any collision. Conserve
 energy and momentum.
 
-183
-00:12:00,717 --> 00:12:05,517
+182
+00:12:06,683 --> 00:12:11,483
 Your turn. A photon's wavelength is cut in
 half. What happens to its momentum?
 
-184
-00:12:05,967 --> 00:12:07,162
+183
+00:12:11,933 --> 00:12:13,128
 Pause the video now.
 
-185
-00:12:07,612 --> 00:12:10,172
+184
+00:12:13,578 --> 00:12:16,138
 Momentum is h over lambda, so it doubles.
 
-186
-00:12:10,622 --> 00:12:11,817
+185
+00:12:16,588 --> 00:12:17,783
 Next, matter waves.
 
-187
-00:12:12,967 --> 00:12:17,666
+186
+00:12:18,933 --> 00:12:23,632
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-188
-00:12:17,666 --> 00:12:19,025
+187
+00:12:23,632 --> 00:12:24,991
 don't miss the next one.
 

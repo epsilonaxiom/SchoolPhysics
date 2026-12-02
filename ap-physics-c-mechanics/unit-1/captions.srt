@@ -1,1344 +1,1329 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:05,547
+A particle's acceleration changes with
+time: six t in x, and minus two in y.
 
 2
-00:00:02,455 --> 00:00:08,328
-This is AP Physics C: Mechanics, Unit 1,
-Kinematics with Calculus. In this video,
+00:00:05,997 --> 00:00:09,346
+Where is it at the moment its x velocity
+reaches zero?
 
 3
-00:00:08,328 --> 00:00:12,098
-we'll cover five topics, each with a
-worked example.
+00:00:09,796 --> 00:00:12,868
+At two seconds, it is twenty meters from
+the origin.
 
 4
-00:00:12,548 --> 00:00:15,940
-Position, Velocity and Acceleration as
-Derivatives.
+00:00:13,318 --> 00:00:16,838
+By the end of this video, you'll solve it
+yourself, step by step.
 
 5
-00:00:16,390 --> 00:00:18,993
-Integrating to Find Velocity and Position.
+00:00:17,988 --> 00:00:19,844
+This is School Physics, Explained.
 
 6
-00:00:19,443 --> 00:00:21,811
-Motion with Non Constant Acceleration.
+00:00:20,294 --> 00:00:24,454
+AP Physics C: Mechanics, Unit 1:
+Kinematics with Calculus.
 
 7
-00:00:22,261 --> 00:00:25,290
-Vectors in 2D and 3D: The Dot Product.
-
-8
-00:00:25,740 --> 00:00:27,553
-Projectile and Relative Motion.
-
-9
-00:00:28,003 --> 00:00:31,758
-And at the end, one bigger problem that
-puts the whole unit together.
-
-10
-00:00:32,208 --> 00:00:33,296
-Let's get started.
-
-11
-00:00:34,933 --> 00:00:39,457
+00:00:26,299 --> 00:00:30,823
 A car's speedometer doesn't show your
 average speed for the trip. It shows your
 
-12
-00:00:39,457 --> 00:00:40,373
+8
+00:00:30,823 --> 00:00:31,739
 speed right now.
 
-13
-00:00:40,823 --> 00:00:44,215
+9
+00:00:32,189 --> 00:00:35,581
 To describe motion at a single instant, we
 need calculus.
 
-14
-00:00:45,365 --> 00:00:50,058
+10
+00:00:36,731 --> 00:00:41,424
 Average velocity is the change in
 position, divided by the time interval.
 
-15
-00:00:50,508 --> 00:00:54,626
+11
+00:00:41,874 --> 00:00:45,992
 On a position-time graph, that's the slope
 of a line between two points.
 
-16
-00:00:55,776 --> 00:01:00,960
+12
+00:00:47,142 --> 00:00:52,326
 Now shrink the time interval toward zero.
 The line between the two points becomes
 
-17
-00:01:00,960 --> 00:01:02,048
+13
+00:00:52,326 --> 00:00:53,414
 the tangent line.
 
-18
-00:01:02,498 --> 00:01:07,910
+14
+00:00:53,864 --> 00:00:59,276
 Its slope is the instantaneous velocity:
 the derivative of position with respect to
 
-19
-00:01:07,910 --> 00:01:08,236
+15
+00:00:59,276 --> 00:00:59,602
 time.
 
-20
-00:01:09,386 --> 00:01:14,126
+16
+00:01:00,752 --> 00:01:05,492
 In the same way, acceleration is the
 derivative of velocity with respect to
 
-21
-00:01:14,126 --> 00:01:14,442
+17
+00:01:05,492 --> 00:01:05,808
 time.
 
-22
-00:01:14,892 --> 00:01:17,410
+18
+00:01:06,258 --> 00:01:08,776
 That makes it the second derivative of
 position.
 
-23
-00:01:18,560 --> 00:01:21,845
+19
+00:01:09,926 --> 00:01:13,211
 Most of the time, the only rule you need
 is the power rule.
 
-24
-00:01:22,295 --> 00:01:26,604
+20
+00:01:13,661 --> 00:01:17,970
 The derivative of t to the n, is n times t
 to the n minus one.
 
-25
-00:01:27,754 --> 00:01:33,344
+21
+00:01:19,120 --> 00:01:24,710
 Take x equals three t squared, plus two t.
 The velocity is six t plus two.
 
-26
-00:01:33,794 --> 00:01:37,356
+22
+00:01:25,160 --> 00:01:28,722
 Differentiate again, and the acceleration
 is six: a constant.
 
-27
-00:01:38,506 --> 00:01:39,872
+23
+00:01:29,872 --> 00:01:31,238
 Now try one yourself.
 
-28
-00:01:40,322 --> 00:01:46,422
+24
+00:01:31,688 --> 00:01:37,788
 A particle's position is x equals four t
 cubed, in meters. Find its velocity at t
 
-29
-00:01:46,422 --> 00:01:47,852
+25
+00:01:37,788 --> 00:01:39,218
 equals two seconds.
 
-30
-00:01:48,302 --> 00:01:49,497
+26
+00:01:39,668 --> 00:01:40,863
 Pause the video now.
 
-31
-00:01:49,947 --> 00:01:54,827
+27
+00:01:41,313 --> 00:01:46,193
 The velocity is twelve t squared. At two
 seconds, that's forty eight meters per
 
-32
-00:01:54,827 --> 00:01:55,259
+28
+00:01:46,193 --> 00:01:46,625
 second.
 
-33
-00:01:55,559 --> 00:01:58,716
+29
+00:01:46,925 --> 00:01:50,082
 Now let's work through a complete example,
 step by step.
 
-34
-00:01:59,866 --> 00:02:05,907
+30
+00:01:51,232 --> 00:01:57,273
 A particle moves along the x axis. Its
 position, in meters, is two t cubed, minus
 
-35
-00:02:05,907 --> 00:02:08,144
+31
+00:01:57,273 --> 00:01:59,510
 nine t squared, plus twelve t.
 
-36
-00:02:08,594 --> 00:02:12,071
+32
+00:01:59,960 --> 00:02:03,437
 Find its velocity and acceleration as
 functions of time.
 
-37
-00:02:12,521 --> 00:02:16,980
+33
+00:02:03,887 --> 00:02:08,346
 Then find when the particle is at rest,
 and its acceleration at those moments.
 
-38
-00:02:18,130 --> 00:02:23,249
+34
+00:02:09,496 --> 00:02:14,615
 Velocity is the derivative of position,
 and acceleration is the derivative of
 
-39
-00:02:23,249 --> 00:02:23,847
+35
+00:02:14,615 --> 00:02:15,213
 velocity.
 
-40
-00:02:24,297 --> 00:02:26,089
+36
+00:02:15,663 --> 00:02:17,455
 Use the power rule on each term.
 
-41
-00:02:26,539 --> 00:02:28,587
+37
+00:02:17,905 --> 00:02:19,953
 At rest means the velocity is zero.
 
-42
-00:02:29,737 --> 00:02:34,878
+38
+00:02:21,103 --> 00:02:26,244
 Differentiate term by term: six t squared,
 minus eighteen t, plus twelve.
 
-43
-00:02:35,328 --> 00:02:38,123
+39
+00:02:26,694 --> 00:02:29,489
 Differentiate again: twelve t minus
 eighteen.
 
-44
-00:02:38,573 --> 00:02:44,504
+40
+00:02:29,939 --> 00:02:35,870
 Set the velocity to zero, and factor: six,
 times t minus one, times t minus two.
 
-45
-00:02:44,954 --> 00:02:49,639
+41
+00:02:36,320 --> 00:02:41,005
 At one second, the acceleration is
 negative six. At two seconds, it's
 
-46
-00:02:49,639 --> 00:02:50,522
+42
+00:02:41,005 --> 00:02:41,888
 positive six.
 
-47
-00:02:51,672 --> 00:02:56,579
+43
+00:02:43,038 --> 00:02:47,945
 The particle is momentarily at rest at one
 second and at two seconds, with
 
-48
-00:02:56,579 --> 00:03:01,421
+44
+00:02:47,945 --> 00:02:52,787
 accelerations of negative six and positive
 six meters per second squared.
 
-49
-00:03:01,871 --> 00:03:05,967
+45
+00:02:53,237 --> 00:02:57,333
 At rest doesn't mean no acceleration. The
 particle is turning around.
 
-50
-00:03:06,417 --> 00:03:10,278
+46
+00:02:57,783 --> 00:03:01,644
 Tip: differentiate every term, including
 the ones that look harmless.
 
-51
-00:03:10,728 --> 00:03:14,120
+47
+00:03:02,094 --> 00:03:05,486
 Tip: the sign of the acceleration tells
 you which way it turns.
 
-52
-00:03:15,270 --> 00:03:20,049
+48
+00:03:06,636 --> 00:03:11,415
 Your turn. For the same particle, find the
 velocity at t equals three seconds.
 
-53
-00:03:20,499 --> 00:03:21,694
+49
+00:03:11,865 --> 00:03:13,060
 Pause the video now.
 
-54
-00:03:22,144 --> 00:03:26,581
+50
+00:03:13,510 --> 00:03:17,947
 Fifty four, minus fifty four, plus twelve,
 is twelve meters per second.
 
-55
-00:03:26,881 --> 00:03:30,380
+51
+00:03:18,247 --> 00:03:21,746
 A rocket's sensors record its acceleration
 at every moment.
 
-56
-00:03:30,830 --> 00:03:35,352
+52
+00:03:22,196 --> 00:03:26,718
 From that alone, the flight computer works
 out how fast it's going, and where it is.
 
-57
-00:03:36,502 --> 00:03:40,918
+53
+00:03:27,868 --> 00:03:32,284
 Differentiating takes us from position, to
 velocity, to acceleration.
 
-58
-00:03:41,368 --> 00:03:43,502
+54
+00:03:32,734 --> 00:03:34,868
 Integrating takes us back the other way.
 
-59
-00:03:44,652 --> 00:03:48,940
+55
+00:03:36,018 --> 00:03:40,306
 The change in velocity is the integral of
 acceleration over time.
 
-60
-00:03:49,390 --> 00:03:52,782
+56
+00:03:40,756 --> 00:03:44,148
 On an acceleration-time graph, that's the
 area under the curve.
 
-61
-00:03:53,932 --> 00:03:58,966
+57
+00:03:45,298 --> 00:03:50,332
 The change in position, the displacement,
 is the integral of velocity over time.
 
-62
-00:03:59,416 --> 00:04:01,912
+58
+00:03:50,782 --> 00:03:53,278
 It's the area under the velocity-time
 graph.
 
-63
-00:04:03,062 --> 00:04:08,163
+59
+00:03:54,428 --> 00:03:59,529
 An integral only gives the change. To find
 the actual value, you need an initial
 
-64
-00:04:08,163 --> 00:04:08,801
+60
+00:03:59,529 --> 00:04:00,167
 condition.
 
-65
-00:04:09,251 --> 00:04:13,775
+61
+00:04:00,617 --> 00:04:05,141
 So the velocity equals the initial
 velocity, plus the integral of the
 
-66
-00:04:13,775 --> 00:04:14,627
+62
+00:04:05,141 --> 00:04:05,993
 acceleration.
 
-67
-00:04:15,777 --> 00:04:20,940
+63
+00:04:07,143 --> 00:04:12,306
 For constant acceleration, integrate once
 to get v equals v zero plus a t.
 
-68
-00:04:21,390 --> 00:04:27,100
+64
+00:04:12,756 --> 00:04:18,466
 Integrate again, and you get x equals x
 zero, plus v zero t, plus one half a t
 
-69
-00:04:27,100 --> 00:04:31,566
+65
+00:04:18,466 --> 00:04:22,932
 squared. The kinematic equations come
 straight from calculus.
 
-70
-00:04:32,716 --> 00:04:34,081
+66
+00:04:24,082 --> 00:04:25,447
 Now try one yourself.
 
-71
-00:04:34,531 --> 00:04:39,625
+67
+00:04:25,897 --> 00:04:30,991
 A particle starts from rest, with an
 acceleration of six t, in meters per
 
-72
-00:04:39,625 --> 00:04:43,811
+68
+00:04:30,991 --> 00:04:35,177
 second squared. Find its velocity at t
 equals three seconds.
 
-73
-00:04:44,261 --> 00:04:45,456
+69
+00:04:35,627 --> 00:04:36,822
 Pause the video now.
 
-74
-00:04:45,906 --> 00:04:50,962
+70
+00:04:37,272 --> 00:04:42,328
 The integral of six t is three t squared.
 At three seconds, that's twenty seven
 
-75
-00:04:50,962 --> 00:04:52,114
+71
+00:04:42,328 --> 00:04:43,480
 meters per second.
 
-76
-00:04:52,414 --> 00:04:55,571
+72
+00:04:43,780 --> 00:04:46,937
 Now let's work through a complete example,
 step by step.
 
-77
-00:04:56,721 --> 00:05:00,711
+73
+00:04:48,087 --> 00:04:52,077
 A cart's acceleration, in meters per
 second squared, is four t.
 
-78
-00:05:01,161 --> 00:05:06,375
+74
+00:04:52,527 --> 00:04:57,741
 At t equals zero, its velocity is two
 meters per second, and its position is
 
-79
-00:05:06,375 --> 00:05:07,198
+75
+00:04:57,741 --> 00:04:58,564
 five meters.
 
-80
-00:05:07,648 --> 00:05:10,485
+76
+00:04:59,014 --> 00:05:01,851
 Find its velocity and position at three
 seconds.
 
-81
-00:05:11,635 --> 00:05:15,091
+77
+00:05:03,001 --> 00:05:06,457
 Integrate the acceleration, and add the
 initial velocity.
 
-82
-00:05:15,541 --> 00:05:18,571
+78
+00:05:06,907 --> 00:05:09,937
 Integrate the velocity, and add the
 initial position.
 
-83
-00:05:19,721 --> 00:05:24,713
+79
+00:05:11,087 --> 00:05:16,079
 The integral of four t is two t squared.
 Add the initial velocity of two.
 
-84
-00:05:25,163 --> 00:05:31,016
+80
+00:05:16,529 --> 00:05:22,382
 The integral of two, plus two t squared,
 is two t, plus two thirds t cubed. Add the
 
-85
-00:05:31,016 --> 00:05:32,779
+81
+00:05:22,382 --> 00:05:24,145
 initial position of five.
 
-86
-00:05:33,229 --> 00:05:37,837
+82
+00:05:24,595 --> 00:05:29,203
 At three seconds, the velocity is two plus
 eighteen: twenty meters per second.
 
-87
-00:05:38,287 --> 00:05:42,276
+83
+00:05:29,653 --> 00:05:33,642
 The position is five, plus six, plus
 eighteen: twenty nine meters.
 
-88
-00:05:43,426 --> 00:05:47,789
+84
+00:05:34,792 --> 00:05:39,155
 At three seconds, the cart is moving at
 twenty meters per second, and it's at
 
-89
-00:05:47,789 --> 00:05:48,866
+85
+00:05:39,155 --> 00:05:40,232
 twenty nine meters.
 
-90
-00:05:49,316 --> 00:05:54,154
+86
+00:05:40,682 --> 00:05:45,520
 The constant-acceleration formulas would
 give the wrong answer here, because the
 
-91
-00:05:54,154 --> 00:05:55,908
+87
+00:05:45,520 --> 00:05:47,274
 acceleration grows with time.
 
-92
-00:05:56,358 --> 00:05:59,622
+88
+00:05:47,724 --> 00:05:50,988
 Tip: every integration needs its own
 initial condition.
 
-93
-00:06:00,072 --> 00:06:02,227
+89
+00:05:51,438 --> 00:05:53,593
 Tip: check by differentiating your answer.
 
-94
-00:06:03,377 --> 00:06:08,707
+90
+00:05:54,743 --> 00:06:00,073
 Your turn. A particle has a velocity of
 three t squared, and starts at x equals
 
-95
-00:06:08,707 --> 00:06:11,675
+91
+00:06:00,073 --> 00:06:03,041
 one meter. Find its position at two
 seconds.
 
-96
-00:06:12,125 --> 00:06:13,320
+92
+00:06:03,491 --> 00:06:04,686
 Pause the video now.
 
-97
-00:06:13,770 --> 00:06:18,143
+93
+00:06:05,136 --> 00:06:09,509
 The position is one plus t cubed. At two
 seconds, that's nine meters.
 
-98
-00:06:18,443 --> 00:06:20,811
+94
+00:06:09,809 --> 00:06:12,177
 The kinematic equations you know have a
 catch.
 
-99
-00:06:21,261 --> 00:06:26,277
+95
+00:06:12,627 --> 00:06:17,643
 They only work when the acceleration is
 constant. When it isn't, calculus takes
 
-100
-00:06:26,277 --> 00:06:26,594
+96
+00:06:17,643 --> 00:06:17,960
 over.
 
-101
-00:06:27,744 --> 00:06:33,056
+97
+00:06:19,110 --> 00:06:24,422
 If the acceleration is given as a function
 of time, integrate it to get the velocity.
 
-102
-00:06:33,506 --> 00:06:38,302
+98
+00:06:24,872 --> 00:06:29,668
 Then integrate the velocity to get the
 position, using the initial conditions
 
-103
-00:06:38,302 --> 00:06:38,925
+99
+00:06:29,668 --> 00:06:30,291
 each time.
 
-104
-00:06:40,075 --> 00:06:44,491
+100
+00:06:31,441 --> 00:06:35,857
 To find when a particle is at its farthest
 point, look for where it turns around.
 
-105
-00:06:44,941 --> 00:06:47,010
+101
+00:06:36,307 --> 00:06:38,376
 That happens when the velocity is zero.
 
-106
-00:06:48,160 --> 00:06:50,272
+102
+00:06:39,526 --> 00:06:41,638
 Displacement and distance are different.
 
-107
-00:06:50,722 --> 00:06:55,718
+103
+00:06:42,088 --> 00:06:47,084
 If the particle turns around, the distance
 is the integral of the speed: add up each
 
-108
-00:06:55,718 --> 00:06:56,610
+104
+00:06:47,084 --> 00:06:47,976
 leg separately.
 
-109
-00:06:57,760 --> 00:07:02,603
+105
+00:06:49,126 --> 00:06:53,969
 Sometimes the acceleration depends on the
 velocity, as with air resistance.
 
-110
-00:07:03,053 --> 00:07:08,110
+106
+00:06:54,419 --> 00:06:59,476
 Then you separate the variables: put every
 v on one side, every t on the other, and
 
-111
-00:07:08,110 --> 00:07:09,389
+107
+00:06:59,476 --> 00:07:00,755
 integrate both sides.
 
-112
-00:07:10,539 --> 00:07:15,727
+108
+00:07:01,905 --> 00:07:07,093
 Sometimes the acceleration depends on
 position. The chain rule gives a useful
 
-113
-00:07:15,727 --> 00:07:16,064
+109
+00:07:07,093 --> 00:07:07,430
 form:
 
-114
-00:07:16,514 --> 00:07:22,936
+110
+00:07:07,880 --> 00:07:14,302
 acceleration equals v, times d v d x. That
 connects velocity directly to position.
 
-115
-00:07:24,086 --> 00:07:25,451
+111
+00:07:15,452 --> 00:07:16,817
 Now try one yourself.
 
-116
-00:07:25,901 --> 00:07:31,896
+112
+00:07:17,267 --> 00:07:23,262
 A particle's velocity is v equals six t,
 minus three t squared. At what time, after
 
-117
-00:07:31,896 --> 00:07:34,136
+113
+00:07:23,262 --> 00:07:25,502
 it starts, does it turn around?
 
-118
-00:07:34,586 --> 00:07:35,780
+114
+00:07:25,952 --> 00:07:27,146
 Pause the video now.
 
-119
-00:07:36,230 --> 00:07:41,972
+115
+00:07:27,596 --> 00:07:33,338
 Set the velocity to zero. Three t, times
 two minus t, is zero, so it turns around
 
-120
-00:07:41,972 --> 00:07:43,036
+116
+00:07:33,338 --> 00:07:34,402
 at two seconds.
 
-121
-00:07:43,336 --> 00:07:46,493
+117
+00:07:34,702 --> 00:07:37,859
 Now let's work through a complete example,
 step by step.
 
-122
-00:07:47,643 --> 00:07:52,802
+118
+00:07:39,009 --> 00:07:44,168
 A particle starts at the origin. Its
 velocity, in meters per second, is twelve
 
-123
-00:07:52,802 --> 00:07:54,257
+119
+00:07:44,168 --> 00:07:45,623
 minus three t squared.
 
-124
-00:07:54,707 --> 00:07:56,541
+120
+00:07:46,073 --> 00:07:47,907
 Find when it turns around, and where.
 
-125
-00:07:56,991 --> 00:08:01,213
+121
+00:07:48,357 --> 00:07:52,579
 Then find its displacement, and the
 distance it travels, in the first three
 
-126
-00:08:01,213 --> 00:08:01,663
+122
+00:07:52,579 --> 00:07:53,029
 seconds.
 
-127
-00:08:02,813 --> 00:08:05,245
+123
+00:07:54,179 --> 00:07:56,611
 It turns around when the velocity is zero.
 
-128
-00:08:05,695 --> 00:08:07,914
+124
+00:07:57,061 --> 00:07:59,280
 Position is the integral of velocity.
 
-129
-00:08:08,364 --> 00:08:11,543
+125
+00:07:59,730 --> 00:08:02,909
 For distance, add the lengths of the trip
 out and the trip back.
 
-130
-00:08:12,693 --> 00:08:18,071
+126
+00:08:04,059 --> 00:08:09,437
 Twelve minus three t squared is zero when
 t squared is four. So it turns around at
 
-131
-00:08:18,071 --> 00:08:18,858
+127
+00:08:09,437 --> 00:08:10,224
 two seconds.
 
-132
-00:08:19,308 --> 00:08:22,551
+128
+00:08:10,674 --> 00:08:13,917
 Integrate: the position is twelve t, minus
 t cubed.
 
-133
-00:08:23,001 --> 00:08:26,478
+129
+00:08:14,367 --> 00:08:17,844
 At two seconds, that's twenty four minus
 eight: sixteen meters.
 
-134
-00:08:26,928 --> 00:08:31,637
+130
+00:08:18,294 --> 00:08:23,003
 At three seconds, it's thirty six minus
 twenty seven: nine meters. That's the
 
-135
-00:08:31,637 --> 00:08:32,432
+131
+00:08:23,003 --> 00:08:23,798
 displacement.
 
-136
-00:08:32,882 --> 00:08:37,659
+132
+00:08:24,248 --> 00:08:29,025
 It went out sixteen meters, then came back
 seven. The distance is twenty three
 
-137
-00:08:37,659 --> 00:08:38,087
+133
+00:08:29,025 --> 00:08:29,453
 meters.
 
-138
-00:08:39,237 --> 00:08:44,438
+134
+00:08:30,603 --> 00:08:35,804
 The particle turns around at two seconds,
 sixteen meters out. After three seconds,
 
-139
-00:08:44,438 --> 00:08:48,688
+135
+00:08:35,804 --> 00:08:40,054
 its displacement is nine meters, but it
 has travelled twenty three.
 
-140
-00:08:49,138 --> 00:08:54,151
+136
+00:08:40,504 --> 00:08:45,517
 Displacement only cares about the start
 and the end. Distance counts every meter.
 
-141
-00:08:54,601 --> 00:08:58,143
+137
+00:08:45,967 --> 00:08:49,509
 Tip: always check for a turnaround before
 computing a distance.
 
-142
-00:08:58,593 --> 00:09:00,939
+138
+00:08:49,959 --> 00:08:52,305
 Tip: split the integral at each
 turnaround.
 
-143
-00:09:02,089 --> 00:09:06,749
+139
+00:08:53,455 --> 00:08:58,115
 Your turn. For the same particle, find the
 acceleration at the moment it turns
 
-144
-00:09:06,749 --> 00:09:07,167
+140
+00:08:58,115 --> 00:08:58,533
 around.
 
-145
-00:09:07,617 --> 00:09:08,811
+141
+00:08:58,983 --> 00:09:00,177
 Pause the video now.
 
-146
-00:09:09,261 --> 00:09:14,955
+142
+00:09:00,627 --> 00:09:06,321
 The acceleration is negative six t. At two
 seconds, that's negative twelve meters per
 
-147
-00:09:14,955 --> 00:09:15,960
+143
+00:09:06,321 --> 00:09:07,326
 second squared.
 
-148
-00:09:16,260 --> 00:09:21,805
+144
+00:09:07,626 --> 00:09:13,171
 Real motion isn't confined to a straight
 line. A drone moves forward, sideways, and
 
-149
-00:09:21,805 --> 00:09:22,873
+145
+00:09:13,171 --> 00:09:14,239
 up, all at once.
 
-150
-00:09:23,323 --> 00:09:26,161
+146
+00:09:14,689 --> 00:09:17,527
 To handle that, we need vectors in three
 dimensions.
 
-151
-00:09:27,311 --> 00:09:33,005
+147
+00:09:18,677 --> 00:09:24,371
 Any vector can be written using unit
 vectors: i hat, j hat and k hat, along the
 
-152
-00:09:33,005 --> 00:09:34,159
+148
+00:09:24,371 --> 00:09:25,525
 x, y and z axes.
 
-153
-00:09:34,609 --> 00:09:39,174
+149
+00:09:25,975 --> 00:09:30,540
 The position vector is x i hat, plus y j
 hat, plus z k hat.
 
-154
-00:09:40,324 --> 00:09:44,164
+150
+00:09:31,690 --> 00:09:35,530
 To differentiate a vector, differentiate
 each component separately.
 
-155
-00:09:44,614 --> 00:09:48,917
+151
+00:09:35,980 --> 00:09:40,283
 So the velocity vector is the derivative
 of the position vector, and the
 
-156
-00:09:48,917 --> 00:09:52,145
+152
+00:09:40,283 --> 00:09:43,511
 acceleration vector is the derivative of
 the velocity.
 
-157
-00:09:53,295 --> 00:09:58,238
+153
+00:09:44,661 --> 00:09:49,604
 The magnitude of a vector comes from the
 Pythagorean theorem, extended to three
 
-158
-00:09:58,238 --> 00:09:58,927
+154
+00:09:49,604 --> 00:09:50,293
 dimensions.
 
-159
-00:09:59,377 --> 00:10:02,641
+155
+00:09:50,743 --> 00:09:54,007
 It's the square root of the sum of the
 squares of the components.
 
-160
-00:10:03,791 --> 00:10:07,247
+156
+00:09:55,157 --> 00:09:58,613
 The dot product multiplies two vectors and
 gives a scalar.
 
-161
-00:10:07,697 --> 00:10:12,433
+157
+00:09:59,063 --> 00:10:03,799
 It equals A B cosine theta: how much one
 vector points along the other.
 
-162
-00:10:13,583 --> 00:10:20,503
+158
+00:10:04,949 --> 00:10:11,869
 In components, multiply the matching parts
 and add: A x B x, plus A y B y, plus A z B
 
-163
-00:10:20,503 --> 00:10:20,665
+159
+00:10:11,869 --> 00:10:12,031
 z.
 
-164
-00:10:21,115 --> 00:10:24,849
+160
+00:10:12,481 --> 00:10:16,215
 If the dot product is zero, the two
 vectors are perpendicular.
 
-165
-00:10:25,999 --> 00:10:27,364
+161
+00:10:17,365 --> 00:10:18,730
 Now try one yourself.
 
-166
-00:10:27,814 --> 00:10:33,967
+162
+00:10:19,180 --> 00:10:25,333
 Find the dot product of the vectors two i
 hat plus three j hat, and four i hat minus
 
-167
-00:10:33,967 --> 00:10:34,406
+163
+00:10:25,333 --> 00:10:25,772
 j hat.
 
-168
-00:10:34,856 --> 00:10:36,051
+164
+00:10:26,222 --> 00:10:27,417
 Pause the video now.
 
-169
-00:10:36,501 --> 00:10:41,488
+165
+00:10:27,867 --> 00:10:32,854
 Two times four is eight. Three times
 negative one is negative three. The dot
 
-170
-00:10:41,488 --> 00:10:42,538
+166
+00:10:32,854 --> 00:10:33,904
 product is five.
 
-171
-00:10:42,838 --> 00:10:45,995
+167
+00:10:34,204 --> 00:10:37,361
 Now let's work through a complete example,
 step by step.
 
-172
-00:10:47,145 --> 00:10:53,082
+168
+00:10:38,511 --> 00:10:44,448
 A drone's position vector, in meters, is t
 squared i hat, plus two t j hat, plus t
 
-173
-00:10:53,082 --> 00:10:53,951
+169
+00:10:44,448 --> 00:10:45,317
 cubed k hat.
 
-174
-00:10:54,401 --> 00:10:57,963
+170
+00:10:45,767 --> 00:10:49,329
 Find its velocity and acceleration vectors
 at one second.
 
-175
-00:10:58,413 --> 00:11:02,915
+171
+00:10:49,779 --> 00:10:54,281
 Then find its speed, and the angle between
 the velocity and the acceleration.
 
-176
-00:11:04,065 --> 00:11:05,771
+172
+00:10:55,431 --> 00:10:57,137
 Differentiate each component.
 
-177
-00:11:06,221 --> 00:11:08,675
+173
+00:10:57,587 --> 00:11:00,041
 The speed is the magnitude of the
 velocity.
 
-178
-00:11:09,125 --> 00:11:10,831
+174
+00:11:00,491 --> 00:11:02,197
 The dot product gives the angle.
 
-179
-00:11:11,981 --> 00:11:17,888
+175
+00:11:03,347 --> 00:11:09,254
 The velocity is two t i hat, plus two j
 hat, plus three t squared k hat. At one
 
-180
-00:11:17,888 --> 00:11:19,683
+176
+00:11:09,254 --> 00:11:11,049
 second: two, two, three.
 
-181
-00:11:20,133 --> 00:11:25,978
+177
+00:11:11,499 --> 00:11:17,344
 The acceleration is two i hat, plus six t
 k hat. At one second: two, zero, six.
 
-182
-00:11:26,428 --> 00:11:31,343
+178
+00:11:17,794 --> 00:11:22,709
 The speed is the square root of four plus
 four plus nine: the square root of
 
-183
-00:11:31,343 --> 00:11:34,641
+179
+00:11:22,709 --> 00:11:26,007
 seventeen, or four point one two meters
 per second.
 
-184
-00:11:35,091 --> 00:11:40,318
+180
+00:11:26,457 --> 00:11:31,684
 The magnitude of the acceleration is the
 square root of forty: six point three two.
 
-185
-00:11:40,768 --> 00:11:46,263
+181
+00:11:32,134 --> 00:11:37,629
 The dot product is two times two, plus two
 times zero, plus three times six: twenty
 
-186
-00:11:46,263 --> 00:11:46,528
+182
+00:11:37,629 --> 00:11:37,894
 two.
 
-187
-00:11:46,978 --> 00:11:52,644
+183
+00:11:38,344 --> 00:11:44,010
 The cosine is twenty two, over four point
 one two times six point three two: zero
 
-188
-00:11:52,644 --> 00:11:57,261
+184
+00:11:44,010 --> 00:11:48,627
 point eight four four. The angle is thirty
 two point five degrees.
 
-189
-00:11:58,411 --> 00:12:03,550
+185
+00:11:49,777 --> 00:11:54,916
 At one second, the drone's speed is four
 point one two meters per second, and its
 
-190
-00:12:03,550 --> 00:12:08,181
+186
+00:11:54,916 --> 00:11:59,547
 acceleration points thirty two point five
 degrees away from its velocity.
 
-191
-00:12:08,631 --> 00:12:13,013
+187
+00:11:59,997 --> 00:12:04,379
 The angle is less than ninety degrees, so
 the drone is speeding up, and also
 
-192
-00:12:13,013 --> 00:12:13,474
+188
+00:12:04,379 --> 00:12:04,840
 curving.
 
-193
-00:12:13,924 --> 00:12:16,783
+189
+00:12:05,290 --> 00:12:08,149
 Tip: a missing component is a zero. Don't
 skip it.
 
-194
-00:12:17,233 --> 00:12:22,754
+190
+00:12:08,599 --> 00:12:14,120
 Tip: a positive dot product of v and a
 means speeding up. Negative means slowing
 
-195
-00:12:22,754 --> 00:12:23,099
+191
+00:12:14,120 --> 00:12:14,465
 down.
 
-196
-00:12:24,249 --> 00:12:29,554
+192
+00:12:15,615 --> 00:12:20,920
 Your turn. Are the vectors three i hat
 plus four j hat, and four i hat minus
 
-197
-00:12:29,554 --> 00:12:31,439
+193
+00:12:20,920 --> 00:12:22,805
 three j hat, perpendicular?
 
-198
-00:12:31,889 --> 00:12:33,083
+194
+00:12:23,255 --> 00:12:24,449
 Pause the video now.
 
-199
-00:12:33,533 --> 00:12:38,547
+195
+00:12:24,899 --> 00:12:29,913
 The dot product is twelve minus twelve,
 which is zero. Yes, they're perpendicular.
 
-200
-00:12:38,846 --> 00:12:41,939
+196
+00:12:30,212 --> 00:12:33,305
 A quarterback throws a pass, to a receiver
 who's running.
 
-201
-00:12:42,389 --> 00:12:47,147
+197
+00:12:33,755 --> 00:12:38,513
 To understand it, we need motion in two
 dimensions, seen from two points of view.
 
-202
-00:12:48,297 --> 00:12:52,521
+198
+00:12:39,663 --> 00:12:43,887
 A projectile has a constant acceleration
 vector: g, straight down.
 
-203
-00:12:52,971 --> 00:12:57,280
+199
+00:12:44,337 --> 00:12:48,646
 Integrate once for the velocity vector,
 and again for the position vector.
 
-204
-00:12:58,430 --> 00:13:03,315
+200
+00:12:49,796 --> 00:12:54,681
 The result: horizontally, x equals v zero
 cosine theta, times t.
 
-205
-00:13:03,765 --> 00:13:09,717
+201
+00:12:55,131 --> 00:13:01,083
 Vertically, y equals v zero sine theta
 times t, minus one half g t squared.
 
-206
-00:13:10,867 --> 00:13:15,790
+202
+00:13:02,233 --> 00:13:07,156
 Eliminate the time between those two
 equations, and y becomes a quadratic
 
-207
-00:13:15,790 --> 00:13:16,734
+203
+00:13:07,156 --> 00:13:08,100
 function of x.
 
-208
-00:13:17,184 --> 00:13:18,891
+204
+00:13:08,550 --> 00:13:10,257
 That's why the path is a parabola.
 
-209
-00:13:20,041 --> 00:13:22,153
+205
+00:13:11,407 --> 00:13:13,519
 Velocity depends on who's measuring it.
 
-210
-00:13:22,603 --> 00:13:28,310
+206
+00:13:13,969 --> 00:13:19,676
 The velocity of A relative to C, equals
 the velocity of A relative to B, plus the
 
-211
-00:13:28,310 --> 00:13:30,283
+207
+00:13:19,676 --> 00:13:21,649
 velocity of B relative to C.
 
-212
-00:13:31,433 --> 00:13:35,550
+208
+00:13:22,799 --> 00:13:26,916
 A boat aims straight across a river, but
 the current carries it downstream.
 
-213
-00:13:36,000 --> 00:13:41,000
+209
+00:13:27,366 --> 00:13:32,366
 Its velocity relative to the ground is the
 vector sum of its velocity through the
 
-214
-00:13:41,000 --> 00:13:42,976
+210
+00:13:32,366 --> 00:13:34,342
 water, and the water's velocity.
 
-215
-00:13:44,126 --> 00:13:45,491
+211
+00:13:35,492 --> 00:13:36,857
 Now try one yourself.
 
-216
-00:13:45,941 --> 00:13:50,690
+212
+00:13:37,307 --> 00:13:42,056
 A boat moves at four meters per second
 relative to the water, aimed straight
 
-217
-00:13:50,690 --> 00:13:55,875
+213
+00:13:42,056 --> 00:13:47,241
 across a river. The current flows at three
 meters per second. Find the boat's speed
 
-218
-00:13:55,875 --> 00:13:57,312
+214
+00:13:47,241 --> 00:13:48,678
 relative to the ground.
 
-219
-00:13:57,762 --> 00:13:58,957
+215
+00:13:49,128 --> 00:13:50,323
 Pause the video now.
 
-220
-00:13:59,407 --> 00:14:04,527
+216
+00:13:50,773 --> 00:13:55,893
 The two velocities are perpendicular, so
 the speed is the square root of sixteen
 
-221
-00:14:04,527 --> 00:14:06,703
+217
+00:13:55,893 --> 00:13:58,069
 plus nine: five meters per second.
 
-222
-00:14:07,003 --> 00:14:10,160
+218
+00:13:58,369 --> 00:14:01,526
 Now let's work through a complete example,
 step by step.
 
-223
-00:14:11,310 --> 00:14:16,314
+219
+00:14:02,676 --> 00:14:07,680
 A ball is launched from the ground at
 twenty five meters per second, at an angle
 
-224
-00:14:16,314 --> 00:14:20,505
+220
+00:14:07,680 --> 00:14:11,871
 whose cosine is zero point six, and whose
 sine is zero point eight.
 
-225
-00:14:20,955 --> 00:14:24,347
+221
+00:14:12,321 --> 00:14:15,713
 Find its time of flight, its range, and
 its maximum height.
 
-226
-00:14:24,797 --> 00:14:29,777
+222
+00:14:16,163 --> 00:14:21,143
 Then describe the motion as seen from a
 truck driving along at fifteen meters per
 
-227
-00:14:29,777 --> 00:14:31,560
+223
+00:14:21,143 --> 00:14:22,926
 second in the same direction.
 
-228
-00:14:32,710 --> 00:14:35,206
+224
+00:14:24,076 --> 00:14:26,572
 Split the launch velocity into components.
 
-229
-00:14:35,656 --> 00:14:39,880
+225
+00:14:27,022 --> 00:14:31,246
 The position equations come from
 integrating the constant acceleration.
 
-230
-00:14:40,330 --> 00:14:43,018
+226
+00:14:31,696 --> 00:14:34,384
 For the truck's view, subtract the truck's
 velocity.
 
-231
-00:14:44,168 --> 00:14:48,216
+227
+00:14:35,534 --> 00:14:39,582
 The components are fifteen meters per
 second horizontally, and twenty
 
-232
-00:14:48,216 --> 00:14:48,861
+228
+00:14:39,582 --> 00:14:40,227
 vertically.
 
-233
-00:14:49,311 --> 00:14:55,534
+229
+00:14:40,677 --> 00:14:46,900
 It lands when y is zero again: t equals
 two v zero y over g, which is four point
 
-234
-00:14:55,534 --> 00:14:57,012
+230
+00:14:46,900 --> 00:14:48,378
 zero eight seconds.
 
-235
-00:14:57,462 --> 00:15:02,582
+231
+00:14:48,828 --> 00:14:53,948
 The range is fifteen times four point zero
 eight: sixty one point two meters.
 
-236
-00:15:03,032 --> 00:15:08,589
+232
+00:14:54,398 --> 00:14:59,955
 At the top, the vertical velocity is zero.
 The height is twenty squared, over two g:
 
-237
-00:15:08,589 --> 00:15:10,243
+233
+00:14:59,955 --> 00:15:01,609
 twenty point four meters.
 
-238
-00:15:10,693 --> 00:15:15,770
+234
+00:15:02,059 --> 00:15:07,136
 Relative to the truck, the horizontal
 velocity is fifteen minus fifteen: zero.
 
-239
-00:15:16,920 --> 00:15:22,204
+235
+00:15:08,286 --> 00:15:13,570
 The ball is in the air for four point zero
 eight seconds, travels sixty one point two
 
-240
-00:15:22,204 --> 00:15:26,928
+236
+00:15:13,570 --> 00:15:18,294
 meters, and reaches twenty point four
 meters. From the truck, it simply goes
 
-241
-00:15:26,928 --> 00:15:29,166
+237
+00:15:18,294 --> 00:15:20,532
 straight up and comes straight down.
 
-242
-00:15:29,616 --> 00:15:34,284
+238
+00:15:20,982 --> 00:15:25,650
 Both observers agree on the time and the
 height. They disagree only about the
 
-243
-00:15:34,284 --> 00:15:35,376
+239
+00:15:25,650 --> 00:15:26,742
 horizontal motion.
 
-244
-00:15:35,826 --> 00:15:40,903
+240
+00:15:27,192 --> 00:15:32,269
 Tip: the horizontal and vertical motions
 are independent. Only time links them.
 
-245
-00:15:41,353 --> 00:15:45,876
+241
+00:15:32,719 --> 00:15:37,242
 Tip: write relative velocity subscripts in
 order, so the inner ones cancel.
 
-246
-00:15:47,026 --> 00:15:51,523
+242
+00:15:38,392 --> 00:15:42,889
 Your turn. For the same ball, find its
 speed at the top of its path, as measured
 
-247
-00:15:51,523 --> 00:15:52,423
+243
+00:15:42,889 --> 00:15:43,789
 from the ground.
 
-248
-00:15:52,873 --> 00:15:54,068
+244
+00:15:44,239 --> 00:15:45,434
 Pause the video now.
 
-249
-00:15:54,518 --> 00:15:59,638
+245
+00:15:45,884 --> 00:15:51,004
 At the top, only the horizontal velocity
 remains: fifteen meters per second.
 
-250
-00:15:59,938 --> 00:16:04,675
+246
+00:15:51,304 --> 00:15:56,041
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-251
-00:16:04,675 --> 00:16:05,890
+247
+00:15:56,041 --> 00:15:57,256
 idea from this unit.
 
-252
-00:16:07,040 --> 00:16:12,627
+248
+00:15:58,406 --> 00:16:03,993
 A particle moves in the x y plane. Its
 acceleration, in meters per second
 
-253
-00:16:12,627 --> 00:16:15,765
+249
+00:16:03,993 --> 00:16:07,131
 squared, is six t i hat, minus two j hat.
 
-254
-00:16:16,215 --> 00:16:22,039
+250
+00:16:07,581 --> 00:16:13,405
 At t equals zero, it's at the origin, with
 a velocity of negative twelve i hat, plus
 
-255
-00:16:22,039 --> 00:16:22,871
+251
+00:16:13,405 --> 00:16:14,237
 eight j hat.
 
-256
-00:16:23,321 --> 00:16:28,560
+252
+00:16:14,687 --> 00:16:19,926
 Find the velocity and position vectors.
 Then find when the x velocity is zero, how
 
-257
-00:16:28,560 --> 00:16:33,670
+253
+00:16:19,926 --> 00:16:25,036
 far the particle is from the origin at
 that moment, and whether it's speeding up
 
-258
-00:16:33,670 --> 00:16:34,692
+254
+00:16:25,036 --> 00:16:26,058
 or slowing down.
 
-259
-00:16:35,842 --> 00:16:39,021
+255
+00:16:27,208 --> 00:16:30,387
 Integrate the acceleration, with the
 initial velocity.
 
-260
-00:16:39,471 --> 00:16:42,287
+256
+00:16:30,837 --> 00:16:33,653
 Integrate the velocity, with the initial
 position.
 
-261
-00:16:42,737 --> 00:16:46,683
+257
+00:16:34,103 --> 00:16:38,049
 Distance from the origin is the magnitude
 of the position vector.
 
-262
-00:16:47,133 --> 00:16:50,312
+258
+00:16:38,499 --> 00:16:41,678
 The sign of v dot a says whether the speed
 is increasing.
 
-263
-00:16:51,462 --> 00:16:52,187
+259
+00:16:42,828 --> 00:16:43,553
 Part a.
 
-264
-00:16:52,637 --> 00:16:58,616
+260
+00:16:44,003 --> 00:16:49,982
 Integrate each component. In x: three t
 squared, minus twelve. In y: eight, minus
 
-265
-00:16:58,616 --> 00:16:59,059
+261
+00:16:49,982 --> 00:16:50,425
 two t.
 
-266
-00:16:59,509 --> 00:17:00,341
+262
+00:16:50,875 --> 00:16:51,707
 Part b.
 
-267
-00:17:00,791 --> 00:17:06,871
+263
+00:16:52,157 --> 00:16:58,237
 Integrate again. In x: t cubed, minus
 twelve t. In y: eight t, minus t squared.
 
-268
-00:17:07,321 --> 00:17:08,131
+264
+00:16:58,687 --> 00:16:59,497
 Part c.
 
-269
-00:17:08,581 --> 00:17:12,805
+265
+00:16:59,947 --> 00:17:04,171
 Three t squared minus twelve is zero when
 t equals two seconds.
 
-270
-00:17:13,255 --> 00:17:18,858
+266
+00:17:04,621 --> 00:17:10,224
 At two seconds, x is eight minus twenty
 four: negative sixteen. And y is sixteen
 
-271
-00:17:18,858 --> 00:17:20,189
+267
+00:17:10,224 --> 00:17:11,555
 minus four: twelve.
 
-272
-00:17:20,639 --> 00:17:25,987
+268
+00:17:12,005 --> 00:17:17,353
 The distance from the origin is the square
 root of two fifty six plus one forty four:
 
-273
-00:17:25,987 --> 00:17:26,868
+269
+00:17:17,353 --> 00:17:18,234
 twenty meters.
 
-274
-00:17:27,318 --> 00:17:28,150
+270
+00:17:18,684 --> 00:17:19,516
 Part d.
 
-275
-00:17:28,600 --> 00:17:34,318
+271
+00:17:19,966 --> 00:17:25,684
 At two seconds, the velocity is four j
 hat, and the acceleration is twelve i hat,
 
-276
-00:17:34,318 --> 00:17:35,448
+272
+00:17:25,684 --> 00:17:26,814
 minus two j hat.
 
-277
-00:17:35,898 --> 00:17:40,862
+273
+00:17:27,264 --> 00:17:32,228
 The dot product is zero, plus four times
 negative two: negative eight. It's
 
-278
-00:17:40,862 --> 00:17:43,642
+274
+00:17:32,228 --> 00:17:35,008
 negative, so the particle is slowing down.
 
-279
-00:17:44,792 --> 00:17:49,459
+275
+00:17:36,158 --> 00:17:40,825
 At two seconds, the particle is twenty
 meters from the origin, moving at four
 
-280
-00:17:49,459 --> 00:17:52,792
+276
+00:17:40,825 --> 00:17:44,158
 meters per second in the y direction, and
 slowing down.
 
-281
-00:17:53,242 --> 00:17:58,332
+277
+00:17:44,608 --> 00:17:49,698
 Each component was handled as its own
 one-dimensional problem. The vectors just
 
-282
-00:17:58,332 --> 00:17:59,621
+278
+00:17:49,698 --> 00:17:50,987
 keep them organized.
 
-283
-00:18:00,071 --> 00:18:03,633
+279
+00:17:51,437 --> 00:17:54,999
 Tip: apply the initial conditions
 component by component.
 
-284
-00:18:04,083 --> 00:18:08,350
+280
+00:17:55,449 --> 00:17:59,716
 Tip: the x velocity being zero doesn't
 mean the particle is at rest.
 
-285
-00:18:09,500 --> 00:18:14,044
+281
+00:18:00,866 --> 00:18:05,410
 Your turn. For the same particle, at what
 time is the y velocity zero?
 
-286
-00:18:14,494 --> 00:18:15,689
+282
+00:18:05,860 --> 00:18:07,055
 Pause the video now.
 
-287
-00:18:16,139 --> 00:18:18,741
+283
+00:18:07,505 --> 00:18:10,107
 Eight minus two t is zero at four seconds.
 
-288
-00:18:19,191 --> 00:18:23,757
+284
+00:18:10,557 --> 00:18:15,123
 That completes Unit 1. Next, forces and
 Newton's laws with calculus.
 
-289
-00:18:24,907 --> 00:18:29,606
+285
+00:18:16,273 --> 00:18:20,972
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-290
-00:18:29,606 --> 00:18:30,965
+286
+00:18:20,972 --> 00:18:22,331
 don't miss the next one.
 
