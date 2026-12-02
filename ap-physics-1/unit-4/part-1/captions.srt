@@ -1,784 +1,790 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:04,910
+A racket hits a tennis ball for just six
+milliseconds, with a force that peaks at
 
 2
-00:00:02,455 --> 00:00:08,003
-This is AP Physics 1, Unit 4, Linear
-Momentum, Part 1. In this video, we'll
+00:00:04,910 --> 00:00:06,123
+six hundred newtons.
 
 3
-00:00:08,003 --> 00:00:11,479
-cover three topics, each with a worked
-example.
+00:00:06,573 --> 00:00:08,130
+How fast does the ball leave?
 
 4
-00:00:11,929 --> 00:00:13,039
-Linear Momentum.
+00:00:08,580 --> 00:00:12,826
+About forty one meters per second,
+straight from the area under the force
 
 5
-00:00:13,489 --> 00:00:15,281
-Change in Momentum and Impulse.
+00:00:12,826 --> 00:00:13,465
+time graph.
 
 6
-00:00:15,731 --> 00:00:16,925
-Force Time Graphs.
+00:00:13,915 --> 00:00:17,435
+By the end of this video, you'll solve it
+yourself, step by step.
 
 7
-00:00:17,375 --> 00:00:18,463
-Let's get started.
+00:00:18,585 --> 00:00:20,441
+This is School Physics, Explained.
 
 8
-00:00:20,100 --> 00:00:25,136
+00:00:20,891 --> 00:00:26,310
+AP Physics 1, Unit 4, Part 1: Momentum,
+Impulse and Force-Time Graphs.
+
+9
+00:00:28,350 --> 00:00:33,386
 Which is harder to stop: a bowling ball
 rolling slowly, or a tennis ball flying
 
-9
-00:00:25,136 --> 00:00:25,455
+10
+00:00:33,386 --> 00:00:33,705
 fast?
 
-10
-00:00:25,905 --> 00:00:30,662
+11
+00:00:34,155 --> 00:00:38,912
 The answer depends on both mass and
 velocity. Together, they make momentum.
 
-11
-00:00:31,812 --> 00:00:35,481
+12
+00:00:40,062 --> 00:00:43,731
 Momentum is mass times velocity. p equals
 m v.
 
-12
-00:00:35,931 --> 00:00:40,411
+13
+00:00:44,181 --> 00:00:48,661
 Its unit is the kilogram meter per second.
 There's no special name for it.
 
-13
-00:00:41,561 --> 00:00:45,423
+14
+00:00:49,811 --> 00:00:53,673
 Momentum is a vector. It points the same
 way as the velocity.
 
-14
-00:00:45,873 --> 00:00:50,911
+15
+00:00:54,123 --> 00:00:59,161
 In one dimension, we use signs. Choose
 right as positive, and anything moving
 
-15
-00:00:50,911 --> 00:00:52,678
+16
+00:00:59,161 --> 00:01:00,928
 left has negative momentum.
 
-16
-00:00:53,828 --> 00:00:58,875
+17
+00:01:02,078 --> 00:01:07,125
 Example: a seven kilogram bowling ball at
 two meters per second has fourteen
 
-17
-00:00:58,875 --> 00:01:01,465
+18
+00:01:07,125 --> 00:01:09,715
 kilogram meters per second of momentum.
 
-18
-00:01:01,915 --> 00:01:08,023
+19
+00:01:10,165 --> 00:01:16,273
 A zero point zero six kilogram tennis ball
 at fifty meters per second has only three.
 
-19
-00:01:08,023 --> 00:01:10,897
+20
+00:01:16,273 --> 00:01:19,147
 The slow bowling ball has more momentum.
 
-20
-00:01:12,047 --> 00:01:18,746
+21
+00:01:20,297 --> 00:01:26,996
 Momentum is not kinetic energy. Momentum
 is m v, a vector. Kinetic energy is one
 
-21
-00:01:18,746 --> 00:01:21,007
+22
+00:01:26,996 --> 00:01:29,257
 half m v squared, a scalar.
 
-22
-00:01:21,457 --> 00:01:27,252
+23
+00:01:29,707 --> 00:01:35,502
 Two carts with equal and opposite momenta
 have a total momentum of zero, but their
 
-23
-00:01:27,252 --> 00:01:29,585
+24
+00:01:35,502 --> 00:01:37,835
 total kinetic energy is not zero.
 
-24
-00:01:30,735 --> 00:01:35,791
+25
+00:01:38,985 --> 00:01:44,041
 For a system, the total momentum is the
 vector sum of the momenta of its parts.
 
-25
-00:01:36,241 --> 00:01:40,465
+26
+00:01:44,491 --> 00:01:48,715
 And it equals the total mass times the
 velocity of the center of mass.
 
-26
-00:01:41,615 --> 00:01:42,980
+27
+00:01:49,865 --> 00:01:51,230
 Now try one yourself.
 
-27
-00:01:43,430 --> 00:01:48,678
+28
+00:01:51,680 --> 00:01:56,928
 A two kilogram cart moves right at three
 meters per second. A one kilogram cart
 
-28
-00:01:48,678 --> 00:01:53,926
+29
+00:01:56,928 --> 00:02:02,176
 moves left at four meters per second. What
 is the total momentum of the system?
 
-29
-00:01:54,376 --> 00:01:55,571
+30
+00:02:02,626 --> 00:02:03,821
 Pause the video now.
 
-30
-00:01:56,021 --> 00:02:01,162
+31
+00:02:04,271 --> 00:02:09,412
 Plus six, and minus four. The total is two
 kilogram meters per second, to the right.
 
-31
-00:02:01,462 --> 00:02:04,619
+32
+00:02:09,712 --> 00:02:12,869
 Now let's work through a complete example,
 step by step.
 
-32
-00:02:05,769 --> 00:02:10,335
+33
+00:02:14,019 --> 00:02:18,585
 A one hundred ten kilogram linebacker runs
 east at four meters per second.
 
-33
-00:02:10,785 --> 00:02:15,329
+34
+00:02:19,035 --> 00:02:23,579
 An eighty five kilogram running back runs
 west at six meters per second.
 
-34
-00:02:15,779 --> 00:02:20,864
+35
+00:02:24,029 --> 00:02:29,114
 Find the momentum of each player, and the
 total momentum of the two player system.
 
-35
-00:02:20,864 --> 00:02:23,096
+36
+00:02:29,114 --> 00:02:31,346
 Then compare their kinetic energies.
 
-36
-00:02:24,246 --> 00:02:28,555
+37
+00:02:32,496 --> 00:02:36,805
 Choose east as positive, and use p equals
 m v for each player.
 
-37
-00:02:29,005 --> 00:02:30,819
+38
+00:02:37,255 --> 00:02:39,069
 The total is the sum, with signs.
 
-38
-00:02:31,269 --> 00:02:33,103
+39
+00:02:39,519 --> 00:02:41,353
 Kinetic energy has no sign.
 
-39
-00:02:34,253 --> 00:02:39,095
+40
+00:02:42,503 --> 00:02:47,345
 Linebacker: one hundred ten times plus
 four. Plus four hundred forty kilogram
 
-40
-00:02:39,095 --> 00:02:40,227
+41
+00:02:47,345 --> 00:02:48,477
 meters per second.
 
-41
-00:02:40,677 --> 00:02:45,029
+42
+00:02:48,927 --> 00:02:53,279
 Running back: eighty five times minus six.
 Minus five hundred ten.
 
-42
-00:02:45,479 --> 00:02:50,364
+43
+00:02:53,729 --> 00:02:58,614
 Total: four forty minus five ten. Minus
 seventy, so seventy to the west.
 
-43
-00:02:50,814 --> 00:02:54,802
+44
+00:02:59,064 --> 00:03:03,052
 Kinetic energies: eight hundred eighty
 joules for the linebacker, and one
 
-44
-00:02:54,802 --> 00:02:57,534
+45
+00:03:03,052 --> 00:03:05,784
 thousand five hundred thirty for the
 running back.
 
-45
-00:02:58,684 --> 00:03:02,929
+46
+00:03:06,934 --> 00:03:11,179
 The total momentum is seventy kilogram
 meters per second to the west.
 
-46
-00:03:03,379 --> 00:03:08,518
+47
+00:03:11,629 --> 00:03:16,768
 The lighter player has more momentum and
 more kinetic energy, because he is faster.
 
-47
-00:03:08,518 --> 00:03:11,614
+48
+00:03:16,768 --> 00:03:19,864
 If they collide and hold on, they will
 drift west.
 
-48
-00:03:12,064 --> 00:03:15,392
+49
+00:03:20,314 --> 00:03:23,642
 Tip: set the positive direction before you
 write any number.
 
-49
-00:03:15,842 --> 00:03:19,234
+50
+00:03:24,092 --> 00:03:27,484
 Tip: momenta can cancel. Kinetic energies
 never do.
 
-50
-00:03:20,384 --> 00:03:25,982
+51
+00:03:28,634 --> 00:03:34,232
 Your turn. A zero point five kilogram ball
 moves at twelve meters per second. How
 
-51
-00:03:25,982 --> 00:03:30,197
+52
+00:03:34,232 --> 00:03:38,447
 fast must a two kilogram cart move to have
 the same momentum?
 
-52
-00:03:30,647 --> 00:03:31,842
+53
+00:03:38,897 --> 00:03:40,092
 Pause the video now.
 
-53
-00:03:32,292 --> 00:03:37,962
+54
+00:03:40,542 --> 00:03:46,212
 The ball's momentum is six kilogram meters
 per second. Six over two is three meters
 
-54
-00:03:37,962 --> 00:03:38,713
+55
+00:03:46,212 --> 00:03:46,963
 per second.
 
-55
-00:03:39,013 --> 00:03:43,711
+56
+00:03:47,263 --> 00:03:51,961
 Why does a car have airbags? The crash
 changes your momentum by the same amount,
 
-56
-00:03:43,711 --> 00:03:44,944
+57
+00:03:51,961 --> 00:03:53,194
 with or without them.
 
-57
-00:03:45,394 --> 00:03:49,426
+58
+00:03:53,644 --> 00:03:57,676
 The airbag changes how long that takes.
 And that changes the force.
 
-58
-00:03:50,576 --> 00:03:56,265
+59
+00:03:58,826 --> 00:04:04,515
 Newton's second law can be written with
 momentum. The net force equals the rate of
 
-59
-00:03:56,265 --> 00:03:59,109
+60
+00:04:04,515 --> 00:04:07,359
 change of momentum: delta p over delta t.
 
-60
-00:03:59,559 --> 00:04:01,650
+61
+00:04:07,809 --> 00:04:09,900
 For constant mass, that's just m a.
 
-61
-00:04:02,800 --> 00:04:07,728
+62
+00:04:11,050 --> 00:04:15,978
 Rearrange it. The force times the time
 interval equals the change in momentum.
 
-62
-00:04:08,178 --> 00:04:13,484
+63
+00:04:16,428 --> 00:04:21,734
 The product F delta t is called the
 impulse, J. Its unit is the newton second,
 
-63
-00:04:13,484 --> 00:04:16,818
+64
+00:04:21,734 --> 00:04:25,068
 which is the same as a kilogram meter per
 second.
 
-64
-00:04:17,268 --> 00:04:21,108
+65
+00:04:25,518 --> 00:04:29,358
 This is the impulse momentum theorem: J
 equals delta p.
 
-65
-00:04:22,258 --> 00:04:27,122
+66
+00:04:30,508 --> 00:04:35,372
 Example: a zero point one five kilogram
 baseball arrives at forty meters per
 
-66
-00:04:27,122 --> 00:04:31,474
+67
+00:04:35,372 --> 00:04:39,724
 second, and leaves the bat at fifty meters
 per second the other way.
 
-67
-00:04:31,924 --> 00:04:37,554
+68
+00:04:40,174 --> 00:04:45,804
 Take the outgoing direction as positive.
 Delta p is zero point one five, times
 
-68
-00:04:37,554 --> 00:04:42,896
+69
+00:04:45,804 --> 00:04:51,146
 fifty minus negative forty. That's
 thirteen point five kilogram meters per
 
-69
-00:04:42,896 --> 00:04:43,401
+70
+00:04:51,146 --> 00:04:51,651
 second.
 
-70
-00:04:43,851 --> 00:04:48,206
+71
+00:04:52,101 --> 00:04:56,456
 If contact lasts one and a half
 milliseconds, the average force is nine
 
-71
-00:04:48,206 --> 00:04:49,248
+72
+00:04:56,456 --> 00:04:57,498
 thousand newtons.
 
-72
-00:04:50,398 --> 00:04:55,741
+73
+00:04:58,648 --> 00:05:03,991
 Watch the signs when something bounces. A
 ball that rebounds has a bigger change in
 
-73
-00:04:55,741 --> 00:04:57,929
+74
+00:05:03,991 --> 00:05:06,179
 momentum than one that just stops.
 
-74
-00:04:58,379 --> 00:05:00,427
+75
+00:05:06,629 --> 00:05:08,677
 So a bounce delivers a bigger impulse.
 
-75
-00:05:01,577 --> 00:05:06,933
+76
+00:05:09,827 --> 00:05:15,183
 Now the airbag. The change in momentum is
 fixed. A longer stopping time means a
 
-76
-00:05:06,933 --> 00:05:08,425
+77
+00:05:15,183 --> 00:05:16,675
 smaller average force.
 
-77
-00:05:08,875 --> 00:05:11,371
+78
+00:05:17,125 --> 00:05:19,621
 That's also why you bend your knees when
 you land.
 
-78
-00:05:12,521 --> 00:05:13,886
+79
+00:05:20,771 --> 00:05:22,136
 Now try one yourself.
 
-79
-00:05:14,336 --> 00:05:19,635
+80
+00:05:22,586 --> 00:05:27,885
 A sixty kilogram skater moving at five
 meters per second is brought to rest in
 
-80
-00:05:19,635 --> 00:05:23,915
+81
+00:05:27,885 --> 00:05:32,165
 zero point five seconds. What average
 force acts on the skater?
 
-81
-00:05:24,365 --> 00:05:25,560
+82
+00:05:32,615 --> 00:05:33,810
 Pause the video now.
 
-82
-00:05:26,010 --> 00:05:30,955
+83
+00:05:34,260 --> 00:05:39,205
 The change in momentum is minus three
 hundred kilogram meters per second.
 
-83
-00:05:30,955 --> 00:05:36,443
+84
+00:05:39,205 --> 00:05:44,693
 Divided by zero point five seconds, the
 force is six hundred newtons, opposite to
 
-84
-00:05:36,443 --> 00:05:37,188
+85
+00:05:44,693 --> 00:05:45,438
 the motion.
 
-85
-00:05:37,488 --> 00:05:40,645
+86
+00:05:45,738 --> 00:05:48,895
 Now let's work through a complete example,
 step by step.
 
-86
-00:05:41,795 --> 00:05:46,964
+87
+00:05:50,045 --> 00:05:55,214
 A zero point zero six kilogram egg is
 falling at five meters per second when it
 
-87
-00:05:46,964 --> 00:05:47,683
+88
+00:05:55,214 --> 00:05:55,933
 is stopped.
 
-88
-00:05:48,133 --> 00:05:52,767
+89
+00:05:56,383 --> 00:06:01,017
 On a hard plate, it stops in five
 milliseconds. In a loosely held towel, it
 
-89
-00:05:52,767 --> 00:05:54,683
+90
+00:06:01,017 --> 00:06:02,933
 stops in a quarter of a second.
 
-90
-00:05:55,133 --> 00:05:59,165
+91
+00:06:03,383 --> 00:06:07,415
 Find the change in momentum, and the
 average net force in each case.
 
-91
-00:06:00,315 --> 00:06:03,408
+92
+00:06:08,565 --> 00:06:11,658
 The change in momentum is the same in both
 cases.
 
-92
-00:06:03,858 --> 00:06:08,423
+93
+00:06:12,108 --> 00:06:16,673
 The average net force is the change in
 momentum divided by the time.
 
-93
-00:06:09,573 --> 00:06:15,958
+94
+00:06:17,823 --> 00:06:24,208
 Take down as negative. Delta p is zero
 point zero six, times zero minus negative
 
-94
-00:06:15,958 --> 00:06:18,192
+95
+00:06:24,208 --> 00:06:26,442
 five. Plus zero point three.
 
-95
-00:06:18,642 --> 00:06:24,274
+96
+00:06:26,892 --> 00:06:32,524
 On the plate: zero point three over zero
 point zero zero five. Sixty newtons.
 
-96
-00:06:24,724 --> 00:06:30,121
+97
+00:06:32,974 --> 00:06:38,371
 In the towel: zero point three over zero
 point two five. One point two newtons.
 
-97
-00:06:30,571 --> 00:06:35,026
+98
+00:06:38,821 --> 00:06:43,276
 The towel makes the stop fifty times
 longer, so the force is fifty times
 
-98
-00:06:35,026 --> 00:06:35,521
+99
+00:06:43,276 --> 00:06:43,771
 smaller.
 
-99
-00:06:36,671 --> 00:06:41,765
+100
+00:06:44,921 --> 00:06:50,015
 The impulse is zero point three newton
 seconds either way. But the force drops
 
-100
-00:06:41,765 --> 00:06:44,116
+101
+00:06:50,015 --> 00:06:52,366
 from sixty newtons to one point two.
 
-101
-00:06:44,566 --> 00:06:48,939
+102
+00:06:52,816 --> 00:06:57,189
 Sixty newtons is about a hundred times the
 egg's weight. That breaks the shell.
 
-102
-00:06:49,389 --> 00:06:54,083
+103
+00:06:57,639 --> 00:07:02,333
 Tip: the force comes from how quickly the
 momentum changes, not from how much.
 
-103
-00:06:54,533 --> 00:06:56,602
+104
+00:07:02,783 --> 00:07:04,852
 Tip: convert milliseconds to seconds.
 
-104
-00:06:57,752 --> 00:07:03,526
+105
+00:07:06,002 --> 00:07:11,776
 Your turn. A zero point four kilogram ball
 hits a wall at ten meters per second, and
 
-105
-00:07:03,526 --> 00:07:08,957
+106
+00:07:11,776 --> 00:07:17,207
 rebounds at eight meters per second.
 Contact lasts zero point zero two seconds.
 
-106
-00:07:08,957 --> 00:07:11,363
+107
+00:07:17,207 --> 00:07:19,613
 Find the average force on the ball.
 
-107
-00:07:11,813 --> 00:07:13,007
+108
+00:07:20,063 --> 00:07:21,257
 Pause the video now.
 
-108
-00:07:13,457 --> 00:07:19,245
+109
+00:07:21,707 --> 00:07:27,495
 The velocity changes by eighteen meters
 per second, so delta p is seven point two.
 
-109
-00:07:19,245 --> 00:07:23,975
+110
+00:07:27,495 --> 00:07:32,225
 Divided by zero point zero two, that's
 three hundred sixty newtons.
 
-110
-00:07:24,275 --> 00:07:29,160
+111
+00:07:32,525 --> 00:07:37,410
 In a real collision, the force isn't
 constant. It rises quickly, peaks, and
 
-111
-00:07:29,160 --> 00:07:30,398
+112
+00:07:37,410 --> 00:07:38,648
 falls back to zero.
 
-112
-00:07:30,848 --> 00:07:33,621
+113
+00:07:39,098 --> 00:07:41,871
 A force versus time graph shows the whole
 story.
 
-113
-00:07:34,771 --> 00:07:38,206
+114
+00:07:43,021 --> 00:07:46,456
 The impulse is the area under the force
 versus time graph.
 
-114
-00:07:38,656 --> 00:07:42,048
+115
+00:07:46,906 --> 00:07:50,298
 That area equals the change in momentum of
 the object.
 
-115
-00:07:43,198 --> 00:07:47,358
+116
+00:07:51,448 --> 00:07:55,608
 For a constant force, the area is a
 rectangle: F times delta t.
 
-116
-00:07:47,808 --> 00:07:52,416
+117
+00:07:56,058 --> 00:08:00,666
 For a triangular pulse, it's one half,
 times the base, times the peak force.
 
-117
-00:07:53,566 --> 00:07:59,463
+118
+00:08:01,816 --> 00:08:07,713
 Example: a force rises steadily to a peak
 of four hundred newtons, and falls back to
 
-118
-00:07:59,463 --> 00:08:02,974
+119
+00:08:07,713 --> 00:08:11,224
 zero, over a total of zero point zero two
 seconds.
 
-119
-00:08:03,424 --> 00:08:08,990
+120
+00:08:11,674 --> 00:08:17,240
 The area is one half, times zero point
 zero two, times four hundred. Four newton
 
-120
-00:08:08,990 --> 00:08:09,546
+121
+00:08:17,240 --> 00:08:17,796
 seconds.
 
-121
-00:08:09,996 --> 00:08:15,539
+122
+00:08:18,246 --> 00:08:23,789
 For a zero point five kilogram ball
 starting at rest, the final speed is four
 
-122
-00:08:15,539 --> 00:08:18,850
+123
+00:08:23,789 --> 00:08:27,100
 over zero point five, eight meters per
 second.
 
-123
-00:08:20,000 --> 00:08:24,701
+124
+00:08:28,250 --> 00:08:32,951
 The average force is the constant force
 that would give the same area in the same
 
-124
-00:08:24,701 --> 00:08:24,992
+125
+00:08:32,951 --> 00:08:33,242
 time.
 
-125
-00:08:25,442 --> 00:08:30,434
+126
+00:08:33,692 --> 00:08:38,684
 Here, that's four newton seconds over zero
 point zero two seconds: two hundred
 
-126
-00:08:30,434 --> 00:08:31,906
+127
+00:08:38,684 --> 00:08:40,156
 newtons, half the peak.
 
-127
-00:08:33,056 --> 00:08:37,941
+128
+00:08:41,306 --> 00:08:46,191
 Area below the time axis is negative
 impulse. It reduces the momentum.
 
-128
-00:08:38,391 --> 00:08:43,570
+129
+00:08:46,641 --> 00:08:51,820
 And compare this with last unit: area
 under a force position graph is work. Area
 
-129
-00:08:43,570 --> 00:08:45,900
+130
+00:08:51,820 --> 00:08:54,150
 under a force time graph is impulse.
 
-130
-00:08:47,050 --> 00:08:48,416
+131
+00:08:55,300 --> 00:08:56,666
 Now try one yourself.
 
-131
-00:08:48,866 --> 00:08:54,242
+132
+00:08:57,116 --> 00:09:02,492
 A constant ten newton force acts for three
 seconds. Then the force drops steadily to
 
-132
-00:08:54,242 --> 00:08:57,954
+133
+00:09:02,492 --> 00:09:06,204
 zero over the next two seconds. What is
 the total impulse?
 
-133
-00:08:58,404 --> 00:08:59,598
+134
+00:09:06,654 --> 00:09:07,848
 Pause the video now.
 
-134
-00:09:00,048 --> 00:09:05,825
+135
+00:09:08,298 --> 00:09:14,075
 The rectangle is thirty newton seconds.
 The triangle is one half, times two, times
 
-135
-00:09:05,825 --> 00:09:10,544
+136
+00:09:14,075 --> 00:09:18,794
 ten: ten newton seconds. The total impulse
 is forty newton seconds.
 
-136
-00:09:10,844 --> 00:09:14,001
+137
+00:09:19,094 --> 00:09:22,251
 Now let's work through a complete example,
 step by step.
 
-137
-00:09:15,151 --> 00:09:20,455
+138
+00:09:23,401 --> 00:09:28,705
 During a serve, the force of the racket on
 a tennis ball rises steadily from zero to
 
-138
-00:09:20,455 --> 00:09:22,981
+139
+00:09:28,705 --> 00:09:31,231
 six hundred newtons in two milliseconds.
 
-139
-00:09:23,431 --> 00:09:28,559
+140
+00:09:31,681 --> 00:09:36,809
 It stays at six hundred newtons for two
 milliseconds, then falls steadily to zero
 
-140
-00:09:28,559 --> 00:09:29,319
+141
+00:09:36,809 --> 00:09:37,569
 in two more.
 
-141
-00:09:29,769 --> 00:09:35,102
+142
+00:09:38,019 --> 00:09:43,352
 The ball has a mass of zero point zero
 five eight kilograms and starts nearly at
 
-142
-00:09:35,102 --> 00:09:39,369
+143
+00:09:43,352 --> 00:09:47,619
 rest. Find the impulse, the ball's speed,
 and the average force.
 
-143
-00:09:40,519 --> 00:09:44,679
+144
+00:09:48,769 --> 00:09:52,929
 The impulse is the area under the graph:
 two triangles and a rectangle.
 
-144
-00:09:45,129 --> 00:09:47,347
+145
+00:09:53,379 --> 00:09:55,597
 Impulse equals the change in momentum.
 
-145
-00:09:47,797 --> 00:09:51,168
+146
+00:09:56,047 --> 00:09:59,418
 And the average force is the impulse over
 the total time.
 
-146
-00:09:52,318 --> 00:09:58,462
+147
+00:10:00,568 --> 00:10:06,712
 Each triangle: one half, times zero point
 zero zero two, times six hundred. Zero
 
-147
-00:09:58,462 --> 00:10:00,382
+148
+00:10:06,712 --> 00:10:08,632
 point six newton seconds.
 
-148
-00:10:00,832 --> 00:10:06,553
+149
+00:10:09,082 --> 00:10:14,803
 The rectangle: zero point zero zero two,
 times six hundred. One point two newton
 
-149
-00:10:06,553 --> 00:10:07,125
-seconds.
-
 150
-00:10:07,575 --> 00:10:10,242
-Total impulse: two point four newton
+00:10:14,803 --> 00:10:15,375
 seconds.
 
 151
-00:10:10,692 --> 00:10:16,210
+00:10:15,825 --> 00:10:18,492
+Total impulse: two point four newton
+seconds.
+
+152
+00:10:18,942 --> 00:10:24,460
 Speed: two point four over zero point zero
 five eight. About forty one meters per
 
-152
-00:10:16,210 --> 00:10:16,687
+153
+00:10:24,460 --> 00:10:24,937
 second.
 
-153
-00:10:17,137 --> 00:10:22,897
+154
+00:10:25,387 --> 00:10:31,147
 Average force: two point four over zero
 point zero zero six. Four hundred newtons.
 
-154
-00:10:24,047 --> 00:10:28,810
+155
+00:10:32,297 --> 00:10:37,060
 The impulse is two point four newton
 seconds, the ball leaves at about forty
 
-155
-00:10:28,810 --> 00:10:33,135
+156
+00:10:37,060 --> 00:10:41,385
 one meters per second, and the average
 force is four hundred newtons.
 
-156
-00:10:33,585 --> 00:10:38,322
+157
+00:10:41,835 --> 00:10:46,572
 The average force is less than the peak,
 because the force spends time rising and
 
-157
-00:10:38,322 --> 00:10:38,790
+158
+00:10:46,572 --> 00:10:47,040
 falling.
 
-158
-00:10:39,240 --> 00:10:42,461
+159
+00:10:47,490 --> 00:10:50,711
 Tip: split an odd shape into triangles and
 rectangles.
 
-159
-00:10:42,911 --> 00:10:47,562
+160
+00:10:51,161 --> 00:10:55,812
 Tip: keep the time in seconds, or the
 impulse will be a thousand times too big.
 
-160
-00:10:48,712 --> 00:10:54,306
+161
+00:10:56,962 --> 00:11:02,556
 Your turn. A triangular force pulse peaks
 at three hundred newtons and lasts zero
 
-161
-00:10:54,306 --> 00:10:59,830
+162
+00:11:02,556 --> 00:11:08,080
 point zero four seconds. It acts on a two
 kilogram cart at rest. Find the cart's
 
-162
-00:10:59,830 --> 00:11:00,659
+163
+00:11:08,080 --> 00:11:08,909
 final speed.
 
-163
-00:11:01,109 --> 00:11:02,303
+164
+00:11:09,359 --> 00:11:10,553
 Pause the video now.
 
-164
-00:11:02,753 --> 00:11:08,629
+165
+00:11:11,003 --> 00:11:16,879
 The area is one half, times zero point
 zero four, times three hundred: six newton
 
-165
-00:11:08,629 --> 00:11:12,183
+166
+00:11:16,879 --> 00:11:20,433
 seconds. Six over two is three meters per
 second.
 
-166
-00:11:12,633 --> 00:11:14,873
+167
+00:11:20,883 --> 00:11:23,123
 Next, conservation of linear momentum.
 
-167
-00:11:16,023 --> 00:11:20,722
+168
+00:11:24,273 --> 00:11:28,972
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-168
-00:11:20,722 --> 00:11:22,081
+169
+00:11:28,972 --> 00:11:30,331
 don't miss the next one.
 

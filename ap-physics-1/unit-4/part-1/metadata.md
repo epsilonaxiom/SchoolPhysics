@@ -17,40 +17,40 @@ Course: AP Physics 1 · Unit 4: Linear Momentum · Part 1 of 2
 Previous: Conservation of Energy, Friction and Power (Unit 3, Part 2)
 Next: Conservation of Momentum and Collisions (Unit 4, Part 2)
 
-0:00 Introduction
-0:20 Linear Momentum
-0:42 Momentum is a vector
-0:54 Example: bowling ball and tennis ball
-1:12 Momentum versus kinetic energy
-1:31 Momentum of a system
-1:42 Your turn
-2:01 Worked example: Two Football Players Head On
-2:24 The plan
-2:34 Work table
-2:59 Result and tips
-3:20 Your turn
-3:39 Change in Momentum and Impulse
-3:51 Force and momentum
-4:03 The impulse-momentum theorem
-4:22 Example: hitting a baseball
-4:50 Bouncing versus stopping
-5:02 Why airbags work
-5:13 Your turn
-5:37 Worked example: Catching an Egg
-6:10 Work table
-6:37 Result and tips
-6:58 Your turn
-7:24 Force-Time Graphs
-7:43 Rectangles and triangles
-7:54 Example: a triangular pulse
-8:20 Average force
-8:33 Negative impulse, and work versus impulse
-8:47 Your turn
-9:11 Worked example: The Force Graph of a Tennis Serve
-9:41 The plan
-9:52 Work table
-10:24 Result and tips
-10:49 Your turn
+0:00 Can you solve this?
+0:28 Linear Momentum
+0:50 Momentum is a vector
+1:02 Example: bowling ball and tennis ball
+1:20 Momentum versus kinetic energy
+1:39 Momentum of a system
+1:50 Your turn
+2:09 Worked example: Two Football Players Head On
+2:32 The plan
+2:42 Work table
+3:07 Result and tips
+3:28 Your turn
+3:47 Change in Momentum and Impulse
+3:59 Force and momentum
+4:11 The impulse-momentum theorem
+4:30 Example: hitting a baseball
+4:58 Bouncing versus stopping
+5:10 Why airbags work
+5:21 Your turn
+5:45 Worked example: Catching an Egg
+6:18 Work table
+6:45 Result and tips
+7:06 Your turn
+7:32 Force-Time Graphs
+7:51 Rectangles and triangles
+8:02 Example: a triangular pulse
+8:28 Average force
+8:41 Negative impulse, and work versus impulse
+8:55 Your turn
+9:19 Worked example: The Force Graph of a Tennis Serve
+9:49 The plan
+10:00 Work table
+10:32 Result and tips
+10:57 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics

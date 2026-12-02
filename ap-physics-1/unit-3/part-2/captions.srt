@@ -1,1245 +1,1241 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:05,173
+A seventy kilogram skier starts from rest,
+and drops one hundred fifty meters down a
 
 2
-00:00:02,455 --> 00:00:08,482
-This is AP Physics 1, Unit 3, Work, Energy
-and Power, Part 2. In this video, we'll
+00:00:05,173 --> 00:00:06,528
+six hundred meter run.
 
 3
-00:00:08,482 --> 00:00:11,863
-cover four topics, each with a worked
-example.
+00:00:06,978 --> 00:00:11,970
+Friction and drag average one hundred
+twenty newtons. How fast is the skier at
 
 4
-00:00:12,313 --> 00:00:14,404
-Conservation of Energy in Systems.
+00:00:11,970 --> 00:00:12,674
+the bottom?
 
 5
-00:00:14,854 --> 00:00:17,542
-Energy with Friction: Non Conservative
-Work.
+00:00:13,124 --> 00:00:14,788
+About thirty meters per second.
 
 6
-00:00:17,992 --> 00:00:19,784
-Energy Bar Charts and Graphs.
+00:00:15,238 --> 00:00:18,758
+By the end of this video, you'll solve it
+yourself, step by step.
 
 7
-00:00:20,234 --> 00:00:20,874
-Power.
+00:00:19,908 --> 00:00:21,764
+This is School Physics, Explained.
 
 8
-00:00:21,324 --> 00:00:25,079
-And at the end, one bigger problem that
-puts the whole unit together.
+00:00:22,214 --> 00:00:27,782
+AP Physics 1, Unit 3, Part 2: Conservation
+of Energy, Friction and Power.
 
 9
-00:00:25,529 --> 00:00:26,617
-Let's get started.
-
-10
-00:00:28,266 --> 00:00:33,189
+00:00:29,632 --> 00:00:34,555
 A roller coaster has no engine after the
 first hill. It trades height for speed,
 
-11
-00:00:33,189 --> 00:00:35,711
+10
+00:00:34,555 --> 00:00:37,077
 and speed for height, all the way around.
 
-12
-00:00:36,161 --> 00:00:39,105
+11
+00:00:37,527 --> 00:00:40,471
 That trade is conservation of mechanical
 energy.
 
-13
-00:00:40,255 --> 00:00:44,863
+12
+00:00:41,621 --> 00:00:46,229
 Mechanical energy is kinetic plus
 potential: E equals K plus U.
 
-14
-00:00:45,313 --> 00:00:50,819
+13
+00:00:46,679 --> 00:00:52,185
 If only conservative forces do work inside
 the system, and nothing outside does work
 
-15
-00:00:50,819 --> 00:00:53,441
+14
+00:00:52,185 --> 00:00:54,807
 on it, mechanical energy stays constant.
 
-16
-00:00:53,891 --> 00:00:58,030
+15
+00:00:55,257 --> 00:00:59,396
 K initial plus U initial equals K final
 plus U final.
 
-17
-00:00:59,180 --> 00:01:04,367
+16
+00:01:00,546 --> 00:01:05,733
 Example: a ball is dropped from five
 meters. At the top, all the energy is
 
-18
-00:01:04,367 --> 00:01:05,559
+17
+00:01:05,733 --> 00:01:06,925
 potential: m g h.
 
-19
-00:01:06,009 --> 00:01:12,125
+18
+00:01:07,375 --> 00:01:13,491
 At the bottom, it's all kinetic. m g h
 equals one half m v squared, so v is the
 
-20
-00:01:12,125 --> 00:01:17,081
+19
+00:01:13,491 --> 00:01:18,447
 square root of two g h: about nine point
 nine meters per second.
 
-21
-00:01:17,531 --> 00:01:19,195
+20
+00:01:18,897 --> 00:01:20,561
 Notice that the mass cancels.
 
-22
-00:01:20,345 --> 00:01:24,628
+21
+00:01:21,711 --> 00:01:25,994
 And the path doesn't matter. Down a
 straight ramp, down a curved slide, or
 
-23
-00:01:24,628 --> 00:01:29,433
+22
+00:01:25,994 --> 00:01:30,799
 straight down: from the same height, with
 no friction, the final speed is the same.
 
-24
-00:01:30,583 --> 00:01:35,501
+23
+00:01:31,949 --> 00:01:36,867
 Now with a spring. A zero point five
 kilogram block is pushed against a two
 
-25
-00:01:35,501 --> 00:01:40,289
+24
+00:01:36,867 --> 00:01:41,655
 hundred newton per meter spring,
 compressing it by zero point one meters,
 
-26
-00:01:40,289 --> 00:01:41,207
+25
+00:01:41,655 --> 00:01:42,573
 then released.
 
-27
-00:01:41,657 --> 00:01:47,394
+26
+00:01:43,023 --> 00:01:48,760
 One half k x squared equals one half m v
 squared. One joule of spring energy
 
-28
-00:01:47,394 --> 00:01:52,451
+27
+00:01:48,760 --> 00:01:53,817
 becomes one joule of kinetic energy, so v
 is two meters per second.
 
-29
-00:01:53,601 --> 00:01:58,378
+28
+00:01:54,967 --> 00:01:59,744
 The choice of system matters. If Earth is
 in the system, gravity shows up as
 
-30
-00:01:58,378 --> 00:01:59,447
+29
+00:01:59,744 --> 00:02:00,813
 potential energy.
 
-31
-00:01:59,897 --> 00:02:05,038
+30
+00:02:01,263 --> 00:02:06,404
 If the system is just the ball, there's no
 potential energy, and gravity is an
 
-32
-00:02:05,038 --> 00:02:10,509
+31
+00:02:06,404 --> 00:02:11,875
 outside force doing work. Both views give
 the same answer. Just don't count gravity
 
-33
-00:02:10,509 --> 00:02:10,905
+32
+00:02:11,875 --> 00:02:12,271
 twice.
 
-34
-00:02:12,055 --> 00:02:13,420
+33
+00:02:13,421 --> 00:02:14,786
 Now try one yourself.
 
-35
-00:02:13,870 --> 00:02:19,171
+34
+00:02:15,236 --> 00:02:20,537
 A skater starts from rest at the top of a
 three meter high ramp. Ignoring friction,
 
-36
-00:02:19,171 --> 00:02:23,834
+35
+00:02:20,537 --> 00:02:25,200
 how fast is the skater moving halfway
 down, at a height of one point five
 
-37
-00:02:23,834 --> 00:02:24,281
+36
+00:02:25,200 --> 00:02:25,647
 meters?
 
-38
-00:02:24,731 --> 00:02:25,925
+37
+00:02:26,097 --> 00:02:27,291
 Pause the video now.
 
-39
-00:02:26,375 --> 00:02:31,901
+38
+00:02:27,741 --> 00:02:33,267
 The skater has dropped one point five
 meters. v is the square root of two, times
 
-40
-00:02:31,901 --> 00:02:37,426
+39
+00:02:33,267 --> 00:02:38,792
 nine point eight, times one point five:
 about five point four meters per second.
 
-41
-00:02:37,726 --> 00:02:40,883
+40
+00:02:39,092 --> 00:02:42,249
 Now let's work through a complete example,
 step by step.
 
-42
-00:02:42,033 --> 00:02:46,936
+41
+00:02:43,399 --> 00:02:48,302
 A roller coaster car starts from rest at
 the top of a thirty meter hill. Ignore
 
-43
-00:02:46,936 --> 00:02:47,495
+42
+00:02:48,302 --> 00:02:48,861
 friction.
 
-44
-00:02:47,945 --> 00:02:52,489
+43
+00:02:49,311 --> 00:02:53,855
 It rolls down to ground level, then up
 over a second hill, twelve meters high.
 
-45
-00:02:52,939 --> 00:02:56,267
+44
+00:02:54,305 --> 00:02:57,633
 Find the speed at the bottom, and at the
 top of the second hill.
 
-46
-00:02:57,417 --> 00:03:00,745
+45
+00:02:58,783 --> 00:03:02,111
 Mechanical energy is conserved between any
 two points.
 
-47
-00:03:01,195 --> 00:03:05,355
+46
+00:03:02,561 --> 00:03:06,721
 Starting from rest, the mass cancels, and
 only the drop in height matters.
 
-48
-00:03:06,505 --> 00:03:09,171
+47
+00:03:07,871 --> 00:03:10,537
 At the bottom, the car has dropped thirty
 meters.
 
-49
-00:03:09,621 --> 00:03:14,648
+48
+00:03:10,987 --> 00:03:16,014
 The speed is the square root of two, times
 nine point eight, times thirty. About
 
-50
-00:03:14,648 --> 00:03:16,533
+49
+00:03:16,014 --> 00:03:17,899
 twenty four meters per second.
 
-51
-00:03:16,983 --> 00:03:20,823
+50
+00:03:18,349 --> 00:03:22,189
 On the second hill, the car is eighteen
 meters below where it started.
 
-52
-00:03:21,273 --> 00:03:26,377
+51
+00:03:22,639 --> 00:03:27,743
 The speed is the square root of two, times
 nine point eight, times eighteen. About
 
-53
-00:03:26,377 --> 00:03:28,057
+52
+00:03:27,743 --> 00:03:29,423
 nineteen meters per second.
 
-54
-00:03:29,207 --> 00:03:34,202
+53
+00:03:30,573 --> 00:03:35,568
 The car moves at about twenty four meters
 per second at the bottom, and nineteen on
 
-55
-00:03:34,202 --> 00:03:35,586
+54
+00:03:35,568 --> 00:03:36,952
 top of the second hill.
 
-56
-00:03:36,036 --> 00:03:40,693
+55
+00:03:37,402 --> 00:03:42,059
 We compared each point directly with the
 start. The shape of the track in between
 
-57
-00:03:40,693 --> 00:03:41,497
+56
+00:03:42,059 --> 00:03:42,863
 didn't matter.
 
-58
-00:03:41,947 --> 00:03:46,278
+57
+00:03:43,313 --> 00:03:47,644
 Tip: without friction, the car can never
 climb higher than its starting height.
 
-59
-00:03:46,728 --> 00:03:50,739
+58
+00:03:48,094 --> 00:03:52,105
 Tip: use the drop in height from the
 start, not the height above the ground.
 
-60
-00:03:51,889 --> 00:03:57,394
+59
+00:03:53,255 --> 00:03:58,760
 Your turn. A pendulum bob is released from
 rest, zero point four five meters above
 
-61
-00:03:57,394 --> 00:04:01,019
+60
+00:03:58,760 --> 00:04:02,385
 its lowest point. How fast is it moving at
 the bottom?
 
-62
-00:04:01,469 --> 00:04:02,664
+61
+00:04:02,835 --> 00:04:04,030
 Pause the video now.
 
-63
-00:04:03,114 --> 00:04:08,331
+62
+00:04:04,480 --> 00:04:09,697
 The square root of two, times nine point
 eight, times zero point four five. About
 
-64
-00:04:08,331 --> 00:04:09,877
+63
+00:04:09,697 --> 00:04:11,243
 three meters per second.
 
-65
-00:04:10,177 --> 00:04:15,148
+64
+00:04:11,543 --> 00:04:16,514
 Slide a book across a table, and it stops.
 Its kinetic energy seems to vanish.
 
-66
-00:04:15,598 --> 00:04:19,813
+65
+00:04:16,964 --> 00:04:21,179
 It didn't vanish. It became thermal
 energy. The book and the table are a
 
-67
-00:04:19,813 --> 00:04:20,632
+66
+00:04:21,179 --> 00:04:21,998
 little warmer.
 
-68
-00:04:21,782 --> 00:04:27,403
+67
+00:04:23,148 --> 00:04:28,769
 Friction is a non conservative force. The
 work it does depends on the path: a longer
 
-69
-00:04:27,403 --> 00:04:29,142
+68
+00:04:28,769 --> 00:04:30,508
 path converts more energy.
 
-70
-00:04:29,592 --> 00:04:31,875
+69
+00:04:30,958 --> 00:04:33,241
 And you can't get that energy back as
 motion.
 
-71
-00:04:33,025 --> 00:04:38,799
+70
+00:04:34,391 --> 00:04:40,165
 So we extend the energy equation. K
 initial plus U initial, plus the work done
 
-72
-00:04:38,799 --> 00:04:42,945
+71
+00:04:40,165 --> 00:04:44,311
 by non conservative forces, equals K final
 plus U final.
 
-73
-00:04:43,395 --> 00:04:49,006
+72
+00:04:44,761 --> 00:04:50,372
 For kinetic friction, that work is minus f
 k times d, where d is the distance slid.
 
-74
-00:04:50,156 --> 00:04:55,320
+73
+00:04:51,522 --> 00:04:56,686
 Example: a two kilogram block slides down
 a ramp from a height of one point five
 
-75
-00:04:55,320 --> 00:05:00,033
+74
+00:04:56,686 --> 00:05:01,399
 meters. A friction force of four newtons
 acts along the three meter ramp.
 
-76
-00:05:00,483 --> 00:05:05,868
+75
+00:05:01,849 --> 00:05:07,234
 The starting energy is two, times nine
 point eight, times one point five: twenty
 
-77
-00:05:05,868 --> 00:05:09,571
+76
+00:05:07,234 --> 00:05:10,937
 nine point four joules. Friction removes
 twelve joules.
 
-78
-00:05:10,021 --> 00:05:15,394
+77
+00:05:11,387 --> 00:05:16,760
 Seventeen point four joules remain as
 kinetic energy, so the speed is about four
 
-79
-00:05:15,394 --> 00:05:17,274
+78
+00:05:16,760 --> 00:05:18,640
 point two meters per second.
 
-80
-00:05:18,424 --> 00:05:23,943
+79
+00:05:19,790 --> 00:05:25,309
 Another way to say it: the mechanical
 energy lost equals the thermal energy
 
-81
-00:05:23,943 --> 00:05:27,107
+80
+00:05:25,309 --> 00:05:28,473
 gained. Delta E thermal equals f k times
 d.
 
-82
-00:05:27,557 --> 00:05:31,674
+81
+00:05:28,923 --> 00:05:33,040
 Total energy is still conserved.
 Mechanical energy just isn't.
 
-83
-00:05:32,824 --> 00:05:37,905
+82
+00:05:34,190 --> 00:05:39,271
 Outside forces can add energy too. A
 motor, a push, or a rope pulling on the
 
-84
-00:05:37,905 --> 00:05:41,848
+83
+00:05:39,271 --> 00:05:43,214
 system does positive work, and the
 system's energy goes up.
 
-85
-00:05:42,298 --> 00:05:47,381
+84
+00:05:43,664 --> 00:05:48,747
 Energy accounting is always the same: what
 you start with, plus what comes in, minus
 
-86
-00:05:47,381 --> 00:05:49,680
+85
+00:05:48,747 --> 00:05:51,046
 what leaves, equals what you end with.
 
-87
-00:05:50,830 --> 00:05:52,195
+86
+00:05:52,196 --> 00:05:53,561
 Now try one yourself.
 
-88
-00:05:52,645 --> 00:05:58,290
+87
+00:05:54,011 --> 00:05:59,656
 A four kilogram sled moving at six meters
 per second on level snow slides to a stop
 
-89
-00:05:58,290 --> 00:06:01,690
+88
+00:05:59,656 --> 00:06:03,056
 in twelve meters. How large is the
 friction force?
 
-90
-00:06:02,140 --> 00:06:03,335
+89
+00:06:03,506 --> 00:06:04,701
 Pause the video now.
 
-91
-00:06:03,785 --> 00:06:08,829
+90
+00:06:05,151 --> 00:06:10,195
 The sled starts with seventy two joules.
 Friction removes all of it over twelve
 
-92
-00:06:08,829 --> 00:06:12,724
+91
+00:06:10,195 --> 00:06:14,090
 meters, so the force is seventy two over
 twelve: six newtons.
 
-93
-00:06:13,024 --> 00:06:16,181
+92
+00:06:14,390 --> 00:06:17,547
 Now let's work through a complete example,
 step by step.
 
-94
-00:06:17,331 --> 00:06:22,008
+93
+00:06:18,697 --> 00:06:23,374
 A sixty kilogram skier starts from rest
 and descends a slope that drops twenty
 
-95
-00:06:22,008 --> 00:06:23,027
+94
+00:06:23,374 --> 00:06:24,393
 meters in height.
 
-96
-00:06:23,477 --> 00:06:27,915
+95
+00:06:24,843 --> 00:06:29,281
 The slope is one hundred meters long, and
 friction averages fifty newtons.
 
-97
-00:06:28,365 --> 00:06:33,414
+96
+00:06:29,731 --> 00:06:34,780
 At the bottom, the skier glides onto level
 snow, where friction is eighty newtons.
 
-98
-00:06:33,414 --> 00:06:37,047
+97
+00:06:34,780 --> 00:06:38,413
 Find the speed at the bottom, and how far
 the skier glides.
 
-99
-00:06:38,197 --> 00:06:41,099
+98
+00:06:39,563 --> 00:06:42,465
 Add the work done by friction to the
 energy equation.
 
-100
-00:06:41,549 --> 00:06:45,261
+99
+00:06:42,915 --> 00:06:46,627
 On the level, friction removes all the
 remaining kinetic energy.
 
-101
-00:06:46,411 --> 00:06:51,593
+100
+00:06:47,777 --> 00:06:52,959
 Starting energy: sixty, times nine point
 eight, times twenty. Eleven thousand,
 
-102
-00:06:51,593 --> 00:06:53,387
+101
+00:06:52,959 --> 00:06:54,753
 seven hundred sixty joules.
 
-103
-00:06:53,837 --> 00:06:58,530
+102
+00:06:55,203 --> 00:06:59,896
 Friction on the slope removes fifty times
 one hundred: five thousand joules.
 
-104
-00:06:58,980 --> 00:07:03,289
+103
+00:07:00,346 --> 00:07:04,655
 That leaves six thousand, seven hundred
 sixty joules of kinetic energy.
 
-105
-00:07:03,739 --> 00:07:09,056
+104
+00:07:05,105 --> 00:07:10,422
 The speed is the square root of two times
 that, over sixty. About fifteen meters per
 
-106
-00:07:09,056 --> 00:07:09,499
+105
+00:07:10,422 --> 00:07:10,865
 second.
 
-107
-00:07:09,949 --> 00:07:14,609
+106
+00:07:11,315 --> 00:07:15,975
 On the level: six thousand seven hundred
 sixty, over eighty. About eighty five
 
-108
-00:07:14,609 --> 00:07:15,027
+107
+00:07:15,975 --> 00:07:16,393
 meters.
 
-109
-00:07:16,177 --> 00:07:21,076
+108
+00:07:17,543 --> 00:07:22,442
 The skier reaches about fifteen meters per
 second, and glides about eighty five
 
-110
-00:07:21,076 --> 00:07:21,510
+109
+00:07:22,442 --> 00:07:22,876
 meters.
 
-111
-00:07:21,960 --> 00:07:26,250
+110
+00:07:23,326 --> 00:07:27,616
 Without friction, the speed would have
 been almost twenty meters per second.
 
-112
-00:07:26,250 --> 00:07:28,339
+111
+00:07:27,616 --> 00:07:29,705
 Friction took nearly half the energy.
 
-113
-00:07:28,789 --> 00:07:32,629
+112
+00:07:30,155 --> 00:07:33,995
 Tip: friction's work uses the distance
 along the slope, not the height.
 
-114
-00:07:33,079 --> 00:07:38,049
+113
+00:07:34,445 --> 00:07:39,415
 Tip: all eleven thousand, seven hundred
 sixty joules end up as thermal energy.
 
-115
-00:07:39,199 --> 00:07:44,580
+114
+00:07:40,565 --> 00:07:45,946
 Your turn. A two kilogram block moving at
 five meters per second slides across a
 
-116
-00:07:44,580 --> 00:07:50,162
+115
+00:07:45,946 --> 00:07:51,528
 rough floor, with a coefficient of kinetic
 friction of zero point two five. How far
 
-117
-00:07:50,162 --> 00:07:51,103
+116
+00:07:51,528 --> 00:07:52,469
 does it slide?
 
-118
-00:07:51,553 --> 00:07:52,748
+117
+00:07:52,919 --> 00:07:54,114
 Pause the video now.
 
-119
-00:07:53,198 --> 00:07:58,757
+118
+00:07:54,564 --> 00:08:00,123
 The block has twenty five joules. Friction
 is zero point two five times nineteen
 
-120
-00:07:58,757 --> 00:08:04,454
+119
+00:08:00,123 --> 00:08:05,820
 point six, four point nine newtons. Twenty
 five over four point nine is about five
 
-121
-00:08:04,454 --> 00:08:05,635
+120
+00:08:05,820 --> 00:08:07,001
 point one meters.
 
-122
-00:08:05,935 --> 00:08:10,031
+121
+00:08:07,301 --> 00:08:11,397
 Energy problems get much easier when you
 can see where the energy is.
 
-123
-00:08:10,481 --> 00:08:13,318
+122
+00:08:11,847 --> 00:08:14,684
 Two pictures help: bar charts, and energy
 graphs.
 
-124
-00:08:14,468 --> 00:08:19,629
+123
+00:08:15,834 --> 00:08:20,995
 An energy bar chart has one bar for each
 kind of energy, at the start and at the
 
-125
-00:08:19,629 --> 00:08:19,887
+124
+00:08:20,995 --> 00:08:21,253
 end.
 
-126
-00:08:20,337 --> 00:08:25,205
+125
+00:08:21,703 --> 00:08:26,571
 For a ball dropped from rest: at the
 start, one tall bar of gravitational
 
-127
-00:08:25,205 --> 00:08:29,873
+126
+00:08:26,571 --> 00:08:31,239
 potential energy. At the end, a kinetic
 energy bar of the same height.
 
-128
-00:08:31,023 --> 00:08:36,306
+127
+00:08:32,389 --> 00:08:37,672
 If friction acts, add a bar for thermal
 energy. The final bars must add up to the
 
-129
-00:08:36,306 --> 00:08:38,980
+128
+00:08:37,672 --> 00:08:40,346
 initial bars, plus any work from outside.
 
-130
-00:08:39,430 --> 00:08:41,969
+129
+00:08:40,796 --> 00:08:43,335
 If your bars don't add up, an energy is
 missing.
 
-131
-00:08:43,119 --> 00:08:48,479
+130
+00:08:44,485 --> 00:08:49,845
 Energy graphs show how each energy changes
 with position. For a falling ball, the
 
-132
-00:08:48,479 --> 00:08:53,706
+131
+00:08:49,845 --> 00:08:55,072
 potential energy drops along a straight
 line, the kinetic energy rises, and the
 
-133
-00:08:53,706 --> 00:08:54,831
+132
+00:08:55,072 --> 00:08:56,197
 total stays flat.
 
-134
-00:08:55,981 --> 00:09:01,012
+133
+00:08:57,347 --> 00:09:02,378
 For a mass on a spring, the potential
 energy curve is a parabola: one half k x
 
-135
-00:09:01,012 --> 00:09:01,528
+134
+00:09:02,378 --> 00:09:02,894
 squared.
 
-136
-00:09:01,978 --> 00:09:07,563
+135
+00:09:03,344 --> 00:09:08,929
 The total energy is a horizontal line. The
 gap between that line and the curve is the
 
-137
-00:09:07,563 --> 00:09:08,548
+136
+00:09:08,929 --> 00:09:09,914
 kinetic energy.
 
-138
-00:09:08,998 --> 00:09:13,086
+137
+00:09:10,364 --> 00:09:14,452
 Where the line meets the curve, the
 kinetic energy is zero. Those are the
 
-139
-00:09:13,086 --> 00:09:13,926
+138
+00:09:14,452 --> 00:09:15,292
 turning points.
 
-140
-00:09:15,076 --> 00:09:19,664
+139
+00:09:16,442 --> 00:09:21,030
 The slope of a potential energy graph
 tells you the force. The force points
 
-141
-00:09:19,664 --> 00:09:22,906
+140
+00:09:21,030 --> 00:09:24,272
 downhill on the graph, toward lower
 potential energy.
 
-142
-00:09:23,356 --> 00:09:27,665
+141
+00:09:24,722 --> 00:09:29,031
 At the bottom of a valley, the slope is
 zero. That's a stable equilibrium.
 
-143
-00:09:28,815 --> 00:09:30,180
+142
+00:09:30,181 --> 00:09:31,546
 Now try one yourself.
 
-144
-00:09:30,630 --> 00:09:35,285
+143
+00:09:31,996 --> 00:09:36,651
 A system has ten joules of total
 mechanical energy. At one position, its
 
-145
-00:09:35,285 --> 00:09:40,651
+144
+00:09:36,651 --> 00:09:42,017
 potential energy graph reads six joules.
 What is the kinetic energy there? And what
 
-146
-00:09:40,651 --> 00:09:43,430
+145
+00:09:42,017 --> 00:09:44,796
 is the potential energy at a turning
 point?
 
-147
-00:09:43,880 --> 00:09:45,075
+146
+00:09:45,246 --> 00:09:46,441
 Pause the video now.
 
-148
-00:09:45,525 --> 00:09:50,931
+147
+00:09:46,891 --> 00:09:52,297
 The kinetic energy is ten minus six, four
 joules. At a turning point the kinetic
 
-149
-00:09:50,931 --> 00:09:55,594
+148
+00:09:52,297 --> 00:09:56,960
 energy is zero, so the potential energy
 equals the total: ten joules.
 
-150
-00:09:55,894 --> 00:09:59,051
+149
+00:09:57,260 --> 00:10:00,417
 Now let's work through a complete example,
 step by step.
 
-151
-00:10:00,201 --> 00:10:05,128
+150
+00:10:01,567 --> 00:10:06,494
 A zero point five kilogram cart is
 attached to a spring with k equal to one
 
-152
-00:10:05,128 --> 00:10:08,479
+151
+00:10:06,494 --> 00:10:09,845
 hundred newtons per meter, on a
 frictionless track.
 
-153
-00:10:08,929 --> 00:10:12,171
+152
+00:10:10,295 --> 00:10:13,537
 The system has two joules of total
 mechanical energy.
 
-154
-00:10:12,621 --> 00:10:17,506
+153
+00:10:13,987 --> 00:10:18,872
 Find the turning points, the maximum
 speed, and the speed when the cart is at x
 
-155
-00:10:17,506 --> 00:10:19,299
+154
+00:10:18,872 --> 00:10:20,665
 equals zero point one meters.
 
-156
-00:10:20,449 --> 00:10:26,071
+155
+00:10:21,815 --> 00:10:27,437
 The potential energy curve is one half k x
 squared. The total energy is a flat line
 
-157
-00:10:26,071 --> 00:10:27,019
+156
+00:10:27,437 --> 00:10:28,385
 at two joules.
 
-158
-00:10:27,469 --> 00:10:31,907
+157
+00:10:28,835 --> 00:10:33,273
 At any position, the kinetic energy is the
 gap between the line and the curve.
 
-159
-00:10:33,057 --> 00:10:37,942
+158
+00:10:34,423 --> 00:10:39,308
 At a turning point, K is zero, so one half
 k x squared equals two joules.
 
-160
-00:10:38,392 --> 00:10:44,131
+159
+00:10:39,758 --> 00:10:45,497
 The speed is greatest where U is zero, at
 x equals zero. All two joules are kinetic.
 
-161
-00:10:44,581 --> 00:10:50,420
+160
+00:10:45,947 --> 00:10:51,786
 So the maximum speed is the square root of
 four over zero point five. About two point
 
-162
-00:10:50,420 --> 00:10:52,069
+161
+00:10:51,786 --> 00:10:53,435
 eight meters per second.
 
-163
-00:10:52,519 --> 00:10:58,543
+162
+00:10:53,885 --> 00:10:59,909
 At zero point one meters, U is one half,
 times one hundred, times zero point zero
 
-164
-00:10:58,543 --> 00:11:00,625
+163
+00:10:59,909 --> 00:11:01,991
 one. Zero point five joules.
 
-165
-00:11:01,075 --> 00:11:06,192
+164
+00:11:02,441 --> 00:11:07,558
 That leaves one point five joules of
 kinetic energy, so the speed is about two
 
-166
-00:11:06,192 --> 00:11:08,094
+165
+00:11:07,558 --> 00:11:09,460
 point four meters per second.
 
-167
-00:11:09,244 --> 00:11:14,548
+166
+00:11:10,610 --> 00:11:15,914
 The cart turns around at plus and minus
 zero point two meters, peaks at two point
 
-168
-00:11:14,548 --> 00:11:19,655
+167
+00:11:15,914 --> 00:11:21,021
 eight meters per second, and moves at two
 point four at zero point one meters.
 
-169
-00:11:20,105 --> 00:11:24,865
+168
+00:11:21,471 --> 00:11:26,231
 Halfway to the turning point, the cart
 still has three quarters of its kinetic
 
-170
-00:11:24,865 --> 00:11:27,550
+169
+00:11:26,231 --> 00:11:28,916
 energy. The curve is a parabola, not a
 line.
 
-171
-00:11:28,000 --> 00:11:32,117
+170
+00:11:29,366 --> 00:11:33,483
 Tip: the cart can never be where the curve
 is above the total energy line.
 
-172
-00:11:32,567 --> 00:11:35,085
+171
+00:11:33,933 --> 00:11:36,451
 Tip: read K as a vertical gap on the
 graph.
 
-173
-00:11:36,235 --> 00:11:41,651
+172
+00:11:37,601 --> 00:11:43,017
 Your turn. For the same cart, find the
 kinetic energy at x equals zero point one
 
-174
-00:11:41,651 --> 00:11:42,464
+173
+00:11:43,017 --> 00:11:43,830
 five meters.
 
-175
-00:11:42,914 --> 00:11:44,109
+174
+00:11:44,280 --> 00:11:45,475
 Pause the video now.
 
-176
-00:11:44,559 --> 00:11:50,781
+175
+00:11:45,925 --> 00:11:52,147
 U is one half, times one hundred, times
 zero point zero two two five: one point
 
-177
-00:11:50,781 --> 00:11:55,823
+176
+00:11:52,147 --> 00:11:57,189
 one two five joules. So K is zero point
 eight seven five joules.
 
-178
-00:11:56,123 --> 00:12:00,664
+177
+00:11:57,489 --> 00:12:02,030
 Two people climb the same stairs. One
 walks, and one runs. They do the same
 
-179
-00:12:00,664 --> 00:12:02,843
+178
+00:12:02,030 --> 00:12:04,209
 work, but the runner does it faster.
 
-180
-00:12:03,293 --> 00:12:05,298
+179
+00:12:04,659 --> 00:12:06,664
 The rate of doing work is called power.
 
-181
-00:12:06,448 --> 00:12:11,948
+180
+00:12:07,814 --> 00:12:13,314
 Average power is work divided by time.
 More generally, it's energy transferred,
 
-182
-00:12:11,948 --> 00:12:13,062
+181
+00:12:13,314 --> 00:12:14,428
 divided by time.
 
-183
-00:12:13,512 --> 00:12:16,072
+182
+00:12:14,878 --> 00:12:17,438
 The unit is the watt: one joule per
 second.
 
-184
-00:12:17,222 --> 00:12:22,320
+183
+00:12:18,588 --> 00:12:23,686
 Example: a sixty kilogram student climbs
 stairs three meters high in four seconds.
 
-185
-00:12:22,770 --> 00:12:27,720
+184
+00:12:24,136 --> 00:12:29,086
 The work against gravity is sixty, times
 nine point eight, times three: one
 
-186
-00:12:27,720 --> 00:12:33,264
+185
+00:12:29,086 --> 00:12:34,630
 thousand seven hundred sixty four joules.
 Divide by four seconds: about four hundred
 
-187
-00:12:33,264 --> 00:12:34,056
+186
+00:12:34,630 --> 00:12:35,422
 forty watts.
 
-188
-00:12:35,206 --> 00:12:41,299
+187
+00:12:36,572 --> 00:12:42,665
 There's a second formula. Since work is
 force times distance, power is force times
 
-189
-00:12:41,299 --> 00:12:43,974
+188
+00:12:42,665 --> 00:12:45,340
 velocity. P equals F v cosine theta.
 
-190
-00:12:44,424 --> 00:12:49,371
+189
+00:12:45,790 --> 00:12:50,737
 A car engine pushing with two thousand
 newtons at twenty five meters per second
 
-191
-00:12:49,371 --> 00:12:51,250
+190
+00:12:50,737 --> 00:12:52,616
 delivers fifty thousand watts.
 
-192
-00:12:52,400 --> 00:12:57,747
+191
+00:12:53,766 --> 00:12:59,113
 That explains why cars have a top speed.
 At constant power, as the speed goes up,
 
-193
-00:12:57,747 --> 00:13:02,235
+192
+00:12:59,113 --> 00:13:03,601
 the available force goes down, until it
 only just balances the drag.
 
-194
-00:13:03,385 --> 00:13:07,879
+193
+00:13:04,751 --> 00:13:09,245
 Watch the units. A kilowatt is one
 thousand watts, and one horsepower is
 
-195
-00:13:07,879 --> 00:13:10,126
+194
+00:13:09,245 --> 00:13:11,492
 about seven hundred forty six watts.
 
-196
-00:13:10,576 --> 00:13:15,706
+195
+00:13:11,942 --> 00:13:17,072
 And a kilowatt hour is not a unit of
 power. It's energy: one kilowatt for one
 
-197
-00:13:15,706 --> 00:13:18,171
+196
+00:13:17,072 --> 00:13:19,537
 hour, three point six million joules.
 
-198
-00:13:19,321 --> 00:13:20,686
+197
+00:13:20,687 --> 00:13:22,052
 Now try one yourself.
 
-199
-00:13:21,136 --> 00:13:26,624
+198
+00:13:22,502 --> 00:13:27,990
 A motor lifts a two hundred kilogram load
 at a constant zero point five meters per
 
-200
-00:13:26,624 --> 00:13:28,966
+199
+00:13:27,990 --> 00:13:30,332
 second. What power does it deliver?
 
-201
-00:13:29,416 --> 00:13:30,610
+200
+00:13:30,782 --> 00:13:31,976
 Pause the video now.
 
-202
-00:13:31,060 --> 00:13:36,043
+201
+00:13:32,426 --> 00:13:37,409
 At constant speed, the force equals the
 weight: one thousand nine hundred sixty
 
-203
-00:13:36,043 --> 00:13:41,151
+202
+00:13:37,409 --> 00:13:42,517
 newtons. Times zero point five meters per
 second gives nine hundred eighty watts.
 
-204
-00:13:41,451 --> 00:13:44,608
+203
+00:13:42,817 --> 00:13:45,974
 Now let's work through a complete example,
 step by step.
 
-205
-00:13:45,758 --> 00:13:50,494
+204
+00:13:47,124 --> 00:13:51,860
 An elevator and its passengers have a
 total mass of eight hundred kilograms.
 
-206
-00:13:50,944 --> 00:13:55,190
+205
+00:13:52,310 --> 00:13:56,556
 The motor raises it thirty meters in
 twenty seconds, at constant speed.
 
-207
-00:13:55,640 --> 00:13:59,672
+206
+00:13:57,006 --> 00:14:01,038
 Find the power the motor delivers, in
 watts, kilowatts and horsepower.
 
-208
-00:14:00,822 --> 00:14:02,763
+207
+00:14:02,188 --> 00:14:04,129
 Power is work divided by time.
 
-209
-00:14:03,213 --> 00:14:05,282
+208
+00:14:04,579 --> 00:14:06,648
 We can check it with force times speed.
 
-210
-00:14:06,432 --> 00:14:11,485
+209
+00:14:07,798 --> 00:14:12,851
 The work against gravity is eight hundred,
 times nine point eight, times thirty. Two
 
-211
-00:14:11,485 --> 00:14:14,432
+210
+00:14:12,851 --> 00:14:15,798
 hundred thirty five thousand, two hundred
 joules.
 
-212
-00:14:14,882 --> 00:14:19,426
+211
+00:14:16,248 --> 00:14:20,792
 Divide by twenty seconds: eleven thousand,
 seven hundred sixty watts.
 
-213
-00:14:19,876 --> 00:14:24,820
+212
+00:14:21,242 --> 00:14:26,186
 Check: the force is seven thousand eight
 hundred forty newtons, and the speed is
 
-214
-00:14:24,820 --> 00:14:27,663
+213
+00:14:26,186 --> 00:14:29,029
 one point five meters per second. Same
 answer.
 
-215
-00:14:28,113 --> 00:14:33,440
+214
+00:14:29,479 --> 00:14:34,806
 That's about eleven point eight kilowatts.
 Dividing by seven hundred forty six gives
 
-216
-00:14:33,440 --> 00:14:35,025
+215
+00:14:34,806 --> 00:14:36,391
 about sixteen horsepower.
 
-217
-00:14:36,175 --> 00:14:40,762
+216
+00:14:37,541 --> 00:14:42,128
 The motor delivers about eleven point
 eight kilowatts, or sixteen horsepower.
 
-218
-00:14:41,212 --> 00:14:46,137
+217
+00:14:42,578 --> 00:14:47,503
 At constant speed, the motor's force just
 equals the weight, so both methods must
 
-219
-00:14:46,137 --> 00:14:46,502
+218
+00:14:47,503 --> 00:14:47,868
 agree.
 
-220
-00:14:46,952 --> 00:14:52,499
+219
+00:14:48,318 --> 00:14:53,865
 Tip: W over t gives average power. F times
 v gives the power at one instant.
 
-221
-00:14:52,949 --> 00:14:57,984
+220
+00:14:54,315 --> 00:14:59,350
 Tip: a real elevator uses a counterweight,
 so its motor needs far less power.
 
-222
-00:14:59,134 --> 00:15:04,592
+221
+00:15:00,500 --> 00:15:05,958
 Your turn. A one thousand watt motor lifts
 a fifty kilogram load ten meters. How long
 
-223
-00:15:04,592 --> 00:15:05,427
+222
+00:15:05,958 --> 00:15:06,793
 does it take?
 
-224
-00:15:05,877 --> 00:15:07,072
+223
+00:15:07,243 --> 00:15:08,438
 Pause the video now.
 
-225
-00:15:07,522 --> 00:15:12,653
+224
+00:15:08,888 --> 00:15:14,019
 The work is fifty, times nine point eight,
 times ten: four thousand nine hundred
 
-226
-00:15:12,653 --> 00:15:17,143
+225
+00:15:14,019 --> 00:15:18,509
 joules. Divided by one thousand watts,
 that's four point nine seconds.
 
-227
-00:15:17,443 --> 00:15:22,180
+226
+00:15:18,809 --> 00:15:23,546
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-228
-00:15:22,180 --> 00:15:23,395
+227
+00:15:23,546 --> 00:15:24,761
 idea from this unit.
 
-229
-00:15:24,545 --> 00:15:29,381
+228
+00:15:25,911 --> 00:15:30,747
 A ski lift carries a seventy kilogram
 skier up a mountain, gaining one hundred
 
-230
-00:15:29,381 --> 00:15:31,798
+229
+00:15:30,747 --> 00:15:33,164
 fifty meters of height in five minutes.
 
-231
-00:15:32,248 --> 00:15:37,048
+230
+00:15:33,614 --> 00:15:38,414
 The skier then starts from rest and skis
 back down a six hundred meter run.
 
-232
-00:15:37,048 --> 00:15:40,696
+231
+00:15:38,414 --> 00:15:42,062
 Friction and air drag average one hundred
 twenty newtons.
 
-233
-00:15:41,146 --> 00:15:45,434
+232
+00:15:42,512 --> 00:15:46,800
 At the bottom, the skier brakes to a stop
 on level snow in fifty meters.
 
-234
-00:15:45,884 --> 00:15:50,224
+233
+00:15:47,250 --> 00:15:51,590
 Find the work done by the lift against
 gravity, its power, the speed at the
 
-235
-00:15:50,224 --> 00:15:53,116
+234
+00:15:51,590 --> 00:15:54,482
 bottom of the run, and the average
 stopping force.
 
-236
-00:15:54,266 --> 00:15:58,213
+235
+00:15:55,632 --> 00:15:59,579
 The lift does work against gravity, which
 becomes potential energy.
 
-237
-00:15:58,663 --> 00:16:00,946
+236
+00:16:00,029 --> 00:16:02,312
 Power is that work divided by the time.
 
-238
-00:16:01,396 --> 00:16:03,764
+237
+00:16:02,762 --> 00:16:05,130
 On the run, friction takes part of the
 energy.
 
-239
-00:16:04,214 --> 00:16:07,584
+238
+00:16:05,580 --> 00:16:08,950
 On the level, the stopping force removes
 the kinetic energy.
 
-240
-00:16:08,734 --> 00:16:09,780
+239
+00:16:10,100 --> 00:16:11,146
 Parts a and b.
 
-241
-00:16:10,230 --> 00:16:14,807
+240
+00:16:11,596 --> 00:16:16,173
 The work is seventy, times nine point
 eight, times one hundred fifty. One
 
-242
-00:16:14,807 --> 00:16:17,440
+241
+00:16:16,173 --> 00:16:18,806
 hundred two thousand, nine hundred joules.
 
-243
-00:16:17,890 --> 00:16:22,840
+242
+00:16:19,256 --> 00:16:24,206
 Five minutes is three hundred seconds. The
 power is three hundred forty three watts.
 
-244
-00:16:23,290 --> 00:16:24,100
+243
+00:16:24,656 --> 00:16:25,466
 Part c.
 
-245
-00:16:24,550 --> 00:16:29,181
+244
+00:16:25,916 --> 00:16:30,547
 Friction and drag remove one hundred
 twenty times six hundred: seventy two
 
-246
-00:16:29,181 --> 00:16:30,182
+245
+00:16:30,547 --> 00:16:31,548
 thousand joules.
 
-247
-00:16:30,632 --> 00:16:35,645
+246
+00:16:31,998 --> 00:16:37,011
 That leaves thirty thousand, nine hundred
 joules of kinetic energy. The speed is
 
-248
-00:16:35,645 --> 00:16:37,587
+247
+00:16:37,011 --> 00:16:38,953
 about thirty meters per second.
 
-249
-00:16:38,037 --> 00:16:38,869
+248
+00:16:39,403 --> 00:16:40,235
 Part d.
 
-250
-00:16:39,319 --> 00:16:44,029
+249
+00:16:40,685 --> 00:16:45,395
 Thirty thousand nine hundred joules, over
 fifty meters. Six hundred eighteen
 
-251
-00:16:44,029 --> 00:16:44,524
+250
+00:16:45,395 --> 00:16:45,890
 newtons.
 
-252
-00:16:45,674 --> 00:16:50,215
+251
+00:16:47,040 --> 00:16:51,581
 The lift does about one hundred three
 kilojoules at three hundred forty three
 
-253
-00:16:50,215 --> 00:16:54,992
+252
+00:16:51,581 --> 00:16:56,358
 watts. The skier reaches thirty meters per
 second, and needs six hundred eighteen
 
-254
-00:16:54,992 --> 00:16:55,936
+253
+00:16:56,358 --> 00:16:57,302
 newtons to stop.
 
-255
-00:16:56,386 --> 00:17:01,216
+254
+00:16:57,752 --> 00:17:02,582
 Follow the energy: the lift put in one
 hundred three kilojoules, and in the end,
 
-256
-00:17:01,216 --> 00:17:03,148
+255
+00:17:02,582 --> 00:17:04,514
 all of it became thermal energy.
 
-257
-00:17:03,598 --> 00:17:06,670
+256
+00:17:04,964 --> 00:17:08,036
 Tip: convert minutes to seconds before
 finding power.
 
-258
-00:17:07,120 --> 00:17:11,536
+257
+00:17:08,486 --> 00:17:12,902
 Tip: on a slope, gravity uses the height,
 but friction uses the path length.
 
-259
-00:17:12,686 --> 00:17:17,468
+258
+00:17:14,052 --> 00:17:18,834
 Your turn. With no friction or drag at
 all, how fast would the skier be moving at
 
-260
-00:17:17,468 --> 00:17:18,766
+259
+00:17:18,834 --> 00:17:20,132
 the bottom of the run?
 
-261
-00:17:19,216 --> 00:17:20,411
+260
+00:17:20,582 --> 00:17:21,777
 Pause the video now.
 
-262
-00:17:20,861 --> 00:17:25,604
+261
+00:17:22,227 --> 00:17:26,970
 The square root of two, times nine point
 eight, times one hundred fifty. About
 
-263
-00:17:25,604 --> 00:17:27,368
+262
+00:17:26,970 --> 00:17:28,734
 fifty four meters per second.
 
-264
-00:17:27,818 --> 00:17:31,615
+263
+00:17:29,184 --> 00:17:32,981
 That completes Unit 3. Next, Unit 4:
 linear momentum.
 
-265
-00:17:32,765 --> 00:17:37,465
+264
+00:17:34,131 --> 00:17:38,831
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-266
-00:17:37,465 --> 00:17:38,824
+265
+00:17:38,831 --> 00:17:40,190
 don't miss the next one.
 

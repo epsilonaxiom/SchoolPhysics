@@ -17,51 +17,51 @@ Course: AP Physics 1 · Unit 3: Work, Energy and Power · Part 1 of 2
 Previous: Circular Motion and Atwood Machines (Unit 2, Part 3)
 Next: Conservation of Energy, Friction, Energy Graphs and Power (Unit 3, Part 2)
 
-0:00 Introduction
-0:24 Translational Kinetic Energy
-0:49 A scalar quantity
-1:02 Mass versus speed
-1:15 Example: a car at two speeds
-1:35 Reference frames
-1:50 Your turn
-2:09 Worked example: A Truck and a Sports Car
-2:36 Work table
-2:59 Result and tips
-3:22 Your turn
-3:35 Work Done by a Constant and a Varying Force
-3:46 W = Fd cos θ
-4:02 Positive, negative and zero work
-4:23 Example: pulling a sled
-4:42 Area under a force graph
-4:56 Work to stretch a spring
-5:09 Your turn
-5:34 Worked example: Dragging a Crate Across the Floor
-5:53 The plan
-6:04 Work table
-6:26 Result and tips
-6:49 Your turn
-7:10 The Work-Energy Theorem
-7:37 Where it comes from
-7:53 Example: a pushed cart
-8:10 Example: braking distance
-8:31 Speed and stopping distance
-8:45 Your turn
-9:07 Worked example: A Car Merging onto the Highway
-9:34 Work table
-10:03 Result and tips
-10:28 Your turn
-10:50 Potential Energy of a System
-11:00 Systems and conservative forces
-11:17 Gravitational potential energy
-11:34 Elastic potential energy
-11:49 Gravity far from Earth
-12:07 Work and potential energy
-12:22 Your turn
-12:53 Worked example: A Book, a Shelf and a Table
-13:19 The plan
-13:29 Work table
-13:57 Result and tips
-14:20 Your turn
+0:00 Can you solve this?
+0:27 Translational Kinetic Energy
+0:52 A scalar quantity
+1:05 Mass versus speed
+1:18 Example: a car at two speeds
+1:38 Reference frames
+1:53 Your turn
+2:12 Worked example: A Truck and a Sports Car
+2:39 Work table
+3:02 Result and tips
+3:25 Your turn
+3:38 Work Done by a Constant and a Varying Force
+3:49 W = Fd cos θ
+4:05 Positive, negative and zero work
+4:26 Example: pulling a sled
+4:45 Area under a force graph
+4:59 Work to stretch a spring
+5:12 Your turn
+5:37 Worked example: Dragging a Crate Across the Floor
+5:56 The plan
+6:07 Work table
+6:29 Result and tips
+6:52 Your turn
+7:13 The Work-Energy Theorem
+7:40 Where it comes from
+7:56 Example: a pushed cart
+8:13 Example: braking distance
+8:34 Speed and stopping distance
+8:48 Your turn
+9:10 Worked example: A Car Merging onto the Highway
+9:37 Work table
+10:06 Result and tips
+10:31 Your turn
+10:53 Potential Energy of a System
+11:03 Systems and conservative forces
+11:20 Gravitational potential energy
+11:37 Elastic potential energy
+11:52 Gravity far from Earth
+12:10 Work and potential energy
+12:25 Your turn
+12:56 Worked example: A Book, a Shelf and a Table
+13:22 The plan
+13:32 Work table
+14:00 Result and tips
+14:23 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics

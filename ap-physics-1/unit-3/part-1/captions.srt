@@ -1,1081 +1,1075 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:04,053
+A two kilogram book falls from a shelf to
+a table, one meter below.
 
 2
-00:00:02,455 --> 00:00:08,510
-This is AP Physics 1, Unit 3, Work, Energy
-and Power, Part 1. In this video, we'll
+00:00:04,503 --> 00:00:07,959
+Does the energy it loses depend on where
+you put zero height?
 
 3
-00:00:08,510 --> 00:00:11,906
-cover four topics, each with a worked
-example.
+00:00:08,409 --> 00:00:12,356
+It loses nineteen point six joules,
+whichever zero you choose.
 
 4
-00:00:12,356 --> 00:00:14,148
-Translational Kinetic Energy.
+00:00:12,806 --> 00:00:16,326
+By the end of this video, you'll solve it
+yourself, step by step.
 
 5
-00:00:14,598 --> 00:00:17,115
-Work Done by a Constant and a Varying
-Force.
+00:00:17,476 --> 00:00:19,332
+This is School Physics, Explained.
 
 6
-00:00:17,565 --> 00:00:18,845
-The Work Energy Theorem.
+00:00:19,782 --> 00:00:25,521
+AP Physics 1, Unit 3, Part 1: Kinetic
+Energy, Work and Potential Energy.
 
 7
-00:00:19,295 --> 00:00:21,023
-Potential Energy of a System.
-
-8
-00:00:21,473 --> 00:00:22,561
-Let's get started.
-
-9
-00:00:24,200 --> 00:00:28,765
+00:00:27,550 --> 00:00:32,115
 A parked truck is harmless. The same truck
 at highway speed can flatten a wall.
 
-10
-00:00:29,215 --> 00:00:32,223
+8
+00:00:32,565 --> 00:00:35,573
 The difference is energy of motion:
 kinetic energy.
 
-11
-00:00:33,373 --> 00:00:38,987
+9
+00:00:36,723 --> 00:00:42,337
 Kinetic energy is one half m v squared.
 Mass in kilograms, speed in meters per
 
-12
-00:00:38,987 --> 00:00:41,075
+10
+00:00:42,337 --> 00:00:44,425
 second, and energy in joules.
 
-13
-00:00:41,525 --> 00:00:46,791
+11
+00:00:44,875 --> 00:00:50,141
 One joule is one kilogram meter squared
 per second squared. That's the same as one
 
-14
-00:00:46,791 --> 00:00:47,626
+12
+00:00:50,141 --> 00:00:50,976
 newton meter.
 
-15
-00:00:48,776 --> 00:00:53,341
+13
+00:00:52,126 --> 00:00:56,691
 Kinetic energy is a scalar. It has no
 direction, and it's never negative.
 
-16
-00:00:53,791 --> 00:00:59,180
+14
+00:00:57,141 --> 00:01:02,530
 A ball moving left at five meters per
 second has exactly the same kinetic energy
 
-17
-00:00:59,180 --> 00:01:01,066
+15
+00:01:02,530 --> 00:01:04,416
 as one moving right at five.
 
-18
-00:01:02,216 --> 00:01:05,800
+16
+00:01:05,566 --> 00:01:09,150
 Notice the square. Double the mass, and
 the kinetic energy doubles.
 
-19
-00:01:06,250 --> 00:01:10,939
+17
+00:01:09,600 --> 00:01:14,289
 But double the speed, and the kinetic
 energy goes up four times. That's why
 
-20
-00:01:10,939 --> 00:01:13,439
+18
+00:01:14,289 --> 00:01:16,789
 crashes get so much worse at high speed.
 
-21
-00:01:14,589 --> 00:01:19,958
+19
+00:01:17,939 --> 00:01:23,308
 Example: a twelve hundred kilogram car at
 twenty meters per second. One half, times
 
-22
-00:01:19,958 --> 00:01:24,680
+20
+00:01:23,308 --> 00:01:28,030
 twelve hundred, times four hundred, is two
 hundred forty thousand joules.
 
-23
-00:01:25,130 --> 00:01:29,863
+21
+00:01:28,480 --> 00:01:33,213
 At thirty meters per second, it's five
 hundred forty thousand joules. One and a
 
-24
-00:01:29,863 --> 00:01:33,578
+22
+00:01:33,213 --> 00:01:36,928
 half times the speed gives two and a
 quarter times the energy.
 
-25
-00:01:34,728 --> 00:01:38,995
+23
+00:01:38,078 --> 00:01:42,345
 Kinetic energy also depends on the
 reference frame, because speed does.
 
-26
-00:01:39,445 --> 00:01:44,777
+24
+00:01:42,795 --> 00:01:48,127
 A passenger sitting on a train has zero
 kinetic energy in the train's frame, but a
 
-27
-00:01:44,777 --> 00:01:48,874
+25
+00:01:48,127 --> 00:01:52,224
 lot in the ground's frame. So pick one
 frame, and stay with it.
 
-28
-00:01:50,024 --> 00:01:51,389
+26
+00:01:53,374 --> 00:01:54,739
 Now try one yourself.
 
-29
-00:01:51,839 --> 00:01:57,482
+27
+00:01:55,189 --> 00:02:00,832
 A zero point one five kilogram baseball
 has ninety joules of kinetic energy. How
 
-30
-00:01:57,482 --> 00:01:58,751
+28
+00:02:00,832 --> 00:02:02,101
 fast is it moving?
 
-31
-00:01:59,201 --> 00:02:00,396
+29
+00:02:02,551 --> 00:02:03,746
 Pause the video now.
 
-32
-00:02:00,846 --> 00:02:05,676
+30
+00:02:04,196 --> 00:02:09,026
 Solve for v: the square root of two K over
 m. That's the square root of twelve
 
-33
-00:02:05,676 --> 00:02:08,462
+31
+00:02:09,026 --> 00:02:11,812
 hundred, about thirty five meters per
 second.
 
-34
-00:02:08,762 --> 00:02:11,919
+32
+00:02:12,112 --> 00:02:15,269
 Now let's work through a complete example,
 step by step.
 
-35
-00:02:13,069 --> 00:02:16,845
+33
+00:02:16,419 --> 00:02:20,195
 A four thousand kilogram truck moves at
 ten meters per second.
 
-36
-00:02:17,295 --> 00:02:21,519
+34
+00:02:20,645 --> 00:02:24,869
 A one thousand kilogram sports car moves
 at twenty meters per second.
 
-37
-00:02:21,969 --> 00:02:27,114
+35
+00:02:25,319 --> 00:02:30,464
 Which has more kinetic energy? And how
 fast must the car go to double its kinetic
 
-38
-00:02:27,114 --> 00:02:27,559
+36
+00:02:30,464 --> 00:02:30,909
 energy?
 
-39
-00:02:28,709 --> 00:02:31,546
+37
+00:02:32,059 --> 00:02:34,896
 Use the kinetic energy formula for each
 vehicle.
 
-40
-00:02:31,996 --> 00:02:34,641
+38
+00:02:35,346 --> 00:02:37,991
 To find a speed from an energy, solve for
 v.
 
-41
-00:02:35,791 --> 00:02:40,348
+39
+00:02:39,141 --> 00:02:43,698
 Truck: one half, times four thousand,
 times one hundred. Two hundred thousand
 
-42
-00:02:40,348 --> 00:02:40,762
+40
+00:02:43,698 --> 00:02:44,112
 joules.
 
-43
-00:02:41,212 --> 00:02:46,391
+41
+00:02:44,562 --> 00:02:49,741
 Car: one half, times one thousand, times
 four hundred. Also two hundred thousand
 
-44
-00:02:46,391 --> 00:02:46,844
+42
+00:02:49,741 --> 00:02:50,194
 joules.
 
-45
-00:02:47,294 --> 00:02:50,793
+43
+00:02:50,644 --> 00:02:54,143
 Doubling the car's energy means four
 hundred thousand joules.
 
-46
-00:02:51,243 --> 00:02:56,323
+44
+00:02:54,593 --> 00:02:59,673
 Then v is the square root of eight hundred
 thousand over one thousand: about twenty
 
-47
-00:02:56,323 --> 00:02:57,792
+45
+00:02:59,673 --> 00:03:01,142
 eight meters per second.
 
-48
-00:02:58,942 --> 00:03:03,798
+46
+00:03:02,292 --> 00:03:07,148
 They have the same kinetic energy, and the
 car needs about twenty eight meters per
 
-49
-00:03:03,798 --> 00:03:05,278
+47
+00:03:07,148 --> 00:03:08,628
 second to double its own.
 
-50
-00:03:05,728 --> 00:03:10,506
+48
+00:03:09,078 --> 00:03:13,856
 A quarter of the mass, but twice the
 speed, gives the same energy. Speed counts
 
-51
-00:03:10,506 --> 00:03:10,869
+49
+00:03:13,856 --> 00:03:14,219
 twice.
 
-52
-00:03:11,319 --> 00:03:16,204
+50
+00:03:14,669 --> 00:03:19,554
 Tip: doubling the energy does not need
 double the speed. It needs the square root
 
-53
-00:03:16,204 --> 00:03:17,591
+51
+00:03:19,554 --> 00:03:20,941
 of two times the speed.
 
-54
-00:03:18,041 --> 00:03:21,028
+52
+00:03:21,391 --> 00:03:24,378
 Tip: square the speed before you multiply
 by the mass.
 
-55
-00:03:22,178 --> 00:03:27,052
+53
+00:03:25,528 --> 00:03:30,402
 Your turn. A sixty kilogram runner moves
 at eight meters per second. Find the
 
-56
-00:03:27,052 --> 00:03:28,002
+54
+00:03:30,402 --> 00:03:31,352
 kinetic energy.
 
-57
-00:03:28,452 --> 00:03:29,647
+55
+00:03:31,802 --> 00:03:32,997
 Pause the video now.
 
-58
-00:03:30,097 --> 00:03:35,046
+56
+00:03:33,447 --> 00:03:38,396
 One half, times sixty, times sixty four.
 One thousand nine hundred twenty joules.
 
-59
-00:03:35,346 --> 00:03:40,579
+57
+00:03:38,696 --> 00:03:43,929
 Hold a heavy box perfectly still, and your
 arms get tired. But in physics, you've
 
-60
-00:03:40,579 --> 00:03:42,130
+58
+00:03:43,929 --> 00:03:45,480
 done no work on the box.
 
-61
-00:03:42,580 --> 00:03:44,692
+59
+00:03:45,930 --> 00:03:48,042
 Work needs a force, and a displacement.
 
-62
-00:03:45,842 --> 00:03:51,387
+60
+00:03:49,192 --> 00:03:54,737
 The work done by a constant force is F
 times d times cosine theta. Theta is the
 
-63
-00:03:51,387 --> 00:03:54,546
+61
+00:03:54,737 --> 00:03:57,896
 angle between the force and the
 displacement.
 
-64
-00:03:54,996 --> 00:03:59,838
+62
+00:03:58,346 --> 00:04:03,188
 Only the component of the force along the
 motion does work. Work is a scalar,
 
-65
-00:03:59,838 --> 00:04:01,033
+63
+00:04:03,188 --> 00:04:04,383
 measured in joules.
 
-66
-00:04:02,183 --> 00:04:04,615
+64
+00:04:05,533 --> 00:04:07,965
 Work can be positive, negative or zero.
 
-67
-00:04:05,065 --> 00:04:09,985
+65
+00:04:08,415 --> 00:04:13,335
 A force along the motion does positive
 work, and puts energy into the object. A
 
-68
-00:04:09,985 --> 00:04:15,092
+66
+00:04:13,335 --> 00:04:18,442
 force against the motion, like friction,
 does negative work, and takes energy out.
 
-69
-00:04:15,542 --> 00:04:20,646
+67
+00:04:18,892 --> 00:04:23,996
 A force perpendicular to the motion does
 zero work. That's why the normal force on
 
-70
-00:04:20,646 --> 00:04:22,326
+68
+00:04:23,996 --> 00:04:25,676
 a level floor does no work.
 
-71
-00:04:23,476 --> 00:04:28,383
+69
+00:04:26,826 --> 00:04:31,733
 Example: you pull a sled ten meters with a
 fifty newton rope, angled thirty seven
 
-72
-00:04:28,383 --> 00:04:29,897
+70
+00:04:31,733 --> 00:04:33,247
 degrees above the ground.
 
-73
-00:04:30,347 --> 00:04:35,254
+71
+00:04:33,697 --> 00:04:38,604
 The work is fifty, times ten, times cosine
 thirty seven. Four hundred joules.
 
-74
-00:04:35,704 --> 00:04:40,218
+72
+00:04:39,054 --> 00:04:43,568
 A friction force of twenty newtons does
 minus two hundred joules over the same
 
-75
-00:04:40,218 --> 00:04:40,739
+73
+00:04:43,568 --> 00:04:44,089
 distance.
 
-76
-00:04:41,889 --> 00:04:46,835
+74
+00:04:45,239 --> 00:04:50,185
 When the force changes with position, use
 a graph. The work is the area under the
 
-77
-00:04:46,835 --> 00:04:48,545
+75
+00:04:50,185 --> 00:04:51,895
 force versus position graph.
 
-78
-00:04:48,995 --> 00:04:54,371
+76
+00:04:52,345 --> 00:04:57,721
 Area above the axis is positive work. Area
 below the axis is negative work.
 
-79
-00:04:55,521 --> 00:05:00,781
+77
+00:04:58,871 --> 00:05:04,131
 A spring is the classic case. Its force
 grows steadily from zero to k x, so the
 
-80
-00:05:00,781 --> 00:05:02,113
+78
+00:05:04,131 --> 00:05:05,463
 graph is a triangle.
 
-81
-00:05:02,563 --> 00:05:07,535
+79
+00:05:05,913 --> 00:05:10,885
 The work needed to stretch a spring is the
 area of that triangle: one half k x
 
-82
-00:05:07,535 --> 00:05:08,045
+80
+00:05:10,885 --> 00:05:11,395
 squared.
 
-83
-00:05:09,195 --> 00:05:10,561
+81
+00:05:12,545 --> 00:05:13,911
 Now try one yourself.
 
-84
-00:05:11,011 --> 00:05:16,391
+82
+00:05:14,361 --> 00:05:19,741
 A force rises steadily from zero to twenty
 newtons over the first four meters, then
 
-85
-00:05:16,391 --> 00:05:21,059
+83
+00:05:19,741 --> 00:05:24,409
 stays at twenty newtons for three more
 meters. How much work does it do?
 
-86
-00:05:21,509 --> 00:05:22,703
+84
+00:05:24,859 --> 00:05:26,053
 Pause the video now.
 
-87
-00:05:23,153 --> 00:05:28,850
+85
+00:05:26,503 --> 00:05:32,200
 The triangle is one half times four times
 twenty, forty joules. The rectangle is
 
-88
-00:05:28,850 --> 00:05:33,265
+86
+00:05:32,200 --> 00:05:36,615
 three times twenty, sixty joules. One
 hundred joules in total.
 
-89
-00:05:33,565 --> 00:05:36,722
+87
+00:05:36,915 --> 00:05:40,072
 Now let's work through a complete example,
 step by step.
 
-90
-00:05:37,872 --> 00:05:42,096
+88
+00:05:41,222 --> 00:05:45,446
 A twenty kilogram crate is dragged five
 meters across a level floor.
 
-91
-00:05:42,546 --> 00:05:47,554
+89
+00:05:45,896 --> 00:05:50,904
 The rope pulls with one hundred newtons,
 at thirty degrees above the horizontal.
 
-92
-00:05:47,554 --> 00:05:49,181
+90
+00:05:50,904 --> 00:05:52,531
 Friction is forty newtons.
 
-93
-00:05:49,631 --> 00:05:52,319
+91
+00:05:52,981 --> 00:05:55,669
 Find the work done by each force, and the
 net work.
 
-94
-00:05:53,469 --> 00:05:58,721
+92
+00:05:56,819 --> 00:06:02,071
 For each force, use F d cosine theta, with
 theta measured from the direction of
 
-95
-00:05:58,721 --> 00:05:59,186
+93
+00:06:02,071 --> 00:06:02,536
 motion.
 
-96
-00:05:59,636 --> 00:06:02,836
+94
+00:06:02,986 --> 00:06:06,186
 Then add the results. Work is a scalar, so
 it just adds.
 
-97
-00:06:03,986 --> 00:06:08,895
+95
+00:06:07,336 --> 00:06:12,245
 Rope: one hundred, times five, times
 cosine thirty. Four hundred thirty three
 
-98
-00:06:08,895 --> 00:06:09,341
+96
+00:06:12,245 --> 00:06:12,691
 joules.
 
-99
-00:06:09,791 --> 00:06:14,527
+97
+00:06:13,141 --> 00:06:17,877
 Friction points backward, at one hundred
 eighty degrees. Minus two hundred joules.
 
-100
-00:06:14,977 --> 00:06:19,969
+98
+00:06:18,327 --> 00:06:23,319
 Gravity and the normal force are both
 perpendicular to the motion. Zero work.
 
-101
-00:06:20,419 --> 00:06:24,942
+99
+00:06:23,769 --> 00:06:28,292
 Net work: four thirty three minus two
 hundred. Two hundred thirty three joules.
 
-102
-00:06:26,092 --> 00:06:30,669
+100
+00:06:29,442 --> 00:06:34,019
 The rope does four hundred thirty three
 joules, friction does minus two hundred,
 
-103
-00:06:30,669 --> 00:06:33,644
+101
+00:06:34,019 --> 00:06:36,994
 and the net work is two hundred thirty
 three joules.
 
-104
-00:06:34,094 --> 00:06:38,339
+102
+00:06:37,444 --> 00:06:41,689
 The net work is positive, so the crate
 speeds up. That's the next lesson.
 
-105
-00:06:38,789 --> 00:06:43,266
+103
+00:06:42,139 --> 00:06:46,616
 Tip: the angle is between the force and
 the displacement, not between the force
 
-106
-00:06:43,266 --> 00:06:44,229
+104
+00:06:46,616 --> 00:06:47,579
 and the vertical.
 
-107
-00:06:44,679 --> 00:06:47,751
+105
+00:06:48,029 --> 00:06:51,101
 Tip: a force can be large and still do
 zero work.
 
-108
-00:06:48,901 --> 00:06:53,762
+106
+00:06:52,251 --> 00:06:57,112
 Your turn. A five hundred newton force
 lifts a forty kilogram box straight up,
 
-109
-00:06:53,762 --> 00:06:58,623
+107
+00:06:57,112 --> 00:07:01,973
 two meters. Find the work done by the
 force, the work done by gravity, and the
 
-110
-00:06:58,623 --> 00:06:59,184
+108
+00:07:01,973 --> 00:07:02,534
 net work.
 
-111
-00:06:59,634 --> 00:07:00,828
+109
+00:07:02,984 --> 00:07:04,178
 Pause the video now.
 
-112
-00:07:01,278 --> 00:07:06,078
+110
+00:07:04,628 --> 00:07:09,428
 The force does one thousand joules.
 Gravity does minus seven hundred eighty
 
-113
-00:07:06,078 --> 00:07:09,662
+111
+00:07:09,428 --> 00:07:13,012
 four joules. The net work is two hundred
 sixteen joules.
 
-114
-00:07:09,962 --> 00:07:14,591
+112
+00:07:13,312 --> 00:07:17,941
 Push a cart, and it speeds up. Work goes
 in, and kinetic energy comes out.
 
-115
-00:07:15,041 --> 00:07:17,196
+113
+00:07:18,391 --> 00:07:20,546
 The work energy theorem makes that exact.
 
-116
-00:07:18,346 --> 00:07:22,698
+114
+00:07:21,696 --> 00:07:26,048
 The net work done on an object equals its
 change in kinetic energy.
 
-117
-00:07:23,148 --> 00:07:29,112
+115
+00:07:26,498 --> 00:07:32,462
 W net equals K final minus K initial. The
 net work is the sum of the work done by
 
-118
-00:07:29,112 --> 00:07:29,996
+116
+00:07:32,462 --> 00:07:33,346
 every force.
 
-119
-00:07:30,446 --> 00:07:35,395
+117
+00:07:33,796 --> 00:07:38,745
 Positive net work speeds the object up.
 Negative net work slows it down.
 
-120
-00:07:36,545 --> 00:07:41,707
+118
+00:07:39,895 --> 00:07:45,057
 Where does it come from? Start with v
 squared equals v zero squared plus two a
 
-121
-00:07:41,707 --> 00:07:43,692
+119
+00:07:45,057 --> 00:07:47,042
 d, and multiply by one half m.
 
-122
-00:07:44,142 --> 00:07:50,313
+120
+00:07:47,492 --> 00:07:53,663
 The change in one half m v squared equals
 m a d. And m a is the net force, so m a d
 
-123
-00:07:50,313 --> 00:07:51,502
+121
+00:07:53,663 --> 00:07:54,852
 is the net work.
 
-124
-00:07:52,652 --> 00:07:58,030
+122
+00:07:56,002 --> 00:08:01,380
 Example: a two kilogram cart starts at
 rest. A net force of six newtons pushes it
 
-125
-00:07:58,030 --> 00:07:59,159
+123
+00:08:01,380 --> 00:08:02,509
 for three meters.
 
-126
-00:07:59,609 --> 00:08:04,715
+124
+00:08:02,959 --> 00:08:08,065
 The net work is eighteen joules. So one
 half, times two, times v squared, is
 
-127
-00:08:04,715 --> 00:08:08,611
+125
+00:08:08,065 --> 00:08:11,961
 eighteen, and v is about four point two
 meters per second.
 
-128
-00:08:09,761 --> 00:08:14,957
+126
+00:08:13,111 --> 00:08:18,307
 It works for stopping too. A one thousand
 kilogram car at twenty meters per second
 
-129
-00:08:14,957 --> 00:08:19,772
+127
+00:08:18,307 --> 00:08:23,122
 has two hundred thousand joules. Its
 brakes supply eight thousand newtons of
 
-130
-00:08:19,772 --> 00:08:20,343
+128
+00:08:23,122 --> 00:08:23,693
 friction.
 
-131
-00:08:20,793 --> 00:08:26,226
+129
+00:08:24,143 --> 00:08:29,576
 The work done by friction is minus eight
 thousand times d. Set that equal to minus
 
-132
-00:08:26,226 --> 00:08:29,539
+130
+00:08:29,576 --> 00:08:32,889
 two hundred thousand, and d is twenty five
 meters.
 
-133
-00:08:30,689 --> 00:08:35,666
+131
+00:08:34,039 --> 00:08:39,016
 Double the speed, and the kinetic energy
 is four times larger. So the stopping
 
-134
-00:08:35,666 --> 00:08:37,580
+132
+00:08:39,016 --> 00:08:40,930
 distance is four times longer.
 
-135
-00:08:38,030 --> 00:08:42,848
+133
+00:08:41,380 --> 00:08:46,198
 Notice we never needed the time, or the
 acceleration. That's the strength of the
 
-136
-00:08:42,848 --> 00:08:43,811
+134
+00:08:46,198 --> 00:08:47,161
 energy approach.
 
-137
-00:08:44,961 --> 00:08:46,327
+135
+00:08:48,311 --> 00:08:49,677
 Now try one yourself.
 
-138
-00:08:46,777 --> 00:08:52,101
+136
+00:08:50,127 --> 00:08:55,451
 A zero point five kilogram ball moving at
 four meters per second gets a push that
 
-139
-00:08:52,101 --> 00:08:55,651
+137
+00:08:55,451 --> 00:08:59,001
 does twelve joules of net work. What is
 its new speed?
 
-140
-00:08:56,101 --> 00:08:57,296
+138
+00:08:59,451 --> 00:09:00,646
 Pause the video now.
 
-141
-00:08:57,746 --> 00:09:02,978
+139
+00:09:01,096 --> 00:09:06,328
 The starting kinetic energy is four
 joules. Add twelve to get sixteen. Then v
 
-142
-00:09:02,978 --> 00:09:06,919
+140
+00:09:06,328 --> 00:09:10,269
 is the square root of sixty four: eight
 meters per second.
 
-143
-00:09:07,220 --> 00:09:10,377
+141
+00:09:10,570 --> 00:09:13,727
 Now let's work through a complete example,
 step by step.
 
-144
-00:09:11,527 --> 00:09:16,688
+142
+00:09:14,877 --> 00:09:20,038
 A fifteen hundred kilogram car speeds up
 from ten meters per second to twenty five
 
-145
-00:09:16,688 --> 00:09:17,821
+143
+00:09:20,038 --> 00:09:21,171
 meters per second.
 
-146
-00:09:18,271 --> 00:09:21,407
+144
+00:09:21,621 --> 00:09:24,757
 It does this over one hundred fifty meters
 of on ramp.
 
-147
-00:09:21,857 --> 00:09:25,313
+145
+00:09:25,207 --> 00:09:28,663
 Find the net work done on the car, and the
 average net force.
 
-148
-00:09:26,463 --> 00:09:29,428
+146
+00:09:29,813 --> 00:09:32,778
 The net work equals the change in kinetic
 energy.
 
-149
-00:09:29,878 --> 00:09:33,163
+147
+00:09:33,228 --> 00:09:36,513
 And the net work is the average net force
 times the distance.
 
-150
-00:09:34,313 --> 00:09:39,236
+148
+00:09:37,663 --> 00:09:42,586
 Initial kinetic energy: one half, times
 fifteen hundred, times one hundred.
 
-151
-00:09:39,236 --> 00:09:41,140
+149
+00:09:42,586 --> 00:09:44,490
 Seventy five thousand joules.
 
-152
-00:09:41,590 --> 00:09:46,761
+150
+00:09:44,940 --> 00:09:50,111
 Final kinetic energy: one half, times
 fifteen hundred, times six hundred twenty
 
-153
-00:09:46,761 --> 00:09:51,211
+151
+00:09:50,111 --> 00:09:54,561
 five. Four hundred sixty eight thousand,
 seven hundred fifty joules.
 
-154
-00:09:51,661 --> 00:09:55,852
+152
+00:09:55,011 --> 00:09:59,202
 The difference is three hundred ninety
 three thousand, seven hundred fifty
 
-155
-00:09:55,852 --> 00:09:56,248
+153
+00:09:59,202 --> 00:09:59,598
 joules.
 
-156
-00:09:56,698 --> 00:10:01,498
+154
+00:10:00,048 --> 00:10:04,848
 Divide by one hundred fifty meters: two
 thousand six hundred twenty five newtons.
 
-157
-00:10:02,648 --> 00:10:07,674
+155
+00:10:05,998 --> 00:10:11,024
 The net work is about three hundred ninety
 four kilojoules, and the average net force
 
-158
-00:10:07,674 --> 00:10:10,157
+156
+00:10:11,024 --> 00:10:13,507
 is about two thousand six hundred newtons.
 
-159
-00:10:10,607 --> 00:10:15,747
+157
+00:10:13,957 --> 00:10:19,097
 We never found the acceleration or the
 time. Energy took us straight from speeds
 
-160
-00:10:15,747 --> 00:10:16,325
+158
+00:10:19,097 --> 00:10:19,675
 to force.
 
-161
-00:10:16,775 --> 00:10:21,361
+159
+00:10:20,125 --> 00:10:24,711
 Tip: subtract the kinetic energies. Don't
 subtract the speeds and then square.
 
-162
-00:10:21,811 --> 00:10:26,246
+160
+00:10:25,161 --> 00:10:29,596
 Tip: this gives the net force, not the
 engine force. Drag and friction are
 
-163
-00:10:26,246 --> 00:10:27,145
+161
+00:10:29,596 --> 00:10:30,495
 included in it.
 
-164
-00:10:28,295 --> 00:10:33,919
+162
+00:10:31,645 --> 00:10:37,269
 Your turn. A zero point four kilogram ball
 arrives at fifteen meters per second, and
 
-165
-00:10:33,919 --> 00:10:39,276
+163
+00:10:37,269 --> 00:10:42,626
 a catcher's glove stops it in zero point
 three meters. Find the average force on
 
-166
-00:10:39,276 --> 00:10:39,879
+164
+00:10:42,626 --> 00:10:43,229
 the ball.
 
-167
-00:10:40,329 --> 00:10:41,523
+165
+00:10:43,679 --> 00:10:44,873
 Pause the video now.
 
-168
-00:10:41,973 --> 00:10:47,708
+166
+00:10:45,323 --> 00:10:51,058
 The ball has forty five joules of kinetic
 energy. Divide by zero point three meters:
 
-169
-00:10:47,708 --> 00:10:49,483
+167
+00:10:51,058 --> 00:10:52,833
 one hundred fifty newtons.
 
-170
-00:10:49,782 --> 00:10:54,390
+168
+00:10:53,132 --> 00:10:57,740
 Lift a book onto a shelf. You did work on
 it, but the book isn't moving. So where
 
-171
-00:10:54,390 --> 00:10:55,414
+169
+00:10:57,740 --> 00:10:58,764
 did the energy go?
 
-172
-00:10:55,864 --> 00:10:59,235
+170
+00:10:59,214 --> 00:11:02,585
 It's stored in the book and Earth system,
 as potential energy.
 
-173
-00:11:00,385 --> 00:11:06,069
+171
+00:11:03,735 --> 00:11:09,419
 Potential energy is energy stored in the
 arrangement of a system. It belongs to the
 
-174
-00:11:06,069 --> 00:11:08,193
+172
+00:11:09,419 --> 00:11:11,543
 system, not to a single object.
 
-175
-00:11:08,643 --> 00:11:13,632
+173
+00:11:11,993 --> 00:11:16,982
 It only exists for conservative forces,
 like gravity and springs, where the work
 
-176
-00:11:13,632 --> 00:11:16,003
+174
+00:11:16,982 --> 00:11:19,353
 done doesn't depend on the path taken.
 
-177
-00:11:17,153 --> 00:11:22,346
+175
+00:11:20,503 --> 00:11:25,696
 Near Earth's surface, gravitational
 potential energy is m g y. Here y is the
 
-178
-00:11:22,346 --> 00:11:25,558
+176
+00:11:25,696 --> 00:11:28,908
 height above a reference level that you
 choose.
 
-179
-00:11:26,008 --> 00:11:32,074
+177
+00:11:29,358 --> 00:11:35,424
 Only changes in potential energy matter.
 Delta U equals m g delta y, wherever you
 
-180
-00:11:32,074 --> 00:11:33,048
+178
+00:11:35,424 --> 00:11:36,398
 put the zero.
 
-181
-00:11:34,198 --> 00:11:39,942
+179
+00:11:37,548 --> 00:11:43,292
 A spring stores elastic potential energy:
 one half k x squared. x is the stretch or
 
-182
-00:11:39,942 --> 00:11:42,433
+180
+00:11:43,292 --> 00:11:45,783
 compression from the relaxed length.
 
-183
-00:11:42,883 --> 00:11:47,556
+181
+00:11:46,233 --> 00:11:50,906
 Because x is squared, a spring stores the
 same energy whether it's stretched or
 
-184
-00:11:47,556 --> 00:11:48,088
+182
+00:11:50,906 --> 00:11:51,438
 squeezed.
 
-185
-00:11:49,238 --> 00:11:54,974
+183
+00:11:52,588 --> 00:11:58,324
 Far from the surface, g isn't constant.
 For two masses, the gravitational
 
-186
-00:11:54,974 --> 00:11:58,667
+184
+00:11:58,324 --> 00:12:02,017
 potential energy is minus G m one m two
 over r.
 
-187
-00:11:59,117 --> 00:12:03,674
+185
+00:12:02,467 --> 00:12:07,024
 It's zero when the masses are infinitely
 far apart, and negative when they're
 
-188
-00:12:03,674 --> 00:12:05,923
+186
+00:12:07,024 --> 00:12:09,273
 closer, because gravity is attractive.
 
-189
-00:12:07,073 --> 00:12:12,065
+187
+00:12:10,423 --> 00:12:15,415
 Here's the link to work. The work done by
 a conservative force equals minus the
 
-190
-00:12:12,065 --> 00:12:13,771
+188
+00:12:15,415 --> 00:12:17,121
 change in potential energy.
 
-191
-00:12:14,221 --> 00:12:18,879
+189
+00:12:17,571 --> 00:12:22,229
 When gravity does positive work on a
 falling ball, the system's potential
 
-192
-00:12:18,879 --> 00:12:21,176
+190
+00:12:22,229 --> 00:12:24,526
 energy drops by exactly that amount.
 
-193
-00:12:22,326 --> 00:12:23,691
+191
+00:12:25,676 --> 00:12:27,041
 Now try one yourself.
 
-194
-00:12:24,141 --> 00:12:29,498
+192
+00:12:27,491 --> 00:12:32,848
 A spring with k equal to four hundred
 newtons per meter is compressed by zero
 
-195
-00:12:29,498 --> 00:12:35,342
+193
+00:12:32,848 --> 00:12:38,692
 point one meters. A two kilogram block is
 lifted one point five meters. Which system
 
-196
-00:12:35,342 --> 00:12:36,664
+194
+00:12:38,692 --> 00:12:40,014
 stores more energy?
 
-197
-00:12:37,114 --> 00:12:38,309
+195
+00:12:40,464 --> 00:12:41,659
 Pause the video now.
 
-198
-00:12:38,759 --> 00:12:43,838
+196
+00:12:42,109 --> 00:12:47,188
 The spring stores one half, times four
 hundred, times zero point zero one: two
 
-199
-00:12:43,838 --> 00:12:48,853
+197
+00:12:47,188 --> 00:12:52,203
 joules. The block and Earth gain two,
 times nine point eight, times one point
 
-200
-00:12:48,853 --> 00:12:52,369
+198
+00:12:52,203 --> 00:12:55,719
 five: about twenty nine joules. The lifted
 block wins.
 
-201
-00:12:52,670 --> 00:12:55,827
+199
+00:12:56,020 --> 00:12:59,177
 Now let's work through a complete example,
 step by step.
 
-202
-00:12:56,977 --> 00:13:01,607
+200
+00:13:00,327 --> 00:13:04,957
 A two kilogram book sits on a shelf, one
 point eight meters above the floor.
 
-203
-00:13:02,057 --> 00:13:06,579
+201
+00:13:05,407 --> 00:13:09,929
 Below it is a table, whose top is zero
 point eight meters above the floor.
 
-204
-00:13:07,029 --> 00:13:12,362
+202
+00:13:10,379 --> 00:13:15,712
 Find the potential energy of the book and
 Earth system, using the floor as zero, and
 
-205
-00:13:12,362 --> 00:13:17,251
+203
+00:13:15,712 --> 00:13:20,601
 then using the table as zero. Then find
 the change when the book falls to the
 
-206
-00:13:17,251 --> 00:13:17,632
+204
+00:13:20,601 --> 00:13:20,982
 table.
 
-207
-00:13:18,782 --> 00:13:23,966
+205
+00:13:22,132 --> 00:13:27,316
 Gravitational potential energy is m g y,
 measured from the chosen zero.
 
-208
-00:13:24,416 --> 00:13:27,957
+206
+00:13:27,766 --> 00:13:31,307
 The change is the final value minus the
 initial value.
 
-209
-00:13:29,107 --> 00:13:30,558
+207
+00:13:32,457 --> 00:13:33,908
 First, the floor as zero.
 
-210
-00:13:31,008 --> 00:13:36,077
+208
+00:13:34,358 --> 00:13:39,427
 On the shelf: two, times nine point eight,
 times one point eight. About thirty five
 
-211
-00:13:36,077 --> 00:13:37,237
+209
+00:13:39,427 --> 00:13:40,587
 point three joules.
 
-212
-00:13:37,687 --> 00:13:42,756
+210
+00:13:41,037 --> 00:13:46,106
 On the table: two, times nine point eight,
 times zero point eight. About fifteen
 
-213
-00:13:42,756 --> 00:13:43,959
+211
+00:13:46,106 --> 00:13:47,309
 point seven joules.
 
-214
-00:13:44,409 --> 00:13:45,860
+212
+00:13:47,759 --> 00:13:49,210
 Now, the table as zero.
 
-215
-00:13:46,310 --> 00:13:51,386
+213
+00:13:49,660 --> 00:13:54,736
 The shelf is one meter above the table.
 Nineteen point six joules. And on the
 
-216
-00:13:51,386 --> 00:13:52,177
+214
+00:13:54,736 --> 00:13:55,527
 table, zero.
 
-217
-00:13:52,627 --> 00:13:56,189
+215
+00:13:55,977 --> 00:13:59,539
 Either way, the change is minus nineteen
 point six joules.
 
-218
-00:13:57,339 --> 00:14:02,787
+216
+00:14:00,689 --> 00:14:06,137
 The values of U depend on the zero, but
 the change is minus nineteen point six
 
-219
-00:14:02,787 --> 00:14:03,974
+217
+00:14:06,137 --> 00:14:07,324
 joules both ways.
 
-220
-00:14:04,424 --> 00:14:09,100
+218
+00:14:07,774 --> 00:14:12,450
 Only the change has physical meaning.
 That's the energy available to become
 
-221
-00:14:09,100 --> 00:14:10,035
+219
+00:14:12,450 --> 00:14:13,385
 kinetic energy.
 
-222
-00:14:10,485 --> 00:14:15,250
+220
+00:14:13,835 --> 00:14:18,600
 Tip: put the zero wherever it makes the
 arithmetic easiest, often the lowest
 
-223
-00:14:15,250 --> 00:14:15,626
+221
+00:14:18,600 --> 00:14:18,976
 point.
 
-224
-00:14:16,076 --> 00:14:19,297
+222
+00:14:19,426 --> 00:14:22,647
 Tip: once you choose a zero, keep it for
 the whole problem.
 
-225
-00:14:20,447 --> 00:14:25,714
+223
+00:14:23,797 --> 00:14:29,064
 Your turn. A spring with k equal to three
 hundred newtons per meter is stretched
 
-226
-00:14:25,714 --> 00:14:30,982
+224
+00:14:29,064 --> 00:14:34,332
 from zero point one meters to zero point
 two meters. How much does its potential
 
-227
-00:14:30,982 --> 00:14:31,903
+225
+00:14:34,332 --> 00:14:35,253
 energy change?
 
-228
-00:14:32,353 --> 00:14:33,548
+226
+00:14:35,703 --> 00:14:36,898
 Pause the video now.
 
-229
-00:14:33,998 --> 00:14:40,412
+227
+00:14:37,348 --> 00:14:43,762
 One half, times three hundred, times zero
 point zero four minus zero point zero one.
 
-230
-00:14:40,412 --> 00:14:42,169
+228
+00:14:43,762 --> 00:14:45,519
 Four point five joules.
 
-231
-00:14:42,619 --> 00:14:45,051
+229
+00:14:45,969 --> 00:14:48,401
 Next, conservation of energy in systems.
 
-232
-00:14:46,201 --> 00:14:50,900
+230
+00:14:49,551 --> 00:14:54,250
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-233
-00:14:50,900 --> 00:14:52,259
+231
+00:14:54,250 --> 00:14:55,609
 don't miss the next one.
 

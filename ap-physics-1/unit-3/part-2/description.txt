@@ -4,56 +4,56 @@ Course: AP Physics 1 · Unit 3: Work, Energy and Power · Part 2 of 2
 Previous: Kinetic Energy, Work and Potential Energy (Unit 3, Part 1)
 Next: AP Physics 1, Unit 4: Linear Momentum
 
-0:00 Introduction
-0:28 Conservation of Energy in Systems
-0:40 Mechanical energy
-0:59 Example: a dropped ball
-1:20 The path doesn't matter
-1:31 Example: a spring launch
-1:54 Choosing the system
-2:12 Your turn
-2:38 Worked example: A Roller Coaster with Two Hills
-3:07 Work table
-3:29 Result and tips
-3:52 Your turn
-4:10 Energy with Friction: Non-Conservative Work
-4:22 Non-conservative forces
-4:33 The extended energy equation
-4:50 Example: a ramp with friction
-5:18 Thermal energy
-5:33 Work from outside
-5:51 Your turn
-6:13 Worked example: A Skier on a Slope with Friction
-6:46 Work table
-7:16 Result and tips
-7:39 Your turn
-8:06 Energy Bar Charts and Graphs
-8:31 Adding thermal energy
-8:43 Energy versus position
-8:56 A spring's energy graph
-9:15 Slope and force
-9:29 Your turn
-9:56 Worked example: Reading a Spring's Energy Graph
-10:20 The plan
-10:33 Work table
-11:09 Result and tips
-11:36 Your turn
-11:56 Power
-12:06 Average power and the watt
-12:17 Example: climbing stairs
-12:35 Power = force × velocity
-12:52 Why cars have a top speed
-13:03 Kilowatts, horsepower, kilowatt-hours
-13:19 Your turn
-13:41 Worked example: An Elevator Motor
-14:06 Work table
-14:36 Result and tips
-14:59 Your turn
-15:17 Putting it together: A Ski Lift and a Ski Run
-15:54 The plan
-16:09 Work table
-16:46 Result and tips
-17:13 Your turn
+0:00 Can you solve this?
+0:29 Conservation of Energy in Systems
+0:41 Mechanical energy
+1:00 Example: a dropped ball
+1:21 The path doesn't matter
+1:32 Example: a spring launch
+1:55 Choosing the system
+2:13 Your turn
+2:39 Worked example: A Roller Coaster with Two Hills
+3:08 Work table
+3:30 Result and tips
+3:53 Your turn
+4:11 Energy with Friction: Non-Conservative Work
+4:23 Non-conservative forces
+4:34 The extended energy equation
+4:51 Example: a ramp with friction
+5:19 Thermal energy
+5:34 Work from outside
+5:52 Your turn
+6:14 Worked example: A Skier on a Slope with Friction
+6:47 Work table
+7:17 Result and tips
+7:40 Your turn
+8:07 Energy Bar Charts and Graphs
+8:32 Adding thermal energy
+8:44 Energy versus position
+8:57 A spring's energy graph
+9:16 Slope and force
+9:30 Your turn
+9:57 Worked example: Reading a Spring's Energy Graph
+10:21 The plan
+10:34 Work table
+11:10 Result and tips
+11:37 Your turn
+11:57 Power
+12:07 Average power and the watt
+12:18 Example: climbing stairs
+12:36 Power = force × velocity
+12:53 Why cars have a top speed
+13:04 Kilowatts, horsepower, kilowatt-hours
+13:20 Your turn
+13:42 Worked example: An Elevator Motor
+14:07 Work table
+14:37 Result and tips
+15:00 Your turn
+15:18 Putting it together: A Ski Lift and a Ski Run
+15:55 The plan
+16:10 Work table
+16:47 Result and tips
+17:14 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics
