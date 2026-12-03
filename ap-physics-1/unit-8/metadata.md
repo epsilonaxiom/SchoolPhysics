@@ -38,37 +38,37 @@ Next: AP Physics 2, Unit 9: Thermodynamics
 6:08 Your turn
 6:26 Buoyancy and Archimedes' Principle
 6:45 Archimedes' principle
-6:57 Sink or float
-7:08 Floating objects
-7:26 Example: a rock underwater
-7:42 Your turn
-8:00 Worked example: Is the Crown Pure Gold?
-8:22 The plan
-8:34 Work table
-8:59 Result and tips
-9:20 Your turn
-9:42 Fluid Flow and Continuity
-10:00 Flow rate
-10:21 Example: a narrowing pipe
-10:48 Your turn
-11:11 Worked example: Filling a Bucket with a Hose
-11:47 Work table
-12:18 Result and tips
-12:44 Your turn
-13:05 Bernoulli's Equation
-13:25 The equation
-13:49 Example: a pressure drop
-14:08 Torricelli's theorem
-14:26 Your turn
-14:48 Worked example: Water Pressure Upstairs
-15:14 Work table
-15:36 Result and tips
-15:56 Your turn
-16:12 Putting it together: A Water Tower
-16:51 The plan
-17:04 Work table
-17:46 Result and tips
-18:14 Your turn
+6:58 Sink or float
+7:09 Floating objects
+7:27 Example: a rock underwater
+7:43 Your turn
+8:01 Worked example: Is the Crown Pure Gold?
+8:23 The plan
+8:35 Work table
+9:00 Result and tips
+9:21 Your turn
+9:43 Fluid Flow and Continuity
+10:01 Flow rate
+10:22 Example: a narrowing pipe
+10:49 Your turn
+11:12 Worked example: Filling a Bucket with a Hose
+11:48 Work table
+12:19 Result and tips
+12:45 Your turn
+13:06 Bernoulli's Equation
+13:26 The equation
+13:50 Example: a pressure drop
+14:09 Torricelli's theorem
+14:27 Your turn
+14:49 Worked example: Water Pressure Upstairs
+15:15 Work table
+15:37 Result and tips
+15:57 Your turn
+16:13 Putting it together: A Water Tower
+16:52 The plan
+17:05 Work table
+17:47 Result and tips
+18:15 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics

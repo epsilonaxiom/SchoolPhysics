@@ -1148,283 +1148,283 @@ the speed: about seventy one hundred
 seconds.
 
 246
-00:16:36,430 --> 00:16:38,563
+00:16:36,430 --> 00:16:39,032
 That's about one hundred and eighteen
 minutes.
 
 247
-00:16:39,713 --> 00:16:45,152
+00:16:40,182 --> 00:16:45,621
 At that distance, g is six point two five
 meters per second squared. The satellite
 
 248
-00:16:45,152 --> 00:16:50,060
+00:16:45,621 --> 00:16:50,529
 moves at about seven kilometers per
 second, and orbits in about two hours.
 
 249
-00:16:50,510 --> 00:16:55,707
+00:16:50,979 --> 00:16:56,176
 The satellite's mass cancelled out. Every
 object at that distance orbits at the same
 
 250
-00:16:55,707 --> 00:16:56,078
+00:16:56,176 --> 00:16:56,547
 speed.
 
 251
-00:16:56,528 --> 00:17:00,795
+00:16:56,997 --> 00:17:01,264
 Tip: always measure r from the center of
 the planet, not from its surface.
 
 252
-00:17:01,245 --> 00:17:06,194
+00:17:01,714 --> 00:17:06,663
 Tip: a satellite in orbit is in free fall.
 Gravity is the only force on it.
 
 253
-00:17:07,344 --> 00:17:12,092
+00:17:07,813 --> 00:17:12,561
 Your turn. Another satellite orbits at
 twice the distance: sixteen thousand
 
 254
-00:17:12,092 --> 00:17:15,067
+00:17:12,561 --> 00:17:15,536
 kilometers from Earth's center. Find its
 speed.
 
 255
-00:17:15,517 --> 00:17:16,711
+00:17:15,986 --> 00:17:17,180
 Pause the video now.
 
 256
-00:17:17,161 --> 00:17:22,702
+00:17:17,630 --> 00:17:23,171
 G M over r is two point five times ten to
 the seven. Its square root is five
 
 257
-00:17:22,702 --> 00:17:24,671
+00:17:23,171 --> 00:17:25,140
 thousand meters per second.
 
 258
-00:17:24,970 --> 00:17:29,867
+00:17:25,439 --> 00:17:30,336
 Now let's put the unit together, with one
 bigger problem that combines its main
 
 259
-00:17:29,867 --> 00:17:30,239
+00:17:30,336 --> 00:17:30,708
 ideas.
 
 260
-00:17:31,389 --> 00:17:35,756
+00:17:31,858 --> 00:17:36,225
 A rocket sled, of mass two hundred
 kilograms, starts from rest on a
 
 261
-00:17:35,756 --> 00:17:41,165
+00:17:36,225 --> 00:17:41,634
 frictionless track. For two seconds, its
 engine provides a thrust of twelve hundred
 
 262
-00:17:41,165 --> 00:17:42,077
+00:17:41,634 --> 00:17:42,546
 t, in newtons.
 
 263
-00:17:42,527 --> 00:17:47,907
+00:17:42,996 --> 00:17:48,376
 Then the engine shuts off, and the sled
 coasts into a braking zone, where the only
 
 264
-00:17:47,907 --> 00:17:53,023
+00:17:48,376 --> 00:17:53,492
 horizontal force is a drag of b v, with b
 equal to fifty kilograms per second.
 
 265
-00:17:53,473 --> 00:17:57,552
+00:17:53,942 --> 00:17:58,021
 Find the speed when the engine shuts off,
 the speed after four seconds in the
 
 266
-00:17:57,552 --> 00:18:01,684
+00:17:58,021 --> 00:18:02,153
 braking zone, and the total distance the
 sled coasts. On another run, the sled
 
 267
-00:18:01,684 --> 00:18:05,975
+00:18:02,153 --> 00:18:06,444
 skips the braking zone, and enters a curve
 of radius thirty six meters, while its
 
 268
-00:18:05,975 --> 00:18:10,372
+00:18:06,444 --> 00:18:10,841
 brakes slow it at three meters per second
 squared. Find the net force on it at that
 
 269
-00:18:10,372 --> 00:18:10,796
+00:18:10,841 --> 00:18:11,265
 instant.
 
 270
-00:18:11,946 --> 00:18:16,298
+00:18:12,415 --> 00:18:16,767
 With a force that depends on time, find
 the acceleration, then integrate.
 
 271
-00:18:16,748 --> 00:18:21,057
+00:18:17,217 --> 00:18:21,526
 With drag alone, Newton's second law is a
 differential equation for v.
 
 272
-00:18:21,507 --> 00:18:25,390
+00:18:21,976 --> 00:18:25,859
 On the curve, combine the centripetal and
 tangential accelerations.
 
 273
-00:18:26,540 --> 00:18:27,265
+00:18:27,009 --> 00:18:27,734
 Part a.
 
 274
-00:18:27,715 --> 00:18:30,574
+00:18:28,184 --> 00:18:31,043
 Twelve hundred t over two hundred is six
 t.
 
 275
-00:18:31,024 --> 00:18:35,683
+00:18:31,493 --> 00:18:36,152
 Integrate from rest: three t squared. At
 two seconds, that's twelve meters per
 
 276
-00:18:35,683 --> 00:18:36,101
+00:18:36,152 --> 00:18:36,570
 second.
 
 277
-00:18:36,551 --> 00:18:37,383
+00:18:37,020 --> 00:18:37,852
 Part b.
 
 278
-00:18:37,833 --> 00:18:44,405
+00:18:38,302 --> 00:18:44,874
 Separate the variables: d v over v equals
 negative b over m, d t. Integrating gives
 
 279
-00:18:44,405 --> 00:18:46,068
+00:18:44,874 --> 00:18:46,537
 an exponential decay.
 
 280
-00:18:46,518 --> 00:18:51,352
+00:18:46,987 --> 00:18:51,821
 The time constant is two hundred over
 fifty: four seconds. So after four
 
 281
-00:18:51,352 --> 00:18:56,118
+00:18:51,821 --> 00:18:56,587
 seconds, the speed is twelve over e: four
 point four meters per second.
 
 282
-00:18:56,568 --> 00:18:57,379
+00:18:57,037 --> 00:18:57,848
 Part c.
 
 283
-00:18:57,829 --> 00:19:03,563
+00:18:58,298 --> 00:19:04,032
 Integrate the velocity over all time. The
 result is v zero times the time constant:
 
 284
-00:19:03,563 --> 00:19:06,810
+00:19:04,032 --> 00:19:07,279
 twelve times four, which is forty eight
 meters.
 
 285
-00:19:07,260 --> 00:19:08,092
+00:19:07,729 --> 00:19:08,561
 Part d.
 
 286
-00:19:08,542 --> 00:19:13,526
+00:19:09,011 --> 00:19:13,995
 The centripetal acceleration is twelve
 squared over thirty six: four meters per
 
 287
-00:19:13,526 --> 00:19:14,473
+00:19:13,995 --> 00:19:14,942
 second squared.
 
 288
-00:19:14,923 --> 00:19:19,775
+00:19:15,392 --> 00:19:20,244
 With a tangential acceleration of three,
 the total is five meters per second
 
 289
-00:19:19,775 --> 00:19:23,989
+00:19:20,244 --> 00:19:24,458
 squared. Times two hundred kilograms,
 that's one thousand newtons.
 
 290
-00:19:25,139 --> 00:19:30,471
+00:19:25,608 --> 00:19:30,940
 The sled reaches twelve meters per second.
 In the braking zone it slows to four point
 
 291
-00:19:30,471 --> 00:19:35,677
+00:19:30,940 --> 00:19:36,146
 four meters per second after four seconds,
 and coasts forty eight meters in all. On
 
 292
-00:19:35,677 --> 00:19:38,750
+00:19:36,146 --> 00:19:39,219
 the curve, the net force is one thousand
 newtons.
 
 293
-00:19:39,200 --> 00:19:43,590
+00:19:39,669 --> 00:19:44,059
 With linear drag, the sled never quite
 stops, but the distance it covers is
 
 294
-00:19:43,590 --> 00:19:44,000
+00:19:44,059 --> 00:19:44,469
 finite.
 
 295
-00:19:44,450 --> 00:19:49,521
+00:19:44,919 --> 00:19:49,990
 Tip: decide first what the force depends
 on: time, velocity, or position. That
 
 296
-00:19:49,521 --> 00:19:51,277
+00:19:49,990 --> 00:19:51,746
 tells you how to integrate.
 
 297
-00:19:51,727 --> 00:19:56,203
+00:19:52,196 --> 00:19:56,672
 Tip: on a curve, the net force is not
 toward the center unless the speed is
 
 298
-00:19:56,203 --> 00:19:56,740
+00:19:56,672 --> 00:19:57,209
 constant.
 
 299
-00:19:57,890 --> 00:20:02,275
+00:19:58,359 --> 00:20:02,744
 Your turn. For the same sled, how far does
 it travel during the two seconds of
 
 300
-00:20:02,275 --> 00:20:02,669
+00:20:02,744 --> 00:20:03,138
 thrust?
 
 301
-00:20:03,119 --> 00:20:04,313
+00:20:03,588 --> 00:20:04,782
 Pause the video now.
 
 302
-00:20:04,763 --> 00:20:09,585
+00:20:05,232 --> 00:20:10,054
 Integrate three t squared to get t cubed.
 At two seconds, that's eight meters.
 
 303
-00:20:10,035 --> 00:20:14,344
+00:20:10,504 --> 00:20:14,813
 That completes Unit 2. Next, work, energy
 and power, with calculus.
 
 304
-00:20:15,494 --> 00:20:20,194
+00:20:15,963 --> 00:20:20,663
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
 305
-00:20:20,194 --> 00:20:21,553
+00:20:20,663 --> 00:20:22,022
 don't miss the next one.
 

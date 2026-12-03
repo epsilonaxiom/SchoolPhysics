@@ -28,38 +28,38 @@ Next: AP Physics C: Electricity and Magnetism, Unit 13: Electromagnetic Inductio
 7:08 Your turn
 7:23 Ampère's Law
 7:41 Amperian loops
-7:52 A long straight wire
-8:07 Inside a thick wire
-8:20 Inside and outside
-8:30 Your turn
-8:49 Worked example: Inside and Outside a Thick Wire
-9:11 The plan
-9:24 Work table
-9:56 Result and tips
-10:22 Your turn
-10:33 Fields of Solenoids and Toroids
-10:43 Inside a solenoid
-10:57 The Amperian loop
-11:10 B = mu0 n I
-11:24 A toroid
-11:47 Your turn
-12:11 Worked example: A Solenoid and a Toroid
-12:47 Work table
-13:16 Result and tips
-13:45 Your turn
-13:57 Forces Between Currents
-14:16 Force on wire two
-14:55 Your turn
-15:20 Worked example: Two Parallel Wires
-15:43 The plan
-15:58 Work table
-16:30 Result and tips
-16:56 Your turn
-17:10 Putting it together: A Loop Beside a Wire
-17:47 The plan
-17:58 Work table
-18:50 Result and tips
-19:16 Your turn
+7:53 A long straight wire
+8:08 Inside a thick wire
+8:21 Inside and outside
+8:31 Your turn
+8:50 Worked example: Inside and Outside a Thick Wire
+9:12 The plan
+9:25 Work table
+9:57 Result and tips
+10:23 Your turn
+10:34 Fields of Solenoids and Toroids
+10:44 Inside a solenoid
+10:58 The Amperian loop
+11:11 B = mu0 n I
+11:25 A toroid
+11:48 Your turn
+12:12 Worked example: A Solenoid and a Toroid
+12:48 Work table
+13:17 Result and tips
+13:46 Your turn
+13:58 Forces Between Currents
+14:17 Force on wire two
+14:56 Your turn
+15:21 Worked example: Two Parallel Wires
+15:44 The plan
+15:59 Work table
+16:31 Result and tips
+16:57 Your turn
+17:11 Putting it together: A Loop Beside a Wire
+17:48 The plan
+17:59 Work table
+18:51 Result and tips
+19:17 Your turn
 
 AP Physics C: Electricity and Magnetism, the complete course (6 units, full syllabus):
 • Unit 8: Electric Charges, Fields and Gauss's Law

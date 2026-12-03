@@ -1011,301 +1011,301 @@ and the pulley's angular acceleration.
 For the block, taking down as positive.
 
 217
-00:14:25,021 --> 00:14:27,261
+00:14:25,021 --> 00:14:27,709
 For the pulley, the tension provides the
 torque.
 
 218
-00:14:27,711 --> 00:14:30,527
+00:14:28,159 --> 00:14:30,975
 The string doesn't slip, so the two
 motions are linked.
 
 219
-00:14:31,677 --> 00:14:37,010
+00:14:32,125 --> 00:14:37,458
 In the pulley equation, replace alpha with
 a over R. The tension is one half M a.
 
 220
-00:14:37,460 --> 00:14:43,391
+00:14:37,908 --> 00:14:43,839
 Substitute into the block equation: m g
 equals m, plus one half M, all times a.
 
 221
-00:14:43,841 --> 00:14:48,235
+00:14:44,289 --> 00:14:48,683
 Twenty, divided by two plus two, is five
 meters per second squared.
 
 222
-00:14:48,685 --> 00:14:52,397
+00:14:49,133 --> 00:14:52,845
 The tension is one half, times four, times
 five: ten newtons.
 
 223
-00:14:52,847 --> 00:14:57,839
+00:14:53,295 --> 00:14:58,287
 Alpha is five over zero point two: twenty
 five radians per second squared.
 
 224
-00:14:58,989 --> 00:15:03,711
+00:14:59,437 --> 00:15:04,159
 The block accelerates at five meters per
 second squared, the tension is ten
 
 225
-00:15:03,711 --> 00:15:08,306
+00:15:04,159 --> 00:15:08,754
 newtons, and the pulley's angular
 acceleration is twenty five radians per
 
 226
-00:15:08,306 --> 00:15:09,251
+00:15:08,754 --> 00:15:09,699
 second squared.
 
 227
-00:15:09,701 --> 00:15:14,949
+00:15:10,149 --> 00:15:15,397
 The block falls at half of g. The pulley
 acts like an extra two kilograms that has
 
 228
-00:15:14,949 --> 00:15:16,101
+00:15:15,397 --> 00:15:16,549
 to be accelerated.
 
 229
-00:15:16,551 --> 00:15:21,784
+00:15:16,999 --> 00:15:22,232
 Tip: the pulley's radius cancelled out of
 the acceleration. Only its mass and shape
 
 230
-00:15:21,784 --> 00:15:22,225
+00:15:22,232 --> 00:15:22,673
 matter.
 
 231
-00:15:22,675 --> 00:15:27,155
+00:15:23,123 --> 00:15:27,603
 Tip: the tension is less than the weight,
 or the block wouldn't accelerate downward.
 
 232
-00:15:28,305 --> 00:15:32,593
+00:15:28,753 --> 00:15:33,041
 Your turn. If the pulley had no mass, what
 would the block's acceleration be?
 
 233
-00:15:33,043 --> 00:15:34,238
+00:15:33,491 --> 00:15:34,686
 Pause the video now.
 
 234
-00:15:34,688 --> 00:15:39,809
+00:15:35,136 --> 00:15:40,257
 With no pulley mass, the tension is zero,
 and the block is in free fall: ten meters
 
 235
-00:15:39,809 --> 00:15:40,981
+00:15:40,257 --> 00:15:41,429
 per second squared.
 
 236
-00:15:41,281 --> 00:15:46,018
+00:15:41,729 --> 00:15:46,466
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
 237
-00:15:46,018 --> 00:15:47,233
+00:15:46,466 --> 00:15:47,681
 idea from this unit.
 
 238
-00:15:48,383 --> 00:15:54,290
+00:15:48,831 --> 00:15:54,738
 A uniform rod, of mass three kilograms and
 length two meters, is hinged at one end.
 
 239
-00:15:54,290 --> 00:15:58,132
+00:15:54,738 --> 00:15:58,580
 It's held horizontal, then released. Use g
 equals ten.
 
 240
-00:15:58,582 --> 00:16:03,397
+00:15:59,030 --> 00:16:03,845
 At the instant of release, find the rod's
 moment of inertia about the hinge, the
 
 241
-00:16:03,397 --> 00:16:05,985
+00:16:03,845 --> 00:16:06,433
 torque on it, and its angular
 acceleration.
 
 242
-00:16:06,435 --> 00:16:10,382
+00:16:06,883 --> 00:16:10,830
 Then find the acceleration of the free
 end, and the force from the hinge.
 
 243
-00:16:11,532 --> 00:16:16,269
+00:16:11,980 --> 00:16:16,717
 About the center, I is one twelfth M L
 squared. Shift to the end with the
 
 244
-00:16:16,269 --> 00:16:17,697
+00:16:16,717 --> 00:16:18,145
 parallel axis theorem.
 
 245
-00:16:18,147 --> 00:16:22,435
+00:16:18,595 --> 00:16:22,883
 Gravity acts at the center of mass, a
 distance L over two from the hinge.
 
 246
-00:16:22,885 --> 00:16:25,573
+00:16:23,333 --> 00:16:26,021
 Newton's second law for rotation gives
 alpha.
 
 247
-00:16:26,023 --> 00:16:29,799
+00:16:26,471 --> 00:16:30,247
 For the hinge force, use Newton's second
 law on the center of mass.
 
 248
-00:16:30,949 --> 00:16:31,674
+00:16:31,397 --> 00:16:32,122
 Part a.
 
 249
-00:16:32,124 --> 00:16:37,691
+00:16:32,572 --> 00:16:38,139
 One twelfth, times three, times four, is
 one. Add three times one squared, which is
 
 250
-00:16:37,691 --> 00:16:40,978
+00:16:38,139 --> 00:16:41,426
 three. The total is four kilogram meters
 squared.
 
 251
-00:16:41,428 --> 00:16:42,260
+00:16:41,876 --> 00:16:42,708
 Part b.
 
 252
-00:16:42,710 --> 00:16:47,661
+00:16:43,158 --> 00:16:48,109
 The weight is thirty newtons, acting one
 meter from the hinge, at a right angle to
 
 253
-00:16:47,661 --> 00:16:49,472
+00:16:48,109 --> 00:16:49,920
 the rod: thirty newton meters.
 
 254
-00:16:49,922 --> 00:16:50,733
+00:16:50,370 --> 00:16:51,181
 Part c.
 
 255
-00:16:51,183 --> 00:16:55,172
+00:16:51,631 --> 00:16:55,620
 Thirty over four is seven point five
 radians per second squared.
 
 256
-00:16:55,622 --> 00:16:56,454
+00:16:56,070 --> 00:16:56,902
 Part d.
 
 257
-00:16:56,904 --> 00:17:02,137
+00:16:57,352 --> 00:17:02,585
 The free end is two meters from the hinge.
 Two times seven point five is fifteen
 
 258
-00:17:02,137 --> 00:17:03,838
+00:17:02,585 --> 00:17:04,286
 meters per second squared.
 
 259
-00:17:04,288 --> 00:17:05,098
+00:17:04,736 --> 00:17:05,546
 Part e.
 
 260
-00:17:05,548 --> 00:17:10,349
+00:17:05,996 --> 00:17:10,797
 The center of mass is one meter out, so
 its acceleration is seven point five
 
 261
-00:17:10,349 --> 00:17:11,991
+00:17:10,797 --> 00:17:12,439
 meters per second squared.
 
 262
-00:17:12,441 --> 00:17:17,703
+00:17:12,889 --> 00:17:18,151
 Thirty, minus the hinge force, equals
 three times seven point five. So the hinge
 
 263
-00:17:17,703 --> 00:17:20,334
+00:17:18,151 --> 00:17:20,782
 pushes up with seven point five newtons.
 
 264
-00:17:21,484 --> 00:17:26,074
+00:17:21,932 --> 00:17:26,522
 The rod starts with an angular
 acceleration of seven point five radians
 
 265
-00:17:26,074 --> 00:17:30,792
+00:17:26,522 --> 00:17:31,240
 per second squared. Its free end
 accelerates at fifteen meters per second
 
 266
-00:17:30,792 --> 00:17:34,476
+00:17:31,240 --> 00:17:34,924
 squared, and the hinge supplies seven
 point five newtons.
 
 267
-00:17:34,926 --> 00:17:40,265
+00:17:35,374 --> 00:17:40,713
 The free end accelerates faster than g. A
 coin resting on the end of the rod would
 
 268
-00:17:40,265 --> 00:17:41,241
+00:17:40,713 --> 00:17:41,689
 be left behind.
 
 269
-00:17:41,691 --> 00:17:45,884
+00:17:42,139 --> 00:17:46,332
 Tip: for the torque of gravity, treat all
 the weight as acting at the center of
 
 270
-00:17:45,884 --> 00:17:46,150
+00:17:46,332 --> 00:17:46,598
 mass.
 
 271
-00:17:46,600 --> 00:17:52,197
+00:17:47,048 --> 00:17:52,645
 Tip: the hinge force is only a quarter of
 the weight at release. It is not equal to
 
 272
-00:17:52,197 --> 00:17:52,466
+00:17:52,645 --> 00:17:52,914
 M g.
 
 273
-00:17:53,616 --> 00:17:59,248
+00:17:54,064 --> 00:17:59,696
 Your turn. Later, the rod has swung down
 to sixty degrees below the horizontal. The
 
 274
-00:17:59,248 --> 00:18:04,134
+00:17:59,696 --> 00:18:04,582
 cosine of sixty degrees is one half. Find
 the angular acceleration then.
 
 275
-00:18:04,584 --> 00:18:05,778
+00:18:05,032 --> 00:18:06,226
 Pause the video now.
 
 276
-00:18:06,228 --> 00:18:11,409
+00:18:06,676 --> 00:18:11,857
 The torque is thirty times one half:
 fifteen newton meters. Divided by four,
 
 277
-00:18:11,409 --> 00:18:15,295
+00:18:11,857 --> 00:18:15,743
 that's three point seven five radians per
 second squared.
 
 278
-00:18:15,745 --> 00:18:20,822
+00:18:16,193 --> 00:18:21,270
 That completes Unit 5. Next, the energy
 and momentum of rotating systems.
 
 279
-00:18:21,972 --> 00:18:26,672
+00:18:22,420 --> 00:18:27,120
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
 280
-00:18:26,672 --> 00:18:28,031
+00:18:27,120 --> 00:18:28,479
 don't miss the next one.
 

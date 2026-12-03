@@ -39,17 +39,17 @@ Next: Doppler Effect, Diffraction, Double Slits and Thin Films (Unit 14, Part 2)
 6:32 Constructive interference
 7:11 Your turn
 7:27 Worked example: Loud Spots and Quiet Spots
-7:58 Work table
-8:22 Result and tips
-8:43 Your turn
-9:02 Standing Waves in Strings and Pipes
-9:40 Open pipes
-10:01 Your turn
-10:19 Worked example: One Pipe, Open or Closed
-10:39 The plan
-10:49 Work table
-11:12 Result and tips
-11:34 Your turn
+7:59 Work table
+8:23 Result and tips
+8:44 Your turn
+9:03 Standing Waves in Strings and Pipes
+9:41 Open pipes
+10:02 Your turn
+10:20 Worked example: One Pipe, Open or Closed
+10:40 The plan
+10:50 Work table
+11:13 Result and tips
+11:35 Your turn
 
 AP Physics 2, the complete course (7 units, full syllabus):
 • Unit 9: Thermodynamics

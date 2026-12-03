@@ -36,19 +36,19 @@ Next: AP Physics 2, Unit 12: Magnetism and Electromagnetism
 9:18 Result and tips
 9:44 Your turn
 10:01 Ammeters and Voltmeters in Practice
-10:18 Voltmeters
-10:29 Real meters
-10:51 Measuring resistance
-11:02 Your turn
-11:19 Worked example: When the Voltmeter Changes the Answer
-11:50 Work table
-12:13 Result and tips
-12:34 Your turn
-12:51 Putting it together: A Battery, Three Resistors and a Capacitor
-13:29 The plan
-13:46 Work table
-14:36 Result and tips
-15:10 Your turn
+10:19 Voltmeters
+10:30 Real meters
+10:52 Measuring resistance
+11:03 Your turn
+11:20 Worked example: When the Voltmeter Changes the Answer
+11:51 Work table
+12:14 Result and tips
+12:35 Your turn
+12:52 Putting it together: A Battery, Three Resistors and a Capacitor
+13:30 The plan
+13:47 Work table
+14:37 Result and tips
+15:11 Your turn
 
 AP Physics 2, the complete course (7 units, full syllabus):
 • Unit 9: Thermodynamics
