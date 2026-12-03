@@ -5,57 +5,57 @@ Previous: AP Physics 1, Unit 7: Oscillations
 Next: AP Physics 2, Unit 9: Thermodynamics
 
 0:00 Can you solve this?
-0:23 Density and Pressure
-0:40 Density
-1:05 Example: boots and skis
-1:24 Fluid and atmospheric pressure
-1:35 Your turn
-1:55 Worked example: Identifying a Metal Cube
-2:13 The plan
-2:23 Work table
-2:48 Result and tips
-3:07 Your turn
-3:28 Pressure in a Fluid
-3:44 P = P₀ + ρgh
-3:58 Example: the bottom of a pool
-4:33 Your turn
-4:49 Worked example: A Diver in a Lake
-5:17 Work table
-5:41 Result and tips
-6:07 Your turn
-6:25 Buoyancy and Archimedes' Principle
-6:44 Archimedes' principle
-6:56 Sink or float
-7:07 Floating objects
-7:25 Example: a rock underwater
-7:41 Your turn
-7:59 Worked example: Is the Crown Pure Gold?
-8:21 The plan
-8:33 Work table
-8:58 Result and tips
-9:19 Your turn
-9:41 Fluid Flow and Continuity
-9:59 Flow rate
-10:20 Example: a narrowing pipe
-10:47 Your turn
-11:10 Worked example: Filling a Bucket with a Hose
-11:46 Work table
-12:17 Result and tips
-12:43 Your turn
-13:04 Bernoulli's Equation
-13:24 The equation
-13:48 Example: a pressure drop
-14:07 Torricelli's theorem
-14:25 Your turn
-14:47 Worked example: Water Pressure Upstairs
-15:13 Work table
-15:35 Result and tips
-15:55 Your turn
-16:11 Putting it together: A Water Tower
-16:50 The plan
-17:03 Work table
-17:45 Result and tips
-18:13 Your turn
+0:24 Density and Pressure
+0:41 Density
+1:06 Example: boots and skis
+1:25 Fluid and atmospheric pressure
+1:36 Your turn
+1:56 Worked example: Identifying a Metal Cube
+2:14 The plan
+2:24 Work table
+2:49 Result and tips
+3:08 Your turn
+3:29 Pressure in a Fluid
+3:45 P = P₀ + ρgh
+3:59 Example: the bottom of a pool
+4:34 Your turn
+4:50 Worked example: A Diver in a Lake
+5:18 Work table
+5:42 Result and tips
+6:08 Your turn
+6:26 Buoyancy and Archimedes' Principle
+6:45 Archimedes' principle
+6:57 Sink or float
+7:08 Floating objects
+7:26 Example: a rock underwater
+7:42 Your turn
+8:00 Worked example: Is the Crown Pure Gold?
+8:22 The plan
+8:34 Work table
+8:59 Result and tips
+9:20 Your turn
+9:42 Fluid Flow and Continuity
+10:00 Flow rate
+10:21 Example: a narrowing pipe
+10:48 Your turn
+11:11 Worked example: Filling a Bucket with a Hose
+11:47 Work table
+12:18 Result and tips
+12:44 Your turn
+13:05 Bernoulli's Equation
+13:25 The equation
+13:49 Example: a pressure drop
+14:08 Torricelli's theorem
+14:26 Your turn
+14:48 Worked example: Water Pressure Upstairs
+15:14 Work table
+15:36 Result and tips
+15:56 Your turn
+16:12 Putting it together: A Water Tower
+16:51 The plan
+17:04 Work table
+17:46 Result and tips
+18:14 Your turn
 
 AP Physics 1, the complete course (8 units, full syllabus):
 • Unit 1: Kinematics

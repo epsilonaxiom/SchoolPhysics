@@ -5,47 +5,47 @@ Previous: AP Physics C: Electricity and Magnetism, Unit 10: Conductors and Capac
 Next: AP Physics C: Electricity and Magnetism, Unit 12: Magnetic Fields and Electromagnetism
 
 0:00 Can you solve this?
-0:26 Current Density and Drift Velocity
-0:36 Electric current
-0:46 Drift velocity
+0:27 Current Density and Drift Velocity
+0:37 Electric current
+0:47 Drift velocity
 1:00 Counting the charge
 1:12 Current density
 1:24 Why the light comes on at once
-1:36 Your turn
-1:58 Worked example: How Fast Do Electrons Drift?
-2:36 Work table
+1:37 Your turn
+1:59 Worked example: How Fast Do Electrons Drift?
+2:37 Work table
 3:08 Result and tips
-3:36 Your turn
+3:37 Your turn
 3:50 Resistivity and Resistance
-4:00 E = rho J
-4:10 Resistivity
-4:22 A wire
+4:01 E = rho J
+4:11 Resistivity
+4:23 A wire
 4:54 Your turn
-5:16 Worked example: A Heater Wire
+5:17 Worked example: A Heater Wire
 5:54 Work table
 6:22 Result and tips
 6:52 Your turn
 7:10 Kirchhoff's Rules for Multi-Loop Circuits
-7:34 Sign conventions
-7:46 The method
-8:06 Your turn
-8:22 Worked example: Two Batteries, Three Branches
+7:35 Sign conventions
+7:47 The method
+8:07 Your turn
+8:23 Worked example: Two Batteries, Three Branches
 8:50 The plan
-9:00 Work table
+9:01 Work table
 9:30 Result and tips
-10:02 Your turn
+10:03 Your turn
 10:14 RC Circuits with Differential Equations
 10:24 The loop equation
 10:44 The charging solution
 10:56 The time constant
-11:10 Discharging
+11:11 Discharging
 11:22 Your turn
-11:38 Worked example: Charging a Capacitor
+11:39 Worked example: Charging a Capacitor
 12:14 Work table
 12:50 Result and tips
-13:22 Your turn
+13:23 Your turn
 13:34 Putting it together: A Capacitor Across a Resistor
-14:08 The plan
+14:09 The plan
 14:26 Work table
 15:16 Result and tips
 15:50 Your turn

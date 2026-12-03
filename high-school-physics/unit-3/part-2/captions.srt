@@ -1,1600 +1,1594 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:04,541
+Two blocks hang on a string, and a rope
+pulls the top block upward with sixty
 
 2
-00:00:02,455 --> 00:00:07,751
-This is High School Physics, Unit 3,
-Forces and Newton's Laws, Part 2. In this
+00:00:04,541 --> 00:00:05,013
+newtons.
 
 3
-00:00:07,751 --> 00:00:11,757
-video, we'll cover five topics, each with
-a worked example.
+00:00:05,463 --> 00:00:08,215
+How hard does the string between the
+blocks pull?
 
 4
-00:00:12,207 --> 00:00:13,572
-Free Body Diagrams.
+00:00:08,665 --> 00:00:13,138
+The string pulls with twenty four newtons,
+which is more than the bottom block's
 
 5
-00:00:14,022 --> 00:00:15,963
-Weight, Normal Force and Apparent Weight.
+00:00:13,138 --> 00:00:13,529
+weight.
 
 6
-00:00:16,413 --> 00:00:17,160
-Friction.
+00:00:13,979 --> 00:00:17,499
+By the end of this video, you'll solve it
+yourself, step by step.
 
 7
-00:00:17,610 --> 00:00:18,719
-Inclined Planes.
+00:00:18,649 --> 00:00:20,505
+This is School Physics, Explained.
 
 8
-00:00:19,169 --> 00:00:21,409
-Tension, Pulleys and Connected Objects.
+00:00:20,955 --> 00:00:24,881
+High School Physics, Unit 3, Part 2:
+Applying Newton's Laws.
 
 9
-00:00:21,859 --> 00:00:25,614
-And at the end, one bigger problem that
-puts the whole unit together.
-
-10
-00:00:26,064 --> 00:00:27,152
-Let's get started.
-
-11
-00:00:28,800 --> 00:00:32,704
+00:00:26,716 --> 00:00:30,620
 Real situations are messy: ropes, ramps,
 people, tables.
 
-12
-00:00:33,154 --> 00:00:38,466
+10
+00:00:31,070 --> 00:00:36,382
 A free body diagram strips all that away,
 and shows only the forces on one object.
 
-13
-00:00:39,616 --> 00:00:40,875
+11
+00:00:37,532 --> 00:00:38,791
 Here's how to draw one.
 
-14
-00:00:41,325 --> 00:00:45,143
+12
+00:00:39,241 --> 00:00:43,059
 First, pick one object and draw it as a
 dot or a simple box.
 
-15
-00:00:45,593 --> 00:00:50,348
+13
+00:00:43,509 --> 00:00:48,264
 Second, draw an arrow for every force
 acting on it, starting from the object and
 
-16
-00:00:50,348 --> 00:00:52,249
+14
+00:00:48,264 --> 00:00:50,165
 pointing the way the force acts.
 
-17
-00:00:52,699 --> 00:00:55,771
+15
+00:00:50,615 --> 00:00:53,687
 Third, label each arrow, and make bigger
 forces longer.
 
-18
-00:00:56,921 --> 00:01:02,193
+16
+00:00:54,837 --> 00:01:00,109
 Only include forces acting on the object,
 not forces the object exerts on other
 
-19
-00:01:02,193 --> 00:01:02,660
+17
+00:01:00,109 --> 00:01:00,576
 things.
 
-20
-00:01:03,110 --> 00:01:08,218
+18
+00:01:01,026 --> 00:01:06,134
 And every force needs a source. Gravity
 comes from the Earth. Contact forces come
 
-21
-00:01:08,218 --> 00:01:10,235
+19
+00:01:06,134 --> 00:01:08,151
 from things touching the object.
 
-22
-00:01:11,385 --> 00:01:13,775
+20
+00:01:09,301 --> 00:01:11,691
 Example one: a lamp hanging from a cord.
 
-23
-00:01:14,225 --> 00:01:17,766
+21
+00:01:12,141 --> 00:01:15,682
 Gravity pulls the lamp down. The cord
 pulls it up with tension.
 
-24
-00:01:18,216 --> 00:01:21,885
+22
+00:01:16,132 --> 00:01:19,801
 The lamp isn't accelerating, so the two
 arrows are the same length.
 
-25
-00:01:23,035 --> 00:01:26,321
+23
+00:01:20,951 --> 00:01:24,237
 Example two: you pull a box to the right
 across the floor.
 
-26
-00:01:26,771 --> 00:01:30,589
+24
+00:01:24,687 --> 00:01:28,505
 Gravity points down, and the normal force
 from the floor points up.
 
-27
-00:01:31,039 --> 00:01:34,773
+25
+00:01:28,955 --> 00:01:32,689
 Your pull points right, and friction
 points left, against the sliding.
 
-28
-00:01:35,223 --> 00:01:39,063
+26
+00:01:33,139 --> 00:01:36,979
 If the box speeds up, the pull arrow is
 longer than the friction arrow.
 
-29
-00:01:40,213 --> 00:01:43,861
+27
+00:01:38,129 --> 00:01:41,777
 Once the diagram is drawn, add the forces
 in each direction.
 
-30
-00:01:44,311 --> 00:01:48,727
+28
+00:01:42,227 --> 00:01:46,643
 Say the pull is fifty newtons, and
 friction is thirty newtons. The net
 
-31
-00:01:48,727 --> 00:01:51,756
+29
+00:01:46,643 --> 00:01:49,672
 horizontal force is twenty newtons to the
 right.
 
-32
-00:01:52,206 --> 00:01:57,084
+30
+00:01:50,122 --> 00:01:55,000
 Up and down, the normal force and gravity
 cancel. So the box accelerates to the
 
-33
-00:01:57,084 --> 00:01:57,454
+31
+00:01:55,000 --> 00:01:55,370
 right.
 
-34
-00:01:58,604 --> 00:01:59,969
+32
+00:01:56,520 --> 00:01:57,885
 Now try one yourself.
 
-35
-00:02:00,419 --> 00:02:05,720
+33
+00:01:58,335 --> 00:02:03,636
 A skydiver falls at a constant speed. Draw
 the free body diagram. What can you say
 
-36
-00:02:05,720 --> 00:02:06,819
+34
+00:02:03,636 --> 00:02:04,735
 about the forces?
 
-37
-00:02:07,269 --> 00:02:08,464
+35
+00:02:05,185 --> 00:02:06,380
 Pause the video now.
 
-38
-00:02:08,914 --> 00:02:14,372
+36
+00:02:06,830 --> 00:02:12,288
 There are two forces: gravity down, and
 air resistance up. Constant speed means
 
-39
-00:02:14,372 --> 00:02:18,173
+37
+00:02:12,288 --> 00:02:16,089
 zero acceleration, so the two forces are
 equal in size.
 
-40
-00:02:18,472 --> 00:02:21,629
+38
+00:02:16,388 --> 00:02:19,545
 Now let's work through a complete example,
 step by step.
 
-41
-00:02:22,779 --> 00:02:27,781
+39
+00:02:20,695 --> 00:02:25,697
 A ten kilogram box sits on the floor. A
 rope pulls it with fifty newtons, at
 
-42
-00:02:27,781 --> 00:02:30,545
+40
+00:02:25,697 --> 00:02:28,461
 thirty seven degrees above the horizontal.
 
-43
-00:02:30,995 --> 00:02:36,881
+41
+00:02:28,911 --> 00:02:34,797
 Friction on the box is twenty newtons. Use
 g equals ten, sine thirty seven equals
 
-44
-00:02:36,881 --> 00:02:40,296
+42
+00:02:34,797 --> 00:02:38,212
 zero point six, cosine equals zero point
 eight.
 
-45
-00:02:40,746 --> 00:02:43,882
+43
+00:02:38,662 --> 00:02:41,798
 Find the normal force and the box's
 acceleration.
 
-46
-00:02:45,032 --> 00:02:49,588
+44
+00:02:42,948 --> 00:02:47,504
 Draw the free-body diagram: weight down,
 normal force up, the rope pull at an
 
-47
-00:02:49,588 --> 00:02:51,304
+45
+00:02:47,504 --> 00:02:49,220
 angle, and friction backward.
 
-48
-00:02:51,754 --> 00:02:56,128
+46
+00:02:49,670 --> 00:02:54,044
 Split the rope pull into components, then
 write Newton's second law for each
 
-49
-00:02:56,128 --> 00:02:56,703
+47
+00:02:54,044 --> 00:02:54,619
 direction.
 
-50
-00:02:57,853 --> 00:03:00,627
+48
+00:02:55,769 --> 00:02:58,543
 Weight: ten times ten, one hundred newtons
 down.
 
-51
-00:03:01,077 --> 00:03:04,725
+49
+00:02:58,993 --> 00:03:02,641
 Rope components: forty newtons forward,
 and thirty newtons up.
 
-52
-00:03:05,175 --> 00:03:09,761
+50
+00:03:03,091 --> 00:03:07,677
 Vertical: N plus thirty equals one
 hundred, so N is seventy newtons.
 
-53
-00:03:10,211 --> 00:03:15,571
+51
+00:03:08,127 --> 00:03:13,487
 Horizontal: forty minus twenty is twenty
 newtons. Divide by ten kilograms: two
 
-54
-00:03:15,571 --> 00:03:17,358
+52
+00:03:13,487 --> 00:03:15,274
 meters per second squared.
 
-55
-00:03:18,508 --> 00:03:23,357
+53
+00:03:16,424 --> 00:03:21,273
 The normal force is seventy newtons, and
 the box accelerates at two meters per
 
-56
-00:03:23,357 --> 00:03:24,289
+54
+00:03:21,273 --> 00:03:22,205
 second squared.
 
-57
-00:03:24,739 --> 00:03:30,217
+55
+00:03:22,655 --> 00:03:28,133
 Tip: the normal force is not always m g.
 The rope's upward pull takes some of the
 
-58
-00:03:30,217 --> 00:03:31,502
+56
+00:03:28,133 --> 00:03:29,418
 load off the floor.
 
-59
-00:03:31,952 --> 00:03:37,466
+57
+00:03:29,868 --> 00:03:35,382
 Tip: draw only forces acting on the box.
 Forces the box exerts on other things
 
-60
-00:03:37,466 --> 00:03:39,163
+58
+00:03:35,382 --> 00:03:37,079
 don't go on its diagram.
 
-61
-00:03:40,313 --> 00:03:45,401
+59
+00:03:38,229 --> 00:03:43,317
 Your turn. The same ten kilogram box is
 pushed horizontally with fifty newtons,
 
-62
-00:03:45,401 --> 00:03:50,489
+60
+00:03:43,317 --> 00:03:48,405
 against thirty newtons of friction. Find
 the normal force and the acceleration.
 
-63
-00:03:50,939 --> 00:03:52,133
+61
+00:03:48,855 --> 00:03:50,049
 Pause the video now.
 
-64
-00:03:52,583 --> 00:03:57,660
+62
+00:03:50,499 --> 00:03:55,576
 With no vertical pull, the normal force
 equals the weight, one hundred newtons.
 
-65
-00:03:57,660 --> 00:04:02,800
+63
+00:03:55,576 --> 00:04:00,716
 The acceleration is fifty minus thirty,
 over ten, which is two meters per second
 
-66
-00:04:02,800 --> 00:04:03,314
+64
+00:04:00,716 --> 00:04:01,230
 squared.
 
-67
-00:04:03,614 --> 00:04:08,463
+65
+00:04:01,530 --> 00:04:06,379
 Stand on a scale in an elevator. As the
 elevator starts going up, the reading
 
-68
-00:04:08,463 --> 00:04:08,841
+66
+00:04:06,379 --> 00:04:06,757
 jumps.
 
-69
-00:04:09,291 --> 00:04:11,445
+67
+00:04:07,207 --> 00:04:09,361
 Did you suddenly gain weight? Not at all.
 
-70
-00:04:12,595 --> 00:04:16,691
+68
+00:04:10,511 --> 00:04:14,607
 Weight is the force of gravity on you. It
 equals your mass times g.
 
-71
-00:04:17,141 --> 00:04:22,259
+69
+00:04:15,057 --> 00:04:20,175
 A sixty kilogram student has a weight of
 sixty times nine point eight, about five
 
-72
-00:04:22,259 --> 00:04:23,712
+70
+00:04:20,175 --> 00:04:21,628
 hundred ninety newtons.
 
-73
-00:04:24,162 --> 00:04:28,962
+71
+00:04:22,078 --> 00:04:26,878
 Mass is how much stuff you're made of, in
 kilograms. Weight is a force, in newtons.
 
-74
-00:04:30,112 --> 00:04:34,549
+72
+00:04:28,028 --> 00:04:32,465
 When you stand on the floor, the floor
 pushes up on you. That's the normal force.
 
-75
-00:04:34,999 --> 00:04:39,223
+73
+00:04:32,915 --> 00:04:37,139
 Normal means perpendicular. It always
 pushes straight out of the surface.
 
-76
-00:04:39,673 --> 00:04:44,431
+74
+00:04:37,589 --> 00:04:42,347
 Standing still on level ground, the normal
 force exactly balances your weight.
 
-77
-00:04:45,581 --> 00:04:50,021
+75
+00:04:43,497 --> 00:04:47,937
 A bathroom scale doesn't measure your
 weight directly. It measures the normal
 
-78
-00:04:50,021 --> 00:04:52,386
+76
+00:04:47,937 --> 00:04:50,302
 force, how hard it has to push up on you.
 
-79
-00:04:52,836 --> 00:04:54,692
+77
+00:04:50,752 --> 00:04:53,226
 We call that reading your apparent weight.
 
-80
-00:04:55,842 --> 00:05:00,717
+78
+00:04:54,376 --> 00:04:59,251
 In an elevator speeding up upward at two
 meters per second squared, the net force
 
-81
-00:05:00,717 --> 00:05:01,559
+79
+00:04:59,251 --> 00:05:00,093
 must point up.
 
-82
-00:05:02,009 --> 00:05:05,124
+80
+00:05:00,543 --> 00:05:03,658
 So the normal force minus your weight
 equals m a.
 
-83
-00:05:05,574 --> 00:05:10,630
+81
+00:05:04,108 --> 00:05:09,164
 The normal force is sixty times nine point
 eight plus two, which is about seven
 
-84
-00:05:10,630 --> 00:05:13,062
+82
+00:05:09,164 --> 00:05:11,596
 hundred ten newtons. You feel heavier.
 
-85
-00:05:14,212 --> 00:05:19,214
+83
+00:05:12,746 --> 00:05:17,748
 When the elevator accelerates downward at
 two meters per second squared, the normal
 
-86
-00:05:19,214 --> 00:05:20,057
+84
+00:05:17,748 --> 00:05:18,591
 force shrinks.
 
-87
-00:05:20,507 --> 00:05:25,469
+85
+00:05:19,041 --> 00:05:24,003
 It's sixty times nine point eight minus
 two, about four hundred seventy newtons.
 
-88
-00:05:25,469 --> 00:05:26,523
+86
+00:05:24,003 --> 00:05:25,057
 You feel lighter.
 
-89
-00:05:26,973 --> 00:05:31,091
+87
+00:05:25,507 --> 00:05:29,625
 And if the cable snapped, you'd fall
 together with the elevator. The normal
 
-90
-00:05:31,091 --> 00:05:33,672
+88
+00:05:29,625 --> 00:05:32,206
 force would be zero, and you'd feel
 weightless.
 
-91
-00:05:34,822 --> 00:05:36,187
+89
+00:05:33,356 --> 00:05:34,721
 Now try one yourself.
 
-92
-00:05:36,637 --> 00:05:42,229
+90
+00:05:35,171 --> 00:05:40,763
 A fifty kilogram person stands on a scale
 in an elevator accelerating upward at one
 
-93
-00:05:42,229 --> 00:05:46,877
+91
+00:05:40,763 --> 00:05:45,411
 meter per second squared. Use g equals
 ten. What does the scale read?
 
-94
-00:05:47,327 --> 00:05:48,522
+92
+00:05:45,861 --> 00:05:47,056
 Pause the video now.
 
-95
-00:05:48,972 --> 00:05:54,241
+93
+00:05:47,506 --> 00:05:52,775
 The normal force is fifty times ten plus
 one, which is five hundred fifty newtons.
 
-96
-00:05:54,542 --> 00:05:57,699
+94
+00:05:53,076 --> 00:05:56,233
 Now let's work through a complete example,
 step by step.
 
-97
-00:05:58,849 --> 00:06:03,966
+95
+00:05:57,383 --> 00:06:02,500
 A sixty kilogram student stands on a
 bathroom scale in an elevator. Use g
 
-98
-00:06:03,966 --> 00:06:04,737
+96
+00:06:02,500 --> 00:06:03,271
 equals ten.
 
-99
-00:06:05,187 --> 00:06:10,052
+97
+00:06:03,721 --> 00:06:08,586
 What does the scale read when the elevator
 accelerates upward at two meters per
 
-100
-00:06:10,052 --> 00:06:15,224
+98
+00:06:08,586 --> 00:06:13,758
 second squared? When it moves at constant
 speed? And when it accelerates downward at
 
-101
-00:06:15,224 --> 00:06:15,470
+99
+00:06:13,758 --> 00:06:14,004
 two?
 
-102
-00:06:16,620 --> 00:06:21,057
+100
+00:06:15,154 --> 00:06:19,591
 The scale reads the normal force it pushes
 up with. That's the apparent weight.
 
-103
-00:06:21,507 --> 00:06:26,862
+101
+00:06:20,041 --> 00:06:25,396
 Take up as positive. Newton's second law
 gives N minus m g equals m a.
 
-104
-00:06:28,012 --> 00:06:31,404
+102
+00:06:26,546 --> 00:06:29,938
 The true weight is sixty times ten, six
 hundred newtons.
 
-105
-00:06:31,854 --> 00:06:36,718
+103
+00:06:30,388 --> 00:06:35,252
 Part a: N equals sixty times ten plus two,
 seven hundred twenty newtons.
 
-106
-00:06:37,168 --> 00:06:41,712
+104
+00:06:35,702 --> 00:06:40,246
 Part b: constant speed means a is zero. N
 is six hundred newtons.
 
-107
-00:06:42,162 --> 00:06:47,090
+105
+00:06:40,696 --> 00:06:45,624
 Part c: a is minus two. N is sixty times
 eight, four hundred eighty newtons.
 
-108
-00:06:48,240 --> 00:06:53,211
+106
+00:06:46,774 --> 00:06:51,745
 The scale reads seven hundred twenty, six
 hundred, and four hundred eighty newtons.
 
-109
-00:06:53,661 --> 00:06:58,333
+107
+00:06:52,195 --> 00:06:56,867
 Notice: constant speed feels exactly like
 standing still, even when moving.
 
-110
-00:06:58,783 --> 00:07:02,999
+108
+00:06:57,317 --> 00:07:01,533
 Tip: it's the direction of the
 acceleration that matters, not the
 
-111
-00:07:02,999 --> 00:07:08,319
+109
+00:07:01,533 --> 00:07:06,853
 direction of motion. Slowing down while
 going up also has a downward acceleration.
 
-112
-00:07:09,469 --> 00:07:14,504
+110
+00:07:08,003 --> 00:07:13,038
 Your turn. A fifty kilogram student rides
 an elevator that accelerates downward at
 
-113
-00:07:14,504 --> 00:07:18,066
+111
+00:07:13,038 --> 00:07:16,600
 three meters per second squared. What does
 the scale read?
 
-114
-00:07:18,516 --> 00:07:19,711
+112
+00:07:17,050 --> 00:07:18,245
 Pause the video now.
 
-115
-00:07:20,161 --> 00:07:25,233
+113
+00:07:18,695 --> 00:07:23,767
 N equals fifty times ten minus three,
 which is three hundred fifty newtons. The
 
-116
-00:07:25,233 --> 00:07:26,646
+114
+00:07:23,767 --> 00:07:25,180
 student feels lighter.
 
-117
-00:07:26,946 --> 00:07:31,733
+115
+00:07:25,480 --> 00:07:30,267
 Try to push a heavy couch. At first,
 nothing happens. Then suddenly it lurches
 
-118
-00:07:31,733 --> 00:07:34,434
+116
+00:07:30,267 --> 00:07:32,968
 forward, and keeping it moving feels
 easier.
 
-119
-00:07:34,884 --> 00:07:37,145
+117
+00:07:33,418 --> 00:07:35,679
 That's friction, and it comes in two
 kinds.
 
-120
-00:07:38,295 --> 00:07:42,781
+118
+00:07:36,829 --> 00:07:41,315
 Friction acts along the surface between
 two objects, and it always opposes
 
-121
-00:07:42,781 --> 00:07:43,266
+119
+00:07:41,315 --> 00:07:41,800
 sliding.
 
-122
-00:07:43,716 --> 00:07:47,300
+120
+00:07:42,250 --> 00:07:45,834
 It comes from tiny bumps on the surfaces
 catching on each other.
 
-123
-00:07:48,450 --> 00:07:51,863
+121
+00:07:46,984 --> 00:07:50,397
 When the object isn't sliding yet, we have
 static friction.
 
-124
-00:07:52,313 --> 00:07:57,516
+122
+00:07:50,847 --> 00:07:56,050
 Static friction matches your push, up to a
 maximum. Push with fifty newtons, and it
 
-125
-00:07:57,516 --> 00:08:00,399
+123
+00:07:56,050 --> 00:07:58,933
 pushes back with fifty. The couch stays
 still.
 
-126
-00:08:00,849 --> 00:08:06,347
+124
+00:07:59,383 --> 00:08:04,881
 Its maximum value is mu s times the normal
 force, where mu s is the coefficient of
 
-127
-00:08:06,347 --> 00:08:07,419
+125
+00:08:04,881 --> 00:08:05,953
 static friction.
 
-128
-00:08:08,569 --> 00:08:11,172
+126
+00:08:07,103 --> 00:08:09,706
 Once the object slides, it's kinetic
 friction.
 
-129
-00:08:11,622 --> 00:08:16,688
+127
+00:08:10,156 --> 00:08:15,222
 Kinetic friction equals mu k times the
 normal force, and it stays about the same
 
-130
-00:08:16,688 --> 00:08:17,574
+128
+00:08:15,222 --> 00:08:16,108
 while sliding.
 
-131
-00:08:18,024 --> 00:08:23,113
+129
+00:08:16,558 --> 00:08:21,647
 Mu k is usually smaller than mu s. That's
 why it's easier to keep something moving
 
-132
-00:08:23,113 --> 00:08:24,168
+130
+00:08:21,647 --> 00:08:22,702
 than to start it.
 
-133
-00:08:25,318 --> 00:08:31,297
+131
+00:08:23,852 --> 00:08:29,831
 Here's an example. A forty kilogram crate
 sits on a floor where mu s is zero point
 
-134
-00:08:31,297 --> 00:08:35,089
+132
+00:08:29,831 --> 00:08:33,623
 five and mu k is zero point three. Use g
 equals ten.
 
-135
-00:08:35,539 --> 00:08:38,760
+133
+00:08:34,073 --> 00:08:37,294
 The normal force equals the weight, four
 hundred newtons.
 
-136
-00:08:39,210 --> 00:08:44,015
+134
+00:08:37,744 --> 00:08:42,549
 To start it moving, you need more than
 zero point five times four hundred, which
 
-137
-00:08:44,015 --> 00:08:45,397
+135
+00:08:42,549 --> 00:08:43,931
 is two hundred newtons.
 
-138
-00:08:45,847 --> 00:08:50,935
+136
+00:08:44,381 --> 00:08:49,469
 Once it slides, kinetic friction is zero
 point three times four hundred, which is
 
-139
-00:08:50,935 --> 00:08:52,631
+137
+00:08:49,469 --> 00:08:51,165
 one hundred twenty newtons.
 
-140
-00:08:53,781 --> 00:08:58,346
+138
+00:08:52,315 --> 00:08:56,880
 Notice that friction depends on the normal
 force, not on the area of contact.
 
-141
-00:08:58,796 --> 00:09:04,021
+139
+00:08:57,330 --> 00:09:02,555
 Press down harder, and friction grows.
 Rough surfaces, like rubber on concrete,
 
-142
-00:09:04,021 --> 00:09:06,732
+140
+00:09:02,555 --> 00:09:05,266
 have big coefficients. Ice has tiny ones.
 
-143
-00:09:07,882 --> 00:09:09,247
+141
+00:09:06,416 --> 00:09:07,781
 Now try one yourself.
 
-144
-00:09:09,697 --> 00:09:15,190
+142
+00:09:08,231 --> 00:09:13,724
 A ten kilogram box slides across a floor
 with mu k equal to zero point two. Use g
 
-145
-00:09:15,190 --> 00:09:20,614
+143
+00:09:13,724 --> 00:09:19,148
 equals ten. What is the kinetic friction
 force? If you push with thirty newtons,
 
-146
-00:09:20,614 --> 00:09:22,241
+144
+00:09:19,148 --> 00:09:20,775
 what's the acceleration?
 
-147
-00:09:22,691 --> 00:09:23,886
+145
+00:09:21,225 --> 00:09:22,420
 Pause the video now.
 
-148
-00:09:24,336 --> 00:09:29,415
+146
+00:09:22,870 --> 00:09:27,949
 Friction is zero point two times one
 hundred, which is twenty newtons. The net
 
-149
-00:09:29,415 --> 00:09:34,559
+147
+00:09:27,949 --> 00:09:33,093
 force is thirty minus twenty, ten newtons,
 so the acceleration is one meter per
 
-150
-00:09:34,559 --> 00:09:35,536
+148
+00:09:33,093 --> 00:09:34,070
 second squared.
 
-151
-00:09:35,836 --> 00:09:38,993
+149
+00:09:34,370 --> 00:09:37,527
 Now let's work through a complete example,
 step by step.
 
-152
-00:09:40,143 --> 00:09:45,993
+150
+00:09:38,677 --> 00:09:44,527
 A twenty kilogram box rests on the floor.
 The coefficient of static friction is zero
 
-153
-00:09:45,993 --> 00:09:50,938
+151
+00:09:44,527 --> 00:09:49,472
 point five, and kinetic friction is zero
 point three. Use g equals ten.
 
-154
-00:09:51,388 --> 00:09:55,930
+152
+00:09:49,922 --> 00:09:54,464
 What push does it take to start the box
 moving? And once it moves, if you keep
 
-155
-00:09:55,930 --> 00:09:59,132
+153
+00:09:54,464 --> 00:09:57,666
 pushing with that same force, what is its
 acceleration?
 
-156
-00:10:00,282 --> 00:10:04,847
+154
+00:09:58,816 --> 00:10:03,381
 On level ground with a horizontal push,
 the normal force equals the weight.
 
-157
-00:10:05,297 --> 00:10:10,281
+155
+00:10:03,831 --> 00:10:08,815
 To start moving, the push must beat
 maximum static friction. Once sliding,
 
-158
-00:10:10,281 --> 00:10:12,167
+156
+00:10:08,815 --> 00:10:10,701
 kinetic friction takes over.
 
-159
-00:10:13,317 --> 00:10:16,559
+157
+00:10:11,851 --> 00:10:15,093
 Normal force: twenty times ten, two
 hundred newtons.
 
-160
-00:10:17,009 --> 00:10:22,467
+158
+00:10:15,543 --> 00:10:21,001
 Maximum static friction: zero point five
 times two hundred, one hundred newtons. So
 
-161
-00:10:22,467 --> 00:10:25,820
+159
+00:10:21,001 --> 00:10:24,354
 you need just over one hundred newtons to
 start it.
 
-162
-00:10:26,270 --> 00:10:30,558
+160
+00:10:24,804 --> 00:10:29,092
 Kinetic friction: zero point three times
 two hundred, sixty newtons.
 
-163
-00:10:31,008 --> 00:10:36,477
+161
+00:10:29,542 --> 00:10:35,011
 Keep pushing with one hundred newtons. The
 net force is forty, so a equals forty over
 
-164
-00:10:36,477 --> 00:10:38,923
+162
+00:10:35,011 --> 00:10:37,457
 twenty, two meters per second squared.
 
-165
-00:10:40,073 --> 00:10:44,886
+163
+00:10:38,607 --> 00:10:43,420
 It takes about one hundred newtons to
 start the box. Once it moves, the same
 
-166
-00:10:44,886 --> 00:10:48,243
+164
+00:10:43,420 --> 00:10:46,777
 push accelerates it at two meters per
 second squared.
 
-167
-00:10:48,693 --> 00:10:53,890
+165
+00:10:47,227 --> 00:10:52,424
 That's why a heavy box suddenly lurches
 forward once it starts to slide. Kinetic
 
-168
-00:10:53,890 --> 00:10:55,968
+166
+00:10:52,424 --> 00:10:54,502
 friction is smaller than static.
 
-169
-00:10:56,418 --> 00:11:02,353
+167
+00:10:54,952 --> 00:11:00,887
 Tip: static friction is only as big as it
 needs to be. Mu s times N is its maximum,
 
-170
-00:11:02,353 --> 00:11:04,141
+168
+00:11:00,887 --> 00:11:02,675
 not its value every time.
 
-171
-00:11:05,291 --> 00:11:10,476
+169
+00:11:03,825 --> 00:11:09,010
 Your turn. A five kilogram book slides
 across a table with mu k equal to zero
 
-172
-00:11:10,476 --> 00:11:15,189
+170
+00:11:09,010 --> 00:11:13,723
 point two. You push it with fifteen
 newtons. What is its acceleration?
 
-173
-00:11:15,639 --> 00:11:16,834
+171
+00:11:14,173 --> 00:11:15,368
 Pause the video now.
 
-174
-00:11:17,284 --> 00:11:22,362
+172
+00:11:15,818 --> 00:11:20,896
 Friction is zero point two times fifty,
 ten newtons. The net force is five
 
-175
-00:11:22,362 --> 00:11:25,519
+173
+00:11:20,896 --> 00:11:24,053
 newtons, so a is one meter per second
 squared.
 
-176
-00:11:25,818 --> 00:11:30,866
+174
+00:11:24,352 --> 00:11:29,400
 Put a box on a ramp. Tilt it a little, and
 the box stays put. Tilt it more, and the
 
-177
-00:11:30,866 --> 00:11:31,535
+175
+00:11:29,400 --> 00:11:30,069
 box slides.
 
-178
-00:11:31,985 --> 00:11:35,057
+176
+00:11:30,519 --> 00:11:33,591
 To understand why, we split gravity into
 two parts.
 
-179
-00:11:36,207 --> 00:11:41,184
+177
+00:11:34,741 --> 00:11:39,718
 On a ramp, tilt your axes. Let x point
 along the slope, and y point straight out
 
-180
-00:11:41,184 --> 00:11:42,117
+178
+00:11:39,718 --> 00:11:40,651
 of the surface.
 
-181
-00:11:42,567 --> 00:11:48,339
+179
+00:11:41,101 --> 00:11:46,873
 Now the normal force lies along y, and
 friction lies along x. Only gravity is at
 
-182
-00:11:48,339 --> 00:11:48,988
+180
+00:11:46,873 --> 00:11:47,522
 an angle.
 
-183
-00:11:50,138 --> 00:11:51,951
+181
+00:11:48,672 --> 00:11:50,485
 Split gravity into components.
 
-184
-00:11:52,401 --> 00:11:57,372
+182
+00:11:50,935 --> 00:11:55,906
 The part along the slope is m g sine
 theta. It pulls the box down the ramp.
 
-185
-00:11:57,822 --> 00:12:03,262
+183
+00:11:56,356 --> 00:12:01,796
 The part into the surface is m g cosine
 theta. It presses the box into the ramp.
 
-186
-00:12:04,412 --> 00:12:07,015
+184
+00:12:02,946 --> 00:12:05,549
 Perpendicular to the ramp, nothing
 accelerates.
 
-187
-00:12:07,465 --> 00:12:12,922
+185
+00:12:05,999 --> 00:12:11,456
 So the normal force equals m g cosine
 theta. On a ramp, the normal force is less
 
-188
-00:12:12,922 --> 00:12:14,014
+186
+00:12:11,456 --> 00:12:12,548
 than the weight.
 
-189
-00:12:15,164 --> 00:12:19,985
+187
+00:12:13,698 --> 00:12:18,519
 Example: a frictionless ramp tilted at
 thirty degrees. Use g equals ten.
 
-190
-00:12:20,435 --> 00:12:26,205
+188
+00:12:18,969 --> 00:12:24,739
 Along the slope, the net force is m g sine
 theta, so the acceleration is g sine
 
-191
-00:12:26,205 --> 00:12:26,643
+189
+00:12:24,739 --> 00:12:25,177
 theta.
 
-192
-00:12:27,093 --> 00:12:31,902
+190
+00:12:25,627 --> 00:12:30,436
 That's ten times sine thirty, which is
 five meters per second squared, down the
 
-193
-00:12:31,902 --> 00:12:33,728
+191
+00:12:30,436 --> 00:12:32,262
 ramp. The mass doesn't matter.
 
-194
-00:12:34,878 --> 00:12:38,185
+192
+00:12:33,412 --> 00:12:36,719
 With friction, friction points up the
 slope, against the sliding.
 
-195
-00:12:38,635 --> 00:12:45,333
+193
+00:12:37,169 --> 00:12:43,867
 The net force along the slope is m g sine
 theta minus mu k times m g cosine theta.
 
-196
-00:12:45,783 --> 00:12:50,861
+194
+00:12:44,317 --> 00:12:49,395
 So the acceleration is g times sine theta
 minus mu k cosine theta.
 
-197
-00:12:52,011 --> 00:12:53,376
+195
+00:12:50,545 --> 00:12:51,910
 Now try one yourself.
 
-198
-00:12:53,826 --> 00:12:59,808
+196
+00:12:52,360 --> 00:12:58,342
 A box slides down a ramp at thirty seven
 degrees, where sine is zero point six and
 
-199
-00:12:59,808 --> 00:13:05,571
+197
+00:12:58,342 --> 00:13:04,105
 cosine is zero point eight. Mu k is zero
 point two five, and g is ten. Find the
 
-200
-00:13:05,571 --> 00:13:06,519
+198
+00:13:04,105 --> 00:13:05,053
 acceleration.
 
-201
-00:13:06,969 --> 00:13:08,164
+199
+00:13:05,503 --> 00:13:06,698
 Pause the video now.
 
-202
-00:13:08,614 --> 00:13:14,170
+200
+00:13:07,148 --> 00:13:12,704
 a equals ten times zero point six minus
 zero point two five times zero point
 
-203
-00:13:14,170 --> 00:13:20,091
+201
+00:13:12,704 --> 00:13:18,625
 eight. That's ten times zero point four,
 which is four meters per second squared.
 
-204
-00:13:20,392 --> 00:13:23,549
+202
+00:13:18,926 --> 00:13:22,083
 Now let's work through a complete example,
 step by step.
 
-205
-00:13:24,699 --> 00:13:30,438
+203
+00:13:23,233 --> 00:13:28,972
 A ten kilogram box sits at rest on a ramp
 tilted at thirty seven degrees. Use g
 
-206
-00:13:30,438 --> 00:13:36,539
+204
+00:13:28,972 --> 00:13:35,073
 equals ten, sine thirty seven equals zero
 point six, cosine equals zero point eight.
 
-207
-00:13:36,989 --> 00:13:41,622
+205
+00:13:35,523 --> 00:13:40,156
 Find the normal force and the friction
 force. What is the smallest mu s that
 
-208
-00:13:41,622 --> 00:13:42,963
+206
+00:13:40,156 --> 00:13:41,497
 keeps it from sliding?
 
-209
-00:13:44,113 --> 00:13:48,875
+207
+00:13:42,647 --> 00:13:47,409
 Tilt the axes along the ramp. Split
 gravity into a part along the slope and a
 
-210
-00:13:48,875 --> 00:13:50,235
+208
+00:13:47,409 --> 00:13:48,769
 part into the surface.
 
-211
-00:13:50,685 --> 00:13:54,355
+209
+00:13:49,219 --> 00:13:52,889
 The box is at rest, so the forces balance
 in both directions.
 
-212
-00:13:55,505 --> 00:13:57,041
+210
+00:13:54,039 --> 00:13:55,575
 Weight: one hundred newtons.
 
-213
-00:13:57,491 --> 00:14:02,477
+211
+00:13:56,025 --> 00:14:01,011
 Along the slope: one hundred times zero
 point six, sixty newtons, pulling down the
 
-214
-00:14:02,477 --> 00:14:02,781
+212
+00:14:01,011 --> 00:14:01,315
 ramp.
 
-215
-00:14:03,231 --> 00:14:08,312
+213
+00:14:01,765 --> 00:14:06,846
 Into the surface: one hundred times zero
 point eight, eighty newtons. So the normal
 
-216
-00:14:08,312 --> 00:14:09,781
+214
+00:14:06,846 --> 00:14:08,315
 force is eighty newtons.
 
-217
-00:14:10,231 --> 00:14:15,616
+215
+00:14:08,765 --> 00:14:14,150
 Static friction must hold back the sixty
 newtons, so f s is sixty newtons, up the
 
-218
-00:14:15,616 --> 00:14:15,948
+216
+00:14:14,150 --> 00:14:14,482
 ramp.
 
-219
-00:14:16,398 --> 00:14:20,110
+217
+00:14:14,932 --> 00:14:18,644
 Minimum mu s: sixty over eighty, zero
 point seven five.
 
-220
-00:14:21,260 --> 00:14:26,361
+218
+00:14:19,794 --> 00:14:24,895
 The normal force is eighty newtons,
 friction is sixty newtons up the ramp, and
 
-221
-00:14:26,361 --> 00:14:29,239
+219
+00:14:24,895 --> 00:14:27,773
 mu s must be at least zero point seven
 five.
 
-222
-00:14:29,689 --> 00:14:35,201
+220
+00:14:28,223 --> 00:14:33,735
 Notice that zero point seven five is the
 tangent of thirty seven degrees. In
 
-223
-00:14:35,201 --> 00:14:38,030
+221
+00:14:33,735 --> 00:14:36,564
 general, the minimum mu s is tan theta.
 
-224
-00:14:38,480 --> 00:14:43,153
+222
+00:14:37,014 --> 00:14:41,687
 Tip: on a ramp, sine goes with the part
 along the slope, and cosine with the part
 
-225
-00:14:43,153 --> 00:14:44,133
+223
+00:14:41,687 --> 00:14:42,667
 into the surface.
 
-226
-00:14:45,283 --> 00:14:50,066
+224
+00:14:43,817 --> 00:14:48,600
 Your turn. A box slides down a
 frictionless ramp tilted at fifty three
 
-227
-00:14:50,066 --> 00:14:54,848
+225
+00:14:48,600 --> 00:14:53,382
 degrees, where sine is zero point eight.
 Use g equals ten. What is its
 
-228
-00:14:54,848 --> 00:14:55,737
+226
+00:14:53,382 --> 00:14:54,271
 acceleration?
 
-229
-00:14:56,187 --> 00:14:57,381
+227
+00:14:54,721 --> 00:14:55,915
 Pause the video now.
 
-230
-00:14:57,831 --> 00:15:02,746
+228
+00:14:56,365 --> 00:15:01,280
 a equals g sine theta, ten times zero
 point eight, eight meters per second
 
-231
-00:15:02,746 --> 00:15:04,274
+229
+00:15:01,280 --> 00:15:02,808
 squared, down the ramp.
 
-232
-00:15:04,574 --> 00:15:09,559
+230
+00:15:03,108 --> 00:15:08,093
 Ropes, cables and chains let us pull from
 a distance, and pulleys let us change the
 
-233
-00:15:09,559 --> 00:15:10,761
+231
+00:15:08,093 --> 00:15:09,295
 direction of a pull.
 
-234
-00:15:11,211 --> 00:15:14,667
+232
+00:15:09,745 --> 00:15:13,201
 To solve these problems, we need one more
 force: tension.
 
-235
-00:15:15,817 --> 00:15:20,105
+233
+00:15:14,351 --> 00:15:18,639
 Tension is the pulling force a rope exerts
 on whatever it's attached to.
 
-236
-00:15:20,555 --> 00:15:25,245
+234
+00:15:19,089 --> 00:15:23,779
 A rope can only pull, never push. The
 tension arrow always points along the
 
-237
-00:15:25,245 --> 00:15:26,933
+235
+00:15:23,779 --> 00:15:25,467
 rope, away from the object.
 
-238
-00:15:27,383 --> 00:15:32,631
+236
+00:15:25,917 --> 00:15:31,165
 For a light rope, the tension is the same
 all along it. An ideal pulley just changes
 
-239
-00:15:32,631 --> 00:15:33,506
+237
+00:15:31,165 --> 00:15:32,040
 its direction.
 
-240
-00:15:34,656 --> 00:15:39,520
+238
+00:15:33,190 --> 00:15:38,054
 Example one: a ten kilogram bucket hangs
 from a rope. Use g equals ten.
 
-241
-00:15:39,970 --> 00:15:45,059
+239
+00:15:38,504 --> 00:15:43,593
 If the bucket hangs still, the tension
 balances its weight. T equals m g, which
 
-242
-00:15:45,059 --> 00:15:46,541
+240
+00:15:43,593 --> 00:15:45,075
 is one hundred newtons.
 
-243
-00:15:46,991 --> 00:15:51,826
+241
+00:15:45,525 --> 00:15:50,360
 If you pull the bucket up with an
 acceleration of two meters per second
 
-244
-00:15:51,826 --> 00:15:57,070
+242
+00:15:50,360 --> 00:15:55,604
 squared, T minus m g equals m a. So T is
 ten times twelve, one hundred twenty
 
-245
-00:15:57,070 --> 00:15:57,615
+243
+00:15:55,604 --> 00:15:56,149
 newtons.
 
-246
-00:15:58,765 --> 00:16:03,848
+244
+00:15:57,299 --> 00:16:02,382
 Example two: two blocks are joined by a
 string on a frictionless table. A pull of
 
-247
-00:16:03,848 --> 00:16:06,295
+245
+00:16:02,382 --> 00:16:04,829
 thirty newtons acts on the front block.
 
-248
-00:16:06,745 --> 00:16:11,138
+246
+00:16:05,279 --> 00:16:09,672
 The back block has a mass of two
 kilograms, and the front block has a mass
 
-249
-00:16:11,138 --> 00:16:12,207
+247
+00:16:09,672 --> 00:16:10,741
 of four kilograms.
 
-250
-00:16:12,657 --> 00:16:18,343
+248
+00:16:11,191 --> 00:16:16,877
 Treat them as one system first. The total
 mass is six kilograms, so the acceleration
 
-251
-00:16:18,343 --> 00:16:22,811
+249
+00:16:16,877 --> 00:16:21,345
 is thirty divided by six, which is five
 meters per second squared.
 
-252
-00:16:23,261 --> 00:16:28,725
+250
+00:16:21,795 --> 00:16:27,259
 Now look at the back block alone. The only
 horizontal force on it is the string's
 
-253
-00:16:28,725 --> 00:16:32,435
+251
+00:16:27,259 --> 00:16:30,969
 tension. T equals two times five, which is
 ten newtons.
 
-254
-00:16:33,585 --> 00:16:38,630
+252
+00:16:32,119 --> 00:16:37,164
 Example three: an Atwood machine. Two
 masses hang over a pulley: three kilograms
 
-255
-00:16:38,630 --> 00:16:40,774
+253
+00:16:37,164 --> 00:16:39,308
 on one side, and two on the other.
 
-256
-00:16:41,224 --> 00:16:45,609
+254
+00:16:39,758 --> 00:16:44,143
 The heavier side goes down. The net
 driving force is the difference in
 
-257
-00:16:45,609 --> 00:16:49,117
+255
+00:16:44,143 --> 00:16:47,651
 weights: three minus two, times g, which
 is ten newtons.
 
-258
-00:16:49,567 --> 00:16:54,623
+256
+00:16:48,101 --> 00:16:53,157
 That force moves the total mass of five
 kilograms. So the acceleration is two
 
-259
-00:16:54,623 --> 00:16:56,330
+257
+00:16:53,157 --> 00:16:54,864
 meters per second squared.
 
-260
-00:16:57,480 --> 00:17:00,360
+258
+00:16:56,014 --> 00:16:58,894
 Here's the method for any connected
 objects problem.
 
-261
-00:17:00,810 --> 00:17:06,065
+259
+00:16:59,344 --> 00:17:04,599
 Draw a free body diagram for each object.
 Use the fact that they share the same
 
-262
-00:17:06,065 --> 00:17:09,258
+260
+00:17:04,599 --> 00:17:07,792
 acceleration. Then solve the equations
 together.
 
-263
-00:17:10,408 --> 00:17:11,773
+261
+00:17:08,942 --> 00:17:10,307
 Now try one yourself.
 
-264
-00:17:12,223 --> 00:17:17,810
+262
+00:17:10,757 --> 00:17:16,344
 A five kilogram block on a frictionless
 table is tied over a pulley to a hanging
 
-265
-00:17:17,810 --> 00:17:23,466
+263
+00:17:16,344 --> 00:17:22,000
 block of five kilograms. Use g equals ten.
 Find the acceleration and the tension.
 
-266
-00:17:23,916 --> 00:17:25,111
+264
+00:17:22,450 --> 00:17:23,645
 Pause the video now.
 
-267
-00:17:25,561 --> 00:17:30,699
+265
+00:17:24,095 --> 00:17:29,233
 The driving force is fifty newtons, and
 the total mass is ten kilograms, so a is
 
-268
-00:17:30,699 --> 00:17:35,709
+266
+00:17:29,233 --> 00:17:34,243
 five meters per second squared. For the
 table block, T equals five times five,
 
-269
-00:17:35,709 --> 00:17:37,571
+267
+00:17:34,243 --> 00:17:36,105
 which is twenty five newtons.
 
-270
-00:17:37,871 --> 00:17:41,028
+268
+00:17:36,405 --> 00:17:39,562
 Now let's work through a complete example,
 step by step.
 
-271
-00:17:42,178 --> 00:17:47,194
+269
+00:17:40,712 --> 00:17:45,728
 Two blocks hang one below the other,
 joined by a string. The top block is three
 
-272
-00:17:47,194 --> 00:17:50,178
+270
+00:17:45,728 --> 00:17:48,712
 kilograms, and the bottom one is two
 kilograms.
 
-273
-00:17:50,628 --> 00:17:55,450
+271
+00:17:49,162 --> 00:17:53,984
 A rope pulls the top block upward with
 sixty newtons. Use g equals ten.
 
-274
-00:17:55,900 --> 00:17:59,420
+272
+00:17:54,434 --> 00:17:57,954
 Find the acceleration, and the tension in
 the string between them.
 
-275
-00:18:00,570 --> 00:18:05,823
+273
+00:17:59,104 --> 00:18:04,357
 First treat both blocks as one system. The
 string's tension is internal, so it drops
 
-276
-00:18:05,823 --> 00:18:06,074
+274
+00:18:04,357 --> 00:18:04,608
 out.
 
-277
-00:18:06,524 --> 00:18:11,237
+275
+00:18:05,058 --> 00:18:09,771
 Then look at the bottom block alone. Only
 the string tension and its weight act on
 
-278
-00:18:11,237 --> 00:18:11,409
+276
+00:18:09,771 --> 00:18:09,943
 it.
 
-279
-00:18:12,559 --> 00:18:16,164
+277
+00:18:11,093 --> 00:18:14,698
 Total mass: five kilograms. Total weight:
 fifty newtons.
 
-280
-00:18:16,614 --> 00:18:21,584
+278
+00:18:15,148 --> 00:18:20,118
 Acceleration: sixty minus fifty, over
 five, two meters per second squared,
 
-281
-00:18:21,584 --> 00:18:22,054
+279
+00:18:20,118 --> 00:18:20,588
 upward.
 
-282
-00:18:22,504 --> 00:18:27,710
+280
+00:18:21,038 --> 00:18:26,244
 Bottom block: T minus twenty equals two
 times two. So T is twenty four newtons.
 
-283
-00:18:28,160 --> 00:18:33,248
+281
+00:18:26,694 --> 00:18:31,782
 Check with the top block: sixty minus
 twenty four minus thirty is six, and three
 
-284
-00:18:33,248 --> 00:18:34,965
+282
+00:18:31,782 --> 00:18:33,499
 times two is six. It works.
 
-285
-00:18:36,115 --> 00:18:41,135
+283
+00:18:34,649 --> 00:18:39,669
 The blocks accelerate upward at two meters
 per second squared, and the string tension
 
-286
-00:18:41,135 --> 00:18:42,494
+284
+00:18:39,669 --> 00:18:41,028
 is twenty four newtons.
 
-287
-00:18:42,944 --> 00:18:47,423
+285
+00:18:41,478 --> 00:18:45,957
 Tip: the string tension is more than the
 bottom block's weight, because it's also
 
-288
-00:18:47,423 --> 00:18:48,640
+286
+00:18:45,957 --> 00:18:47,174
 speeding the block up.
 
-289
-00:18:49,090 --> 00:18:53,890
+287
+00:18:47,624 --> 00:18:52,424
 Tip: system first for the acceleration,
 then one object alone for the tension.
 
-290
-00:18:55,040 --> 00:19:00,013
+288
+00:18:53,574 --> 00:18:58,547
 Your turn. A four kilogram block and a six
 kilogram block sit on a frictionless
 
-291
-00:19:00,013 --> 00:19:04,923
+289
+00:18:58,547 --> 00:19:03,457
 table, tied together. You pull the six
 kilogram block with fifty newtons. Find
 
-292
-00:19:04,923 --> 00:19:06,560
+290
+00:19:03,457 --> 00:19:05,094
 the tension in the string.
 
-293
-00:19:07,010 --> 00:19:08,204
+291
+00:19:05,544 --> 00:19:06,738
 Pause the video now.
 
-294
-00:19:08,654 --> 00:19:13,862
+292
+00:19:07,188 --> 00:19:12,396
 The acceleration is fifty over ten, five
 meters per second squared. The string
 
-295
-00:19:13,862 --> 00:19:18,937
+293
+00:19:12,396 --> 00:19:17,471
 pulls only the four kilogram block, so T
 is four times five, twenty newtons.
 
-296
-00:19:19,237 --> 00:19:23,974
+294
+00:19:17,771 --> 00:19:22,508
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-297
-00:19:23,974 --> 00:19:25,189
+295
+00:19:22,508 --> 00:19:23,723
 idea from this unit.
 
-298
-00:19:26,339 --> 00:19:31,587
+296
+00:19:24,873 --> 00:19:30,121
 Workers haul a fifty kilogram crate up a
 ramp tilted at thirty seven degrees, with
 
-299
-00:19:31,587 --> 00:19:33,379
+297
+00:19:30,121 --> 00:19:31,913
 a rope parallel to the ramp.
 
-300
-00:19:33,829 --> 00:19:39,065
+298
+00:19:32,363 --> 00:19:37,599
 Kinetic friction is zero point two five,
 and static friction is zero point four.
 
-301
-00:19:39,065 --> 00:19:42,469
+299
+00:19:37,599 --> 00:19:41,003
 The crate speeds up at one meter per
 second squared.
 
-302
-00:19:42,919 --> 00:19:49,067
+300
+00:19:41,453 --> 00:19:47,601
 Use g equals ten, sine thirty seven equals
 zero point six, cosine equals zero point
 
-303
-00:19:49,067 --> 00:19:49,511
+301
+00:19:47,601 --> 00:19:48,045
 eight.
 
-304
-00:19:49,961 --> 00:19:54,758
+302
+00:19:48,495 --> 00:19:53,292
 Find the normal force, the friction, and
 the rope tension. Then, what happens if
 
-305
-00:19:54,758 --> 00:19:55,657
+303
+00:19:53,292 --> 00:19:54,191
 the rope snaps?
 
-306
-00:19:56,807 --> 00:20:01,594
+304
+00:19:55,341 --> 00:20:00,128
 Lesson five: draw the free-body diagram.
 Weight, normal force, friction, and
 
-307
-00:20:01,594 --> 00:20:02,098
+305
+00:20:00,128 --> 00:20:00,632
 tension.
 
-308
-00:20:02,548 --> 00:20:06,537
+306
+00:20:01,082 --> 00:20:05,071
 Lesson eight: tilt the axes, and split the
 weight along and into the ramp.
 
-309
-00:20:06,987 --> 00:20:11,339
+307
+00:20:05,521 --> 00:20:09,873
 Lesson seven: the crate slides up, so
 kinetic friction points down the ramp.
 
-310
-00:20:11,789 --> 00:20:16,768
+308
+00:20:10,323 --> 00:20:15,302
 Lessons three and nine: Newton's second
 law along the ramp gives the tension. And
 
-311
-00:20:16,768 --> 00:20:21,133
+309
+00:20:15,302 --> 00:20:19,667
 lesson four, the third law, tells us what
 the rope does to the workers.
 
-312
-00:20:22,283 --> 00:20:23,008
+310
+00:20:20,817 --> 00:20:21,542
 Part a.
 
-313
-00:20:23,458 --> 00:20:28,113
+311
+00:20:21,992 --> 00:20:26,647
 Weight: five hundred newtons. Along the
 ramp: three hundred. Into the ramp: four
 
-314
-00:20:28,113 --> 00:20:28,578
+312
+00:20:26,647 --> 00:20:27,112
 hundred.
 
-315
-00:20:29,028 --> 00:20:33,231
+313
+00:20:27,562 --> 00:20:31,765
 The normal force balances the part into
 the ramp: four hundred newtons.
 
-316
-00:20:33,681 --> 00:20:38,516
+314
+00:20:32,215 --> 00:20:37,050
 Friction: zero point two five times four
 hundred, one hundred newtons, down the
 
-317
-00:20:38,516 --> 00:20:38,822
+315
+00:20:37,050 --> 00:20:37,356
 ramp.
 
-318
-00:20:39,272 --> 00:20:45,110
+316
+00:20:37,806 --> 00:20:43,644
 Tension: T minus three hundred minus one
 hundred equals fifty times one. So T is
 
-319
-00:20:45,110 --> 00:20:47,080
+317
+00:20:43,644 --> 00:20:45,614
 four hundred fifty newtons.
 
-320
-00:20:47,530 --> 00:20:50,794
+318
+00:20:46,064 --> 00:20:49,328
 Part b: the rope snaps while the crate is
 still sliding up.
 
-321
-00:20:51,244 --> 00:20:56,507
+319
+00:20:49,778 --> 00:20:55,041
 Now gravity and friction both point down
 the ramp: four hundred newtons. The crate
 
-322
-00:20:56,507 --> 00:20:59,138
+320
+00:20:55,041 --> 00:20:57,672
 slows at eight meters per second squared.
 
-323
-00:20:59,588 --> 00:21:04,793
+321
+00:20:58,122 --> 00:21:03,327
 When it stops, will it stay put? Maximum
 static friction is zero point four times
 
-324
-00:21:04,793 --> 00:21:09,741
+322
+00:21:03,327 --> 00:21:08,275
 four hundred, one sixty newtons. That's
 less than three hundred, so it slides
 
-325
-00:21:09,741 --> 00:21:10,062
+323
+00:21:08,275 --> 00:21:08,596
 back.
 
-326
-00:21:10,512 --> 00:21:15,807
+324
+00:21:09,046 --> 00:21:14,341
 Sliding down, friction points up the ramp.
 The net force is two hundred newtons, so a
 
-327
-00:21:15,807 --> 00:21:18,299
+325
+00:21:14,341 --> 00:21:16,833
 is four meters per second squared, down.
 
-328
-00:21:18,749 --> 00:21:23,207
+326
+00:21:17,283 --> 00:21:21,741
 Part c: by the third law, the rope pulls
 back on the workers with four hundred
 
-329
-00:21:23,207 --> 00:21:24,978
+327
+00:21:21,741 --> 00:21:23,512
 fifty newtons, toward the ramp.
 
-330
-00:21:26,128 --> 00:21:31,034
+328
+00:21:24,662 --> 00:21:29,568
 While hauling, the rope tension is four
 hundred fifty newtons. If it snaps, the
 
-331
-00:21:31,034 --> 00:21:35,878
+329
+00:21:29,568 --> 00:21:34,412
 crate slows at eight meters per second
 squared, then slides back down at four.
 
-332
-00:21:36,328 --> 00:21:41,293
+330
+00:21:34,862 --> 00:21:39,827
 Notice how friction flips direction when
 the motion flips. It always opposes the
 
-333
-00:21:41,293 --> 00:21:41,789
+331
+00:21:39,827 --> 00:21:40,323
 sliding.
 
-334
-00:21:42,239 --> 00:21:48,042
+332
+00:21:40,773 --> 00:21:46,576
 Tip: on a ramp, never write N equals m g.
 Here N is four hundred, not five hundred.
 
-335
-00:21:48,492 --> 00:21:52,961
+333
+00:21:47,026 --> 00:21:51,495
 Tip: after any change, like a rope
 snapping, redraw the free-body diagram
 
-336
-00:21:52,961 --> 00:21:54,614
+334
+00:21:51,495 --> 00:21:53,148
 before you write equations.
 
-337
-00:21:55,764 --> 00:22:00,202
+335
+00:21:54,298 --> 00:21:58,736
 Your turn. What rope tension would pull
 the crate up the ramp at a constant speed?
 
-338
-00:22:00,652 --> 00:22:01,846
+336
+00:21:59,186 --> 00:22:00,380
 Pause the video now.
 
-339
-00:22:02,296 --> 00:22:07,294
+337
+00:22:00,830 --> 00:22:05,828
 Constant speed means a equals zero. T
 equals three hundred plus one hundred,
 
-340
-00:22:07,294 --> 00:22:08,675
+338
+00:22:05,828 --> 00:22:07,209
 four hundred newtons.
 
-341
-00:22:09,125 --> 00:22:14,266
+339
+00:22:07,659 --> 00:22:12,800
 That completes Unit 3. Next, we'll move in
 circles: circular motion and gravity.
 
-342
-00:22:15,416 --> 00:22:20,116
+340
+00:22:13,950 --> 00:22:18,650
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-343
-00:22:20,116 --> 00:22:21,475
+341
+00:22:18,650 --> 00:22:20,009
 don't miss the next one.
 

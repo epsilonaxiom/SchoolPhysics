@@ -4,1133 +4,1133 @@ You push two crates across a frictionless
 floor with fifty newtons.
 
 2
-00:00:04,098 --> 00:00:06,658
+00:00:04,098 --> 00:00:06,893
 How hard does the first crate push on the
 second?
 
 3
-00:00:07,108 --> 00:00:09,284
+00:00:07,343 --> 00:00:09,519
 The answer is twenty newtons, not fifty.
 
 4
-00:00:09,734 --> 00:00:13,254
+00:00:09,969 --> 00:00:13,489
 By the end of this video, you'll solve it
 yourself, step by step.
 
 5
-00:00:14,404 --> 00:00:16,260
+00:00:14,639 --> 00:00:16,495
 This is School Physics, Explained.
 
 6
-00:00:16,710 --> 00:00:22,662
+00:00:16,945 --> 00:00:22,897
 AP Physics 1, Unit 2, Part 1: Systems,
 Free Body Diagrams and Newton's Laws.
 
 7
-00:00:24,700 --> 00:00:29,633
+00:00:24,933 --> 00:00:29,866
 Toss a hammer through the air, and it
 tumbles and spins. But one special point
 
 8
-00:00:29,633 --> 00:00:31,847
+00:00:29,866 --> 00:00:32,080
 on it follows a smooth, simple arc.
 
 9
-00:00:32,297 --> 00:00:37,155
+00:00:32,530 --> 00:00:37,388
 That point is the center of mass, and it
 lets us treat a whole object as a single
 
 10
-00:00:37,155 --> 00:00:37,395
+00:00:37,388 --> 00:00:37,628
 dot.
 
 11
-00:00:38,545 --> 00:00:43,714
+00:00:38,778 --> 00:00:43,947
 In physics, a system is the object, or
 group of objects, that we choose to study.
 
 12
-00:00:43,714 --> 00:00:45,948
+00:00:43,947 --> 00:00:46,181
 Everything else is the environment.
 
 13
-00:00:46,398 --> 00:00:51,473
+00:00:46,631 --> 00:00:51,706
 If the parts inside don't matter for our
 question, we model the whole system as a
 
 14
-00:00:51,473 --> 00:00:52,350
+00:00:51,706 --> 00:00:52,583
 single object.
 
 15
-00:00:52,800 --> 00:00:58,142
+00:00:53,033 --> 00:00:58,375
 A car on a highway can be one object. Its
 engine parts only matter if we ask about
 
 16
-00:00:58,142 --> 00:00:58,859
+00:00:58,375 --> 00:00:59,092
 the engine.
 
 17
-00:01:00,009 --> 00:01:04,147
+00:01:00,242 --> 00:01:04,380
 The center of mass is the average position
 of all the mass in a system.
 
 18
-00:01:04,597 --> 00:01:09,710
+00:01:04,830 --> 00:01:09,943
 For a symmetric object with uniform
 density, it sits right at the geometric
 
 19
-00:01:09,710 --> 00:01:10,187
+00:01:09,943 --> 00:01:10,420
 center.
 
 20
-00:01:10,637 --> 00:01:17,286
+00:01:10,870 --> 00:01:17,519
 For objects on a line, x c m equals m one
 x one, plus m two x two, divided by the
 
 21
-00:01:17,286 --> 00:01:18,189
+00:01:17,519 --> 00:01:18,422
 total mass.
 
 22
-00:01:19,339 --> 00:01:24,850
+00:01:19,572 --> 00:01:25,083
 Here's an example. A two kilogram block
 sits at x equals zero, and a six kilogram
 
 23
-00:01:24,850 --> 00:01:26,891
+00:01:25,083 --> 00:01:27,124
 block at x equals four meters.
 
 24
-00:01:27,341 --> 00:01:32,486
+00:01:27,574 --> 00:01:32,719
 x c m equals two times zero, plus six
 times four, over eight. That's three
 
 25
-00:01:32,486 --> 00:01:32,973
+00:01:32,719 --> 00:01:33,206
 meters.
 
 26
-00:01:33,423 --> 00:01:37,113
+00:01:33,656 --> 00:01:37,346
 Notice that the center of mass sits closer
 to the heavier block.
 
 27
-00:01:38,263 --> 00:01:42,790
+00:01:38,496 --> 00:01:43,023
 Why does this point matter? Forces from
 outside the system, called external
 
 28
-00:01:42,790 --> 00:01:45,687
+00:01:43,023 --> 00:01:45,920
 forces, change the motion of the center of
 mass.
 
 29
-00:01:46,137 --> 00:01:51,110
+00:01:46,370 --> 00:01:51,343
 Forces between parts of the system, called
 internal forces, cannot. They come in
 
 30
-00:01:51,110 --> 00:01:53,348
+00:01:51,343 --> 00:01:53,581
 pairs that cancel inside the system.
 
 31
-00:01:53,798 --> 00:01:58,537
+00:01:54,031 --> 00:01:58,770
 A floating astronaut can wave arms and
 legs, but can't shift their own center of
 
 32
-00:01:58,537 --> 00:01:58,833
+00:01:58,770 --> 00:01:59,066
 mass.
 
 33
-00:01:59,983 --> 00:02:05,357
+00:02:00,216 --> 00:02:05,590
 So choosing the system is a real decision.
 Two skaters push apart. Taken together,
 
 34
-00:02:05,357 --> 00:02:09,092
+00:02:05,590 --> 00:02:09,325
 the push is internal, and their center of
 mass stays put.
 
 35
-00:02:09,542 --> 00:02:14,563
+00:02:09,775 --> 00:02:14,796
 Take just one skater as the system, and
 the same push is an external force that
 
 36
-00:02:14,563 --> 00:02:15,579
+00:02:14,796 --> 00:02:15,812
 accelerates her.
 
 37
-00:02:16,729 --> 00:02:18,095
+00:02:16,962 --> 00:02:18,328
 Now try one yourself.
 
 38
-00:02:18,545 --> 00:02:24,229
+00:02:18,778 --> 00:02:24,462
 A one kilogram mass is at x equals zero,
 and a three kilogram mass is at x equals
 
 39
-00:02:24,229 --> 00:02:27,035
+00:02:24,462 --> 00:02:27,268
 two meters. Where is the center of mass?
 
 40
-00:02:27,485 --> 00:02:28,680
+00:02:27,718 --> 00:02:28,913
 Pause the video now.
 
 41
-00:02:29,130 --> 00:02:34,499
+00:02:29,363 --> 00:02:34,732
 x c m is three times two, over four.
 That's one point five meters, closer to
 
 42
-00:02:34,499 --> 00:02:36,618
+00:02:34,732 --> 00:02:36,851
 the heavier mass, as expected.
 
 43
-00:02:36,918 --> 00:02:40,075
+00:02:37,151 --> 00:02:40,308
 Now let's work through a complete example,
 step by step.
 
 44
-00:02:41,225 --> 00:02:46,431
+00:02:41,458 --> 00:02:46,664
 A barbell has a twenty kilogram plate at
 its left end, and a ten kilogram plate at
 
 45
-00:02:46,431 --> 00:02:49,161
+00:02:46,664 --> 00:02:49,394
 its right end, one point eight meters
 away.
 
 46
-00:02:49,611 --> 00:02:53,494
+00:02:49,844 --> 00:02:53,727
 The bar itself is uniform, with a mass of
 fifteen kilograms.
 
 47
-00:02:53,944 --> 00:02:56,440
+00:02:54,177 --> 00:02:56,673
 Where is the center of mass of the whole
 barbell?
 
 48
-00:02:57,590 --> 00:03:02,611
+00:02:57,823 --> 00:03:02,844
 Treat each part as a point at its own
 center of mass. The uniform bar acts at
 
 49
-00:03:02,611 --> 00:03:03,329
+00:03:02,844 --> 00:03:03,562
 its middle.
 
 50
-00:03:03,779 --> 00:03:06,509
+00:03:04,012 --> 00:03:06,742
 Then take the mass weighted average of the
 positions.
 
 51
-00:03:07,659 --> 00:03:12,118
+00:03:07,892 --> 00:03:12,351
 The total mass is twenty plus ten plus
 fifteen, forty five kilograms.
 
 52
-00:03:12,568 --> 00:03:17,457
+00:03:12,801 --> 00:03:17,690
 The left plate contributes zero. The right
 plate contributes ten times one point
 
 53
-00:03:17,457 --> 00:03:18,435
+00:03:17,690 --> 00:03:18,668
 eight, eighteen.
 
 54
-00:03:18,885 --> 00:03:23,514
+00:03:19,118 --> 00:03:23,747
 The bar contributes fifteen times zero
 point nine, thirteen point five.
 
 55
-00:03:23,964 --> 00:03:28,828
+00:03:24,197 --> 00:03:29,061
 Divide: thirty one point five over forty
 five is zero point seven meters.
 
 56
-00:03:29,978 --> 00:03:33,925
+00:03:30,211 --> 00:03:34,158
 The center of mass is zero point seven
 meters from the heavy plate.
 
 57
-00:03:34,375 --> 00:03:38,784
+00:03:34,608 --> 00:03:39,017
 That's left of the middle of the bar,
 which is at zero point nine. It shifts
 
 58
-00:03:38,784 --> 00:03:40,988
+00:03:39,017 --> 00:03:41,221
 toward the heavier side, as it should.
 
 59
-00:03:41,438 --> 00:03:45,555
+00:03:41,671 --> 00:03:45,788
 Tip: put the origin on one of the masses.
 Its term becomes zero.
 
 60
-00:03:46,005 --> 00:03:49,973
+00:03:46,238 --> 00:03:50,206
 Tip: always check that the answer lies
 between the outermost masses.
 
 61
-00:03:51,123 --> 00:03:56,967
+00:03:51,356 --> 00:03:57,200
 Your turn. A four kilogram mass is at x
 equals zero, and a one kilogram mass is at
 
 62
-00:03:56,967 --> 00:04:00,958
+00:03:57,200 --> 00:04:01,191
 x equals two point five meters. Find the
 center of mass.
 
 63
-00:04:01,408 --> 00:04:02,603
+00:04:01,641 --> 00:04:02,836
 Pause the video now.
 
 64
-00:04:03,053 --> 00:04:08,312
+00:04:03,286 --> 00:04:08,545
 One times two point five, over five. The
 center of mass is at zero point five
 
 65
-00:04:08,312 --> 00:04:10,498
+00:04:08,545 --> 00:04:10,731
 meters, close to the heavy mass.
 
 66
-00:04:10,798 --> 00:04:15,598
+00:04:11,031 --> 00:04:15,831
 A book rests on a table. Nothing moves,
 yet forces are acting on it right now.
 
 67
-00:04:16,048 --> 00:04:21,220
+00:04:16,281 --> 00:04:21,453
 To solve any force problem, we first need
 a clear picture of every force. That
 
 68
-00:04:21,220 --> 00:04:23,408
+00:04:21,453 --> 00:04:23,641
 picture is the free body diagram.
 
 69
-00:04:24,558 --> 00:04:29,682
+00:04:24,791 --> 00:04:29,915
 A force is an interaction between two
 objects: a push or a pull. It's a vector,
 
 70
-00:04:29,682 --> 00:04:30,979
+00:04:29,915 --> 00:04:31,212
 measured in newtons.
 
 71
-00:04:31,429 --> 00:04:36,220
+00:04:31,662 --> 00:04:36,453
 Contact forces need touching: the normal
 force, friction, tension, and spring
 
 72
-00:04:36,220 --> 00:04:36,656
+00:04:36,453 --> 00:04:36,889
 forces.
 
 73
-00:04:37,106 --> 00:04:40,797
+00:04:37,339 --> 00:04:41,030
 Field forces act at a distance. In this
 unit, that's gravity.
 
 74
-00:04:41,947 --> 00:04:46,857
+00:04:42,180 --> 00:04:47,090
 Let's meet the main four. Gravity, or
 weight, points straight down, with size m
 
 75
-00:04:46,857 --> 00:04:46,981
+00:04:47,090 --> 00:04:47,214
 g.
 
 76
-00:04:47,431 --> 00:04:50,397
+00:04:47,664 --> 00:04:50,630
 The normal force pushes perpendicular to a
 surface.
 
 77
-00:04:50,847 --> 00:04:53,684
+00:04:51,080 --> 00:04:53,917
 Tension pulls along a rope, away from the
 object.
 
 78
-00:04:54,134 --> 00:04:57,569
+00:04:54,367 --> 00:04:57,802
 And friction acts parallel to the surface,
 opposing sliding.
 
 79
-00:04:58,719 --> 00:05:04,250
+00:04:58,952 --> 00:05:04,483
 To draw a free body diagram, represent the
 object as a dot. Then draw one arrow for
 
 80
-00:05:04,250 --> 00:05:07,849
+00:05:04,483 --> 00:05:08,082
 each force acting on that object, starting
 at the dot.
 
 81
-00:05:08,299 --> 00:05:11,862
+00:05:08,532 --> 00:05:12,095
 Label each arrow, and make longer arrows
 for bigger forces.
 
 82
-00:05:12,312 --> 00:05:18,414
+00:05:12,545 --> 00:05:18,647
 Only real forces from other objects go on
 the diagram. No velocity arrows, no m a,
 
 83
-00:05:18,414 --> 00:05:21,912
+00:05:18,647 --> 00:05:22,145
 and no forces that the object exerts on
 others.
 
 84
-00:05:23,062 --> 00:05:27,585
+00:05:23,295 --> 00:05:27,818
 Here's an example: a sled pulled across
 rough snow by a rope angled upward.
 
 85
-00:05:28,035 --> 00:05:32,365
+00:05:28,268 --> 00:05:32,598
 Gravity down. Normal force up. Tension
 along the rope. Friction backward.
 
 86
-00:05:32,815 --> 00:05:38,336
+00:05:33,048 --> 00:05:38,569
 Then choose axes, and split the tension
 into components: T cosine theta along the
 
 87
-00:05:38,336 --> 00:05:40,517
+00:05:38,569 --> 00:05:40,750
 ground, and T sine theta upward.
 
 88
-00:05:41,667 --> 00:05:45,357
+00:05:41,900 --> 00:05:45,590
 On an incline, tilt the axes so that x
 runs along the slope.
 
 89
-00:05:45,807 --> 00:05:51,681
+00:05:46,040 --> 00:05:51,914
 Then gravity is the only force that needs
 splitting. m g sine theta points down the
 
 90
-00:05:51,681 --> 00:05:54,725
+00:05:51,914 --> 00:05:54,958
 slope, and m g cosine theta pushes into
 it.
 
 91
-00:05:55,875 --> 00:05:57,240
+00:05:56,108 --> 00:05:57,473
 Now try one yourself.
 
 92
-00:05:57,690 --> 00:06:03,325
+00:05:57,923 --> 00:06:03,558
 A lamp hangs at rest from a single cord.
 Which forces go on its free body diagram,
 
 93
-00:06:03,325 --> 00:06:05,455
+00:06:03,558 --> 00:06:05,688
 and how do their sizes compare?
 
 94
-00:06:05,905 --> 00:06:07,100
+00:06:06,138 --> 00:06:07,333
 Pause the video now.
 
 95
-00:06:07,550 --> 00:06:12,922
+00:06:07,783 --> 00:06:13,155
 Two forces: tension up, and gravity down.
 The lamp is at rest, so they are equal in
 
 96
-00:06:12,922 --> 00:06:13,246
+00:06:13,155 --> 00:06:13,479
 size.
 
 97
-00:06:13,546 --> 00:06:16,703
+00:06:13,779 --> 00:06:16,936
 Now let's work through a complete example,
 step by step.
 
 98
-00:06:17,853 --> 00:06:23,081
+00:06:18,086 --> 00:06:23,314
 A fifteen kilogram suitcase is pulled
 across a floor at constant velocity, by a
 
 99
-00:06:23,081 --> 00:06:26,323
+00:06:23,314 --> 00:06:26,556
 strap angled thirty degrees above the
 horizontal.
 
 100
-00:06:26,773 --> 00:06:29,013
+00:06:27,006 --> 00:06:29,246
 The tension in the strap is sixty newtons.
 
 101
-00:06:29,463 --> 00:06:31,895
+00:06:29,696 --> 00:06:32,128
 Find the normal force and the friction
 force.
 
 102
-00:06:33,045 --> 00:06:37,851
+00:06:33,278 --> 00:06:38,084
 Four forces act: gravity down, the normal
 force up, tension along the strap, and
 
 103
-00:06:37,851 --> 00:06:38,933
+00:06:38,084 --> 00:06:39,166
 friction backward.
 
 104
-00:06:39,383 --> 00:06:41,260
+00:06:39,616 --> 00:06:41,493
 Split the tension into components.
 
 105
-00:06:41,710 --> 00:06:45,294
+00:06:41,943 --> 00:06:45,527
 Constant velocity means the forces balance
 on each axis.
 
 106
-00:06:46,444 --> 00:06:50,903
+00:06:46,677 --> 00:06:51,136
 The weight is fifteen times nine point
 eight, one hundred forty seven newtons.
 
 107
-00:06:51,353 --> 00:06:56,945
+00:06:51,586 --> 00:06:57,178
 Tension components: sixty cosine thirty is
 fifty two newtons, and sixty sine thirty
 
 108
-00:06:56,945 --> 00:06:58,158
+00:06:57,178 --> 00:06:58,391
 is thirty newtons.
 
 109
-00:06:58,608 --> 00:07:03,475
+00:06:58,841 --> 00:07:03,708
 Vertically: the normal force plus thirty
 equals one hundred forty seven. So the
 
 110
-00:07:03,475 --> 00:07:06,309
+00:07:03,708 --> 00:07:06,542
 normal force is one hundred seventeen
 newtons.
 
 111
-00:07:06,759 --> 00:07:10,450
+00:07:06,992 --> 00:07:10,683
 Horizontally: friction balances T x. Fifty
 two newtons.
 
 112
-00:07:11,600 --> 00:07:16,174
+00:07:11,833 --> 00:07:16,407
 The normal force is one hundred seventeen
 newtons, and friction is fifty two
 
 113
-00:07:16,174 --> 00:07:16,656
+00:07:16,407 --> 00:07:16,889
 newtons.
 
 114
-00:07:17,106 --> 00:07:22,015
+00:07:17,339 --> 00:07:22,248
 Notice that the normal force is less than
 the weight. The strap is helping to hold
 
 115
-00:07:22,015 --> 00:07:22,973
+00:07:22,248 --> 00:07:23,206
 the suitcase up.
 
 116
-00:07:23,423 --> 00:07:28,543
+00:07:23,656 --> 00:07:28,776
 Tip: the normal force is not always m g.
 Find it from the vertical forces.
 
 117
-00:07:28,993 --> 00:07:31,937
+00:07:29,226 --> 00:07:32,170
 Tip: draw the diagram before writing any
 equation.
 
 118
-00:07:33,087 --> 00:07:38,412
+00:07:33,320 --> 00:07:38,645
 Your turn. Now the suitcase is pushed with
 sixty newtons, angled thirty degrees below
 
 119
-00:07:38,412 --> 00:07:40,980
+00:07:38,645 --> 00:07:41,213
 the horizontal. What is the normal force?
 
 120
-00:07:41,430 --> 00:07:42,625
+00:07:41,663 --> 00:07:42,858
 Pause the video now.
 
 121
-00:07:43,075 --> 00:07:48,156
+00:07:43,308 --> 00:07:48,389
 Now the vertical part of the push adds to
 the weight. One hundred forty seven plus
 
 122
-00:07:48,156 --> 00:07:50,883
+00:07:48,389 --> 00:07:51,116
 thirty is one hundred seventy seven
 newtons.
 
 123
-00:07:51,182 --> 00:07:56,448
+00:07:51,415 --> 00:07:56,681
 Slide a hockey puck across the ice, and it
 just keeps going. Slide it on carpet, and
 
 124
-00:07:56,448 --> 00:07:57,326
+00:07:56,681 --> 00:07:57,559
 it stops fast.
 
 125
-00:07:57,776 --> 00:08:01,829
+00:07:58,009 --> 00:08:02,062
 The puck doesn't need a force to keep
 moving. It needs a force to stop.
 
 126
-00:08:02,979 --> 00:08:08,395
+00:08:03,212 --> 00:08:08,628
 Newton's first law says: if the net force
 on an object is zero, its velocity doesn't
 
 127
-00:08:08,395 --> 00:08:08,846
+00:08:08,628 --> 00:08:09,079
 change.
 
 128
-00:08:09,296 --> 00:08:13,780
+00:08:09,529 --> 00:08:14,013
 At rest, it stays at rest. Moving, it
 keeps moving in a straight line at
 
 129
-00:08:13,780 --> 00:08:14,715
+00:08:14,013 --> 00:08:14,948
 constant speed.
 
 130
-00:08:15,165 --> 00:08:20,541
+00:08:15,398 --> 00:08:20,774
 This resistance to changes in velocity is
 called inertia, and mass is the measure of
 
 131
-00:08:20,541 --> 00:08:20,733
+00:08:20,774 --> 00:08:20,966
 it.
 
 132
-00:08:21,883 --> 00:08:25,659
+00:08:22,116 --> 00:08:25,892
 The net force is the vector sum of all the
 forces on the object.
 
 133
-00:08:26,109 --> 00:08:30,439
+00:08:26,342 --> 00:08:30,672
 Zero net force doesn't mean no forces. It
 means the forces balance.
 
 134
-00:08:30,889 --> 00:08:36,692
+00:08:31,122 --> 00:08:36,925
 We call that equilibrium. Sigma F x equals
 zero, and sigma F y equals zero.
 
 135
-00:08:37,842 --> 00:08:42,433
+00:08:38,075 --> 00:08:42,666
 Here's an example. A crate is pushed
 across a floor at a constant two meters
 
 136
-00:08:42,433 --> 00:08:44,669
+00:08:42,666 --> 00:08:44,902
 per second, with a forty newton push.
 
 137
-00:08:45,119 --> 00:08:50,708
+00:08:45,352 --> 00:08:50,941
 Constant velocity means zero net force. So
 friction must be forty newtons, backward.
 
 138
-00:08:51,158 --> 00:08:56,802
+00:08:51,391 --> 00:08:57,035
 It's a common mistake to think that motion
 needs a net force. Only changes in motion
 
 139
-00:08:56,802 --> 00:08:57,003
+00:08:57,035 --> 00:08:57,236
 do.
 
 140
-00:08:58,153 --> 00:09:03,216
+00:08:58,386 --> 00:09:03,449
 Here's a two dimensional case. A ten
 kilogram sign hangs from two cables, each
 
 141
-00:09:03,216 --> 00:09:05,748
+00:09:03,449 --> 00:09:05,981
 at thirty degrees above the horizontal.
 
 142
-00:09:06,198 --> 00:09:11,489
+00:09:06,431 --> 00:09:11,722
 Vertically, two T sine thirty degrees
 equals m g, which is ninety eight newtons.
 
 143
-00:09:11,939 --> 00:09:16,525
+00:09:12,172 --> 00:09:16,758
 Sine thirty is one half, so T equals
 ninety eight newtons in each cable.
 
 144
-00:09:17,675 --> 00:09:21,985
+00:09:17,908 --> 00:09:22,218
 The first law only works in an inertial
 reference frame: one that isn't
 
 145
-00:09:21,985 --> 00:09:22,774
+00:09:22,218 --> 00:09:23,007
 accelerating.
 
 146
-00:09:23,224 --> 00:09:27,791
+00:09:23,457 --> 00:09:28,024
 In a braking bus, you lurch forward,
 though no force pushes you. Seen from the
 
 147
-00:09:27,791 --> 00:09:31,011
+00:09:28,024 --> 00:09:31,244
 road, you simply kept moving while the bus
 slowed down.
 
 148
-00:09:32,161 --> 00:09:33,526
+00:09:32,394 --> 00:09:33,759
 Now try one yourself.
 
 149
-00:09:33,976 --> 00:09:38,858
+00:09:34,209 --> 00:09:39,091
 A skydiver who weighs seven hundred
 newtons falls at a constant terminal
 
 150
-00:09:38,858 --> 00:09:41,571
+00:09:39,091 --> 00:09:41,804
 velocity. How big is the air resistance?
 
 151
-00:09:42,021 --> 00:09:43,215
+00:09:42,254 --> 00:09:43,448
 Pause the video now.
 
 152
-00:09:43,665 --> 00:09:49,064
+00:09:43,898 --> 00:09:49,297
 Constant velocity means zero net force. So
 the air resistance is seven hundred
 
 153
-00:09:49,064 --> 00:09:50,172
+00:09:49,297 --> 00:09:50,405
 newtons, upward.
 
 154
-00:09:50,472 --> 00:09:53,629
+00:09:50,705 --> 00:09:53,862
 Now let's work through a complete example,
 step by step.
 
 155
-00:09:54,779 --> 00:09:58,427
+00:09:55,012 --> 00:09:58,660
 A twenty kilogram traffic light hangs at
 rest from two cables.
 
 156
-00:09:58,877 --> 00:10:03,656
+00:09:59,110 --> 00:10:03,889
 The left cable makes thirty seven degrees
 with the horizontal, and the right cable
 
 157
-00:10:03,656 --> 00:10:05,171
+00:10:03,889 --> 00:10:05,404
 makes fifty three degrees.
 
 158
-00:10:05,621 --> 00:10:07,349
+00:10:05,854 --> 00:10:07,582
 Find the tension in each cable.
 
 159
-00:10:08,499 --> 00:10:12,765
+00:10:08,732 --> 00:10:12,998
 The light is in equilibrium, so the net
 force is zero on each axis.
 
 160
-00:10:13,215 --> 00:10:15,775
+00:10:13,448 --> 00:10:16,008
 Horizontally, the two sideways pulls
 balance.
 
 161
-00:10:16,225 --> 00:10:18,615
+00:10:16,458 --> 00:10:18,848
 Vertically, the two upward pulls hold the
 weight.
 
 162
-00:10:19,765 --> 00:10:24,031
+00:10:19,998 --> 00:10:24,264
 The weight is twenty times nine point
 eight, one hundred ninety six newtons.
 
 163
-00:10:24,481 --> 00:10:31,077
+00:10:24,714 --> 00:10:31,310
 Horizontal: zero point eight T one equals
 zero point six T two. So T two is four
 
 164
-00:10:31,077 --> 00:10:32,396
+00:10:31,310 --> 00:10:32,629
 thirds of T one.
 
 165
-00:10:32,846 --> 00:10:38,484
+00:10:33,079 --> 00:10:38,717
 Vertical: zero point six T one, plus zero
 point eight times four thirds T one,
 
 166
-00:10:38,484 --> 00:10:42,531
+00:10:38,717 --> 00:10:42,764
 equals one hundred ninety six. That's five
 thirds T one.
 
 167
-00:10:42,981 --> 00:10:48,370
+00:10:43,214 --> 00:10:48,603
 So T one is one hundred seventeen point
 six newtons, and T two is one hundred
 
 168
-00:10:48,370 --> 00:10:50,469
+00:10:48,603 --> 00:10:50,702
 fifty six point eight newtons.
 
 169
-00:10:51,619 --> 00:10:56,149
+00:10:51,852 --> 00:10:56,382
 The left cable carries about one hundred
 eighteen newtons, and the right cable
 
 170
-00:10:56,149 --> 00:10:57,891
+00:10:56,382 --> 00:10:58,124
 about one hundred fifty seven.
 
 171
-00:10:58,341 --> 00:11:02,731
+00:10:58,574 --> 00:11:02,964
 The steeper cable carries more of the
 load. And the two tensions add up to more
 
 172
-00:11:02,731 --> 00:11:05,787
+00:11:02,964 --> 00:11:06,020
 than the weight, because part of each pull
 is sideways.
 
 173
-00:11:06,237 --> 00:11:09,351
+00:11:06,470 --> 00:11:09,584
 Tip: two unknowns need two equations, one
 per axis.
 
 174
-00:11:09,801 --> 00:11:12,852
+00:11:10,034 --> 00:11:13,085
 Tip: check that the sideways components
 really cancel.
 
 175
-00:11:14,002 --> 00:11:19,524
+00:11:14,235 --> 00:11:19,757
 Your turn. A five kilogram picture hangs
 from two wires, each at forty five degrees
 
 176
-00:11:19,524 --> 00:11:22,983
+00:11:19,757 --> 00:11:23,216
 above the horizontal. Find the tension in
 each wire.
 
 177
-00:11:23,433 --> 00:11:24,628
+00:11:23,666 --> 00:11:24,861
 Pause the video now.
 
 178
-00:11:25,078 --> 00:11:31,028
+00:11:25,311 --> 00:11:31,261
 By symmetry the tensions are equal. Two T
 sine forty five equals forty nine newtons,
 
 179
-00:11:31,028 --> 00:11:34,145
+00:11:31,261 --> 00:11:34,378
 so T is about thirty four point six
 newtons.
 
 180
-00:11:34,445 --> 00:11:39,427
+00:11:34,678 --> 00:11:39,660
 A horse pulls a cart. The cart pulls back
 on the horse just as hard. So how does
 
 181
-00:11:39,427 --> 00:11:40,610
+00:11:39,660 --> 00:11:40,843
 anything ever move?
 
 182
-00:11:41,060 --> 00:11:45,242
+00:11:41,293 --> 00:11:45,475
 The answer comes from being careful about
 which forces act on which system.
 
 183
-00:11:46,392 --> 00:11:51,793
+00:11:46,625 --> 00:11:52,026
 Newton's third law says: if A exerts a
 force on B, then B exerts a force on A,
 
 184
-00:11:51,793 --> 00:11:54,562
+00:11:52,026 --> 00:11:54,795
 equal in size and opposite in direction.
 
 185
-00:11:55,012 --> 00:11:58,874
+00:11:55,245 --> 00:11:59,107
 The two forces are the same type, and they
 act on different objects.
 
 186
-00:11:59,324 --> 00:12:03,356
+00:11:59,557 --> 00:12:03,589
 So a third law pair never appears on the
 same free body diagram.
 
 187
-00:12:04,506 --> 00:12:07,620
+00:12:04,739 --> 00:12:07,853
 Back to the horse and cart. Take the cart
 as the system.
 
 188
-00:12:08,070 --> 00:12:12,947
+00:12:08,303 --> 00:12:13,180
 The horse's pull acts forward on the cart.
 The cart's pull on the horse acts on the
 
 189
-00:12:12,947 --> 00:12:15,004
+00:12:13,180 --> 00:12:15,237
 horse, so it's not on this diagram.
 
 190
-00:12:15,454 --> 00:12:18,782
+00:12:15,687 --> 00:12:19,015
 If the pull beats the friction on the
 cart, the cart accelerates.
 
 191
-00:12:19,932 --> 00:12:24,177
+00:12:20,165 --> 00:12:24,410
 And the horse? It pushes backward on the
 ground, so the ground pushes it forward.
 
 192
-00:12:24,627 --> 00:12:28,965
+00:12:24,860 --> 00:12:29,198
 That forward push from the ground is
 bigger than the cart's backward pull, so
 
 193
-00:12:28,965 --> 00:12:30,430
+00:12:29,198 --> 00:12:30,663
 the horse accelerates too.
 
 194
-00:12:31,580 --> 00:12:36,823
+00:12:31,813 --> 00:12:37,056
 Now two blocks in contact, three kilograms
 and one kilogram, pushed by eight newtons
 
 195
-00:12:36,823 --> 00:12:38,321
+00:12:37,056 --> 00:12:38,554
 on a frictionless floor.
 
 196
-00:12:38,771 --> 00:12:44,011
+00:12:39,004 --> 00:12:44,244
 As one system, the contact forces are
 internal. The acceleration is eight over
 
 197
-00:12:44,011 --> 00:12:46,430
+00:12:44,244 --> 00:12:46,663
 four, two meters per second squared.
 
 198
-00:12:46,880 --> 00:12:52,776
+00:12:47,113 --> 00:12:53,009
 Now look at the one kilogram block alone.
 The contact force is its only horizontal
 
 199
-00:12:52,776 --> 00:12:55,221
+00:12:53,009 --> 00:12:55,454
 force: one times two, two newtons.
 
 200
-00:12:55,671 --> 00:13:00,172
+00:12:55,904 --> 00:13:00,405
 By the third law, it pushes back on the
 three kilogram block with two newtons.
 
 201
-00:13:01,322 --> 00:13:06,186
+00:13:01,555 --> 00:13:06,419
 An ideal rope has negligible mass, so its
 tension is the same at both ends.
 
 202
-00:13:06,636 --> 00:13:10,839
+00:13:06,869 --> 00:13:11,072
 It pulls each object toward the other with
 the same size of force, T.
 
 203
-00:13:11,989 --> 00:13:13,354
+00:13:12,222 --> 00:13:13,587
 Now try one yourself.
 
 204
-00:13:13,804 --> 00:13:19,079
+00:13:14,037 --> 00:13:19,312
 A three thousand kilogram truck hits a one
 thousand kilogram car, pushing on it with
 
 205
-00:13:19,079 --> 00:13:24,228
+00:13:19,312 --> 00:13:24,461
 twelve thousand newtons. What force does
 the car exert on the truck, and which one
 
 206
-00:13:24,228 --> 00:13:25,986
+00:13:24,461 --> 00:13:26,219
 has the bigger acceleration?
 
 207
-00:13:26,436 --> 00:13:27,630
+00:13:26,669 --> 00:13:27,863
 Pause the video now.
 
 208
-00:13:28,080 --> 00:13:33,258
+00:13:28,313 --> 00:13:33,491
 Twelve thousand newtons, in the opposite
 direction. The car's acceleration is three
 
 209
-00:13:33,258 --> 00:13:37,936
+00:13:33,491 --> 00:13:38,169
 times bigger: twelve meters per second
 squared, against four for the truck.
 
 210
-00:13:38,236 --> 00:13:41,393
+00:13:38,469 --> 00:13:41,626
 Now let's work through a complete example,
 step by step.
 
 211
-00:13:42,543 --> 00:13:46,640
+00:13:42,776 --> 00:13:46,873
 Two crates sit in contact on a
 frictionless floor: twelve kilograms on
 
 212
-00:13:46,640 --> 00:13:49,157
+00:13:46,873 --> 00:13:49,390
 the left, and eight kilograms on the
 right.
 
 213
-00:13:49,607 --> 00:13:53,660
+00:13:49,840 --> 00:13:53,893
 You push on the twelve kilogram crate with
 fifty newtons, toward the right.
 
 214
-00:13:54,110 --> 00:13:58,982
+00:13:54,343 --> 00:13:59,215
 Find the contact force between the crates.
 Then find it again if you push from the
 
 215
-00:13:58,982 --> 00:13:59,635
+00:13:59,215 --> 00:13:59,868
 other side.
 
 216
-00:14:00,785 --> 00:14:04,583
+00:14:01,018 --> 00:14:04,816
 First treat both crates as one system, to
 get the acceleration.
 
 217
-00:14:05,033 --> 00:14:10,217
+00:14:05,266 --> 00:14:10,450
 Then isolate the crate that is not being
 pushed. The contact force is its only
 
 218
-00:14:10,217 --> 00:14:11,347
+00:14:10,450 --> 00:14:11,580
 horizontal force.
 
 219
-00:14:11,797 --> 00:14:16,256
+00:14:12,030 --> 00:14:16,489
 By the third law, the contact forces on
 the two crates are equal and opposite.
 
 220
-00:14:17,406 --> 00:14:22,633
+00:14:17,639 --> 00:14:22,866
 The acceleration is fifty over twenty, two
 point five meters per second squared.
 
 221
-00:14:23,083 --> 00:14:27,863
+00:14:23,316 --> 00:14:28,096
 Isolate the eight kilogram crate. The
 contact force is eight times two point
 
 222
-00:14:27,863 --> 00:14:29,184
+00:14:28,096 --> 00:14:29,417
 five, twenty newtons.
 
 223
-00:14:29,634 --> 00:14:34,489
+00:14:29,867 --> 00:14:34,722
 Check with the twelve kilogram crate:
 fifty minus twenty is thirty, and twelve
 
 224
-00:14:34,489 --> 00:14:36,418
+00:14:34,722 --> 00:14:36,651
 times two point five is thirty.
 
 225
-00:14:36,868 --> 00:14:41,380
+00:14:37,101 --> 00:14:41,613
 Now push from the right, on the eight
 kilogram crate. The contact force must
 
 226
-00:14:41,380 --> 00:14:44,527
+00:14:41,613 --> 00:14:44,760
 accelerate the twelve kilogram crate:
 thirty newtons.
 
 227
-00:14:45,677 --> 00:14:50,299
+00:14:45,910 --> 00:14:50,532
 The contact force is twenty newtons when
 pushing the big crate, and thirty newtons
 
 228
-00:14:50,299 --> 00:14:51,821
+00:14:50,532 --> 00:14:52,054
 when pushing the small one.
 
 229
-00:14:52,271 --> 00:14:57,049
+00:14:52,504 --> 00:14:57,282
 The acceleration is the same either way.
 But the contact force only has to
 
 230
-00:14:57,049 --> 00:14:59,503
+00:14:57,282 --> 00:14:59,736
 accelerate whatever is in front of it.
 
 231
-00:14:59,953 --> 00:15:05,087
+00:15:00,186 --> 00:15:05,320
 Tip: the contact force is never the full
 push, unless the other crate has no mass
 
 232
-00:15:05,087 --> 00:15:06,609
+00:15:05,320 --> 00:15:06,842
 to accelerate behind it.
 
 233
-00:15:07,059 --> 00:15:11,475
+00:15:07,292 --> 00:15:11,708
 Tip: use the whole system for the
 acceleration, and one object for an
 
 234
-00:15:11,475 --> 00:15:12,435
+00:15:11,708 --> 00:15:12,668
 internal force.
 
 235
-00:15:13,585 --> 00:15:18,588
+00:15:13,818 --> 00:15:18,821
 Your turn. A six kilogram block and a two
 kilogram block are in contact on a
 
 236
-00:15:18,588 --> 00:15:24,183
+00:15:18,821 --> 00:15:24,416
 frictionless floor. A sixteen newton force
 pushes on the six kilogram block. Find the
 
 237
-00:15:24,183 --> 00:15:25,105
+00:15:24,416 --> 00:15:25,338
 contact force.
 
 238
-00:15:25,555 --> 00:15:26,749
+00:15:25,788 --> 00:15:26,982
 Pause the video now.
 
 239
-00:15:27,199 --> 00:15:32,628
+00:15:27,432 --> 00:15:32,861
 The acceleration is sixteen over eight,
 two meters per second squared. The contact
 
 240
-00:15:32,628 --> 00:15:36,799
+00:15:32,861 --> 00:15:37,032
 force on the two kilogram block is two
 times two, four newtons.
 
 241
-00:15:37,249 --> 00:15:39,809
+00:15:37,482 --> 00:15:40,042
 Next, Newton's second law and system
 choice.
 
 242
-00:15:40,959 --> 00:15:45,659
+00:15:41,192 --> 00:15:45,892
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
 243
-00:15:45,659 --> 00:15:47,018
+00:15:45,892 --> 00:15:47,251
 don't miss the next one.
 

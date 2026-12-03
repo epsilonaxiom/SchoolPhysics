@@ -1,1158 +1,1147 @@
 1
-00:00:00,000 --> 00:00:02,005
-Welcome to School Physics, Explained.
+00:00:00,000 --> 00:00:04,032
+You throw a ball straight up at fourteen
+point seven meters per second.
 
 2
-00:00:02,455 --> 00:00:07,600
-This is High School Physics, Unit 1,
-Measurement and Motion Basics, Part 2. In
+00:00:04,482 --> 00:00:07,725
+How high does it go, and when does it come
+back to your hand?
 
 3
-00:00:07,600 --> 00:00:11,821
-this video, we'll cover four topics, each
-with a worked example.
+00:00:08,175 --> 00:00:12,591
+It rises about eleven meters, and it is
+back in exactly three seconds.
 
 4
-00:00:12,271 --> 00:00:13,359
-Acceleration.
+00:00:13,041 --> 00:00:16,561
+By the end of this video, you'll solve it
+yourself, step by step.
 
 5
-00:00:13,809 --> 00:00:16,859
-Motion Graphs: Position Time and Velocity
-Time.
+00:00:17,711 --> 00:00:19,567
+This is School Physics, Explained.
 
 6
-00:00:17,309 --> 00:00:18,760
-The Kinematic Equations.
+00:00:20,017 --> 00:00:24,326
+High School Physics, Unit 1, Part 2:
+Acceleration and Free Fall.
 
 7
-00:00:19,210 --> 00:00:20,042
-Free Fall.
-
-8
-00:00:20,492 --> 00:00:24,247
-And at the end, one bigger problem that
-puts the whole unit together.
-
-9
-00:00:24,697 --> 00:00:25,785
-Let's get started.
-
-10
-00:00:27,433 --> 00:00:29,886
+00:00:26,166 --> 00:00:29,430
 Press the gas, and you're pushed back into
 your seat.
 
-11
-00:00:30,336 --> 00:00:32,128
+8
+00:00:29,880 --> 00:00:32,184
 Hit the brakes, and you lurch forward.
 
-12
-00:00:32,578 --> 00:00:36,653
+9
+00:00:32,634 --> 00:00:36,709
 In both cases, your velocity is changing.
 That's acceleration.
 
-13
-00:00:37,803 --> 00:00:42,944
+10
+00:00:37,859 --> 00:00:43,000
 Acceleration is the change in velocity,
 divided by the time the change takes.
 
-14
-00:00:43,394 --> 00:00:48,386
+11
+00:00:43,450 --> 00:00:48,442
 Its unit is meters per second, per second,
 written as meters per second squared.
 
-15
-00:00:49,536 --> 00:00:53,675
+12
+00:00:49,592 --> 00:00:53,731
 A car goes from zero to twenty meters per
 second in five seconds.
 
-16
-00:00:54,125 --> 00:00:58,964
+13
+00:00:54,181 --> 00:00:59,020
 Its acceleration is twenty divided by
 five, which is four meters per second
 
-17
-00:00:58,964 --> 00:00:59,480
+14
+00:00:59,020 --> 00:00:59,536
 squared.
 
-18
-00:00:59,930 --> 00:01:03,706
+15
+00:00:59,986 --> 00:01:03,762
 That means every second, it gains four
 meters per second of speed.
 
-19
-00:01:04,856 --> 00:01:07,842
+16
+00:01:04,912 --> 00:01:07,898
 Acceleration is a vector, so its direction
 matters.
 
-20
-00:01:08,292 --> 00:01:13,178
+17
+00:01:08,348 --> 00:01:13,234
 If the acceleration points the same way as
 the velocity, the object speeds up.
 
-21
-00:01:13,628 --> 00:01:16,678
+18
+00:01:13,684 --> 00:01:16,734
 If it points the opposite way, the object
 slows down.
 
-22
-00:01:17,828 --> 00:01:22,202
+19
+00:01:17,884 --> 00:01:22,258
 A bike moving at ten meters per second
 brakes to a stop in four seconds.
 
-23
-00:01:22,652 --> 00:01:28,070
+20
+00:01:22,708 --> 00:01:28,126
 The change in velocity is zero minus ten,
 which is negative ten meters per second.
 
-24
-00:01:28,520 --> 00:01:33,174
+21
+00:01:28,576 --> 00:01:33,230
 Divide by four seconds, and the
 acceleration is negative two point five
 
-25
-00:01:33,174 --> 00:01:34,878
+22
+00:01:33,230 --> 00:01:34,934
 meters per second squared.
 
-26
-00:01:35,328 --> 00:01:38,570
+23
+00:01:35,384 --> 00:01:38,626
 The minus sign means it points backward,
 against the motion.
 
-27
-00:01:39,720 --> 00:01:41,086
+24
+00:01:39,776 --> 00:01:41,142
 Now try one yourself.
 
-28
-00:01:41,536 --> 00:01:46,363
+25
+00:01:41,592 --> 00:01:46,419
 A train speeds up from six meters per
 second to thirty meters per second in
 
-29
-00:01:46,363 --> 00:01:48,938
+26
+00:01:46,419 --> 00:01:48,994
 eight seconds. What is its acceleration?
 
-30
-00:01:49,388 --> 00:01:50,583
+27
+00:01:49,444 --> 00:01:50,639
 Pause the video now.
 
-31
-00:01:51,033 --> 00:01:55,953
+28
+00:01:51,089 --> 00:01:56,009
 The change in velocity is thirty minus
 six, which is twenty four meters per
 
-32
-00:01:55,953 --> 00:02:00,676
+29
+00:01:56,009 --> 00:02:00,732
 second. Twenty four divided by eight is
 three meters per second squared.
 
-33
-00:02:00,976 --> 00:02:04,133
+30
+00:02:01,032 --> 00:02:04,189
 Now let's work through a complete example,
 step by step.
 
-34
-00:02:05,283 --> 00:02:10,423
+31
+00:02:05,339 --> 00:02:10,479
 A car moving at twenty five meters per
 second brakes steadily, and stops in five
 
-35
-00:02:10,423 --> 00:02:10,937
+32
+00:02:10,479 --> 00:02:10,993
 seconds.
 
-36
-00:02:11,387 --> 00:02:15,589
+33
+00:02:11,443 --> 00:02:15,645
 Find its acceleration, and its speed two
 seconds after braking starts.
 
-37
-00:02:16,739 --> 00:02:20,793
+34
+00:02:16,795 --> 00:02:20,849
 Acceleration is the change in velocity
 divided by the time.
 
-38
-00:02:21,243 --> 00:02:25,509
+35
+00:02:21,299 --> 00:02:25,565
 Then the velocity after any time is the
 start velocity plus a t.
 
-39
-00:02:26,659 --> 00:02:31,886
+36
+00:02:26,715 --> 00:02:31,942
 The givens: start velocity twenty five,
 final velocity zero, time five seconds.
 
-40
-00:02:32,336 --> 00:02:38,002
+37
+00:02:32,392 --> 00:02:38,058
 Acceleration: zero minus twenty five,
 divided by five, is minus five meters per
 
-41
-00:02:38,002 --> 00:02:39,077
+38
+00:02:38,058 --> 00:02:39,133
 second squared.
 
-42
-00:02:39,527 --> 00:02:44,617
+39
+00:02:39,583 --> 00:02:44,673
 After two seconds: twenty five plus minus
 five times two, which is fifteen meters
 
-43
-00:02:44,617 --> 00:02:45,309
+40
+00:02:44,673 --> 00:02:45,365
 per second.
 
-44
-00:02:46,459 --> 00:02:52,072
+41
+00:02:46,515 --> 00:02:52,128
 The acceleration is minus five meters per
 second squared. After two seconds, the car
 
-45
-00:02:52,072 --> 00:02:54,544
+42
+00:02:52,128 --> 00:02:54,600
 is down to fifteen meters per second.
 
-46
-00:02:54,994 --> 00:02:59,902
+43
+00:02:55,050 --> 00:02:59,958
 The minus sign means the acceleration
 points opposite to the motion. Every
 
-47
-00:02:59,902 --> 00:03:02,887
+44
+00:02:59,958 --> 00:03:02,943
 second, the car loses five meters per
 second.
 
-48
-00:03:03,337 --> 00:03:08,308
+45
+00:03:03,393 --> 00:03:08,364
 Tip: always subtract final minus initial.
 Doing it backward flips the sign.
 
-49
-00:03:08,758 --> 00:03:13,809
+46
+00:03:08,814 --> 00:03:13,865
 Tip: negative acceleration doesn't always
 mean slowing down. It means pointing in
 
-50
-00:03:13,809 --> 00:03:15,243
+47
+00:03:13,865 --> 00:03:15,299
 the negative direction.
 
-51
-00:03:16,393 --> 00:03:21,594
+48
+00:03:16,449 --> 00:03:21,650
 Your turn. A bike speeds up from three to
 nine meters per second in four seconds.
 
-52
-00:03:21,594 --> 00:03:23,007
+49
+00:03:21,650 --> 00:03:23,063
 Find its acceleration.
 
-53
-00:03:23,457 --> 00:03:24,651
+50
+00:03:23,513 --> 00:03:24,707
 Pause the video now.
 
-54
-00:03:25,101 --> 00:03:30,958
+51
+00:03:25,157 --> 00:03:31,014
 Nine minus three is six. Six divided by
 four is one point five meters per second
 
-55
-00:03:30,958 --> 00:03:31,544
+52
+00:03:31,014 --> 00:03:31,600
 squared.
 
-56
-00:03:31,844 --> 00:03:34,255
+53
+00:03:31,900 --> 00:03:34,311
 A picture can say more than a page of
 numbers.
 
-57
-00:03:34,705 --> 00:03:40,313
+54
+00:03:34,761 --> 00:03:40,369
 In physics, two graphs tell the story of
 almost any motion: position versus time,
 
-58
-00:03:40,313 --> 00:03:42,043
+55
+00:03:40,369 --> 00:03:42,099
 and velocity versus time.
 
-59
-00:03:43,193 --> 00:03:46,265
+56
+00:03:43,249 --> 00:03:46,321
 On a position time graph, the slope is the
 velocity.
 
-60
-00:03:46,715 --> 00:03:51,323
+57
+00:03:46,771 --> 00:03:51,379
 A steep line means fast. A flat line means
 the object is standing still.
 
-61
-00:03:51,773 --> 00:03:54,568
+58
+00:03:51,829 --> 00:03:54,624
 And a line sloping down means it's moving
 backward.
 
-62
-00:03:55,718 --> 00:03:59,174
+59
+00:03:55,774 --> 00:03:59,230
 Here, a walker moves forward six meters in
 three seconds.
 
-63
-00:03:59,624 --> 00:04:04,514
+60
+00:03:59,680 --> 00:04:04,570
 The slope is six over three, which is two
 meters per second. That's the walker's
 
-64
-00:04:04,514 --> 00:04:05,064
+61
+00:04:04,570 --> 00:04:05,120
 velocity.
 
-65
-00:04:06,214 --> 00:04:09,585
+62
+00:04:06,270 --> 00:04:09,641
 A curved position graph means the velocity
 is changing.
 
-66
-00:04:10,035 --> 00:04:13,555
+63
+00:04:10,091 --> 00:04:13,611
 When the curve gets steeper and steeper,
 the object is speeding up.
 
-67
-00:04:14,705 --> 00:04:18,118
+64
+00:04:14,761 --> 00:04:18,174
 On a velocity time graph, the slope is the
 acceleration.
 
-68
-00:04:18,568 --> 00:04:23,957
+65
+00:04:18,624 --> 00:04:24,013
 A flat line means constant velocity. A
 line rising upward means the object is
 
-69
-00:04:23,957 --> 00:04:24,797
+66
+00:04:24,013 --> 00:04:24,853
 speeding up.
 
-70
-00:04:25,947 --> 00:04:30,811
+67
+00:04:26,003 --> 00:04:30,867
 There's one more trick. The area under a
 velocity time graph is the displacement.
 
-71
-00:04:31,261 --> 00:04:36,061
+68
+00:04:31,317 --> 00:04:36,117
 A car moving at ten meters per second for
 four seconds sweeps out a rectangle.
 
-72
-00:04:36,511 --> 00:04:41,461
+69
+00:04:36,567 --> 00:04:41,517
 Its area is ten times four, which is
 forty. So the car travels forty meters.
 
-73
-00:04:42,611 --> 00:04:43,976
+70
+00:04:42,667 --> 00:04:44,032
 Now try one yourself.
 
-74
-00:04:44,426 --> 00:04:49,729
+71
+00:04:44,482 --> 00:04:49,785
 A velocity time graph is a straight line
 from zero up to twelve meters per second,
 
-75
-00:04:49,729 --> 00:04:54,320
+72
+00:04:49,785 --> 00:04:54,376
 over six seconds. What is the
 acceleration, and how far does the object
 
-76
-00:04:54,320 --> 00:04:54,773
+73
+00:04:54,376 --> 00:04:54,829
 travel?
 
-77
-00:04:55,223 --> 00:04:56,417
+74
+00:04:55,279 --> 00:04:56,473
 Pause the video now.
 
-78
-00:04:56,867 --> 00:05:02,214
+75
+00:04:56,923 --> 00:05:02,270
 The slope is twelve over six, which is two
 meters per second squared. The area is a
 
-79
-00:05:02,214 --> 00:05:06,851
+76
+00:05:02,270 --> 00:05:06,907
 triangle: one half, times six, times
 twelve, which is thirty six meters.
 
-80
-00:05:07,151 --> 00:05:10,308
+77
+00:05:07,207 --> 00:05:10,364
 Now let's work through a complete example,
 step by step.
 
-81
-00:05:11,458 --> 00:05:13,613
+78
+00:05:11,514 --> 00:05:13,669
 A velocity-time graph has three parts.
 
-82
-00:05:14,063 --> 00:05:19,290
+79
+00:05:14,119 --> 00:05:19,346
 First, the velocity rises from zero to ten
 meters per second in four seconds.
 
-83
-00:05:19,740 --> 00:05:24,497
+80
+00:05:19,796 --> 00:05:24,553
 Then it stays at ten for six seconds. Then
 it drops to zero in two seconds.
 
-84
-00:05:24,947 --> 00:05:28,616
+81
+00:05:25,003 --> 00:05:28,672
 Find the acceleration in each part, and
 the total displacement.
 
-85
-00:05:29,766 --> 00:05:33,201
+82
+00:05:29,822 --> 00:05:33,257
 On a velocity-time graph, the slope is the
 acceleration.
 
-86
-00:05:33,651 --> 00:05:36,104
+83
+00:05:33,707 --> 00:05:36,160
 And the area under the graph is the
 displacement.
 
-87
-00:05:37,254 --> 00:05:42,943
+84
+00:05:37,310 --> 00:05:42,999
 Part one: slope ten over four, two point
 five meters per second squared. Area: a
 
-88
-00:05:42,943 --> 00:05:46,854
+85
+00:05:42,999 --> 00:05:46,910
 triangle, one half times four times ten,
 twenty meters.
 
-89
-00:05:47,304 --> 00:05:52,897
+86
+00:05:47,360 --> 00:05:52,953
 Part two: flat, so the slope is zero.
 Area: a rectangle, six times ten, sixty
 
-90
-00:05:52,897 --> 00:05:53,406
+87
+00:05:52,953 --> 00:05:53,462
 meters.
 
-91
-00:05:53,856 --> 00:05:59,527
+88
+00:05:53,912 --> 00:05:59,583
 Part three: slope minus ten over two,
 minus five. Area: one half times two times
 
-92
-00:05:59,527 --> 00:06:00,661
+89
+00:05:59,583 --> 00:06:00,717
 ten, ten meters.
 
-93
-00:06:01,111 --> 00:06:04,354
+90
+00:06:01,167 --> 00:06:04,410
 Total: twenty plus sixty plus ten is
 ninety meters.
 
-94
-00:06:05,504 --> 00:06:10,187
+91
+00:06:05,560 --> 00:06:10,243
 The accelerations are two point five,
 zero, and minus five. The total
 
-95
-00:06:10,187 --> 00:06:12,224
+92
+00:06:10,243 --> 00:06:12,280
 displacement is ninety meters.
 
-96
-00:06:12,674 --> 00:06:18,028
+93
+00:06:12,730 --> 00:06:18,084
 Tip: a flat line on a velocity graph means
 constant velocity, not standing still.
 
-97
-00:06:18,478 --> 00:06:22,894
+94
+00:06:18,534 --> 00:06:22,950
 Tip: split odd shapes into triangles and
 rectangles, then add the areas.
 
-98
-00:06:24,044 --> 00:06:29,231
+95
+00:06:24,100 --> 00:06:29,287
 Your turn. On a velocity-time graph, an
 object speeds up from zero to eight meters
 
-99
-00:06:29,231 --> 00:06:34,481
+96
+00:06:29,287 --> 00:06:34,537
 per second in two seconds, then stays at
 eight for three more seconds. How far does
 
-100
-00:06:34,481 --> 00:06:34,860
+97
+00:06:34,537 --> 00:06:34,916
 it go?
 
-101
-00:06:35,310 --> 00:06:36,505
+98
+00:06:35,366 --> 00:06:36,561
 Pause the video now.
 
-102
-00:06:36,955 --> 00:06:42,071
+99
+00:06:37,011 --> 00:06:42,127
 The triangle is one half times two times
 eight, eight meters. The rectangle is
 
-103
-00:06:42,071 --> 00:06:46,662
+100
+00:06:42,127 --> 00:06:46,718
 three times eight, twenty four meters. The
 total is thirty two meters.
 
-104
-00:06:46,962 --> 00:06:51,549
+101
+00:06:47,018 --> 00:06:51,605
 When acceleration is constant, motion
 follows a small set of equations.
 
-105
-00:06:51,999 --> 00:06:56,308
+102
+00:06:52,055 --> 00:06:56,364
 With them, you can predict where something
 will be, and how fast it will be going.
 
-106
-00:06:57,458 --> 00:06:58,845
+103
+00:06:57,514 --> 00:06:58,901
 We use five quantities.
 
-107
-00:06:59,295 --> 00:07:04,903
+104
+00:06:59,351 --> 00:07:04,959
 The displacement, delta x. The initial
 velocity, v naught. The final velocity, v.
 
-108
-00:07:04,903 --> 00:07:07,465
+105
+00:07:04,959 --> 00:07:07,521
 The acceleration, a. And the time, t.
 
-109
-00:07:08,615 --> 00:07:12,477
+106
+00:07:08,671 --> 00:07:12,533
 The first equation comes straight from the
 definition of acceleration.
 
-110
-00:07:12,927 --> 00:07:14,783
+107
+00:07:12,983 --> 00:07:14,839
 v equals v naught, plus a t.
 
-111
-00:07:15,933 --> 00:07:18,343
+108
+00:07:15,989 --> 00:07:18,399
 The second equation gives the
 displacement.
 
-112
-00:07:18,793 --> 00:07:22,399
+109
+00:07:18,849 --> 00:07:22,455
 Delta x equals v naught t, plus one half a
 t squared.
 
-113
-00:07:22,849 --> 00:07:27,350
+110
+00:07:22,905 --> 00:07:27,406
 It's the area under the velocity time
 graph: a rectangle, plus a triangle.
 
-114
-00:07:28,500 --> 00:07:30,377
+111
+00:07:28,556 --> 00:07:30,433
 The third equation leaves out time.
 
-115
-00:07:30,827 --> 00:07:34,326
+112
+00:07:30,883 --> 00:07:34,382
 v squared equals v naught squared, plus
 two a delta x.
 
-116
-00:07:35,476 --> 00:07:38,527
+113
+00:07:35,532 --> 00:07:38,583
 Notice that each equation is missing one
 quantity.
 
-117
-00:07:38,977 --> 00:07:43,137
+114
+00:07:39,033 --> 00:07:43,193
 Pick the equation that leaves out the
 quantity you don't know, and don't need.
 
-118
-00:07:44,287 --> 00:07:49,367
+115
+00:07:44,343 --> 00:07:49,423
 Let's try an example. A car starts from
 rest, and accelerates at three meters per
 
-119
-00:07:49,367 --> 00:07:52,628
+116
+00:07:49,423 --> 00:07:52,684
 second squared for four seconds. How far
 does it go?
 
-120
-00:07:53,078 --> 00:07:58,177
+117
+00:07:53,134 --> 00:07:58,233
 We know v naught, a, and t, and we want
 delta x. So we use the second equation.
 
-121
-00:07:58,627 --> 00:08:03,930
+118
+00:07:58,683 --> 00:08:03,986
 Delta x equals zero, plus one half times
 three times four squared, which is twenty
 
-122
-00:08:03,930 --> 00:08:04,707
+119
+00:08:03,986 --> 00:08:04,763
 four meters.
 
-123
-00:08:05,857 --> 00:08:07,222
+120
+00:08:05,913 --> 00:08:07,278
 Now try one yourself.
 
-124
-00:08:07,672 --> 00:08:12,882
+121
+00:08:07,728 --> 00:08:12,938
 A skateboard moving at two meters per
 second accelerates at one meter per second
 
-125
-00:08:12,882 --> 00:08:17,571
+122
+00:08:12,938 --> 00:08:17,627
 squared, over a distance of six meters.
 How fast is it going at the end?
 
-126
-00:08:18,021 --> 00:08:19,215
+123
+00:08:18,077 --> 00:08:19,271
 Pause the video now.
 
-127
-00:08:19,665 --> 00:08:24,845
+124
+00:08:19,721 --> 00:08:24,901
 Time isn't given, so use the third
 equation. v squared equals two squared,
 
-128
-00:08:24,845 --> 00:08:30,375
+125
+00:08:24,901 --> 00:08:30,431
 plus two times one times six, which is
 sixteen. So v is four meters per second.
 
-129
-00:08:30,674 --> 00:08:33,831
+126
+00:08:30,730 --> 00:08:33,887
 Now let's work through a complete example,
 step by step.
 
-130
-00:08:34,981 --> 00:08:40,074
+127
+00:08:35,037 --> 00:08:40,130
 A car moving at twenty meters per second
 brakes, slowing at four meters per second
 
-131
-00:08:40,074 --> 00:08:40,571
+128
+00:08:40,130 --> 00:08:40,627
 squared.
 
-132
-00:08:41,021 --> 00:08:44,882
+129
+00:08:41,077 --> 00:08:44,938
 How long does it take to stop, and how far
 does it travel while braking?
 
-133
-00:08:46,032 --> 00:08:49,979
+130
+00:08:46,088 --> 00:08:50,035
 List what you know. Stopping means the
 final velocity is zero.
 
-134
-00:08:50,429 --> 00:08:53,543
+131
+00:08:50,485 --> 00:08:53,599
 For the time, use v equals v zero plus a
 t.
 
-135
-00:08:53,993 --> 00:08:59,487
+132
+00:08:54,049 --> 00:08:59,543
 For the distance without using the time,
 use v squared equals v zero squared plus
 
-136
-00:08:59,487 --> 00:09:00,436
+133
+00:08:59,543 --> 00:09:00,492
 two a delta x.
 
-137
-00:09:01,586 --> 00:09:05,831
+134
+00:09:01,642 --> 00:09:05,887
 Time: zero equals twenty minus four t, so
 t is five seconds.
 
-138
-00:09:06,281 --> 00:09:11,913
+135
+00:09:06,337 --> 00:09:11,969
 Distance: zero equals four hundred minus
 eight delta x, so delta x is fifty meters.
 
-139
-00:09:12,363 --> 00:09:17,354
+136
+00:09:12,419 --> 00:09:17,410
 Check with the first equation: twenty
 times five, minus one half times four
 
-140
-00:09:17,354 --> 00:09:22,411
+137
+00:09:17,410 --> 00:09:22,467
 times twenty five. That's one hundred
 minus fifty, fifty meters. It matches.
 
-141
-00:09:23,561 --> 00:09:26,676
+138
+00:09:23,617 --> 00:09:26,732
 The car stops in five seconds, after fifty
 meters.
 
-142
-00:09:27,126 --> 00:09:32,103
+139
+00:09:27,182 --> 00:09:32,159
 Tip: braking means a is negative when the
 car moves in the positive direction.
 
-143
-00:09:32,103 --> 00:09:34,401
+140
+00:09:32,159 --> 00:09:34,457
 Leaving out the sign gives nonsense.
 
-144
-00:09:34,851 --> 00:09:39,245
+141
+00:09:34,907 --> 00:09:39,301
 Tip: pick the equation that leaves out the
 quantity you don't know and don't need.
 
-145
-00:09:40,395 --> 00:09:45,206
+142
+00:09:40,451 --> 00:09:45,262
 Your turn. The same car is going thirty
 meters per second, with the same braking.
 
-146
-00:09:45,206 --> 00:09:46,987
+143
+00:09:45,262 --> 00:09:47,043
 What is its stopping distance?
 
-147
-00:09:47,437 --> 00:09:48,632
+144
+00:09:47,493 --> 00:09:48,688
 Pause the video now.
 
-148
-00:09:49,082 --> 00:09:54,476
+145
+00:09:49,138 --> 00:09:54,532
 Zero equals nine hundred minus eight delta
 x, so delta x is one hundred twelve point
 
-149
-00:09:54,476 --> 00:09:59,485
+146
+00:09:54,532 --> 00:09:59,541
 five meters. Going one and a half times as
 fast more than doubles the stopping
 
-150
-00:09:59,485 --> 00:10:01,733
+147
+00:09:59,541 --> 00:10:01,789
 distance, because speed is squared.
 
-151
-00:10:02,033 --> 00:10:06,906
+148
+00:10:02,089 --> 00:10:06,962
 Drop a ball and a feather in a chamber
 with no air, and they land at exactly the
 
-152
-00:10:06,906 --> 00:10:07,516
+149
+00:10:06,962 --> 00:10:07,572
 same time.
 
-153
-00:10:07,966 --> 00:10:12,403
+150
+00:10:08,022 --> 00:10:12,459
 Without air resistance, every object falls
 with the same acceleration.
 
-154
-00:10:13,553 --> 00:10:18,572
+151
+00:10:13,609 --> 00:10:18,628
 Near Earth's surface, that acceleration is
 about nine point eight meters per second
 
-155
-00:10:18,572 --> 00:10:20,508
+152
+00:10:18,628 --> 00:10:20,564
 squared, pointing straight down.
 
-156
-00:10:20,958 --> 00:10:22,003
+153
+00:10:21,014 --> 00:10:22,059
 We call it g.
 
-157
-00:10:23,153 --> 00:10:27,142
+154
+00:10:23,209 --> 00:10:27,198
 Free fall means the only force acting on
 an object is gravity.
 
-158
-00:10:27,592 --> 00:10:32,392
+155
+00:10:27,648 --> 00:10:32,448
 That's motion with constant acceleration,
 so the kinematic equations still work.
 
-159
-00:10:32,842 --> 00:10:38,285
+156
+00:10:32,898 --> 00:10:38,341
 We use y for vertical position, and take
 the acceleration to be minus g, because it
 
-160
-00:10:38,285 --> 00:10:39,072
+157
+00:10:38,341 --> 00:10:39,128
 points down.
 
-161
-00:10:40,222 --> 00:10:41,800
+158
+00:10:40,278 --> 00:10:41,856
 Let's drop a stone from rest.
 
-162
-00:10:42,250 --> 00:10:47,401
+159
+00:10:42,306 --> 00:10:47,457
 After one second, it's falling at nine
 point eight meters per second. After two
 
-163
-00:10:47,401 --> 00:10:49,226
+160
+00:10:47,457 --> 00:10:49,282
 seconds, nineteen point six.
 
-164
-00:10:49,676 --> 00:10:54,050
+161
+00:10:49,732 --> 00:10:54,106
 Every second, it gains another nine point
 eight meters per second of speed.
 
-165
-00:10:55,200 --> 00:10:57,205
+162
+00:10:55,256 --> 00:10:57,261
 How far does it fall in three seconds?
 
-166
-00:10:57,655 --> 00:11:01,964
+163
+00:10:57,711 --> 00:11:02,020
 It starts from rest, so the distance
 fallen is one half g t squared.
 
-167
-00:11:02,414 --> 00:11:07,470
+164
+00:11:02,470 --> 00:11:07,526
 One half, times nine point eight, times
 three squared, is about forty four meters.
 
-168
-00:11:08,620 --> 00:11:12,204
+165
+00:11:08,676 --> 00:11:12,260
 Now throw a ball straight up. Gravity
 slows it on the way up.
 
-169
-00:11:12,654 --> 00:11:16,388
+166
+00:11:12,710 --> 00:11:16,444
 At the very top, its velocity is zero, for
 just an instant.
 
-170
-00:11:16,838 --> 00:11:21,638
+167
+00:11:16,894 --> 00:11:21,694
 But its acceleration is still g, pointing
 down. Gravity never switches off.
 
-171
-00:11:22,788 --> 00:11:24,153
+168
+00:11:22,844 --> 00:11:24,209
 Now try one yourself.
 
-172
-00:11:24,603 --> 00:11:29,882
+169
+00:11:24,659 --> 00:11:29,938
 A ball is thrown straight up at nineteen
 point six meters per second. How long does
 
-173
-00:11:29,882 --> 00:11:31,472
+170
+00:11:29,938 --> 00:11:31,528
 it take to reach the top?
 
-174
-00:11:31,922 --> 00:11:33,117
+171
+00:11:31,978 --> 00:11:33,173
 Pause the video now.
 
-175
-00:11:33,567 --> 00:11:39,607
+172
+00:11:33,623 --> 00:11:39,663
 At the top, v is zero. So zero equals
 nineteen point six, minus nine point eight
 
-176
-00:11:39,607 --> 00:11:42,250
+173
+00:11:39,663 --> 00:11:42,306
 t. That gives t equals two seconds.
 
-177
-00:11:42,550 --> 00:11:45,707
+174
+00:11:42,606 --> 00:11:45,763
 Now let's work through a complete example,
 step by step.
 
-178
-00:11:46,857 --> 00:11:52,111
+175
+00:11:46,913 --> 00:11:52,167
 A ball is thrown straight up at fourteen
 point seven meters per second. Use g
 
-179
-00:11:52,111 --> 00:11:53,748
+176
+00:11:52,167 --> 00:11:53,804
 equals nine point eight.
 
-180
-00:11:54,198 --> 00:11:58,875
+177
+00:11:54,254 --> 00:11:58,931
 Find the time to the top, the maximum
 height, and the total time until it comes
 
-181
-00:11:58,875 --> 00:11:59,467
+178
+00:11:58,931 --> 00:11:59,523
 back down.
 
-182
-00:12:00,617 --> 00:12:05,929
+179
+00:12:00,673 --> 00:12:05,985
 Take up as positive. Then the acceleration
 is minus nine point eight, the whole time.
 
-183
-00:12:06,379 --> 00:12:09,537
+180
+00:12:06,435 --> 00:12:09,593
 At the very top, the velocity is zero for
 an instant.
 
-184
-00:12:09,987 --> 00:12:15,833
+181
+00:12:10,043 --> 00:12:15,889
 Use v equals v zero plus a t for the time,
 and v squared equals v zero squared plus
 
-185
-00:12:15,833 --> 00:12:17,453
+182
+00:12:15,889 --> 00:12:17,509
 two a y for the height.
 
-186
-00:12:18,603 --> 00:12:24,593
+183
+00:12:18,659 --> 00:12:24,649
 Time to the top: zero equals fourteen
 point seven minus nine point eight t. So t
 
-187
-00:12:24,593 --> 00:12:26,539
+184
+00:12:24,649 --> 00:12:26,595
 is one point five seconds.
 
-188
-00:12:26,989 --> 00:12:31,775
+185
+00:12:27,045 --> 00:12:31,831
 Height: fourteen point seven squared,
 divided by two times nine point eight.
 
-189
-00:12:31,775 --> 00:12:33,475
+186
+00:12:31,831 --> 00:12:33,531
 That's about eleven meters.
 
-190
-00:12:33,925 --> 00:12:37,509
+187
+00:12:33,981 --> 00:12:37,565
 The way down mirrors the way up. Total
 time: three seconds.
 
-191
-00:12:37,959 --> 00:12:42,762
+188
+00:12:38,015 --> 00:12:42,818
 And it lands at the same speed it was
 thrown, fourteen point seven meters per
 
-192
-00:12:42,762 --> 00:12:44,508
+189
+00:12:42,818 --> 00:12:44,564
 second, but now moving down.
 
-193
-00:12:45,658 --> 00:12:51,068
+190
+00:12:45,714 --> 00:12:51,124
 The ball rises for one point five seconds,
 reaches about eleven meters, and is back
 
-194
-00:12:51,068 --> 00:12:52,698
+191
+00:12:51,124 --> 00:12:52,754
 down after three seconds.
 
-195
-00:12:53,148 --> 00:12:58,596
+192
+00:12:53,204 --> 00:12:58,652
 Tip: at the top, the velocity is zero, but
 the acceleration is not. It's still nine
 
-196
-00:12:58,596 --> 00:12:59,975
+193
+00:12:58,652 --> 00:13:00,031
 point eight downward.
 
-197
-00:13:00,425 --> 00:13:04,051
+194
+00:13:00,481 --> 00:13:04,107
 Tip: decide which way is positive at the
 start, and stick with it.
 
-198
-00:13:05,201 --> 00:13:10,450
+195
+00:13:05,257 --> 00:13:10,506
 Your turn. A stone is dropped from a cliff
 forty four point one meters high. How long
 
-199
-00:13:10,450 --> 00:13:13,969
+196
+00:13:10,506 --> 00:13:14,025
 does it take to hit the ground, and how
 fast is it going?
 
-200
-00:13:14,419 --> 00:13:15,614
+197
+00:13:14,475 --> 00:13:15,670
 Pause the video now.
 
-201
-00:13:16,064 --> 00:13:21,622
+198
+00:13:16,120 --> 00:13:21,678
 Forty four point one equals four point
 nine t squared, so t squared is nine, and
 
-202
-00:13:21,622 --> 00:13:27,181
+199
+00:13:21,678 --> 00:13:27,237
 t is three seconds. The speed is nine
 point eight times three, twenty nine point
 
-203
-00:13:27,181 --> 00:13:28,779
+200
+00:13:27,237 --> 00:13:28,835
 four meters per second.
 
-204
-00:13:29,078 --> 00:13:33,815
+201
+00:13:29,134 --> 00:13:33,871
 Now let's put the whole unit together,
 with one bigger problem that uses every
 
-205
-00:13:33,815 --> 00:13:35,030
+202
+00:13:33,871 --> 00:13:35,086
 idea from this unit.
 
-206
-00:13:36,180 --> 00:13:38,889
+203
+00:13:36,236 --> 00:13:38,945
 A model rocket launches straight up from
 the ground.
 
-207
-00:13:39,339 --> 00:13:44,307
+204
+00:13:39,395 --> 00:13:44,363
 Its engine gives it a steady upward
 acceleration of twenty meters per second
 
-208
-00:13:44,307 --> 00:13:47,510
+205
+00:13:44,363 --> 00:13:47,566
 squared, for two seconds. Then the fuel
 runs out.
 
-209
-00:13:47,960 --> 00:13:51,821
+206
+00:13:48,016 --> 00:13:51,877
 After that, it's in free fall. Use g
 equals nine point eight.
 
-210
-00:13:52,271 --> 00:13:56,619
+207
+00:13:52,327 --> 00:13:56,675
 Find the speed and height when the fuel
 runs out, the maximum height, and the
 
-211
-00:13:56,619 --> 00:13:57,861
+208
+00:13:56,675 --> 00:13:57,917
 total time in the air.
 
-212
-00:13:59,011 --> 00:14:04,703
+209
+00:13:59,067 --> 00:14:04,759
 There are two stages, so solve them one at
 a time. Stage one: constant acceleration
 
-213
-00:14:04,703 --> 00:14:05,389
+210
+00:14:04,759 --> 00:14:05,445
 from rest.
 
-214
-00:14:05,839 --> 00:14:10,969
+211
+00:14:05,895 --> 00:14:11,025
 Stage two starts where stage one ends.
 It's free fall, with a equals minus nine
 
-215
-00:14:10,969 --> 00:14:11,749
+212
+00:14:11,025 --> 00:14:11,805
 point eight.
 
-216
-00:14:12,199 --> 00:14:14,695
+213
+00:14:12,255 --> 00:14:14,751
 Then the fall from the top is a drop from
 rest.
 
-217
-00:14:15,845 --> 00:14:17,338
+214
+00:14:15,901 --> 00:14:17,394
 Part a, the powered stage.
 
-218
-00:14:17,788 --> 00:14:21,969
+215
+00:14:17,844 --> 00:14:22,025
 Speed at burnout: twenty times two, forty
 meters per second, upward.
 
-219
-00:14:22,419 --> 00:14:26,793
+216
+00:14:22,475 --> 00:14:26,849
 Height at burnout: one half times twenty
 times two squared, forty meters.
 
-220
-00:14:27,243 --> 00:14:28,544
+217
+00:14:27,299 --> 00:14:28,600
 Part b, coasting up.
 
-221
-00:14:28,994 --> 00:14:34,061
+218
+00:14:29,050 --> 00:14:34,117
 Extra height: forty squared over two times
 nine point eight, about eighty one point
 
-222
-00:14:34,061 --> 00:14:34,733
+219
+00:14:34,117 --> 00:14:34,789
 six meters.
 
-223
-00:14:35,183 --> 00:14:39,700
+220
+00:14:35,239 --> 00:14:39,756
 Maximum height: forty plus eighty one
 point six, about one hundred twenty two
 
-224
-00:14:39,700 --> 00:14:40,111
+221
+00:14:39,756 --> 00:14:40,167
 meters.
 
-225
-00:14:40,561 --> 00:14:45,318
+222
+00:14:40,617 --> 00:14:45,374
 Time to coast up: forty over nine point
 eight, about four point one seconds.
 
-226
-00:14:45,768 --> 00:14:47,069
+223
+00:14:45,824 --> 00:14:47,125
 Part c, falling back.
 
-227
-00:14:47,519 --> 00:14:53,095
+224
+00:14:47,575 --> 00:14:53,151
 Fall from one hundred twenty two meters: t
 equals the square root of two H over g,
 
-228
-00:14:53,095 --> 00:14:55,135
+225
+00:14:53,151 --> 00:14:55,191
 about five point zero seconds.
 
-229
-00:14:55,585 --> 00:15:00,752
+226
+00:14:55,641 --> 00:15:00,808
 Total: two plus four point one plus five
 point zero, about eleven point one
 
-230
-00:15:00,752 --> 00:15:01,303
+227
+00:15:00,808 --> 00:15:01,359
 seconds.
 
-231
-00:15:02,453 --> 00:15:07,518
+228
+00:15:02,509 --> 00:15:07,574
 The rocket burns out at forty meters per
 second and forty meters up, peaks at about
 
-232
-00:15:07,518 --> 00:15:11,669
+229
+00:15:07,574 --> 00:15:11,725
 one hundred twenty two meters, and lands
 after about eleven seconds.
 
-233
-00:15:12,119 --> 00:15:16,674
+230
+00:15:12,175 --> 00:15:16,730
 On a velocity-time graph, the slope is
 plus twenty during the burn, then minus
 
-234
-00:15:16,674 --> 00:15:19,244
+231
+00:15:16,730 --> 00:15:19,300
 nine point eight for the rest of the
 flight.
 
-235
-00:15:19,694 --> 00:15:24,845
+232
+00:15:19,750 --> 00:15:24,901
 Tip: the rocket keeps rising after the
 engine stops. Its upward velocity takes
 
-236
-00:15:24,845 --> 00:15:25,902
+233
+00:15:24,901 --> 00:15:25,958
 time to run out.
 
-237
-00:15:26,352 --> 00:15:31,301
+234
+00:15:26,408 --> 00:15:31,357
 Tip: in multi-stage problems, the final
 values of one stage are the starting
 
-238
-00:15:31,301 --> 00:15:32,539
+235
+00:15:31,357 --> 00:15:32,595
 values of the next.
 
-239
-00:15:33,689 --> 00:15:38,465
+236
+00:15:33,745 --> 00:15:38,521
 Your turn. For the whole flight, what is
 the rocket's average velocity, and roughly
 
-240
-00:15:38,465 --> 00:15:39,961
+237
+00:15:38,521 --> 00:15:40,017
 what is its average speed?
 
-241
-00:15:40,411 --> 00:15:41,605
+238
+00:15:40,467 --> 00:15:41,661
 Pause the video now.
 
-242
-00:15:42,055 --> 00:15:46,295
+239
+00:15:42,111 --> 00:15:46,351
 It lands where it started, so the
 displacement is zero, and the average
 
-243
-00:15:46,295 --> 00:15:50,953
+240
+00:15:46,351 --> 00:15:51,009
 velocity is zero. The distance is about
 two hundred forty three meters, up and
 
-244
-00:15:50,953 --> 00:15:54,834
+241
+00:15:51,009 --> 00:15:54,890
 back, so the average speed is about twenty
 two meters per second.
 
-245
-00:15:55,284 --> 00:16:00,199
+242
+00:15:55,340 --> 00:16:00,255
 That completes Unit 1. Next, we take
 motion into two dimensions, starting with
 
-246
-00:16:00,199 --> 00:16:00,703
+243
+00:16:00,255 --> 00:16:00,759
 vectors.
 
-247
-00:16:01,853 --> 00:16:06,552
+244
+00:16:01,909 --> 00:16:06,608
 If this lesson helped, subscribe to School
 STEM, Explained, and tap the bell so you
 
-248
-00:16:06,552 --> 00:16:07,911
+245
+00:16:06,608 --> 00:16:07,967
 don't miss the next one.
 

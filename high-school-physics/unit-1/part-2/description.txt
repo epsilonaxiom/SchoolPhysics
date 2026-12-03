@@ -4,8 +4,8 @@ Course: High School Physics · Unit 1: Measurement and Motion Basics · Part 2 o
 Previous: Units, Significant Figures, Displacement and Velocity (Unit 1, Part 1)
 Next: High School Physics, Unit 2: Vectors and 2D Motion
 
-0:00 Introduction
-0:27 Acceleration
+0:00 Can you solve this?
+0:26 Acceleration
 0:38 Definition and units
 0:50 0 to 20 m/s in 5 s
 1:05 Direction matters
